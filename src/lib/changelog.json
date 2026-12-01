@@ -2,7 +2,7 @@
   {
     "date": "2026-12-01",
     "prs": [],
-    "summary": "Revisión semanal: se investigaron las 27 causas activas con una pasada de descubrimiento desde el 20-nov-2026; no se hizo el repaso mensual de las causas resueltas (el último fue el 10-nov). Cambios: sentencia del Caso Pujol (30-nov), amnistía aplicada en el Caso procés (23-nov) y nueva causa de Correos contra Leire Díez y Juan Manuel Serrano (16-nov). El buscador devolvió poco posterior a mediados de noviembre, por lo que las causas sin novedad se leen como no verificadas. Total: 184 registros. Revisión de partido: de los 102 registros sin partido se asignó el PSOE a 6 por militancia, cargo orgánico o candidatura documentada en una fuente que cubre el periodo de los hechos; 96 siguen sin partido, sobre todo empresarios, funcionarios, policías, cargos nombrados y familiares sin militancia acreditada, vínculos descritos solo como «cercano» o «afín», una única fuente partidista, o afiliación posterior a los hechos (Francisco Martínez, Toni Comín). Recuperación nacional desde 2000 (lote 1 de 5): se revisaron por periodo de gobierno las causas del Gobierno, las Cortes, las empresas y organismos estatales, los reguladores, Caja Madrid/Bankia y la financiación nacional de todos los partidos. Se añaden 60 registros en 14 causas (PSOE 14, PP 8, IU 1, sin partido 37) y se actualizan 3. Sin causa abierta por un juez sobre la financiación nacional de Vox, Sumar, IU, Cs, ERC, PNV, Junts ni Podemos (fuera de Neurona y Niñera); la pieza de pagos en metálico del PSOE no tiene imputados. Se añade «financiación ilegal de partidos» (art. 304 bis CP) a los delitos: solo un juez la imputa a una persona en una causa nacional (Alvise Pérez); en Neurona se imputó solo a Podemos como persona jurídica y los hechos de la caja B del PP son anteriores a 2015. Total: 244 registros.",
+    "summary": "Revisión semanal: se investigaron las 27 causas activas con una pasada de descubrimiento desde el 20-nov-2026; no se hizo el repaso mensual de las causas resueltas (el último fue el 10-nov). Cambios: sentencia del Caso Pujol (30-nov), amnistía aplicada en el Caso procés (23-nov) y nueva causa de Correos contra Leire Díez y Juan Manuel Serrano (16-nov). El buscador devolvió poco posterior a mediados de noviembre, por lo que las causas sin novedad se leen como no verificadas. Total: 184 registros. Revisión de partido: de los 102 registros sin partido se asignó el PSOE a 6 por militancia, cargo orgánico o candidatura documentada en una fuente que cubre el periodo de los hechos; 96 siguen sin partido, sobre todo empresarios, funcionarios, policías, cargos nombrados y familiares sin militancia acreditada, vínculos descritos solo como «cercano» o «afín», una única fuente partidista, o afiliación posterior a los hechos (Francisco Martínez, Toni Comín). Recuperación nacional desde 2000 (lote 1 de 5): se revisaron por periodo de gobierno las causas del Gobierno, las Cortes, las empresas y organismos estatales, los reguladores, Caja Madrid/Bankia y la financiación nacional de todos los partidos. Se añaden 60 registros en 14 causas (PSOE 14, PP 8, IU 1, sin partido 37) y se actualizan 3. Sin causa abierta por un juez sobre la financiación nacional de Vox, Sumar, IU, Cs, ERC, PNV, Junts ni Podemos (fuera de Neurona y Niñera); la pieza de pagos en metálico del PSOE no tiene imputados. Se añade «financiación ilegal de partidos» (art. 304 bis CP) a los delitos: solo un juez la imputa a una persona en una causa nacional (Alvise Pérez); en Neurona se imputó solo a Podemos como persona jurídica y los hechos de la caja B del PP son anteriores a 2015. Recuperación desde 2000, lote 2 de 5 (Andalucía, Extremadura, Región de Murcia y Castilla-La Mancha): se revisaron por periodo de gobierno los gobiernos y parlamentos autonómicos, sus empresas, agencias y fundaciones, y las diputaciones cuando la causa alcanza a un cargo autonómico o nacional. Se añaden 22 registros (PSOE 1, PP 2, sin partido 19) y se actualizan 9, con nuevas causas para cargos ya presentes (Umax, cursos de formación, Aznalcóllar, Topillo). Las causas de hechos solo municipales quedan fuera, con el mismo criterio que en el caso Casero (Pedro Antonio Sánchez en Auditorio, Guardería y Pasarelas; María Victoria Domínguez; Jesús García Castillo). Ningún juez imputó financiación ilegal de partidos en estas cuatro comunidades. Sin causa abierta por un juez que alcance a cargos autonómicos de Cs, Vox, Podemos, IU o el PA. Los acusados fallecidos se incluyen con el último estado judicial y la mención «fallecido» (Francisco Javier Guerrero, Ángel Ojeda). Auditoría de partido con el mismo criterio para todos: se retira el partido a cuatro cargos designados sin prueba de militancia (Márquez, Aguado, Medina, PSOE; Cerdá, PP), se mantiene a Villén (PSOE, ejecutiva del PSOE-A) y se asigna a Bascuñana (PP, militante desde 1985). Total: 266 registros.",
     "changes": [
       {
         "kind": "actualizado",
@@ -405,6 +405,370 @@
           "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
           "https://www.eldiario.es/politica/juez-imputa-cristobal-montoro-beneficiar-ilegalmente-empresas-gasisticas-ministro-hacienda_1_12470088.html"
         ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          247
+        ],
+        "description": "Rafael Velasco (Caso cursos de formación, procesado): Ex número 2 del PSOE andaluz, dimitió en oct-2010. El 26-feb-2026 el Juzgado de Instrucción nº 6 de Sevilla lo procesó, junto a su esposa, su hermano y dos cuñadas, por prevaricación, malversación y falsedad por cuatro ayudas del SAE (unos 194.000 €, 2006-2009) a la academia Aulacen 5.",
+        "sourceUrls": [
+          "https://www.elespanol.com/espana/andalucia/20260226/procesan-ex-numero-psoe-andaluz-rafael-velasco-cursos-formacion-anos-despues-dimision/1003744146619_0.html",
+          "https://www.eldebate.com/espana/andalucia/20260226/juez-situa-paso-banquillo-ex-numero-dos-psoe-trama-cursos-formacion_389718.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          248
+        ],
+        "description": "María José Asensio (Caso Aznalcóllar, absuelto): Procesada el 8-feb-2021 por prevaricación por el concurso de adjudicación de la mina de Aznalcóllar. La Audiencia de Sevilla absolvió el 4-dic-2025 a los 16 acusados del supuesto amaño, y también a la Junta como responsable civil. Recurrible en casación ante el Supremo.",
+        "sourceUrls": [
+          "https://www.publico.es/sociedad/juez-caso-mina-aznalcollar-procesa-prevaricacion-expresidente-sepi.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-absuelve-a-los-16-acusados-por-el-supuesto-amano-del-concurso-para-la-adjudicacion-de-la-mina-de-Aznalcollar-",
+          "https://theobjective.com/espana/tribunales/2025-12-05/sevilla-montero-explotacion-aznalcollar/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          249
+        ],
+        "description": "María José López (Caso Cetursa, condenado): Ex consejera de la Junta y ex consejera delegada de Cetursa, sociedad pública de Sierra Nevada. La Audiencia de Granada la condenó por conformidad (publicado el 28-mar-2025) a 2 años y medio de prisión y 5 de inhabilitación por prevaricación y falsedad, por los topes salariales de 2015-2017.",
+        "sourceUrls": [
+          "https://elespanol.com/espana/andalucia/20250328/condenan-exconsejera-junta-psoe-anos-medio-carcel-prevaricacion-falsedad/934656900_0.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          250
+        ],
+        "description": "Valle García (Caso contratos de emergencia del SAS, sobreseido): Directora gerente del SAS. Investigado por prevaricación, con otros dos gerentes, por los contratos de emergencia del SAS con la sanidad privada (denuncia del PSOE, oct-2024). El Juzgado de Instrucción nº 13 de Sevilla dictó el 22-ene-2026 sobreseimiento provisional y archivo; recurrible.",
+        "sourceUrls": [
+          "https://www.esdiario.com/andalucia/260126/177932/juez-da-carpetazo-denuncias-psoe-contratos-sas.html",
+          "https://www.infobae.com/espana/agencias/2024/10/03/un-juzgado-admite-a-tramite-una-denuncia-del-psoe-sobre-contratos-de-salud-en-andalucia/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          251
+        ],
+        "description": "Miguel Ángel Guzmán (Caso contratos de emergencia del SAS, sobreseido): Ex director gerente del SAS. Investigado por prevaricación, con otros dos gerentes, por los contratos de emergencia del SAS con la sanidad privada (denuncia del PSOE, oct-2024). El Juzgado de Instrucción nº 13 de Sevilla dictó el 22-ene-2026 sobreseimiento provisional y archivo; recurrible.",
+        "sourceUrls": [
+          "https://www.esdiario.com/andalucia/260126/177932/juez-da-carpetazo-denuncias-psoe-contratos-sas.html",
+          "https://www.infobae.com/espana/agencias/2024/10/03/un-juzgado-admite-a-tramite-una-denuncia-del-psoe-sobre-contratos-de-salud-en-andalucia/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          252
+        ],
+        "description": "Diego Vargas Ortega (Caso contratos de emergencia del SAS, sobreseido): Ex director gerente del SAS. Investigado por prevaricación, con otros dos gerentes, por los contratos de emergencia del SAS con la sanidad privada (denuncia del PSOE, oct-2024). El Juzgado de Instrucción nº 13 de Sevilla dictó el 22-ene-2026 sobreseimiento provisional y archivo; recurrible.",
+        "sourceUrls": [
+          "https://www.esdiario.com/andalucia/260126/177932/juez-da-carpetazo-denuncias-psoe-contratos-sas.html",
+          "https://www.infobae.com/espana/agencias/2024/10/03/un-juzgado-admite-a-tramite-una-denuncia-del-psoe-sobre-contratos-de-salud-en-andalucia/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          253
+        ],
+        "description": "Demetrio González Mera (Caso contratos fraccionados del SAS en Cádiz, investigado): Director económico central de compras del SAS en Cádiz. El 7-abr-2025 la jueza de Instrucción nº 3 de Cádiz pasó a citarlo como investigado, y no como testigo, por presunta malversación en el fraccionamiento de contratos menores del SAS en la provincia durante 2021.",
+        "sourceUrls": [
+          "https://www.vozpopuli.com/espana/andalucia/jueza-imputa-director-compras-sas-cadiz-fraccionamiento-contratos-menores.html",
+          "https://www.elsaltodiario.com/junta-de-andalucia/jueza-del-caso-contratos-fraccionados-imputa-un-alto-cargo-junta-andalucia"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          254
+        ],
+        "description": "Ulpiano Cuadrado (Caso Umax, condenado): Administrador único de Umax, empresa usada por la Consejería de Empleo como estructura paralela de personal (2003-2009). El Supremo confirmó el 15-jun-2023 su condena a 5 años y 9 meses de prisión y 10 de inhabilitación absoluta por malversación, prevaricación y falsedad.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad",
+          "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          255
+        ],
+        "description": "Pedro Manuel Salguero Moreno (Caso Festival de Teatro Clásico de Mérida, condenado): Gerente del consorcio público del Festival de Mérida (2008-2011). La Audiencia de Mérida le condenó (12-may-2021) por malversación y prevaricación a 4 años de prisión; el Supremo desestimó su recurso (24-may-2023). Debe indemnizar al consorcio con 208.600 €.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-4-anos-de-prision-al-exgerente-del-Festival-de-Teatro-Clasico-de-Merida-por-malversacion-y-prevaricacion",
+          "https://www.juntaex.es/w/sentencia-tribunal-supremo?inheritRedirect=true"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          256
+        ],
+        "description": "José Fidel Saura (Caso Púnica, condenado): Jefe de gabinete del consejero Juan Carlos Ruiz. 8-sep-2025: la Audiencia Nacional le condena en la rama murciana de Púnica a penas que suman 4 años de prisión por fraude y cohecho y 7 de inhabilitación por prevaricación, por los contratos de reputación online con Alejandro de Pedro.",
+        "sourceUrls": [
+          "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          257
+        ],
+        "description": "Mariola Martínez Robles (Caso Púnica, condenado): Directora del Instituto de Turismo de la Región de Murcia. 8-sep-2025: la Audiencia Nacional le condena en la rama murciana de Púnica a penas que suman 4 años de prisión por fraude y cohecho y 7 de inhabilitación por prevaricación, por contratos de reputación online.",
+        "sourceUrls": [
+          "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          258
+        ],
+        "description": "José Antonio Alonso (Caso Púnica, condenado): Exalcalde de Cartagena, socio de Alejandro de Pedro. 8-sep-2025: la Audiencia Nacional le condena en la rama murciana de Púnica a penas que suman 4 años de prisión por fraude y cohecho y 7 de inhabilitación por prevaricación.",
+        "sourceUrls": [
+          "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          259
+        ],
+        "description": "Alejandro de Pedro (Caso Púnica, condenado): Empresario de reputación online de la trama Púnica. 8-sep-2025: la Audiencia Nacional le condena en la rama murciana a penas que suman 4 años de prisión por fraude y cohecho por los contratos con la Consejería de Industria y Turismo y el Instituto de Turismo.",
+        "sourceUrls": [
+          "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          260
+        ],
+        "description": "Pedro Antonio Sánchez (Caso Púnica, sobreseido): Investigado en la rama murciana de Púnica por la contratación de servicios de reputación online cuando era consejero y candidato del PP. La Audiencia Nacional archivó la causa contra él (31-jul-2020) y su Sala de lo Penal lo confirmó (28-oct-2020).",
+        "sourceUrls": [
+          "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html",
+          "https://www.iustel.com/diario_del_derecho_municipal/noticia.asp?ref_iustel=1204018",
+          "https://www.publico.es/politica/ciudadanos-da-presidencia-murcia-al.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          261
+        ],
+        "description": "Joaquín Bascuñana (Caso Novo Carthago, absuelto): Consejero de Obras Públicas cuando se tramitó el resort Novo Carthago. La Audiencia Provincial de Murcia le absolvió con todos los acusados el 20-nov-2025 por haber actuado con respaldo de informes técnicos. Cabe casación ante el Supremo.",
+        "sourceUrls": [
+          "https://www.eldiario.es/murcia/politica/audiencia-absuelve-acusados-caso-novo-carthago_1_12782915.amp.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Archivo-de-notas-de-prensa/La-Audiencia-de-Murcia-absuelve-a-todos-los-acusados-en-el-caso-Novo-Carthago-",
+          "https://murciatoday.com/former-murcia-government-ministers-on-trial-in-the-novo-carthago-case_1000240037-a.html",
+          "https://www.eldiario.es/murcia/tres-exalumnos-maristas-denuncian-abusos-ex-delegado-gobierno-pp-murcia-profesor_1_9651944.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          262
+        ],
+        "description": "Adela Martínez-Cachá (Caso Rambla del Albujón, absuelto): Procesada (25-may-2020) por prevaricación en las obras de derivación de la Rambla del Albujón (Marina del Carmolí, 2016). La Audiencia Provincial de Murcia la absolvió el 1-feb-2024; sentencia no firme, apelable ante el TSJ de Murcia.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Oficina-de-Comunicacion/Archivo-de-notas-prensa/La-Audiencia-de-Murcia-absuelve-a-la-exconsejera-de-Medio-Ambiente-por-las-obras-de-derivacion-de-la-Rambla-del-Albujon",
+          "https://www.eldiario.es/murcia/medio_ambiente/medio-ambiente-region-murcia-menor_1_5972296.amp.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          263
+        ],
+        "description": "Andrés Martínez Francés (Caso Rambla del Albujón, absuelto): Procesado (25-may-2020) por prevaricación en las obras de derivación de la Rambla del Albujón (2016). La Audiencia Provincial de Murcia le absolvió el 1-feb-2024; sentencia no firme, apelable ante el TSJ de Murcia.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Oficina-de-Comunicacion/Archivo-de-notas-prensa/La-Audiencia-de-Murcia-absuelve-a-la-exconsejera-de-Medio-Ambiente-por-las-obras-de-derivacion-de-la-Rambla-del-Albujon",
+          "https://www.eldiario.es/murcia/medio_ambiente/medio-ambiente-region-murcia-menor_1_5972296.amp.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          264
+        ],
+        "description": "Manuel Aldeguer (Caso Topillo, investigado): Comisario de Aguas de la CHS hasta 2012. 29-nov-2021: el juez ve indicios de prevaricación ambiental por omitir inspecciones obligatorias en el Mar Menor. El 16-sep-2026 la Audiencia de Murcia devolvió la pieza a instrucción para concretar las acusaciones.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Oficina-de-Comunicacion/Archivo-de-notas-prensa/-El-juez-apunta-a-tres-ex-altos-cargos-de-Agricultura-y-la-CHS-por-prevaricacion-ambiental-y-a-38-empresas-agricolas-por-vertidos-al-Mar-Menor-",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Oficina-de-Comunicacion/Archivo-de-notas-prensa/La-Audiencia-de-Murcia-divide-en-dos-la-pieza-principal-del-caso-Topillo-por-la-degradacion-del-Mar-Menor",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Noticias-Judiciales-TSJ-Region-de-Murcia/La-Audiencia-de-Murcia-devuelve-la-pieza-del-caso-Topillo-contra-dos-exresponsables-publicos-para-concretar-las-acusaciones",
+          "https://valenciaplaza.com/valenciaplaza/la-contaminacion-del-mar-menor-salpica-al-director-general-del-agua-denunciado-por-el-fiscal-de-murcia"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          265
+        ],
+        "description": "José Luis Sánchez Teruel (Caso zonas regables, investigado): Ex director general de Desarrollo Sostenible del Medio Rural de la Junta y después parlamentario andaluz. El Juzgado nº 16 de Sevilla lo citó como investigado (feb-2022) por posibles prevaricación y malversación en ayudas de unos 40 M€ a zonas regables. Sin novedades publicadas desde 2022.",
+        "sourceUrls": [
+          "https://www.eldiario.es/andalucia/almeria/imputado-parlamentario-psoe-sanchez-teruel-supuesto-desvio-fondos-zonas-regables_1_8756908.html",
+          "https://theobjective.com/espana/2022-02-17/un-parlamentario-andaluz-del-psoe-investigado-por-presunto-desvio-de-fondos-para-zonas-regables/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          266
+        ],
+        "description": "Francisco Javier Guerrero (Caso ERE, condenado): Ex-director general de Trabajo de la Junta. Caso ERE: condenado (19-nov-2019) a 7 años, 11 meses y 1 día y 19 años y 6 meses de inhabilitación; falleció (11-oct-2020) con la casación pendiente. Umax: el Supremo confirmó (15-jun-2023) 5 años y 9 meses; sus herederos mantuvieron el recurso.",
+        "sourceUrls": [
+          "https://www.que.es/2020/10/11/muere-francisco-javier-guerrero-principales-imputados-caso-ere/",
+          "https://valenciaplaza.com/valenciaplaza/muere-francisco-javier-guerrero-uno-de-los-principales-imputados-del-caso-ere",
+          "https://www.elindependiente.com/politica/2019/11/19/el-cerebro-de-los-ere-era-plenamente-consciente-de-la-palmaria-ilegalidad/amp/",
+          "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          267
+        ],
+        "description": "Ángel Ojeda (Caso cursos de formación, sobreseido): Exconsejero de Hacienda de la Junta y empresario. Investigado por 33,3 M en subvenciones a sus sociedades (cursos de formación). Falleció en dic-2021 y el juzgado declaró extinguida su responsabilidad penal (auto 18-ene-2022); la causa sigue contra los exconsejeros Fernández y Recio.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-abre-juicio-oral-contra-dos-exconsejeros-de-Empleo-de-la-Junta-y-otros-seis-acusados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-de-Hacienda",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-continua-el-procedimiento-contra-dos-exconsejeros-de-Empleo-de-la-Junta-de-Andalucia-y-otros-seis-investigados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-Angel-Ojeda",
+          "https://theobjective.com/espana/tribunales/2023-10-17/exconsejeros-andalucia-juicio-subvenciones/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          268
+        ],
+        "description": "Antonio Rivas (Caso ERE, condenado): Ex-delegado de Empleo de la Junta en Sevilla. Pieza Surcolor del caso ERE: la Audiencia de Sevilla le condenó (7-ene-2025) a 3 años y 6 meses y 7 de inhabilitación absoluta como cooperador necesario de prevaricación con malversación; absuelto de tráfico de influencias. Recurrible en casación.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-impone-condenas-de-tres-anos-y-medio-y-tres-anos-de-carcel-a-dos-exaltos-cargos-de-la-Junta-de-Andalucia-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-a-Surcolor",
+          "https://www.ultimahora.es/noticias/comunidades/2025/01/09/2302697/absueltos-fernandez-barbera-marquez-pieza-ere-surcolor-condenados-rivas-daniel-rivera.html",
+          "https://www.ultimahora.es/noticias/comunidades/2023/10/24/2036915/fiscalia-rebaja-peticion-pena-para-lanzas-testaferro-daniel-rivera-rivas-pieza-surcolor-ere.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          11
+        ],
+        "description": "Vicente Fernández Guerrero: se añade la causa Caso Aznalcóllar (absuelto). Detenido en dic-2025 e investigado por el juez Pedraz (Audiencia Nacional) en la trama 'Hirurok' con Leire Díez: unos 750.000 € en comisiones por operaciones de SEPI. Como ex secretario general de la Junta, absuelto el 4-dic-2025 por la Audiencia de Sevilla en el concurso de la mina de Aznalcóllar.",
+        "sourceUrls": [
+          "https://www.publico.es/sociedad/juez-caso-mina-aznalcollar-procesa-prevaricacion-expresidente-sepi.html",
+          "https://theobjective.com/espana/tribunales/2025-12-05/sevilla-montero-explotacion-aznalcollar/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-absuelve-a-los-16-acusados-por-el-supuesto-amano-del-concurso-para-la-adjudicacion-de-la-mina-de-Aznalcollar-"
+        ],
+        "rationale": "Identidad: el dosier dejó abierto 'Junta vs SEPI', pero es la misma persona: The Objective (leído) nombra a 'Vicente Fernández Guerrero' entre los absueltos con cargos en la Junta; Público (2021) informa del procesamiento por prevaricación del 'expresidente de la SEPI'; el registro 11 es el ex presidente de SEPI; la nota del CGPJ lo cita como 'Vicente Cecilio F.G.', secretario general de la Consejería de Economía. Absolución en página leída. Designado, sigue sin party. Cargos: solo prevaricación (el único individualizado)."
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          80
+        ],
+        "description": "Antonio Cerdá: se añade la causa Caso Topillo (investigado); resumen actualizado; se retira el partido (PP). Novo Carthago: absuelto con todos los acusados (Audiencia de Murcia, nov-2025). Desaladora (La Sal I): procesado como presidente del Ente Público del Agua; juicio oral (12-nov-2024), fianza de 70 M€. Topillo (Mar Menor): investigado por prevaricación ambiental; la Fiscalía pide 21 meses (ene-2022).",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Noticias-Judiciales-TSJ-Region-de-Murcia/La-Audiencia-de-Murcia-devuelve-la-pieza-del-caso-Topillo-contra-dos-exresponsables-publicos-para-concretar-las-acusaciones",
+          "https://valenciaplaza.com/valenciaplaza/la-contaminacion-del-mar-menor-salpica-al-director-general-del-agua-denunciado-por-el-fiscal-de-murcia",
+          "https://spanishnewstoday.com/public-prosecutor-demands-21-months-in-prison-for-officials-accused-of-polluting-mar-menor_1720979-a.html??region=5"
+        ],
+        "rationale": "Identidad: las notas del CGPJ dan iniciales y cargo exactos y Valencia Plaza (15-dic-2017, mismo caso Mar Menor tras la denuncia del fiscal) nombra a la persona con ese mismo cargo; ningún otro excargo encaja con iniciales y cargo. Se acepta con este listón (iniciales + cargo único + prensa que nombra en la misma causa), aplicado igual a Cerdá y a Aldeguer; si el owner exige nombre completo junto a las iniciales, pasan a held. Limbo: prevaricación (art. 329, omisión de inspecciones obligatorias por un cargo público), ver ownerDecisions. Estado: investigado; hubo apertura de juicio (2023) pero "
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          114
+        ],
+        "description": "Antonio Fernández García: se añade la causa Caso cursos de formación (procesado). Condenado en el caso ERE a 7 años y 11 meses; el TC estimó en parte su amparo (3-jul-2024). Sobreseído en la pieza Boliden (29-abr-2026). En la causa de los cursos de formación, en juicio oral (10-oct-2023) por 33,3 M€ a sociedades de Ángel Ojeda y procesado (26-feb-2026) en la pieza Aulacen 5.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-continua-el-procedimiento-contra-un-exconsejero-de-la-Junta-de-Andalucia-y-otros-dos-investigados-en-una-pieza-separada-de-la-causa-de-la-formacion-por-la-contratacion--ficticia--de-extrabajadores-de-Delphi",
+          "https://www.elespanol.com/espana/andalucia/20260226/procesan-ex-numero-psoe-andaluz-rafael-velasco-cursos-formacion-anos-despues-dimision/1003744146619_0.html",
+          "https://www.eldebate.com/espana/andalucia/20260226/juez-situa-paso-banquillo-ex-numero-dos-psoe-trama-cursos-formacion_389718.html"
+        ],
+        "rationale": "Pieza Ojeda (33.309.789,16 €) de la macrocausa de formación: juicio oral 10-oct-2023 por prevaricación y malversación (nota del CGPJ leída). No es 'Caso ERE' → causa nueva en su registro. Sobreseído provisionalmente en la pieza Fueca (9-ene-2025, nota leída); el procesamiento en Aulacen 5 (26-feb-2026) tiene ya 2 fuentes (El Español y El Debate, 'al exconsejero de Empleo Antonio Fernández y a otros ocho acusados'), así que se menciona y suma falsedad documental (delitos del procesamiento según la prensa). Límite venal: malversación de subvenciones del SAE. summaryFull sustituye al resumen (el "
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          124
+        ],
+        "description": "Juan Márquez Contreras: se añade la causa Caso Umax (condenado); se retira el partido (PSOE). ERE: el Supremo rebajó su condena el 26-jul-2022 a 3 años de prisión y 7 y medio de inhabilitación por prevaricación y malversación; el TC desestimó su amparo en jul-2024. Caso Umax: el Supremo lo condenó el 15-jun-2023 a 5 años y 3 meses y 9 de inhabilitación por malversación y falsedad.",
+        "sourceUrls": [
+          "https://www.eldiario.es/politica/supremo-confirma-penas-chaves-grinan-ingresara-carcel_1_9038584.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad",
+          "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html"
+        ],
+        "rationale": "Identidad: la nota del CGPJ (15-jun-2023, leída) da iniciales, cargo y pena; eldiario (15-jun-2023, leída) da nombre, cargo y la misma pena; ambas coinciden con el registro existente (mismo nombre y cargo). Son dos fuentes independientes y una da el nombre completo, así que ya no es identidad por iniciales. No es pieza del ERE (la nota la llama 'caso Umax'), así que va como causa propia. Firme: la casación del Supremo agota la vía ordinaria. Límite: malversación y prevaricación de un cargo de la Consejería de Empleo en la contratación de Umax. Auditoría de partido (decisión del propietario): s"
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          125
+        ],
+        "description": "Javier Aguado Hinojal: se añade la causa Caso Umax (condenado); se retira el partido (PSOE). Absuelto por el Supremo el 26-jul-2022 en el caso ERE, donde la Audiencia le había impuesto 9 años de inhabilitación. En el caso Umax el Supremo lo condenó el 15-jun-2023 a 4 años y 6 meses de prisión y 8 de inhabilitación absoluta por malversación.",
+        "sourceUrls": [
+          "https://www.eldiario.es/politica/supremo-confirma-penas-chaves-grinan-ingresara-carcel_1_9038584.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad",
+          "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html"
+        ],
+        "rationale": "Identidad: la nota del CGPJ (15-jun-2023, leída) da iniciales, cargo y pena; eldiario (15-jun-2023, leída) da nombre, cargo y la misma pena; ambas coinciden con el registro existente (mismo nombre y cargo). Son dos fuentes independientes y una da el nombre completo, así que ya no es identidad por iniciales. No es pieza del ERE (la nota la llama 'caso Umax'), así que va como causa propia. Firme: la casación del Supremo agota la vía ordinaria. Límite: malversación y prevaricación de un cargo de la Consejería de Empleo en la contratación de Umax. Auditoría de partido (decisión del propietario): s"
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          127
+        ],
+        "description": "Lourdes Medina Varo: se añade la causa Caso Umax (absuelto); se retira el partido (PSOE). Absuelta por el Supremo el 26-jul-2022 de la prevaricación por la que la Audiencia de Sevilla le impuso 8 años, 6 meses y 1 día de inhabilitación en el caso ERE. En el caso Umax el Supremo la absolvió el 15-jun-2023 de la condena de 5 años y 3 meses de la Audiencia.",
+        "sourceUrls": [
+          "https://www.eldiario.es/politica/supremo-confirma-penas-chaves-grinan-ingresara-carcel_1_9038584.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad",
+          "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html"
+        ],
+        "rationale": "Identidad: la nota del CGPJ (15-jun-2023, leída) da iniciales, cargo y pena; eldiario (15-jun-2023, leída) da nombre, cargo y la misma pena; ambas coinciden con el registro existente (mismo nombre y cargo). Son dos fuentes independientes y una da el nombre completo, así que ya no es identidad por iniciales. No es pieza del ERE (la nota la llama 'caso Umax'), así que va como causa propia. Firme: la casación del Supremo agota la vía ordinaria. Límite: malversación y prevaricación de un cargo de la Consejería de Empleo en la contratación de Umax. Cargos: los de la causa según el titular del CGPJ "
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          129
+        ],
+        "description": "Fernando José Villén Rueda: se mantiene el partido (PSOE) con nueva fuente. Exdirector de la FAFFE. El 21-sep-2023 un jurado lo condenó a 6 años por gastar 32.375 € de la fundación en prostíbulos; el TSJA rebajó esa pena el 24-abr-2026. El 30-abr-2025 fue condenado además a 3 años y 6 meses por enchufar al exalcalde de Lebrija, con 359.973 € a devolver.",
+        "sourceUrls": [
+          "https://www.eldiario.es/andalucia/exdirectora-contable-faffe-niega-conociese-pagos-prostibulos-siente-totalmente-enganada_1_10252434.html",
+          "https://www.elindependiente.com/politica/2018/05/16/director-fundacion-junta-pago-error-puticlub/amp/",
+          "https://www.eldebate.com/espana/andalucia/20230922/fernando-villen-socialista-gasto-prostibulos-mas-32-000-euros-tarjetas-junta-andalucia_141560.html"
+        ],
+        "rationale": "Auditoría de partido (decisión del propietario): se mantiene: ingresó en el PSOE en 1999 y en 2008 entró en la ejecutiva del PSOE-A como secretario de Empleo (El Debate, 22-sep-2023)."
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          136
+        ],
+        "description": "Manuel Recio Menéndez: se añade la causa Caso cursos de formación (procesado). Ex consejero de Empleo. Procesado el 29-abr-2026 en la pieza del caso ERE sobre las ayudas de 54,28 M€ a Boliden Apirsa. En la causa de los cursos de formación, en juicio oral desde el 10-oct-2023 por 33,3 M€ a sociedades de Ángel Ojeda e investigado (9-ene-2025) por 20,2 M€ a Fueca.",
+        "sourceUrls": [
+          "https://www.eldiario.es/sevilla/juez-procesa-siete-ex-altos-cargos-junta-dar-ayudas-54-millones-ere-boliden-minera-aznalcollar_1_13181414.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-abre-juicio-oral-contra-dos-exconsejeros-de-Empleo-de-la-Junta-y-otros-seis-acusados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-de-Hacienda",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-continua-el-procedimiento-contra-un-exconsejero-de-la-Junta-de-Andalucia-y-otros-dos-investigados-en-una-pieza-separada-de-la-causa-de-la-formacion-por-la-contratacion--ficticia--de-extrabajadores-de-Delphi"
+        ],
+        "rationale": "Pieza Ojeda: juicio oral 10-oct-2023 (nota del CGPJ leída); pieza Fueca/Delphi (20.236.626,57 €): continúa contra él como investigado, auto 9-ene-2025 (nota leída). Estado de la causa = el más avanzado (procesado). Fraude de subvenciones de Fueca no está en CRIMES → solo prevaricación y malversación. Isofotón (investigado 2020, 1 fuente) → held."
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          137
+        ],
+        "description": "Daniel Alberto Rivera: se añade la causa Caso Umax (absuelto); resumen actualizado. Ex director general de Trabajo. Condenado en piezas del caso ERE: Surcolor (7-ene-2025, 3 años), Autologística (notificada 5-mar-2026, 3 años y 1 mes) y encimeras (3-jun-2026, 1 año); recurribles. Absuelto en el caso Umax por el Supremo (15-jun-2023).",
+        "sourceUrls": [
+          "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Sevilla-condena-a-tres-anos-de-carcel-a-un-ex-alto-cargo-de-la-Junta-en-una-pieza-separada-del-caso-ERE-por-una-ayuda-a-la-empresa-Autologistica-de-Andalucia",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-impone-condenas-de-tres-anos-y-medio-y-tres-anos-de-carcel-a-dos-exaltos-cargos-de-la-Junta-de-Andalucia-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-a-Surcolor"
+        ],
+        "rationale": "Identidad: la nota del CGPJ (15-jun-2023, leída) da iniciales, cargo y pena; eldiario (15-jun-2023, leída) da nombre, cargo y la misma pena; ambas coinciden con el registro existente (mismo nombre y cargo). Son dos fuentes independientes y una da el nombre completo, así que ya no es identidad por iniciales. No es pieza del ERE (la nota la llama 'caso Umax'), así que va como causa propia. Firme: la casación del Supremo agota la vía ordinaria. Límite: malversación y prevaricación de un cargo de la Consejería de Empleo en la contratación de Umax. Pieza Autologística de Andalucía del caso ERE: con"
       }
     ],
     "notAdded": [
@@ -812,6 +1176,431 @@
       {
         "who": "Caso primarias de Mañueco (financiación ilegal del PP de Salamanca)",
         "reason": "Fuera del lote nacional (regional/provincial): Hechos del PP provincial de Salamanca (cuotas de primarias autonómicas). Javier Iglesias (presidente provincial) e Isabel Sánchez García (gerente) imputados 2022 por financiación ilegal, delito fuera de CRIMES; estado actual sin confirmar. Revisar en el lote de Castilla y León."
+      },
+      {
+        "who": "Francisco Fernández Sevilla",
+        "cause": "Caso facturas falsas de UGT-A",
+        "reason": "Exsecretario general de UGT-A, condenado (27-nov-2024, no firme) por fraude de subvenciones y falsedad en documento mercantil. Sin cargo público ni de partido; UGT-A es perceptora de las ayudas (beneficiario, como las empresas del ERE) y la falsedad es instrumental del fraude de subvenciones, que no está en CRIMES. Ver ownerDecisions."
+      },
+      {
+        "who": "Federico F., María C., Enrique G. (Soralpe), Dolores S. y 9 proveedores absueltos",
+        "cause": "Caso facturas falsas de UGT-A",
+        "reason": "Mismo motivo que Fernández Sevilla; además, solo iniciales."
+      },
+      {
+        "who": "Titular de Formación Integral para el Empleo, su esposa y 7 acusados más",
+        "cause": "Caso cursos de formación (FIE, Juzgado nº 3 de Sevilla)",
+        "reason": "Empresa perceptora de subvenciones; fraude de subvenciones y falsedad mercantil; ningún cargo de la Junta acusado; nombres y resultado desconocidos desde 2016."
+      },
+      {
+        "who": "88 acusados (juicio oral 15-feb-2019)",
+        "cause": "Caso Fitonovo / Madeja",
+        "reason": "Ningún cargo regional o nacional en la causa; cargos municipales fuera de alcance; los jefes de servicio de la Junta son funcionarios, no cargos."
+      },
+      {
+        "who": "Iván Maldonado (jefe del Servicio de Minas), Salvador Camacho (ex secretario general de la Delegación de Medio Ambiente de Sevilla), Pastora Sánchez, Julio Ramos, José Marcos Acosta",
+        "cause": "Caso Aznalcóllar",
+        "reason": "Funcionarios y técnicos de la mesa de contratación, no cargos públicos; absolución individual no verificada (solo fallo colectivo)."
+      },
+      {
+        "who": "Hijo de Ángel Ojeda y 5 investigados más (pieza Ojeda)",
+        "cause": "Caso cursos de formación",
+        "reason": "Beneficiarios periféricos sin nombre."
+      },
+      {
+        "who": "Hermano y dos cuñadas de Rafael Velasco (pieza Aulacen 5)",
+        "cause": "Caso cursos de formación",
+        "reason": "Familiares periféricos, sin nombre publicado."
+      },
+      {
+        "who": "44 personas contratadas por Umax",
+        "cause": "Caso Umax",
+        "reason": "Beneficiarios periféricos (contrataciones)."
+      },
+      {
+        "who": "9 condenados privados de la pieza Surcolor (representantes de la empresa, un representante de CCOO, un intruso, dos exempleados de Vitalia, un testaferro, un abogado)",
+        "cause": "Caso ERE",
+        "reason": "Perceptores e intermediarios menores: periféricos, mismo corte que el resto de piezas del ERE."
+      },
+      {
+        "who": "Abraham P.A. (Autologística)",
+        "cause": "Caso ERE",
+        "reason": "Fallecido en 2021; consejero de la empresa perceptora."
+      },
+      {
+        "who": "Unos 750 extrabajadores",
+        "cause": "Caso Santana Motor",
+        "reason": "Beneficiarios periféricos de los anticipos."
+      },
+      {
+        "who": "Desarrollos de Surcolor para 114, 118, 124 (absueltos por cosa juzgada) y 137 (condenado)",
+        "cause": "Caso ERE",
+        "reason": "Pendiente de verificar: solo iniciales en la nota; además no cambian su estado en 'Caso ERE'."
+      },
+      {
+        "who": "Daniel Alberto R. (pieza Ruiz-Mateos, 35,1 M€) y 20 investigados más",
+        "cause": "Caso ERE",
+        "reason": "Pendiente de verificar: iniciales; los demás sin nombre."
+      },
+      {
+        "who": "7 ex altos cargos procesados en la pieza Delphi (4 exviceconsejeros, 2 exdirectores de Trabajo, 1 exdirector de IDEA)",
+        "cause": "Caso ERE",
+        "reason": "Pendiente de verificar: sin nombres."
+      },
+      {
+        "who": "Manuel Chaves (15) y Gaspar Zarrías (20): préstamo a Hamsa/Campocarne",
+        "cause": "Caso ERE",
+        "reason": "Pendiente de verificar: la prescripción de nov-2020 solo consta en un titular; el texto leído no los nombra. Si se confirma, solo resumen (ya tienen 'Caso ERE')."
+      },
+      {
+        "who": "Guillermo Gutiérrez y unos 8-10 ex altos cargos sin nombre (Hamsa)",
+        "cause": "Caso ERE",
+        "reason": "Pendiente de verificar: cargo de Gutiérrez sin especificar; los demás sin nombre."
+      },
+      {
+        "who": "Fernando Mellet y Daniel Ponce",
+        "cause": "Caso Mercasevilla",
+        "reason": "Pendiente de verificar: Condenados por cohecho (Supremo, 2014), pero la causa solo entra por Rivas (delegado de la Junta) y la cita de Ponce está truncada. Ver ownerDecisions."
+      },
+      {
+        "who": "Esposa de Rafael Velasco (administradora de Aulacen 5)",
+        "cause": "Caso cursos de formación",
+        "reason": "Pendiente de verificar: nombre no publicado."
+      },
+      {
+        "who": "Diego S.M. (rector de la UCA) y Sebastián S.G. (Fueca)",
+        "cause": "Caso cursos de formación",
+        "reason": "Pendiente de verificar: solo iniciales."
+      },
+      {
+        "who": "Julio Samuel Coca Blanes",
+        "cause": "Caso orientadores laborales",
+        "reason": "Pendiente de verificar: 1 fuente (Vozpópuli, feb-2016) y resultado desconocido en 10 años; un 'investigado' de 2016 podría estar archivado."
+      },
+      {
+        "who": "Antonio González Marín",
+        "cause": "Caso orientadores laborales",
+        "reason": "Pendiente de verificar: igual que Coca Blanes."
+      },
+      {
+        "who": "Carmen Crespo (PP)",
+        "cause": "Causa Hispano Almería",
+        "reason": "Pendiente de verificar: citada como investigada según la prensa de dic-2021, pero según Newtral (jun-2022) el TSJA dijo que no estaba imputada (era aforada); sin delito atribuido ni actuaciones posteriores."
+      },
+      {
+        "who": "Exconsejero y parlamentario andaluz del PSOE (pieza Pickman La Cartuja, 21 investigados)",
+        "cause": "Caso Avales",
+        "reason": "Pendiente de verificar: sin nombres en la nota del CGPJ."
+      },
+      {
+        "who": "Exconsejero y varios exviceconsejeros (pieza Grupo TPM, 18 investigados)",
+        "cause": "Caso Avales",
+        "reason": "Pendiente de verificar: sin nombres."
+      },
+      {
+        "who": "Francisco Vallejo (117), Martín Soler (128), Manuel Recio (136)",
+        "cause": "Caso Isofotón",
+        "reason": "Pendiente de verificar: archivo de 2022 solo en esdiario (medio partidista), sin fecha ni firmeza verificadas; no consta que sea pieza de 'Caso Avales'."
+      },
+      {
+        "who": "Tomás Pérez Sauquillo (141): piezas Astraea, Cedes Electria, Fumapa y personal",
+        "cause": "Caso Invercaria",
+        "reason": "Pendiente de verificar: solo titulares de notas, sin fechas; se añadirían al resumen de 141 ('Caso Invercaria')."
+      },
+      {
+        "who": "Isabel H.A. (¿Isabel de Haro Aramberri?)",
+        "cause": "Caso Invercaria",
+        "reason": "Pendiente de verificar: solo iniciales (Cedes Electria)."
+      },
+      {
+        "who": "19 investigados sin nombre del auto de 29-ene-2025",
+        "cause": "Caso Faffe",
+        "reason": "Pendiente de verificar: sin nombres; los dos nombrados ya están (129, 130)."
+      },
+      {
+        "who": "14 de los 18 investigados (27-oct-2026)",
+        "cause": "Caso Santana Motor",
+        "reason": "Pendiente de verificar: sin nombres; los 4 nombrados ya están (138, 157, 158, 159)."
+      },
+      {
+        "who": "Dos hermanos responsables de Magtel/Minorbis y 7 acusados más sin identificar",
+        "cause": "Caso Aznalcóllar",
+        "reason": "Pendiente de verificar: sin nombres completos."
+      },
+      {
+        "who": "María José Lara González (ex director/a general de Formación)",
+        "cause": "Caso cursos de formación",
+        "reason": "Pendiente de verificar: procesado/a en Aulacen 5 (26-feb-2026) según una sola fuente (El Debate, cita de un resumen de fetch, sin texto literal). Con una segunda fuente → nuevo registro, 'Caso cursos de formación', procesado, institucional, sin party."
+      },
+      {
+        "who": "Manuel Brenes Rivas (ex director/a general de Formación)",
+        "cause": "Caso cursos de formación",
+        "reason": "Pendiente de verificar: procesado/a en Aulacen 5 (26-feb-2026) según una sola fuente (El Debate, cita de un resumen de fetch, sin texto literal). Con una segunda fuente → nuevo registro, 'Caso cursos de formación', procesado, institucional, sin party."
+      },
+      {
+        "who": "Manuel Jesús García (ex director/a general de Formación)",
+        "cause": "Caso cursos de formación",
+        "reason": "Pendiente de verificar: procesado/a en Aulacen 5 (26-feb-2026) según una sola fuente (El Debate, cita de un resumen de fetch, sin texto literal). Con una segunda fuente → nuevo registro, 'Caso cursos de formación', procesado, institucional, sin party."
+      },
+      {
+        "who": "A. S. F. (jefe del Servicio de Gestión y Programación)",
+        "cause": "Caso cursos de formación",
+        "reason": "Pendiente de verificar: solo iniciales; además es jefe de servicio, probablemente fuera del corte de cargos."
+      },
+      {
+        "who": "Agustín Alonso",
+        "cause": "Caso Púnica (pieza Murcia)",
+        "reason": "Condenado solo por fraude (art. 436), fuera de CRIMES; privado sin otro limbo."
+      },
+      {
+        "who": "Jesús Norberto Galindo",
+        "cause": "Caso Púnica (pieza Murcia)",
+        "reason": "Condenado solo por fraude como cooperador; fuera de CRIMES."
+      },
+      {
+        "who": "Francisco Javier Bueno y Sara Gargallo (2)",
+        "cause": "Caso Púnica (pieza Murcia)",
+        "reason": "Trabajadores de Eico condenados como cómplices de fraude: periféricos y fuera de CRIMES."
+      },
+      {
+        "who": "Pedro Antonio Sánchez",
+        "cause": "Caso Auditorio de Puerto Lumbreras",
+        "reason": "Hechos de 2006 como alcalde de Puerto Lumbreras: municipales (precedente Casero). Condena firme del TS 24-sep-2026. Ver ownerDecisions."
+      },
+      {
+        "who": "Pedro Antonio Sánchez",
+        "cause": "Caso Guardería (Puerto Lumbreras)",
+        "reason": "Hechos 2007-2010 como alcalde: municipales (precedente Casero). Procesado, juicio pendiente. Ver ownerDecisions."
+      },
+      {
+        "who": "Diez coacusados municipales y de Urdecon (10)",
+        "cause": "Caso Guardería (Puerto Lumbreras)",
+        "reason": "Municipales/privados sin nombre; causa municipal."
+      },
+      {
+        "who": "Pedro Antonio Sánchez",
+        "cause": "Caso Pasarelas (Puerto Lumbreras)",
+        "reason": "Contratos menores de 2006 como alcalde: municipales (precedente Casero). Absuelto, firme (TS jun-2021). Ver ownerDecisions."
+      },
+      {
+        "who": "María Victoria Domínguez",
+        "cause": "Caso Santa Bárbara (Plasencia)",
+        "reason": "Urbanismo municipal de Plasencia (precedente Casero); el aforamiento ante el TSJEx por ser diputada de Cs en 2018 no cambia el nivel de los hechos. Además estado tras 2018 sin verificar. Etiqueta Cs solo para 2018. Ver ownerDecisions."
+      },
+      {
+        "who": "Mónica García, Francisco Barbancho, Elia María Blanco (3)",
+        "cause": "Caso Santa Bárbara (Plasencia)",
+        "reason": "Exediles municipales, solo en búsqueda."
+      },
+      {
+        "who": "Fernando López Miras",
+        "cause": "Denuncia por cohecho (López Miras / Torrente)",
+        "reason": "Nunca investigado: denuncia archivada en diligencias previas (20-dic-2021)."
+      },
+      {
+        "who": "Andrés Torrente",
+        "cause": "Denuncia por cohecho (López Miras / Torrente)",
+        "reason": "Solo denunciado; sin imputación."
+      },
+      {
+        "who": "Juan Pedro Hernández Moltó",
+        "cause": "Caso Caja Castilla-La Mancha (CCM)",
+        "reason": "Condena por falsedad contable societaria (art. 290), no falsedad documental: fuera de CRIMES. CCM era una caja de ahorros, no un ente público de la Junta (no consta designación del consejo por Junta/Cortes). Etiqueta 'exdiputado del PSOE' sin fechas."
+      },
+      {
+        "who": "Ildefonso Ortega",
+        "cause": "Caso Caja Castilla-La Mancha (CCM)",
+        "reason": "Mismo motivo: falsedad contable, fuera de CRIMES; entidad no pública."
+      },
+      {
+        "who": "Siete miembros de la Comisión Ejecutiva (Rodríguez Morata, Martín-Peñato, Hernández Gutiérrez, Fresneda, Sanz, Jiménez Morante, Sánchez Bódalo) (7)",
+        "cause": "Caso Caja Castilla-La Mancha (CCM)",
+        "reason": "Imputados por administración desleal societaria y archivados (2014): fuera de CRIMES y sin cargo público."
+      },
+      {
+        "who": "Francisco José Cobo Navarro",
+        "cause": "Caso Cobo Navarro (administración desleal)",
+        "reason": "Administración desleal entre sociedades privadas (1998-2004), fuera de CRIMES y sin cargo público en los hechos. Etiqueta Vox posterior a los hechos (Vox se funda en 2013)."
+      },
+      {
+        "who": "J.A.C.",
+        "cause": "Caso Cobo Navarro (administración desleal)",
+        "reason": "Socio privado, mismo motivo; solo iniciales."
+      },
+      {
+        "who": "José Ángel Cañas Cañada",
+        "cause": "Caso Papeles de Bárcenas, pieza Toledo",
+        "reason": "Cohecho ligado al contrato municipal de basuras de Toledo (2007): hechos municipales (precedente Casero); imputación formal no acreditada; archivado 2017. Financiación ilegal descartada (hechos anteriores a 2015). Ver ownerDecisions."
+      },
+      {
+        "who": "Lamberto García Pineda",
+        "cause": "Caso Papeles de Bárcenas, pieza Toledo",
+        "reason": "Concejal de Hacienda de Toledo y tesorero regional del PP; hechos municipales; archivo que le alcance solo en una fuente."
+      },
+      {
+        "who": "Vicente Tirado",
+        "cause": "Caso Papeles de Bárcenas, pieza Toledo",
+        "reason": "Solo petición de imputación de la acusación (2013); no consta imputación judicial."
+      },
+      {
+        "who": "Seis concejales y exalcaldes del PP de Toledo (6)",
+        "cause": "Caso Papeles de Bárcenas, pieza Toledo",
+        "reason": "Cargos municipales."
+      },
+      {
+        "who": "José María Barreda",
+        "cause": "Caso Rus-Valdelobos",
+        "reason": "Querella inadmitida y confirmada (18-abr-2023): nunca investigado."
+      },
+      {
+        "who": "17 querellados sin nombre (17)",
+        "cause": "Caso Rus-Valdelobos",
+        "reason": "Querella inadmitida."
+      },
+      {
+        "who": "Operadores de unas 37 empresas agrícolas (37)",
+        "cause": "Caso Topillo",
+        "reason": "Delitos contra el medio ambiente (arts. 325 y 327), fuera de CRIMES; privados."
+      },
+      {
+        "who": "Dos arquitectos técnicos (2)",
+        "cause": "Caso CAR Infanta Cristina (Los Narejos)",
+        "reason": "Privados sin nombre."
+      },
+      {
+        "who": "José Luis Viñuela",
+        "cause": "Caso FEVAL",
+        "reason": "Pendiente de verificar: fecha del fallo del TS (solo artículo de 24-may-2018) y lista de condenas en conflicto (malversación ± prevaricación); vínculo de FEVAL con la Junta no establecido. Etiqueta 'exdiputado autonómico del PSOE' sin fechas: no se usaría."
+      },
+      {
+        "who": "José Villa Habas",
+        "cause": "Caso FEVAL",
+        "reason": "Pendiente de verificar: se mantiene con la causa (absuelto por el TS, may-2018) hasta cerrar el vínculo con la Junta y la fecha del fallo."
+      },
+      {
+        "who": "Juan Francisco Cerrato",
+        "cause": "Caso FEVAL",
+        "reason": "Pendiente de verificar: fecha del fallo del TS (4,5 años, 8 de inhabilitación) no establecida; sentence.date es obligatorio."
+      },
+      {
+        "who": "Eugenio Domínguez",
+        "cause": "Caso FV Tagus",
+        "reason": "Pendiente de verificar: el artículo habla de diligencias, no de imputación explícita; una fuente. Probablemente es id 19 (Eugenio Domínguez Collado, mismo cargo): si se confirma, appendCauses a id 19, no registro nuevo."
+      },
+      {
+        "who": "Marta Gómez Palenque",
+        "cause": "Caso FV Tagus",
+        "reason": "Pendiente de verificar: diligencias, no imputación explícita; una fuente."
+      },
+      {
+        "who": "Francisco Marqués",
+        "cause": "Caso Novo Carthago",
+        "reason": "Pendiente de verificar: solo resumen de búsqueda (officialpress) sin fecha; estado final no confirmado."
+      },
+      {
+        "who": "José María Bernabé",
+        "cause": "Caso Novo Carthago",
+        "reason": "Pendiente de verificar: solo en el lead; ninguna fuente abierta."
+      },
+      {
+        "who": "Ángel Luna",
+        "cause": "Caso Novo Carthago",
+        "reason": "Pendiente de verificar: imputación (2013) y su retirada solo en titulares de búsqueda, sin fecha de la retirada. Diputado autonómico valenciano: entraría como sobreseido si se verifica; etiqueta PSPV es la federación del PSOE (party psoe solo con cita de militancia)."
+      },
+      {
+        "who": "Ramón Luis Valcárcel (id 79)",
+        "cause": "Caso Novo Carthago",
+        "reason": "Pendiente de verificar: titular sin fecha ('se libra del banquillo'); no consta auto de imputación ni de archivo. Si se verifica, appendCauses a id 79 como sobreseido."
+      },
+      {
+        "who": "Seis absueltos sin nombre (asesores jurídicos, exdirector general de Calidad Ambiental, exdirector, exsubdirector, acusada por blanqueo) (6)",
+        "cause": "Caso Novo Carthago",
+        "reason": "Pendiente de verificar: identidad no publicada."
+      },
+      {
+        "who": "14 investigados sin nombre (14)",
+        "cause": "Caso Desaladora de Escombreras (La Sal I)",
+        "reason": "Pendiente de verificar: identidad no publicada."
+      },
+      {
+        "who": "R.Q.G. (Rosario Quesada, según prensa)",
+        "cause": "Caso Topillo",
+        "reason": "Pendiente de verificar: solo iniciales; estado desconocido (posible archivo)."
+      },
+      {
+        "who": "Antonio A. P.",
+        "cause": "Caso Zerrichera",
+        "reason": "Pendiente de verificar: identidad solo por iniciales (exdirector general de Calidad Ambiental; falsedad confirmada por el TS 2019)."
+      },
+      {
+        "who": "Juan Ignacio S. G.",
+        "cause": "Caso Zerrichera",
+        "reason": "Pendiente de verificar: solo iniciales; además jefe de servicio (técnico)."
+      },
+      {
+        "who": "Encarnación M. M.",
+        "cause": "Caso Zerrichera",
+        "reason": "Pendiente de verificar: solo iniciales (exdirectora general de Medio Natural, absuelta por el TS)."
+      },
+      {
+        "who": "José María R. C.",
+        "cause": "Caso Zerrichera",
+        "reason": "Pendiente de verificar: solo iniciales (absuelto)."
+      },
+      {
+        "who": "Manuel Alfonso G. Z.",
+        "cause": "Caso Zerrichera",
+        "reason": "Pendiente de verificar: solo iniciales (absuelto)."
+      },
+      {
+        "who": "Trinitario Casanova Abadía",
+        "cause": "Caso Zerrichera",
+        "reason": "Pendiente de verificar: sin estado procesal en ninguna fuente."
+      },
+      {
+        "who": "Fran Sánchez (director general de Deportes)",
+        "cause": "Caso CAR Infanta Cristina (Los Narejos)",
+        "reason": "Pendiente de verificar: una sola fuente no fetched (citado como investigado por malversación el 12-nov-2026); nombre completo sin verificar."
+      },
+      {
+        "who": "Alberto Jara",
+        "cause": "Caso Talavera (SESCAM)",
+        "reason": "Pendiente de verificar: delitos y juzgado no citados; no consta citación formal como investigado."
+      },
+      {
+        "who": "José Carlos Martín",
+        "cause": "Caso Talavera (SESCAM)",
+        "reason": "Pendiente de verificar: delitos no citados; condición de cargo público no establecida."
+      },
+      {
+        "who": "Cristina Hernando",
+        "cause": "Caso Talavera (SESCAM)",
+        "reason": "Pendiente de verificar: delitos no citados. 'Socialista' es adjetivo de su jefa, no militancia propia."
+      },
+      {
+        "who": "Jesús García Castillo (PP)",
+        "cause": "Causa de Puebla de Don Fadrique",
+        "reason": "Investigado (jun-2025) por prevaricación en una compra municipal como alcalde; hechos solo municipales (mismo criterio que Casero). Pendiente de decisión del owner."
+      },
+      {
+        "who": "Viedma (PSOE)",
+        "cause": "Causa de Jaén (Viedma)",
+        "reason": "Causa por denuncia falsa sin fondos ni cargo público implicados."
+      },
+      {
+        "who": "Inmaculada Sánchez Polo",
+        "cause": "Caso SEPAD Badajoz",
+        "reason": "Investigada (2025) por hechos de empresas privadas anteriores a su nombramiento como gerente territorial del SEPAD; no afecta al cargo."
+      },
+      {
+        "who": "Javier A. García y Óscar Liria (PP)",
+        "cause": "Caso mascarillas de la Diputación de Almería",
+        "reason": "Causa de la Diputación sin cargo autonómico ni nacional investigado."
+      },
+      {
+        "who": "—",
+        "cause": "Empleo en la Diputación de Toledo",
+        "reason": "Solo denuncia ante la Fiscalía y contencioso; sin causa penal abierta."
       }
     ],
     "unverifiable": [
@@ -822,7 +1611,13 @@
       "Caso Hidrocarburos",
       "Caso Leire Díez",
       "Caso Gescartera",
-      "Corrupción en el Ejército de Tierra (MALE)"
+      "Corrupción en el Ejército de Tierra (MALE)",
+      "Caso Zerrichera",
+      "Caso FEVAL",
+      "Caso Talavera (SESCAM)",
+      "Caso CAR Infanta Cristina (Los Narejos)",
+      "Causa Hispano Almería",
+      "Caso orientadores laborales"
     ],
     "watchlist": [
       {
@@ -962,6 +1757,153 @@
         "text": "Caso Dina: firmeza de la condena a Villarejo (cabe casación).",
         "ids": [
           49
+        ]
+      },
+      {
+        "text": "Caso cursos de formación: Fecha de juicio y sentencia de la pieza Ojeda; segunda fuente para los ex DG de Formación de Aulacen 5 (Lara González, Brenes Rivas, Manuel Jesús García); Fueca tras ene-2025.",
+        "ids": [
+          114,
+          136,
+          247
+        ]
+      },
+      {
+        "text": "Caso Aznalcóllar: Posible casación ante el Supremo contra la absolución de 4-dic-2025. (sin registro: María José Asensio Coto)",
+        "ids": [
+          11
+        ]
+      },
+      {
+        "text": "Caso contratos de emergencia del SAS: Recurso del PSOE/Podemos contra el archivo de 22-ene-2026 y la supuesta providencia de reapertura.",
+        "ids": [
+          250,
+          251,
+          252
+        ]
+      },
+      {
+        "text": "Caso contratos fraccionados del SAS en Cádiz: Peritaje de la IGAE (dic-2025), prórroga de instrucción hasta abr-2026; estado en 2026.",
+        "ids": [
+          253
+        ]
+      },
+      {
+        "text": "Caso Cetursa: Fecha exacta del fallo, firmeza y segundo apellido.",
+        "ids": [
+          249
+        ]
+      },
+      {
+        "text": "Caso Umax: Leer la STS de 15-jun-2023: qué hizo el Supremo con la condena de un acusado fallecido en 2020.",
+        "ids": [
+          266
+        ]
+      },
+      {
+        "text": "Caso ERE: Nombre completo en Surcolor; nombres de Delphi (procesados oct-2025) y Ruiz-Mateos; alcance de la prescripción de Hamsa.",
+        "ids": [
+          15,
+          20,
+          137,
+          268
+        ]
+      },
+      {
+        "text": "Caso Avales: Nombres del exconsejero y del parlamentario del PSOE; investigación prorrogada hasta 21-jun-2026. (sin registro: Pickman, Grupo TPM)",
+        "ids": []
+      },
+      {
+        "text": "Causa Hispano Almería: Si el TSJA llegó a investigarla. (sin registro: Carmen Crespo)",
+        "ids": []
+      },
+      {
+        "text": "Caso David Sánchez: Recursos ante el TSJ de Extremadura (de los condenados, la acusación popular y la Fiscalía). Los datos ya dicen condenado y firm:false, y en id 7 tráfico de influencias como cargo pero no como condena: correcto, sin update.",
+        "ids": [
+          7,
+          9,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156
+        ]
+      },
+      {
+        "text": "Caso FV Tagus: Auto de la Audiencia de Madrid (fecha y alcance); si la causa sigue contra los cargos del Ministerio. (sin registro: Eugenio Domínguez (¿id 19?), Marta Gómez Palenque)",
+        "ids": [
+          134
+        ]
+      },
+      {
+        "text": "Caso Púnica (pieza Murcia): Firmeza o apelación de la sentencia de la AN de 8-sep-2025.",
+        "ids": [
+          81,
+          256,
+          257,
+          258,
+          259
+        ]
+      },
+      {
+        "text": "Caso Desaladora de Escombreras: Juicio de La Sal II (Valcárcel), 15-sep a 9-nov-2027; juicio de La Sal I y la identidad de 'Antonio C.'.",
+        "ids": [
+          79,
+          80
+        ]
+      },
+      {
+        "text": "Caso Novo Carthago: Posible casación ante el TS contra la absolución de 20-nov-2025.",
+        "ids": [
+          80,
+          261
+        ]
+      },
+      {
+        "text": "Caso Topillo: Pieza devuelta a instrucción (16-sep-2026); nuevos escritos de acusación. Confirmar los nombres completos junto a las iniciales. (sin registro: R.Q.G.)",
+        "ids": [
+          80,
+          264
+        ]
+      },
+      {
+        "text": "Caso Rambla del Albujón: Apelación ante el TSJ de Murcia contra la absolución de 1-feb-2024.",
+        "ids": [
+          262,
+          263
+        ]
+      },
+      {
+        "text": "Caso CAR Infanta Cristina (Los Narejos): Resultado de la declaración del 12-nov-2026 y una segunda fuente. (sin registro: Fran Sánchez)",
+        "ids": []
+      },
+      {
+        "text": "Caso Talavera (SESCAM): Juzgado, delitos y citación formal. (sin registro: Alberto Jara, José Carlos Martín, Cristina Hernando)",
+        "ids": []
+      },
+      {
+        "text": "Caso FEVAL: STS de may-2018 (CENDOJ) y adscripción de FEVAL a la Junta. (sin registro: José Luis Viñuela, José Villa Habas, Juan Francisco Cerrato)",
+        "ids": []
+      },
+      {
+        "text": "Caso Guardería (Puerto Lumbreras): Fecha del juicio; solo relevante si el owner revoca el precedente Casero.",
+        "ids": [
+          260
+        ]
+      },
+      {
+        "text": "Caso Desaladora de Escombreras (La Sal I): 'Antonio C.' (exconsejero de Agricultura y Agua, presidente del Ente) ya está en id 80 desde una ronda anterior; ninguna fuente de La Sal da el nombre completo; la identificación por cargo coincide con la de Topillo. Sin cambios; confirmar con una resolución o crónica del juicio.",
+        "ids": [
+          80
+        ]
+      },
+      {
+        "text": "Caso zonas regables: Estado de la instrucción del Juzgado nº 16 de Sevilla después de 2022.",
+        "ids": [
+          265
         ]
       }
     ]

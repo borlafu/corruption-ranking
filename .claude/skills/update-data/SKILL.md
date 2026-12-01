@@ -20,6 +20,16 @@ Schema and JSDoc live in `src/lib/schema.ts`. Summary:
 - `party`: party the suspect belonged to when the facts occurred, from the `PARTIES` enum. Set it only on **documented** membership, a party post, or election on that party's list, backed by a source that says so. Political appointees, civil servants, police, relatives and businesspeople get no party unless they were members themselves; being appointed by a party's government is not membership. Record the party the person actually belonged to, not its federation or coalition: `psc` not psoe, `cdc`/`udc` not "CiU". Add an enum value when the first record needs it, never in advance. A new value needs three edits: `PARTIES` (`src/lib/schema.ts`), `partyLabel` (`src/lib/status-ui.ts`, typecheck enforces it) and a `--party-<id>` token in the `:root` block of `src/app/globals.css` (nothing enforces it: a desaturated hue evoking the party, never its brand colour).
 - **Scope**: every party, national and regional level, causes still open or resolved on or after 2000-01-01. Municipal-only cases are out. Provincial and insular bodies (diputaciones, consells, cabildos) count only when the cause also reaches a regional or national officeholder.
 - **Defendants**: every public officeholder or party official in a qualifying cause, plus private actors tried or convicted in its main piece. Peripheral beneficiaries (aid recipients, card users with no office, minor intermediaries) are not added; count them per cause in the changelog `notAdded[]`. The cut is the same for every cause and party.
+- **Owner rulings** (apply identically to every party):
+  - Facts only as mayor or councillor are out even when the person later held regional or national office (Casero, Pedro Antonio Sánchez's Auditorio).
+  - Pieces of one macro-cause share its cause name ("Caso ERE"); further pieces go in the summary and the stored sentence is the most recent. Separately instructed causes (Umax, cursos de formación) get their own name.
+  - Grant recipients with no officeholder in the cause (UGT-A, FIE) are out.
+  - Deceased defendants are added with the last status a court reached and "fallecido" plus the year in `title` and `summary`. Extinction of liability by death before any ruling is `sobreseido`.
+  - When only the publication date of a sentence is known, use it as `sentence.date`. A conformidad is `firm: true`.
+  - A consortium counts as a regional body when the regional government is a member. Savings banks (cajas) do not.
+  - Each cause is stored under the closest `CRIMES` value, e.g. prevaricación ambiental (art. 329 CP) is `prevaricación`.
+  - `startYear` is the earliest verified court stage. Correct it when an earlier one is found.
+  - Appointed officials (directores generales, secretarios generales técnicos, foundation managers) get `party` only with the same documented proof as anyone else.
 - `amount`: total EUR of the whole case, on the cause, identical for every suspect sharing that cause.
 - `court`: court that issued the last ruling or is instructing. Note appeals in `summary`.
 - `summary`: Spanish, factual, ≤ 300 chars, dated milestones ("22-jun-2026").

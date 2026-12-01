@@ -398,16 +398,26 @@
           "organización criminal",
           "prevaricación"
         ]
+      },
+      {
+        "name": "Caso Aznalcóllar",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación"
+        ]
       }
     ],
     "court": "Audiencia Nacional",
     "startYear": 2025,
-    "lastUpdated": "2026-10-07",
-    "summary": "Detenido en dic-2025 e investigado por el juez Pedraz (Audiencia Nacional) por malversación, tráfico de influencias, organización criminal y prevaricación en la trama 'Hirurok' junto a Leire Díez y Antxon Alonso: unos 750.000 € en comisiones por cinco operaciones de SEPI.",
+    "lastUpdated": "2026-12-01",
+    "summary": "Detenido en dic-2025 e investigado por el juez Pedraz (Audiencia Nacional) en la trama 'Hirurok' con Leire Díez: unos 750.000 € en comisiones por operaciones de SEPI. Como ex secretario general de la Junta, absuelto el 4-dic-2025 por la Audiencia de Sevilla en el concurso de la mina de Aznalcóllar.",
     "sourceUrls": [
       "https://www.elespanol.com/espana/tribunales/20251213/audiencia-nacional-deja-libertad-fontanera-leire-antxon-alonso-expresidente-sepi/1003744053793_0.html",
       "https://theobjective.com/economia/2026-06-30/maldicion-sepi-tres-presidentes-sanchismo-imputados/",
-      "https://www.elindependiente.com/espana/2026/04/16/expresidente-sepi-guarda-silencio-senado-investigado-en-audiencia-nacional/"
+      "https://www.elindependiente.com/espana/2026/04/16/expresidente-sepi-guarda-silencio-senado-investigado-en-audiencia-nacional/",
+      "https://www.publico.es/sociedad/juez-caso-mina-aznalcollar-procesa-prevaricacion-expresidente-sepi.html",
+      "https://theobjective.com/espana/tribunales/2025-12-05/sevilla-montero-explotacion-aznalcollar/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-absuelve-a-los-16-acusados-por-el-supuesto-amano-del-concurso-para-la-adjudicacion-de-la-mina-de-Aznalcollar-"
     ]
   },
   {
@@ -2555,7 +2565,6 @@
     "categories": [
       "gobierno"
     ],
-    "party": "pp",
     "causes": [
       {
         "name": "Caso Novo Carthago",
@@ -2572,17 +2581,27 @@
           "prevaricación",
           "malversación"
         ]
+      },
+      {
+        "name": "Caso Topillo",
+        "status": "investigado",
+        "charges": [
+          "prevaricación"
+        ]
       }
     ],
     "court": "Audiencia Provincial de Murcia",
     "startYear": 2013,
-    "lastUpdated": "2026-10-20",
-    "summary": "Novo Carthago: absuelto con todos los acusados por la Audiencia de Murcia (nov-2025); la orden del PORN de 2003 había prescrito. Desaladora de Escombreras (La Sal I): procesado como presidente del Ente Público del Agua; juicio oral a 15 acusados (12-nov-2024); 6-oct-2026: fianza de 70 M€ confirmada.",
+    "lastUpdated": "2026-12-01",
+    "summary": "Novo Carthago: absuelto con todos los acusados (Audiencia de Murcia, nov-2025). Desaladora (La Sal I): procesado como presidente del Ente Público del Agua; juicio oral (12-nov-2024), fianza de 70 M€. Topillo (Mar Menor): investigado por prevaricación ambiental; la Fiscalía pide 21 meses (ene-2022).",
     "sourceUrls": [
       "https://www.eldiario.es/murcia/politica/audiencia-absuelve-acusados-caso-novo-carthago_1_12782915.html",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Murcia-absuelve-a-todos-los-acusados-en-el-caso-Novo-Carthago-",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-juez-ordena-la-apertura-de-juicio-oral-a-15-investigados-del-proyecto-de-la-planta-desalinizadora-de-Escombreras--Cartagena-",
-      "https://rrnews.es/2026/10/caso-desaladora-la-audiencia-de-murcia-confirma-una-fianza-de-70-millones-y-advierte-de-que-la-cantidad-se-queda-corta.html"
+      "https://rrnews.es/2026/10/caso-desaladora-la-audiencia-de-murcia-confirma-una-fianza-de-70-millones-y-advierte-de-que-la-cantidad-se-queda-corta.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Noticias-Judiciales-TSJ-Region-de-Murcia/La-Audiencia-de-Murcia-devuelve-la-pieza-del-caso-Topillo-contra-dos-exresponsables-publicos-para-concretar-las-acusaciones",
+      "https://valenciaplaza.com/valenciaplaza/la-contaminacion-del-mar-menor-salpica-al-director-general-del-agua-denunciado-por-el-fiscal-de-murcia",
+      "https://spanishnewstoday.com/public-prosecutor-demands-21-months-in-prison-for-officials-accused-of-polluting-mar-menor_1720979-a.html??region=5"
     ]
   },
   {
@@ -3827,17 +3846,30 @@
           "firm": false
         },
         "amount": 680000000
+      },
+      {
+        "name": "Caso cursos de formación",
+        "status": "procesado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ]
       }
     ],
     "court": "Audiencia Provincial de Sevilla",
     "startYear": 2015,
-    "lastUpdated": "2026-10-08",
-    "summary": "Condenado a 7 años y 11 meses de prisión y 19 años y medio de inhabilitación, la pena más alta del caso ERE; el Constitucional estimó en parte su amparo el 3-jul-2024 y ordenó una nueva sentencia. El 29-abr-2026 fue sobreseído en la pieza de las ayudas de 54,28 M€ a Boliden Apirsa.",
+    "lastUpdated": "2026-12-01",
+    "summary": "Condenado en el caso ERE a 7 años y 11 meses; el TC estimó en parte su amparo (3-jul-2024). Sobreseído en la pieza Boliden (29-abr-2026). En la causa de los cursos de formación, en juicio oral (10-oct-2023) por 33,3 M€ a sociedades de Ángel Ojeda y procesado (26-feb-2026) en la pieza Aulacen 5.",
     "sourceUrls": [
       "https://www.eldiario.es/andalucia/ere-condena-definitiva_1_9199953.html",
       "https://www.eldiario.es/andalucia/constitucional-reduce-malversacion-exconsejero-empleo-recibio-condena-carcel-alta-ere_1_11496827.html",
       "https://www.eldiario.es/andalucia/audiencia-sevilla-lleva-justicia-europea-sentencias-constitucional-anulan-condenas-caso-ere_1_12293725.html",
-      "https://www.eldiario.es/sevilla/juez-procesa-siete-ex-altos-cargos-junta-dar-ayudas-54-millones-ere-boliden-minera-aznalcollar_1_13181414.html"
+      "https://www.eldiario.es/sevilla/juez-procesa-siete-ex-altos-cargos-junta-dar-ayudas-54-millones-ere-boliden-minera-aznalcollar_1_13181414.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-abre-juicio-oral-contra-dos-exconsejeros-de-Empleo-de-la-Junta-y-otros-seis-acusados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-de-Hacienda",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-continua-el-procedimiento-contra-un-exconsejero-de-la-Junta-de-Andalucia-y-otros-dos-investigados-en-una-pieza-separada-de-la-causa-de-la-formacion-por-la-contratacion--ficticia--de-extrabajadores-de-Delphi",
+      "https://www.elespanol.com/espana/andalucia/20260226/procesan-ex-numero-psoe-andaluz-rafael-velasco-cursos-formacion-anos-despues-dimision/1003744146619_0.html",
+      "https://www.eldebate.com/espana/andalucia/20260226/juez-situa-paso-banquillo-ex-numero-dos-psoe-trama-cursos-formacion_389718.html"
     ]
   },
   {
@@ -4236,7 +4268,6 @@
     "categories": [
       "institucional"
     ],
-    "party": "psoe",
     "causes": [
       {
         "name": "Caso ERE",
@@ -4256,15 +4287,36 @@
           "firm": true
         },
         "amount": 680000000
+      },
+      {
+        "name": "Caso Umax",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "malversación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2023-06-15",
+          "prisonMonths": 63,
+          "disqualificationMonths": 108,
+          "firm": true
+        }
       }
     ],
     "court": "Tribunal Supremo",
     "startYear": 2015,
-    "lastUpdated": "2026-10-08",
-    "summary": "El Supremo rebajó su condena el 26-jul-2022 a 3 años de prisión y 7 años y 6 meses de inhabilitación por prevaricación y malversación, aplicando la atenuante muy cualificada de reparación del daño. El Constitucional desestimó su amparo en jul-2024, el primero rechazado en el fondo.",
+    "lastUpdated": "2026-12-01",
+    "summary": "ERE: el Supremo rebajó su condena el 26-jul-2022 a 3 años de prisión y 7 y medio de inhabilitación por prevaricación y malversación; el TC desestimó su amparo en jul-2024. Caso Umax: el Supremo lo condenó el 15-jun-2023 a 5 años y 3 meses y 9 de inhabilitación por malversación y falsedad.",
     "sourceUrls": [
       "https://www.eldiario.es/andalucia/ere-condena-definitiva_1_9199953.html",
-      "https://www.eldiario.es/politica/supremo-confirma-penas-chaves-grinan-ingresara-carcel_1_9038584.html"
+      "https://www.eldiario.es/politica/supremo-confirma-penas-chaves-grinan-ingresara-carcel_1_9038584.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad",
+      "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html"
     ]
   },
   {
@@ -4274,7 +4326,6 @@
     "categories": [
       "institucional"
     ],
-    "party": "psoe",
     "causes": [
       {
         "name": "Caso ERE",
@@ -4284,15 +4335,35 @@
           "malversación"
         ],
         "amount": 680000000
+      },
+      {
+        "name": "Caso Umax",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2023-06-15",
+          "prisonMonths": 54,
+          "disqualificationMonths": 96,
+          "firm": true
+        }
       }
     ],
     "court": "Tribunal Supremo",
     "startYear": 2015,
-    "lastUpdated": "2026-10-08",
-    "summary": "La Audiencia de Sevilla le impuso 9 años de inhabilitación por prevaricación continuada en el caso ERE, pero el Tribunal Supremo lo absolvió el 26-jul-2022 al estimar su recurso de casación. La acusación por malversación ya se había retirado durante el juicio.",
+    "lastUpdated": "2026-12-01",
+    "summary": "Absuelto por el Supremo el 26-jul-2022 en el caso ERE, donde la Audiencia le había impuesto 9 años de inhabilitación. En el caso Umax el Supremo lo condenó el 15-jun-2023 a 4 años y 6 meses de prisión y 8 de inhabilitación absoluta por malversación.",
     "sourceUrls": [
       "https://www.eldiario.es/andalucia/ere-condena-definitiva_1_9199953.html",
-      "https://www.eldiario.es/politica/supremo-confirma-penas-chaves-grinan-ingresara-carcel_1_9038584.html"
+      "https://www.eldiario.es/politica/supremo-confirma-penas-chaves-grinan-ingresara-carcel_1_9038584.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad",
+      "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html"
     ]
   },
   {
@@ -4339,7 +4410,6 @@
     "categories": [
       "institucional"
     ],
-    "party": "psoe",
     "causes": [
       {
         "name": "Caso ERE",
@@ -4349,15 +4419,26 @@
           "malversación"
         ],
         "amount": 680000000
+      },
+      {
+        "name": "Caso Umax",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ]
       }
     ],
     "court": "Tribunal Supremo",
     "startYear": 2015,
-    "lastUpdated": "2026-10-08",
-    "summary": "Absuelta por el Tribunal Supremo el 26-jul-2022 del delito continuado de prevaricación por el que la Audiencia de Sevilla le había impuesto 8 años, 6 meses y 1 día de inhabilitación especial en el caso ERE.",
+    "lastUpdated": "2026-12-01",
+    "summary": "Absuelta por el Supremo el 26-jul-2022 de la prevaricación por la que la Audiencia de Sevilla le impuso 8 años, 6 meses y 1 día de inhabilitación en el caso ERE. En el caso Umax el Supremo la absolvió el 15-jun-2023 de la condena de 5 años y 3 meses de la Audiencia.",
     "sourceUrls": [
       "https://www.eldiario.es/andalucia/ere-condena-definitiva_1_9199953.html",
-      "https://www.eldiario.es/politica/supremo-confirma-penas-chaves-grinan-ingresara-carcel_1_9038584.html"
+      "https://www.eldiario.es/politica/supremo-confirma-penas-chaves-grinan-ingresara-carcel_1_9038584.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad",
+      "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html"
     ]
   },
   {
@@ -4633,14 +4714,24 @@
           "falsedad documental"
         ],
         "amount": 680000000
+      },
+      {
+        "name": "Caso cursos de formación",
+        "status": "procesado",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
       }
     ],
     "court": "Juzgado de Instrucción nº 6 de Sevilla",
     "startYear": 2026,
-    "lastUpdated": "2026-10-08",
-    "summary": "Ex-consejero de Empleo. El 29-abr-2026 el juez Vilaplana lo procesó, junto a tres exviceconsejeros, dos exdirectores de Trabajo y un exdirector de IDEA, por las ayudas de 54,28 M€ a Boliden Apirsa, concedidas 'de manera injusta y arbitraria', por prevaricación, malversación y falsedad.",
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex consejero de Empleo. Procesado el 29-abr-2026 en la pieza del caso ERE sobre las ayudas de 54,28 M€ a Boliden Apirsa. En la causa de los cursos de formación, en juicio oral desde el 10-oct-2023 por 33,3 M€ a sociedades de Ángel Ojeda e investigado (9-ene-2025) por 20,2 M€ a Fueca.",
     "sourceUrls": [
-      "https://www.eldiario.es/sevilla/juez-procesa-siete-ex-altos-cargos-junta-dar-ayudas-54-millones-ere-boliden-minera-aznalcollar_1_13181414.html"
+      "https://www.eldiario.es/sevilla/juez-procesa-siete-ex-altos-cargos-junta-dar-ayudas-54-millones-ere-boliden-minera-aznalcollar_1_13181414.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-abre-juicio-oral-contra-dos-exconsejeros-de-Empleo-de-la-Junta-y-otros-seis-acusados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-de-Hacienda",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-continua-el-procedimiento-contra-un-exconsejero-de-la-Junta-de-Andalucia-y-otros-dos-investigados-en-una-pieza-separada-de-la-causa-de-la-formacion-por-la-contratacion--ficticia--de-extrabajadores-de-Delphi"
     ]
   },
   {
@@ -4670,15 +4761,26 @@
           "firm": false
         },
         "amount": 680000000
+      },
+      {
+        "name": "Caso Umax",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación"
+        ]
       }
     ],
     "court": "Audiencia Provincial de Sevilla",
     "startYear": 2016,
-    "lastUpdated": "2026-10-08",
-    "summary": "Ex-director general de Trabajo, condenado el 3-jun-2026 por la Audiencia de Sevilla a 1 año de prisión y 5 de inhabilitación por prevaricación en concurso medial con malversación por la ayuda de 37.500 € a una empresa de encimeras de Alcalá de Guadaíra. Recurrible ante el TSJA.",
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex director general de Trabajo. Condenado en piezas del caso ERE: Surcolor (7-ene-2025, 3 años), Autologística (notificada 5-mar-2026, 3 años y 1 mes) y encimeras (3-jun-2026, 1 año); recurribles. Absuelto en el caso Umax por el Supremo (15-jun-2023).",
     "sourceUrls": [
       "https://www.eldiario.es/sevilla/nueva-condena-ere-ano-carcel-exdirector-trabajo-ayudas-empresa-encimeras-alcala_1_13271257.html",
-      "https://www.eldiario.es/sevilla/juez-procesa-siete-ex-altos-cargos-junta-dar-ayudas-54-millones-ere-boliden-minera-aznalcollar_1_13181414.html"
+      "https://www.eldiario.es/sevilla/juez-procesa-siete-ex-altos-cargos-junta-dar-ayudas-54-millones-ere-boliden-minera-aznalcollar_1_13181414.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad",
+      "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Sevilla-condena-a-tres-anos-de-carcel-a-un-ex-alto-cargo-de-la-Junta-en-una-pieza-separada-del-caso-ERE-por-una-ayuda-a-la-empresa-Autologistica-de-Andalucia",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-impone-condenas-de-tres-anos-y-medio-y-tres-anos-de-carcel-a-dos-exaltos-cargos-de-la-Junta-de-Andalucia-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-a-Surcolor"
     ]
   },
   {
@@ -8251,6 +8353,695 @@
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Notas-de-prensa/El-instructor-del-Tribunal-Supremo-solicita-el-suplicatorio-de--Alvise--Perez-al-Parlamento-Europeo-en-la-causa-por-delito-electoral-y-financiacion-ilegal-de-su-partido",
       "https://www.eldiario.es/politica/supremo-cita-alvise-declarar-financiacion-ilegal-proximo-11-julio_1_12410917.html",
       "https://www.eldiario.es/politica/eurocamara-retira-inmunidad-alvise-supremo-juzgue-financiacion-ilegal_1_13230890.html"
+    ]
+  },
+  {
+    "id": 247,
+    "suspect": "Rafael Velasco",
+    "title": "ex-vicesecretario general del PSOE de Andalucía",
+    "categories": [
+      "partido"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso cursos de formación",
+        "status": "procesado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 6 de Sevilla",
+    "startYear": 2026,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex número 2 del PSOE andaluz, dimitió en oct-2010. El 26-feb-2026 el Juzgado de Instrucción nº 6 de Sevilla lo procesó, junto a su esposa, su hermano y dos cuñadas, por prevaricación, malversación y falsedad por cuatro ayudas del SAE (unos 194.000 €, 2006-2009) a la academia Aulacen 5.",
+    "sourceUrls": [
+      "https://www.elespanol.com/espana/andalucia/20260226/procesan-ex-numero-psoe-andaluz-rafael-velasco-cursos-formacion-anos-despues-dimision/1003744146619_0.html",
+      "https://www.eldebate.com/espana/andalucia/20260226/juez-situa-paso-banquillo-ex-numero-dos-psoe-trama-cursos-formacion_389718.html"
+    ]
+  },
+  {
+    "id": 248,
+    "suspect": "María José Asensio",
+    "title": "ex-Directora General de Industria, Energía y Minas de la Junta de Andalucía",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Aznalcóllar",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Sevilla",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-01",
+    "summary": "Procesada el 8-feb-2021 por prevaricación por el concurso de adjudicación de la mina de Aznalcóllar. La Audiencia de Sevilla absolvió el 4-dic-2025 a los 16 acusados del supuesto amaño, y también a la Junta como responsable civil. Recurrible en casación ante el Supremo.",
+    "sourceUrls": [
+      "https://www.publico.es/sociedad/juez-caso-mina-aznalcollar-procesa-prevaricacion-expresidente-sepi.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-absuelve-a-los-16-acusados-por-el-supuesto-amano-del-concurso-para-la-adjudicacion-de-la-mina-de-Aznalcollar-",
+      "https://theobjective.com/espana/tribunales/2025-12-05/sevilla-montero-explotacion-aznalcollar/"
+    ]
+  },
+  {
+    "id": 249,
+    "suspect": "María José López",
+    "title": "ex-consejera de la Junta de Andalucía y ex-consejera delegada de Cetursa (Sierra Nevada)",
+    "categories": [
+      "gobierno",
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Cetursa",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2025-03-28",
+          "prisonMonths": 30,
+          "disqualificationMonths": 60,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Granada",
+    "startYear": 2025,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex consejera de la Junta y ex consejera delegada de Cetursa, sociedad pública de Sierra Nevada. La Audiencia de Granada la condenó por conformidad (publicado el 28-mar-2025) a 2 años y medio de prisión y 5 de inhabilitación por prevaricación y falsedad, por los topes salariales de 2015-2017.",
+    "sourceUrls": [
+      "https://elespanol.com/espana/andalucia/20250328/condenan-exconsejera-junta-psoe-anos-medio-carcel-prevaricacion-falsedad/934656900_0.html"
+    ]
+  },
+  {
+    "id": 250,
+    "suspect": "Valle García",
+    "title": "Directora Gerente del Servicio Andaluz de Salud",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso contratos de emergencia del SAS",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 13 de Sevilla",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-01",
+    "summary": "Directora gerente del SAS. Investigado por prevaricación, con otros dos gerentes, por los contratos de emergencia del SAS con la sanidad privada (denuncia del PSOE, oct-2024). El Juzgado de Instrucción nº 13 de Sevilla dictó el 22-ene-2026 sobreseimiento provisional y archivo; recurrible.",
+    "sourceUrls": [
+      "https://www.esdiario.com/andalucia/260126/177932/juez-da-carpetazo-denuncias-psoe-contratos-sas.html",
+      "https://www.infobae.com/espana/agencias/2024/10/03/un-juzgado-admite-a-tramite-una-denuncia-del-psoe-sobre-contratos-de-salud-en-andalucia/"
+    ]
+  },
+  {
+    "id": 251,
+    "suspect": "Miguel Ángel Guzmán",
+    "title": "ex-Director Gerente del Servicio Andaluz de Salud",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso contratos de emergencia del SAS",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 13 de Sevilla",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex director gerente del SAS. Investigado por prevaricación, con otros dos gerentes, por los contratos de emergencia del SAS con la sanidad privada (denuncia del PSOE, oct-2024). El Juzgado de Instrucción nº 13 de Sevilla dictó el 22-ene-2026 sobreseimiento provisional y archivo; recurrible.",
+    "sourceUrls": [
+      "https://www.esdiario.com/andalucia/260126/177932/juez-da-carpetazo-denuncias-psoe-contratos-sas.html",
+      "https://www.infobae.com/espana/agencias/2024/10/03/un-juzgado-admite-a-tramite-una-denuncia-del-psoe-sobre-contratos-de-salud-en-andalucia/"
+    ]
+  },
+  {
+    "id": 252,
+    "suspect": "Diego Vargas Ortega",
+    "title": "ex-Director Gerente del Servicio Andaluz de Salud",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso contratos de emergencia del SAS",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 13 de Sevilla",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex director gerente del SAS. Investigado por prevaricación, con otros dos gerentes, por los contratos de emergencia del SAS con la sanidad privada (denuncia del PSOE, oct-2024). El Juzgado de Instrucción nº 13 de Sevilla dictó el 22-ene-2026 sobreseimiento provisional y archivo; recurrible.",
+    "sourceUrls": [
+      "https://www.esdiario.com/andalucia/260126/177932/juez-da-carpetazo-denuncias-psoe-contratos-sas.html",
+      "https://www.infobae.com/espana/agencias/2024/10/03/un-juzgado-admite-a-tramite-una-denuncia-del-psoe-sobre-contratos-de-salud-en-andalucia/"
+    ]
+  },
+  {
+    "id": 253,
+    "suspect": "Demetrio González Mera",
+    "title": "Director económico de compras del SAS en la provincia de Cádiz",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso contratos fraccionados del SAS en Cádiz",
+        "status": "investigado",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 3 de Cádiz",
+    "startYear": 2025,
+    "lastUpdated": "2026-12-01",
+    "summary": "Director económico central de compras del SAS en Cádiz. El 7-abr-2025 la jueza de Instrucción nº 3 de Cádiz pasó a citarlo como investigado, y no como testigo, por presunta malversación en el fraccionamiento de contratos menores del SAS en la provincia durante 2021.",
+    "sourceUrls": [
+      "https://www.vozpopuli.com/espana/andalucia/jueza-imputa-director-compras-sas-cadiz-fraccionamiento-contratos-menores.html",
+      "https://www.elsaltodiario.com/junta-de-andalucia/jueza-del-caso-contratos-fraccionados-imputa-un-alto-cargo-junta-andalucia"
+    ]
+  },
+  {
+    "id": 254,
+    "suspect": "Ulpiano Cuadrado",
+    "title": "ex-administrador único de Umax Informática y Consultoría",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Umax",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2023-06-15",
+          "prisonMonths": 69,
+          "disqualificationMonths": 120,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-01",
+    "summary": "Administrador único de Umax, empresa usada por la Consejería de Empleo como estructura paralela de personal (2003-2009). El Supremo confirmó el 15-jun-2023 su condena a 5 años y 9 meses de prisión y 10 de inhabilitación absoluta por malversación, prevaricación y falsedad.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad",
+      "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html"
+    ]
+  },
+  {
+    "id": 255,
+    "suspect": "Pedro Manuel Salguero Moreno",
+    "title": "ex-Gerente del consorcio del Festival de Teatro Clásico de Mérida",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Festival de Teatro Clásico de Mérida",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2023-05-24",
+          "prisonMonths": 48,
+          "disqualificationMonths": 240,
+          "firm": true
+        },
+        "amount": 208600
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-01",
+    "summary": "Gerente del consorcio público del Festival de Mérida (2008-2011). La Audiencia de Mérida le condenó (12-may-2021) por malversación y prevaricación a 4 años de prisión; el Supremo desestimó su recurso (24-may-2023). Debe indemnizar al consorcio con 208.600 €.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-4-anos-de-prision-al-exgerente-del-Festival-de-Teatro-Clasico-de-Merida-por-malversacion-y-prevaricacion",
+      "https://www.juntaex.es/w/sentencia-tribunal-supremo?inheritRedirect=true"
+    ]
+  },
+  {
+    "id": 256,
+    "suspect": "José Fidel Saura",
+    "title": "ex-Jefe de gabinete del consejero de Industria y Turismo de la Región de Murcia",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Púnica",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "prevaricación"
+        ],
+        "convictions": [
+          "cohecho",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2025-09-08",
+          "prisonMonths": 48,
+          "firm": false,
+          "disqualificationMonths": 84
+        }
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Jefe de gabinete del consejero Juan Carlos Ruiz. 8-sep-2025: la Audiencia Nacional le condena en la rama murciana de Púnica a penas que suman 4 años de prisión por fraude y cohecho y 7 de inhabilitación por prevaricación, por los contratos de reputación online con Alejandro de Pedro.",
+    "sourceUrls": [
+      "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html"
+    ]
+  },
+  {
+    "id": 257,
+    "suspect": "Mariola Martínez Robles",
+    "title": "ex-Directora del Instituto de Turismo de la Región de Murcia",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Púnica",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "prevaricación"
+        ],
+        "convictions": [
+          "cohecho",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2025-09-08",
+          "prisonMonths": 48,
+          "firm": false,
+          "disqualificationMonths": 84
+        }
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Directora del Instituto de Turismo de la Región de Murcia. 8-sep-2025: la Audiencia Nacional le condena en la rama murciana de Púnica a penas que suman 4 años de prisión por fraude y cohecho y 7 de inhabilitación por prevaricación, por contratos de reputación online.",
+    "sourceUrls": [
+      "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html"
+    ]
+  },
+  {
+    "id": 258,
+    "suspect": "José Antonio Alonso",
+    "title": "ex-Alcalde de Cartagena, condenado en la rama murciana de Púnica",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Púnica",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "prevaricación"
+        ],
+        "convictions": [
+          "cohecho",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2025-09-08",
+          "prisonMonths": 48,
+          "firm": false,
+          "disqualificationMonths": 84
+        }
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Exalcalde de Cartagena, socio de Alejandro de Pedro. 8-sep-2025: la Audiencia Nacional le condena en la rama murciana de Púnica a penas que suman 4 años de prisión por fraude y cohecho y 7 de inhabilitación por prevaricación.",
+    "sourceUrls": [
+      "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html"
+    ]
+  },
+  {
+    "id": 259,
+    "suspect": "Alejandro de Pedro",
+    "title": "empresario de reputación online (Eico), trama Púnica",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Púnica",
+        "status": "condenado",
+        "charges": [
+          "cohecho"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2025-09-08",
+          "prisonMonths": 48,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2014,
+    "lastUpdated": "2026-12-01",
+    "summary": "Empresario de reputación online de la trama Púnica. 8-sep-2025: la Audiencia Nacional le condena en la rama murciana a penas que suman 4 años de prisión por fraude y cohecho por los contratos con la Consejería de Industria y Turismo y el Instituto de Turismo.",
+    "sourceUrls": [
+      "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html"
+    ]
+  },
+  {
+    "id": 260,
+    "suspect": "Pedro Antonio Sánchez",
+    "title": "ex-Presidente de la Región de Murcia",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Púnica",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-01",
+    "summary": "Investigado en la rama murciana de Púnica por la contratación de servicios de reputación online cuando era consejero y candidato del PP. La Audiencia Nacional archivó la causa contra él (31-jul-2020) y su Sala de lo Penal lo confirmó (28-oct-2020).",
+    "sourceUrls": [
+      "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html",
+      "https://www.iustel.com/diario_del_derecho_municipal/noticia.asp?ref_iustel=1204018",
+      "https://www.publico.es/politica/ciudadanos-da-presidencia-murcia-al.html"
+    ]
+  },
+  {
+    "id": 261,
+    "suspect": "Joaquín Bascuñana",
+    "title": "ex-Consejero de Obras Públicas de la Región de Murcia",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Novo Carthago",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Murcia",
+    "startYear": 2014,
+    "lastUpdated": "2026-12-01",
+    "summary": "Consejero de Obras Públicas cuando se tramitó el resort Novo Carthago. La Audiencia Provincial de Murcia le absolvió con todos los acusados el 20-nov-2025 por haber actuado con respaldo de informes técnicos. Cabe casación ante el Supremo.",
+    "sourceUrls": [
+      "https://www.eldiario.es/murcia/politica/audiencia-absuelve-acusados-caso-novo-carthago_1_12782915.amp.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Archivo-de-notas-de-prensa/La-Audiencia-de-Murcia-absuelve-a-todos-los-acusados-en-el-caso-Novo-Carthago-",
+      "https://murciatoday.com/former-murcia-government-ministers-on-trial-in-the-novo-carthago-case_1000240037-a.html",
+      "https://www.eldiario.es/murcia/tres-exalumnos-maristas-denuncian-abusos-ex-delegado-gobierno-pp-murcia-profesor_1_9651944.html"
+    ]
+  },
+  {
+    "id": 262,
+    "suspect": "Adela Martínez-Cachá",
+    "title": "ex-Consejera de Agua, Agricultura y Medio Ambiente de la Región de Murcia",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Rambla del Albujón",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Murcia",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-01",
+    "summary": "Procesada (25-may-2020) por prevaricación en las obras de derivación de la Rambla del Albujón (Marina del Carmolí, 2016). La Audiencia Provincial de Murcia la absolvió el 1-feb-2024; sentencia no firme, apelable ante el TSJ de Murcia.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Oficina-de-Comunicacion/Archivo-de-notas-prensa/La-Audiencia-de-Murcia-absuelve-a-la-exconsejera-de-Medio-Ambiente-por-las-obras-de-derivacion-de-la-Rambla-del-Albujon",
+      "https://www.eldiario.es/murcia/medio_ambiente/medio-ambiente-region-murcia-menor_1_5972296.amp.html"
+    ]
+  },
+  {
+    "id": 263,
+    "suspect": "Andrés Martínez Francés",
+    "title": "ex-Director general del Agua de la Región de Murcia",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Rambla del Albujón",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Murcia",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-01",
+    "summary": "Procesado (25-may-2020) por prevaricación en las obras de derivación de la Rambla del Albujón (2016). La Audiencia Provincial de Murcia le absolvió el 1-feb-2024; sentencia no firme, apelable ante el TSJ de Murcia.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Oficina-de-Comunicacion/Archivo-de-notas-prensa/La-Audiencia-de-Murcia-absuelve-a-la-exconsejera-de-Medio-Ambiente-por-las-obras-de-derivacion-de-la-Rambla-del-Albujon",
+      "https://www.eldiario.es/murcia/medio_ambiente/medio-ambiente-region-murcia-menor_1_5972296.amp.html"
+    ]
+  },
+  {
+    "id": 264,
+    "suspect": "Manuel Aldeguer",
+    "title": "ex-Comisario de Aguas de la Confederación Hidrográfica del Segura",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Topillo",
+        "status": "investigado",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Murcia",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-01",
+    "summary": "Comisario de Aguas de la CHS hasta 2012. 29-nov-2021: el juez ve indicios de prevaricación ambiental por omitir inspecciones obligatorias en el Mar Menor. El 16-sep-2026 la Audiencia de Murcia devolvió la pieza a instrucción para concretar las acusaciones.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Oficina-de-Comunicacion/Archivo-de-notas-prensa/-El-juez-apunta-a-tres-ex-altos-cargos-de-Agricultura-y-la-CHS-por-prevaricacion-ambiental-y-a-38-empresas-agricolas-por-vertidos-al-Mar-Menor-",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Oficina-de-Comunicacion/Archivo-de-notas-prensa/La-Audiencia-de-Murcia-divide-en-dos-la-pieza-principal-del-caso-Topillo-por-la-degradacion-del-Mar-Menor",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Noticias-Judiciales-TSJ-Region-de-Murcia/La-Audiencia-de-Murcia-devuelve-la-pieza-del-caso-Topillo-contra-dos-exresponsables-publicos-para-concretar-las-acusaciones",
+      "https://valenciaplaza.com/valenciaplaza/la-contaminacion-del-mar-menor-salpica-al-director-general-del-agua-denunciado-por-el-fiscal-de-murcia",
+      "https://spanishnewstoday.com/public-prosecutor-demands-21-months-in-prison-for-officials-accused-of-polluting-mar-menor_1720979-a.html??region=5"
+    ]
+  },
+  {
+    "id": 265,
+    "suspect": "José Luis Sánchez Teruel",
+    "title": "ex-Director General de Desarrollo Sostenible del Medio Rural de la Junta de Andalucía",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso zonas regables",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 16 de Sevilla",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex director general de Desarrollo Sostenible del Medio Rural de la Junta y después parlamentario andaluz. El Juzgado nº 16 de Sevilla lo citó como investigado (feb-2022) por posibles prevaricación y malversación en ayudas de unos 40 M€ a zonas regables. Sin novedades publicadas desde 2022.",
+    "sourceUrls": [
+      "https://www.eldiario.es/andalucia/almeria/imputado-parlamentario-psoe-sanchez-teruel-supuesto-desvio-fondos-zonas-regables_1_8756908.html",
+      "https://theobjective.com/espana/2022-02-17/un-parlamentario-andaluz-del-psoe-investigado-por-presunto-desvio-de-fondos-para-zonas-regables/"
+    ]
+  },
+  {
+    "id": 266,
+    "suspect": "Francisco Javier Guerrero",
+    "title": "ex-Director General de Trabajo de la Junta de Andalucía (fallecido en 2020)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso ERE",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2019-11-19",
+          "prisonMonths": 95,
+          "disqualificationMonths": 234,
+          "firm": false
+        },
+        "amount": 680000000
+      },
+      {
+        "name": "Caso Umax",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2023-06-15",
+          "prisonMonths": 69,
+          "disqualificationMonths": 120,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2019,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex-director general de Trabajo de la Junta. Caso ERE: condenado (19-nov-2019) a 7 años, 11 meses y 1 día y 19 años y 6 meses de inhabilitación; falleció (11-oct-2020) con la casación pendiente. Umax: el Supremo confirmó (15-jun-2023) 5 años y 9 meses; sus herederos mantuvieron el recurso.",
+    "sourceUrls": [
+      "https://www.que.es/2020/10/11/muere-francisco-javier-guerrero-principales-imputados-caso-ere/",
+      "https://valenciaplaza.com/valenciaplaza/muere-francisco-javier-guerrero-uno-de-los-principales-imputados-del-caso-ere",
+      "https://www.elindependiente.com/politica/2019/11/19/el-cerebro-de-los-ere-era-plenamente-consciente-de-la-palmaria-ilegalidad/amp/",
+      "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad"
+    ]
+  },
+  {
+    "id": 267,
+    "suspect": "Ángel Ojeda",
+    "title": "ex-Consejero de Hacienda de la Junta de Andalucía y empresario (fallecido en 2021)",
+    "categories": [
+      "gobierno",
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso cursos de formación",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 6 de Sevilla",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-01",
+    "summary": "Exconsejero de Hacienda de la Junta y empresario. Investigado por 33,3 M en subvenciones a sus sociedades (cursos de formación). Falleció en dic-2021 y el juzgado declaró extinguida su responsabilidad penal (auto 18-ene-2022); la causa sigue contra los exconsejeros Fernández y Recio.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-abre-juicio-oral-contra-dos-exconsejeros-de-Empleo-de-la-Junta-y-otros-seis-acusados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-de-Hacienda",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-continua-el-procedimiento-contra-dos-exconsejeros-de-Empleo-de-la-Junta-de-Andalucia-y-otros-seis-investigados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-Angel-Ojeda",
+      "https://theobjective.com/espana/tribunales/2023-10-17/exconsejeros-andalucia-juicio-subvenciones/"
+    ]
+  },
+  {
+    "id": 268,
+    "suspect": "Antonio Rivas",
+    "title": "ex-Delegado provincial de Empleo de la Junta de Andalucía en Sevilla",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso ERE",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2025-01-07",
+          "prisonMonths": 42,
+          "disqualificationMonths": 84,
+          "firm": false
+        },
+        "amount": 680000000
+      }
+    ],
+    "court": "Audiencia Provincial de Sevilla",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex-delegado de Empleo de la Junta en Sevilla. Pieza Surcolor del caso ERE: la Audiencia de Sevilla le condenó (7-ene-2025) a 3 años y 6 meses y 7 de inhabilitación absoluta como cooperador necesario de prevaricación con malversación; absuelto de tráfico de influencias. Recurrible en casación.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-impone-condenas-de-tres-anos-y-medio-y-tres-anos-de-carcel-a-dos-exaltos-cargos-de-la-Junta-de-Andalucia-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-a-Surcolor",
+      "https://www.ultimahora.es/noticias/comunidades/2025/01/09/2302697/absueltos-fernandez-barbera-marquez-pieza-ere-surcolor-condenados-rivas-daniel-rivera.html",
+      "https://www.ultimahora.es/noticias/comunidades/2023/10/24/2036915/fiscalia-rebaja-peticion-pena-para-lanzas-testaferro-daniel-rivera-rivas-pieza-surcolor-ere.html"
     ]
   }
 ]
