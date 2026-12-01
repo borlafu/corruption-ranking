@@ -1908,16 +1908,36 @@
           "tráfico de influencias",
           "falsedad documental"
         ]
+      },
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 7,
+          "fineEur": 2400,
+          "firm": true
+        },
+        "amount": 12000000
       }
     ],
     "court": "Juzgado de Instrucción nº 2 de Tarragona",
-    "startYear": 2025,
-    "lastUpdated": "2026-10-07",
-    "summary": "Investigado desde jul-2025 por presuntas reformas fiscales a medida de gasistas a cambio de pagos a Equipo Económico. 27-jul-2026: instrucción prorrogada 6 meses. 6-oct-2026: el Supremo devuelve a la Audiencia de Tarragona la cuestión de competencia.",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Tarjetas black (representante de la Comunidad de Madrid en la Comisión de Control): 7 meses por apropiación indebida (TS 3-oct-2018, firme). Caso Montoro: investigado desde jul-2025 por reformas fiscales a medida de gasistas; 6-oct-2026: el Supremo devuelve la competencia a Tarragona.",
     "sourceUrls": [
       "https://www.infobae.com/espana/2025/07/22/miguel-ferre-abandona-kreab-por-su-imputacion-en-el-caso-montoro-quienes-son-los-otros-27-involucrados-en-la-trama-de-hacienda/",
       "https://theobjective.com/espana/tribunales/2026-07-27/montoro-prorroga-seis-meses-investigacion-15-imputados/",
-      "https://confilegal.com/20261006-supremo-incompetente-caso-montoro-audiencia-tarragona-madrid/"
+      "https://confilegal.com/20261006-supremo-incompetente-caso-montoro-audiencia-tarragona-madrid/",
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.eldiario.es/politica/juez-imputa-cristobal-montoro-beneficiar-ilegalmente-empresas-gasisticas-ministro-hacienda_1_12470088.html",
+      "https://www.eldiario.es/economia/investigacion-caso-montoro-destapa-amnistia-fiscal-ex-alto-cargo-jose-maria-aznar_1_12518749.html"
     ]
   },
   {
@@ -8168,6 +8188,69 @@
       "https://laadministracionaldia.inap.es/noticia.asp?id=1105289",
       "https://laadministracionaldia.inap.es/noticia.asp?id=1105392",
       "https://laadministracionaldia.inap.es/noticia.asp?id=1106497"
+    ]
+  },
+  {
+    "id": 245,
+    "suspect": "Manuel José Rodríguez González",
+    "title": "ex-representante de la Comunidad de Madrid en la Comisión de Control de Caja Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 18,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Representante del Gobierno de la Comunidad de Madrid en la Comisión de Control de Caja Madrid (con voz y sin voto). Tarjetas black: la AN le condenó a 1 año y 6 meses por apropiación indebida (23-feb-2017); el Supremo mantuvo la pena (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1176364",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 246,
+    "suspect": "Luis Pérez Fernández",
+    "title": "eurodiputado de Se Acabó La Fiesta (SALF), 'Alvise'",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Alvise Pérez",
+        "status": "investigado",
+        "charges": [
+          "financiación ilegal de partidos"
+        ],
+        "amount": 100000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2025,
+    "lastUpdated": "2026-12-01",
+    "summary": "Investigado en el Supremo (diligencias 11-abr-2025) por recibir 100.000 € en efectivo del empresario Álvaro Romillo para la campaña europea de 2024. Suplicatorio por financiación ilegal (art. 304 bis CP) y delito electoral (14-oct-2025); el PE levantó su inmunidad (19-may-2026).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-abre-dos-causas-penales-al-eurodiputado-Alvise-Perez",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Notas-de-prensa/El-instructor-del-Tribunal-Supremo-solicita-el-suplicatorio-de--Alvise--Perez-al-Parlamento-Europeo-en-la-causa-por-delito-electoral-y-financiacion-ilegal-de-su-partido",
+      "https://www.eldiario.es/politica/supremo-cita-alvise-declarar-financiacion-ilegal-proximo-11-julio_1_12410917.html",
+      "https://www.eldiario.es/politica/eurocamara-retira-inmunidad-alvise-supremo-juzgue-financiacion-ilegal_1_13230890.html"
     ]
   }
 ]

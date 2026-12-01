@@ -40,6 +40,7 @@ export const CRIMES = [
   "fraude a la Hacienda Pública",
   "estafa",
   "apropiación indebida",
+  "financiación ilegal de partidos",
 ] as const;
 
 /** Most serious first. Used to pick the badge shown in the table. */
