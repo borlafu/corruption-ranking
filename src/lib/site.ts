@@ -17,7 +17,7 @@ export const SITE_TITLE = `Políticos imputados y condenados por corrupción | $
 
 /**
  * Year the oldest record entered its cause. Derived, not the scope date: a cause still open or
- * resolved since 2018 can have started years before.
+ * resolved since 2000 can have started years before.
  */
 export const FIRST_YEAR: number = Math.min(...data.map((s) => s.startYear));
 
