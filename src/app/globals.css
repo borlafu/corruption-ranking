@@ -61,6 +61,7 @@
   --party-pnv: hsl(96 32% 62%);
   --party-cs: hsl(26 58% 66%);
   --party-um: hsl(164 30% 60%);
+  --party-compromis: hsl(18 40% 58%);
   /* Not a party: stays neutral. */
   --party-sin: hsl(0 0% 70%);
 }

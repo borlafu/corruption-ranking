@@ -30,6 +30,7 @@ Schema and JSDoc live in `src/lib/schema.ts`. Summary:
   - Each cause is stored under the closest `CRIMES` value, e.g. prevaricación ambiental (art. 329 CP) is `prevaricación`.
   - `startYear` is the earliest verified court stage. Correct it when an earlier one is found.
   - Appointed officials (directores generales, secretarios generales técnicos, foundation managers) get `party` only with the same documented proof as anyone else.
+  - A coalition that runs its own lists and has its own posts (Compromís) is the party value when the person held its post or headed its list during the facts (Oltra: coportavoz and list head, 2015). Wikipedia alone still does not count.
 - `amount`: total EUR of the whole case, on the cause, identical for every suspect sharing that cause.
 - `court`: court that issued the last ruling or is instructing. Note appeals in `summary`.
 - `summary`: Spanish, factual, ≤ 300 chars, dated milestones ("22-jun-2026").

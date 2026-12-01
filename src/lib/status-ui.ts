@@ -33,6 +33,7 @@ export const partyLabel: Record<Party, string> = {
   pnv: "PNV",
   cs: "Cs",
   um: "UM",
+  compromis: "Compromís",
 };
 
 const UTC_DATE: Intl.DateTimeFormatOptions = { timeZone: "UTC", day: "numeric", month: "short", year: "numeric" };
