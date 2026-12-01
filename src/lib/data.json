@@ -286,16 +286,27 @@
           "tráfico de influencias",
           "delito contra las instituciones del Estado"
         ]
+      },
+      {
+        "name": "Caso Correos",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "tráfico de influencias"
+        ]
       }
     ],
     "court": "Audiencia Nacional",
     "startYear": 2025,
-    "lastUpdated": "2026-10-07",
-    "summary": "Investigada por el juez Pedraz (Audiencia Nacional) por organización criminal, cohecho, revelación de secretos, falso testimonio, acusación falsa, falsedad, prevaricación, tráfico de influencias y delito contra las instituciones del Estado. Pedraz asumió toda la causa el 17-ago-2026.",
+    "lastUpdated": "2026-12-01",
+    "summary": "Investigada por Pedraz (AN) por organización criminal, cohecho, revelación de secretos y otros delitos en el caso Leire. 16-nov-2026: la jueza Valcarce (Madrid) la imputa en una causa aparte por contratos de Correos; declara el 9-dic. Pedraz asumió el caso Leire el 17-ago-2026.",
     "sourceUrls": [
       "https://theobjective.com/espana/tribunales/2026-08-17/juez-pedraz-investigacion-caso-leire/",
       "https://www.elespanol.com/espana/tribunales/20260820/leire-intenta-evitar-pedraz-investigue-maniobras-favor-psoe-tratar-esquivar-delitos-graves/1003744358462_0.amp.html",
-      "https://www.abc.es/espana/uco-localizo-ferraz-facturas-mensuales-viajes-pagados-20260606013534-nt.html"
+      "https://www.abc.es/espana/uco-localizo-ferraz-facturas-mensuales-viajes-pagados-20260606013534-nt.html",
+      "https://es.euronews.com/2026/11/25/una-juez-imputa-a-leire-diez-y-al-exjefe-de-gabinete-de-sanchez-por-irregularidades-en-cor",
+      "https://www.elperiodicodeceuta.es/una-juez-de-madrid-investiga-a-leire-diez-y-al-expresidente-de-correos-juan-manuel-serrano-y-los-cita-a-declarar-el-9-de-diciembre/"
     ]
   },
   {
@@ -1003,16 +1014,27 @@
         "charges": [
           "organización criminal"
         ]
+      },
+      {
+        "name": "Caso Correos",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "tráfico de influencias"
+        ]
       }
     ],
     "court": "Audiencia Nacional",
     "startYear": 2026,
-    "lastUpdated": "2026-10-07",
-    "summary": "Imputado por el juez Pedraz el 10-jul-2026, a petición de Anticorrupción, por su relación con la organización de Leire Díez y Vicente Fernández y la contratación de Díez en Correos. El 20-jul-2026 ordenó clonar su móvil (más de 10.000 mensajes con Díez); citado el 5-ago-2026.",
+    "lastUpdated": "2026-12-01",
+    "summary": "Imputado por Pedraz (AN) el 10-jul-2026 por su relación con la red de Leire Díez; clonado de su móvil el 20-jul. 16-nov-2026: la jueza Valcarce (Madrid) le imputa en una causa aparte por contratos de Correos (fraude, prevaricación, malversación, tráfico de influencias); declara el 9-dic.",
     "sourceUrls": [
       "https://www.eldiario.es/politica/juez-pedraz-imputa-ex-jefe-gabinete-sanchez-psoe-caso-leire-diez_1_13370534.html",
       "https://www.elindependiente.com/espana/2026/07/10/pedraz-imputa-al-exjefe-de-gabinete-de-sanchez-juanma-serrano-en-el-caso-leire/",
-      "https://www.eldebate.com/espana/20260720/pedraz-cita-5-agosto-exjefe-gabinete-sanchez-clonado-movil_441568.html"
+      "https://www.eldebate.com/espana/20260720/pedraz-cita-5-agosto-exjefe-gabinete-sanchez-clonado-movil_441568.html",
+      "https://es.euronews.com/2026/11/25/una-juez-imputa-a-leire-diez-y-al-exjefe-de-gabinete-de-sanchez-por-irregularidades-en-cor",
+      "https://www.elperiodicodeceuta.es/una-juez-de-madrid-investiga-a-leire-diez-y-al-expresidente-de-correos-juan-manuel-serrano-y-los-cita-a-declarar-el-9-de-diciembre/"
     ]
   },
   {
@@ -3135,13 +3157,19 @@
         "status": "investigado",
         "charges": [
           "malversación"
+        ],
+        "clemency": [
+          {
+            "kind": "amnistía",
+            "date": "2026-11-23"
+          }
         ]
       }
     ],
     "court": "Tribunal Supremo",
     "startYear": 2017,
-    "lastUpdated": "2026-11-10",
-    "summary": "Investigado por el 1-O sin juicio tras irse a Bélgica. 6-oct-2026: el Constitucional avala amnistiar la malversación. 19-oct: Llarena retira la orden de detención. 3-nov-2026: deja sin efecto el procesamiento y cierra el sumario; la Sala de lo Penal decidirá la amnistía.",
+    "lastUpdated": "2026-12-01",
+    "summary": "Investigado por malversación en el 1-O, sin juicio. 3-nov-2026: Llarena deja sin efecto el procesamiento. 23-nov-2026: la Sala de lo Penal del Supremo le aplica la amnistía y archiva la causa por malversación (sobreseimiento libre). Amnistía marcada; el estado no cambia.",
     "sourceUrls": [
       "https://www.eldiario.es/politica/supremo-no-aplica-amnistia-puigdemont-mantiene-malversacion-orden-arresto_1_11490962.html",
       "https://www.eldiario.es/catalunya/juez-llarena-confirma-amnistia-no-perdona-malversacion-atribuida-puigdemont_1_11641214.html",
@@ -3151,7 +3179,10 @@
       "https://www.elespanol.com/espana/tribunales/20261019/juez-llarena-retira-orden-detener-puigddemont-acata-fallo-tc-no-comparto-afea-descalificaciones-ts/1003744425386_0.html",
       "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/El-instructor-del--proces--deja-sin-efecto-el-procesamiento-del-expresident-de-la-Generalitat-catalana-Carles-Puigdemont-y-de-los-exconsellers-Antoni-Comin-y-Lluis-Puig",
       "https://www.moncloa.com/2026/11/03/llarena-cierra-causa-puigdemont-amnistia-3461066/",
-      "https://www.articulo14.es/politica/el-juez-llarena-cierra-la-causa-para-puigdemont-y-deja-la-amnistia-en-manos-del-tribunal-que-juzgo-el-proces-20261103.html"
+      "https://www.articulo14.es/politica/el-juez-llarena-cierra-la-causa-para-puigdemont-y-deja-la-amnistia-en-manos-del-tribunal-que-juzgo-el-proces-20261103.html",
+      "https://www.eldiariodemadrid.es/sociedad/tribunales/tribunal-supremo-amnistia-puigdemont-comin-puig-archiva-causa-proces/20261123133406147720.html",
+      "https://interdiario.es/2026/11/23/el-supremo-amnistia-a-puigdemont-por-malversacion-y-archiva-definitivamente-la-causa-del-proces/",
+      "https://eldiario.es/catalunya/puigdemont-anuncia-volvera-12-diciembre-catalunya-pedir-perdon-renunciar_1_13691159.html"
     ]
   },
   {
@@ -3167,13 +3198,19 @@
         "status": "investigado",
         "charges": [
           "malversación"
+        ],
+        "clemency": [
+          {
+            "kind": "amnistía",
+            "date": "2026-11-23"
+          }
         ]
       }
     ],
     "court": "Tribunal Supremo",
     "startYear": 2017,
-    "lastUpdated": "2026-11-10",
-    "summary": "Investigado por malversación en la causa del 1-O, sin juicio tras instalarse en Bélgica. 6-oct-2026: el Constitucional avala amnistiar la malversación. 19-oct: Llarena retira la orden de detención. 3-nov-2026: deja sin efecto el procesamiento y cierra el sumario; decidirá la Sala de lo Penal.",
+    "lastUpdated": "2026-12-01",
+    "summary": "Investigado por malversación en el 1-O, sin juicio. 3-nov-2026: Llarena deja sin efecto el procesamiento. 23-nov-2026: la Sala de lo Penal del Supremo le aplica la amnistía y archiva la causa por malversación (sobreseimiento libre). Amnistía marcada; el estado no cambia.",
     "sourceUrls": [
       "https://www.eldiario.es/politica/comin-considera-decision-supremo-no-amnistiar-malversacion-matar-democracia_1_11492689.html",
       "https://www.publico.es/politica/tribunales/constitucional-remite-supremo-sentencia-avala-amnistiar-malversacion-proces-1.html",
@@ -3181,7 +3218,10 @@
       "https://www.elespanol.com/espana/tribunales/20261019/juez-llarena-retira-orden-detener-puigddemont-acata-fallo-tc-no-comparto-afea-descalificaciones-ts/1003744425386_0.html",
       "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/El-instructor-del--proces--deja-sin-efecto-el-procesamiento-del-expresident-de-la-Generalitat-catalana-Carles-Puigdemont-y-de-los-exconsellers-Antoni-Comin-y-Lluis-Puig",
       "https://www.moncloa.com/2026/11/03/llarena-cierra-causa-puigdemont-amnistia-3461066/",
-      "https://www.articulo14.es/politica/el-juez-llarena-cierra-la-causa-para-puigdemont-y-deja-la-amnistia-en-manos-del-tribunal-que-juzgo-el-proces-20261103.html"
+      "https://www.articulo14.es/politica/el-juez-llarena-cierra-la-causa-para-puigdemont-y-deja-la-amnistia-en-manos-del-tribunal-que-juzgo-el-proces-20261103.html",
+      "https://www.eldiariodemadrid.es/sociedad/tribunales/tribunal-supremo-amnistia-puigdemont-comin-puig-archiva-causa-proces/20261123133406147720.html",
+      "https://interdiario.es/2026/11/23/el-supremo-amnistia-a-puigdemont-por-malversacion-y-archiva-definitivamente-la-causa-del-proces/",
+      "https://eldiario.es/catalunya/puigdemont-anuncia-volvera-12-diciembre-catalunya-pedir-perdon-renunciar_1_13691159.html"
     ]
   },
   {
@@ -3198,13 +3238,19 @@
         "status": "investigado",
         "charges": [
           "malversación"
+        ],
+        "clemency": [
+          {
+            "kind": "amnistía",
+            "date": "2026-11-23"
+          }
         ]
       }
     ],
     "court": "Tribunal Supremo",
     "startYear": 2017,
-    "lastUpdated": "2026-11-10",
-    "summary": "Investigado por malversación en la causa del 1-O; Bélgica rechazó su entrega (7-ago-2020). 6-oct-2026: el Constitucional avala amnistiarla. 19-oct: Llarena retira la orden de detención. 3-nov-2026: deja sin efecto el procesamiento y cierra el sumario; decidirá la Sala de lo Penal.",
+    "lastUpdated": "2026-12-01",
+    "summary": "Investigado por malversación en el 1-O; Bélgica rechazó su entrega (2020). 3-nov-2026: Llarena deja sin efecto el procesamiento. 23-nov-2026: la Sala de lo Penal del Supremo le aplica la amnistía y archiva la causa por malversación (sobreseimiento libre). Amnistía marcada; el estado no cambia.",
     "sourceUrls": [
       "https://www.eldiario.es/politica/lluis-puig-descarta-comparecer-tribunal-supremo-si-mantiene-procesamiento-malversacion_1_9870958.html",
       "https://www.eldiario.es/politica/la-justicia-belga-rechaza-la-entrega-a-espana-del-exconsejero-lluis-puig-por-malversacion_1_6152579.html",
@@ -3213,7 +3259,10 @@
       "https://www.elespanol.com/espana/tribunales/20261019/juez-llarena-retira-orden-detener-puigddemont-acata-fallo-tc-no-comparto-afea-descalificaciones-ts/1003744425386_0.html",
       "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/El-instructor-del--proces--deja-sin-efecto-el-procesamiento-del-expresident-de-la-Generalitat-catalana-Carles-Puigdemont-y-de-los-exconsellers-Antoni-Comin-y-Lluis-Puig",
       "https://www.moncloa.com/2026/11/03/llarena-cierra-causa-puigdemont-amnistia-3461066/",
-      "https://www.articulo14.es/politica/el-juez-llarena-cierra-la-causa-para-puigdemont-y-deja-la-amnistia-en-manos-del-tribunal-que-juzgo-el-proces-20261103.html"
+      "https://www.articulo14.es/politica/el-juez-llarena-cierra-la-causa-para-puigdemont-y-deja-la-amnistia-en-manos-del-tribunal-que-juzgo-el-proces-20261103.html",
+      "https://www.eldiariodemadrid.es/sociedad/tribunales/tribunal-supremo-amnistia-puigdemont-comin-puig-archiva-causa-proces/20261123133406147720.html",
+      "https://interdiario.es/2026/11/23/el-supremo-amnistia-a-puigdemont-por-malversacion-y-archiva-definitivamente-la-causa-del-proces/",
+      "https://eldiario.es/catalunya/puigdemont-anuncia-volvera-12-diciembre-catalunya-pedir-perdon-renunciar_1_13691159.html"
     ]
   },
   {
@@ -3407,23 +3456,36 @@
     "causes": [
       {
         "name": "Caso Pujol",
-        "status": "procesado",
+        "status": "condenado",
         "charges": [
           "blanqueo de capitales",
           "fraude a la Hacienda Pública",
           "falsedad documental"
-        ]
+        ],
+        "convictions": [
+          "blanqueo de capitales",
+          "fraude a la Hacienda Pública",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2026-11-30",
+          "prisonMonths": 192,
+          "firm": false
+        }
       }
     ],
     "court": "Audiencia Nacional",
     "startYear": 2014,
-    "lastUpdated": "2026-10-13",
-    "summary": "La Fiscalía le atribuye cobrar las comisiones, blanquearlas y repartirlas entre sus hermanos, y pide 29 años; la Abogacía del Estado le acusa de delitos fiscales y falsificación. El juicio de la fortuna oculta en la Audiencia Nacional quedó visto para sentencia el 14-may-2026.",
+    "lastUpdated": "2026-12-01",
+    "summary": "30-nov-2026: la Audiencia Nacional (Sección 1ª Penal) le condena a 16 años por cinco delitos fiscales, blanqueo de la cuota de 2003-04, falsedad documental y frustración de la ejecución; le absuelve de blanqueo de la fortuna de Andorra y de asociación ilícita. Recurrible en casación.",
     "sourceUrls": [
       "https://www.eldiario.es/catalunya/audiencia-nacional-exime-jordi-pujol-juicio-fortuna-oculta-deterioro-cognitivo_1_13166394.html",
       "https://www.eldiario.es/catalunya/audiencia-nacional-rechaza-jefe-policial-condenado-adulterar-caso-pujol-declare-juicio-familia_1_12436448.html",
       "https://www.noticiasdenavarra.com/politica/2026/05/14/juicio-pujol-queda-visto-sentencia-11070303.amp.html",
-      "https://www.deia.eus/politica/2026/05/14/juicio-pujol-queda-visto-sentencia-11070304.amp.html"
+      "https://www.deia.eus/politica/2026/05/14/juicio-pujol-queda-visto-sentencia-11070304.amp.html",
+      "https://www.eldebate.com/espana/20261130/audiencia-nacional-condena-16-anos-carcel-jordi-pujol-2-anos-8-meses-josep-absuelve-resto-hermanos_486880.html",
+      "https://www.estrelladigital.es/espana/tribunales/jordi-pujol-ferrusola-condenado-16-anos-audiencia-nacional-andorra-corrupcion-sentencia/20261130163600454377.html",
+      "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/"
     ]
   },
   {

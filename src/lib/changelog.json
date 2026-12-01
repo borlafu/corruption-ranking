@@ -1,5 +1,191 @@
 [
   {
+    "date": "2026-12-01",
+    "prs": [],
+    "summary": "Revisión semanal: se investigaron las 27 causas activas con una pasada de descubrimiento desde el 20-nov-2026; no se hizo el repaso mensual de las causas resueltas (el último fue el 10-nov). Cambios: sentencia del Caso Pujol (30-nov), amnistía aplicada en el Caso procés (23-nov) y nueva causa de Correos contra Leire Díez y Juan Manuel Serrano (16-nov). El buscador devolvió poco posterior a mediados de noviembre, por lo que las causas sin novedad se leen como no verificadas. Total: 184 registros.",
+    "changes": [
+      {
+        "kind": "actualizado",
+        "ids": [
+          106
+        ],
+        "description": "Caso Pujol: el 30-nov-2026 la Audiencia Nacional condenó a Jordi Pujol Ferrusola a 16 años por cinco delitos fiscales, blanqueo de la cuota de 2003-04, falsedad documental y frustración de la ejecución, y le absolvió del blanqueo de la fortuna de Andorra y de asociación ilícita. No es firme (casación ante el Supremo).",
+        "rationale": "Sentencia confirmada en tres medios. Las fuentes discrepan en las multas, por lo que no se registra importe.",
+        "statusChange": {
+          "cause": "Caso Pujol",
+          "from": "procesado",
+          "to": "condenado"
+        },
+        "sourceUrls": [
+          "https://www.eldebate.com/espana/20261130/audiencia-nacional-condena-16-anos-carcel-jordi-pujol-2-anos-8-meses-josep-absuelve-resto-hermanos_486880.html",
+          "https://www.estrelladigital.es/espana/tribunales/jordi-pujol-ferrusola-condenado-16-anos-audiencia-nacional-andorra-corrupcion-sentencia/20261130163600454377.html",
+          "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          98,
+          99,
+          100
+        ],
+        "description": "Caso procés: el 23-nov-2026 la Sala de lo Penal del Supremo aplicó la amnistía a Puigdemont, Comín y Puig por la malversación y archivó la causa. Se marca la amnistía; el estado no cambia, como en el resto de medidas de gracia.",
+        "rationale": "Ruling reportado por varios medios; consecuencia de la sentencia del Constitucional de 6-oct y del cierre del sumario por Llarena el 3-nov.",
+        "sourceUrls": [
+          "https://www.eldiariodemadrid.es/sociedad/tribunales/tribunal-supremo-amnistia-puigdemont-comin-puig-archiva-causa-proces/20261123133406147720.html",
+          "https://interdiario.es/2026/11/23/el-supremo-amnistia-a-puigdemont-por-malversacion-y-archiva-definitivamente-la-causa-del-proces/",
+          "https://eldiario.es/catalunya/puigdemont-anuncia-volvera-12-diciembre-catalunya-pedir-perdon-renunciar_1_13691159.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          8,
+          33
+        ],
+        "description": "Caso Correos: el 16-nov-2026 la jueza Carmen Valcarce (Madrid) imputó a Leire Díez y Juan Manuel Serrano por fraude en la contratación, prevaricación, malversación y tráfico de influencias en contratos de Correos; declaran el 9-dic. Causa distinta del caso Leire en la Audiencia Nacional.",
+        "rationale": "Causa abierta por un juzgado tras una querella de Vox admitida por la Audiencia Provincial el 14-oct; cumple el criterio de causa abierta por un tribunal. 'Fraude en la contratación pública' no está en el catálogo de delitos y no se registra.",
+        "sourceUrls": [
+          "https://es.euronews.com/2026/11/25/una-juez-imputa-a-leire-diez-y-al-exjefe-de-gabinete-de-sanchez-por-irregularidades-en-cor",
+          "https://www.elperiodicodeceuta.es/una-juez-de-madrid-investiga-a-leire-diez-y-al-expresidente-de-correos-juan-manuel-serrano-y-los-cita-a-declarar-el-9-de-diciembre/"
+        ]
+      }
+    ],
+    "notAdded": [
+      {
+        "who": "Josep Pujol Ferrusola, Mercè Gironès y Luis Delso",
+        "cause": "Caso Pujol",
+        "reason": "Condenados el 30-nov-2026 (la prensa cifra a Josep en 2 años o 2 años y 8 meses; a Gironès en 3,5 años y a Delso en 1 año y 9 meses). Se añadirán cuando la sentencia o el CGPJ fijen las penas, porque las fuentes discrepan."
+      },
+      {
+        "who": "Fernando Camino (Quirón Prevención)",
+        "cause": "Caso González Amador",
+        "reason": "Asunto privado del entorno de Isabel Díaz Ayuso, sin cargo público; fuera del alcance según el criterio del proyecto."
+      },
+      {
+        "who": "Cristian Corvillo, Andrea de la Torre y otros detenidos del 5-nov-2026",
+        "cause": "Caso Koldo (pieza Transportes-Adif)",
+        "reason": "El secreto se levantó el 12-nov, pero ninguna fuente indica imputación formal; se añadirán cuando conste."
+      }
+    ],
+    "unverifiable": [
+      "Caso Perla Negra",
+      "Caso Rato",
+      "Caso Faffe",
+      "Caso Mascarillas Canarias",
+      "Caso Hidrocarburos",
+      "Caso Leire Díez"
+    ],
+    "watchlist": [
+      {
+        "text": "Caso Koldo, pieza secreta (juez Moreno): Corvillo, De la Torre y otros cuatro detenidos no constan como imputados. Amparo de Ábalos y Koldo pendiente de admisión en el TC (previsto antes de Navidad).",
+        "ids": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "text": "Caso Leire Díez: Pedraz decidirá tras las elecciones del 29-nov si cita a Santos Cerdán y si imputa a Serrano (aforado); posible imputación del PSOE como persona jurídica pedida por el PP, sin resolver. Villalobos declaraba el 24-nov (resultado no verificado). Caso Correos: declaran Díez y Serrano el 9-dic.",
+        "ids": [
+          6,
+          8,
+          24,
+          33
+        ]
+      },
+      {
+        "text": "Caso Pujol: plazo de cinco días para preparar casación ante el Supremo; Jordi Pujol Ferrusola pasaría a condena firme si se confirma.",
+        "ids": [
+          106
+        ]
+      },
+      {
+        "text": "Caso Plus Ultra: declaraciones de las hijas de Zapatero el 30-nov (resultado no verificado); instrucción prorrogada hasta el 28-may-2027.",
+        "ids": [
+          13,
+          38,
+          39,
+          40,
+          41
+        ]
+      },
+      {
+        "text": "Caso Kitchen: sentencia pendiente, visto para sentencia desde el 28-jul-2026; moverá a los seis procesados.",
+        "ids": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "text": "Caso Lezo, pieza del golf del Canal: sentencia pendiente (visto el 5-nov-2026).",
+        "ids": [
+          73
+        ]
+      },
+      {
+        "text": "Caso organización del 1-O: el TSJC mantuvo el 19-nov su negativa a aplicar la amnistía a Jové y Salvadó y sus cuestiones prejudiciales ante el TJUE.",
+        "ids": [
+          107,
+          108
+        ]
+      },
+      {
+        "text": "Caso Forestalia: pendiente de que la Audiencia Nacional acepte la competencia tras la inhibición del juez de Teruel.",
+        "ids": [
+          19
+        ]
+      },
+      {
+        "text": "Caso Santana Motor: declaraciones de investigados en curso; instrucción hasta finales de diciembre.",
+        "ids": [
+          138,
+          157,
+          158,
+          159
+        ]
+      },
+      {
+        "text": "Caso Begoña Gómez: la Audiencia de Madrid debe asignar sección y fecha de juicio con jurado (primavera-otoño de 2027).",
+        "ids": [
+          2,
+          42,
+          43
+        ]
+      },
+      {
+        "text": "Apelaciones del Caso David Sánchez ante el TSJ de Extremadura; casaciones pendientes en Erial, Rato, Perla Negra y Faffe; apelación de Invercaria; Caso ERE a la espera del TJUE; Caso Montoro a la espera del Supremo sobre la competencia; juicios señalados: Lezo Emissao, Caso 3% (feb-2027), Bio Wood Niebla (15-mar-2027), Desaladora de Escombreras (15-sep-2027).",
+        "ids": [
+          7,
+          9,
+          14,
+          15,
+          20,
+          51,
+          52,
+          69,
+          70,
+          71,
+          78,
+          79,
+          80,
+          83,
+          84,
+          104,
+          109,
+          129,
+          130,
+          135,
+          141
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-24",
     "prs": [],
     "summary": "Revisión semanal: se investigaron las 27 causas activas con una pasada de descubrimiento desde el 10-nov-2026; no se hizo el repaso mensual de las causas resueltas (el último fue el 10-nov). Cambios: el juez de Teruel se inhibe a favor de la Audiencia Nacional en el Caso Forestalia (17-nov) y el juez Moreno rechaza anular el registro de la UCO en casa de Ábalos (18-nov). Ninguna causa registra sentencias ni cambios de estado verificados. El buscador devolvió poco posterior a mediados de noviembre, por lo que las causas sin novedad se leen como no verificadas. Total: 184 registros.",
