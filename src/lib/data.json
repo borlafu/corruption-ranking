@@ -2131,16 +2131,25 @@
           "tráfico de influencias",
           "prevaricación"
         ]
+      },
+      {
+        "name": "Caso Valmor",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación"
+        ]
       }
     ],
     "court": "Audiencia Nacional",
     "startYear": 2009,
-    "lastUpdated": "2026-10-07",
-    "summary": "27-may-2024: la AN le absuelve en la pieza de contratos menores de Gürtel (más de 1,8 M€ a empresas de Correa, 2004-2009, y Fitur 2009). El PSPV recurrió en casación; la Fiscalía pide inadmitirla. Sin resolución del Supremo a oct-2026.",
+    "lastUpdated": "2026-12-01",
+    "summary": "27-may-2024: la AN le absuelve en la pieza de contratos menores de Gürtel (más de 1,8 M€ a empresas de Correa, 2004-2009, y Fitur 2009). El PSPV recurrió en casación; la Fiscalía pide inadmitirla. Sin resolución del Supremo a oct-2026. Valmor/F1: sobreseído provisionalmente (16-nov-2021).",
     "sourceUrls": [
       "https://valenciaplaza.com/camps-absuelto-gurtel",
       "https://www.vozpopuli.com/espana/comunidad-valenciana/fiscal-supremo-inadmita-recurso-absolucion-camps.html",
-      "https://www.eldiario.es/comunitat-valenciana/pspv-psoe-anuncia-recurso-sentencia-absolvio-francisco-camps_1_11697964.html"
+      "https://www.eldiario.es/comunitat-valenciana/pspv-psoe-anuncia-recurso-sentencia-absolvio-francisco-camps_1_11697964.html",
+      "https://valenciaplaza.com/la-jueza-archiva-la-ultima-causa-de-la-formula-1-contra-francisco-camps",
+      "https://valenciaplaza.com/valenciaplaza/la-audiencia-provincial-cree-que-camps-firmo-el-aval-de-valmor-por-interes-politico-personal"
     ]
   },
   {
@@ -2668,16 +2677,99 @@
           "disqualificationMonths": 120,
           "firm": true
         }
+      },
+      {
+        "name": "Caso Palma Arena",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental",
+          "tráfico de influencias",
+          "cohecho"
+        ],
+        "convictions": [
+          "prevaricación",
+          "tráfico de influencias",
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2019-06-18",
+          "prisonMonths": 7,
+          "disqualificationMonths": 120,
+          "firm": true
+        }
+      },
+      {
+        "name": "Caso Nóos",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental",
+          "fraude a la administración"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental",
+          "fraude a la administración"
+        ],
+        "sentence": {
+          "date": "2018-06-12",
+          "prisonMonths": 44,
+          "disqualificationMonths": 84,
+          "firm": true
+        }
+      },
+      {
+        "name": "Caso Over Marketing",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2019-06-14",
+          "prisonMonths": 30,
+          "disqualificationMonths": 51,
+          "firm": false
+        }
+      },
+      {
+        "name": "Caso Turisme Jove",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ]
       }
     ],
     "court": "Tribunal Supremo",
-    "startYear": 2014,
-    "lastUpdated": "2026-10-07",
-    "summary": "Son Espases: imputado en 2014; la Audiencia de Baleares (2019) le condenó a 10 meses y 10 años de inhabilitación por tráfico de influencias, inducción a la prevaricación y fraude en la adjudicación del hospital; el Supremo confirmó (nov-2021). Acumula nueve condenas.",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Son Espases: 10 meses, firme (TS, nov-2021). Palma Arena, varias piezas: la última, Ópera, 7 meses y 10 años de inhabilitación (TS, 18-jun-2019). Nóos: 3 años y 8 meses, firme (TS, 12-jun-2018). Over: 2 años y medio sustituibles por multa (14-jun-2019). Absuelto en Turisme Jove (2019).",
     "sourceUrls": [
       "https://theobjective.com/espana/tribunales/2021-11-02/supremo-condena-jaume-matas-son-espases/",
       "https://www.periodicodeibiza.es/historia/caso-son-espases.html",
-      "https://www.ultimahora.es/noticias/local/2021/11/07/1316609/matas-fin-del-proceso-derrotas-por-puntos-ningun-ko.html"
+      "https://www.ultimahora.es/noticias/local/2021/11/07/1316609/matas-fin-del-proceso-derrotas-por-puntos-ningun-ko.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-al-expresidente-del-Govern-Balear-a-devolver-a-la-comunidad-autonoma-1-2-millones-euros-que-cobro-el-arquitecto-Santiago-Calatrava",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Documentos-de-Interes/La-Audiencia-de-Palma-condena-a-cuatro-de-los-acusados-en-la-pieza-2-del-Palma-Arena",
+      "https://www.publico.es/actualidad/supremo-rebaja-pena-matas-anos.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Balears-condena-a-8-anos-de-inhabilitacion-a-Jaume-Matas-por-prevaricacion",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-",
+      "https://okdiario.com/espana/tercera-condena-firme-jaume-matas-politico-mayor-rango-encarcelado-corrupcion-2418141/amp",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-el-expresidente-del-Govern-balear-por-el--caso-Over-",
+      "https://okdiario.com/espana/ex-dirigente-del-pp-balear-jose-maria-rodriguez-condenado-mas-tres-anos-prevaricacion-4250624/amp",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-absuelve-al-expresidente-del-Govern-balear-Jaume-Matas-en-el-caso-Turisme-Jove",
+      "https://www.menorca.info/balears/noticias/2019/04/10/1592824/jaume-matas-absuelto-caso-turisme-jove.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Inaki-Urdangarin-a-5-anos-y-10-meses-de-prision-por-malversacion--prevaricacion--fraude--dos-delitos-fiscales-y-trafico-de-influencias-en-el--caso-Noos-",
+      "https://www.periodicodeibiza.es/pitiusas/ibiza/2012/11/06/84923/matas-rodriguez-areal-imputados-caso-over.html"
     ]
   },
   {
@@ -7160,19 +7252,31 @@
         "charges": [
           "estafa"
         ]
+      },
+      {
+        "name": "Caso Erial",
+        "status": "absuelto",
+        "charges": [
+          "cohecho",
+          "prevaricación"
+        ]
       }
     ],
     "court": "Tribunal Supremo",
     "startYear": 2012,
     "lastUpdated": "2026-12-01",
-    "summary": "Ex-presidente de la Generalitat Valenciana. Salida a bolsa de Bankia (estafa a inversores y falsedad contable): absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
+    "summary": "Ex-presidente de la Generalitat Valenciana. Erial: acusado de cohecho, absuelto por la Audiencia de Valencia (15-oct-2024). Bankia (salida a bolsa): absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
     "sourceUrls": [
       "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-34-acusados-en-el-juicio-por-la-salida-a-Bolsa-de-Bankia",
       "https://www.libertaddigital.com/espana/2022-10-28/supremo-confirma-absolucion-rato-otros-33-acusados-salida-bolsa-bankia-6948133/",
       "https://www.legaltoday.com/rincon-de-reuters/la-audiencia-investigara-a-rato-y-otros-ex-directivos-de-bankia-2012-07-05/",
-      "https://www.libertaddigital.com/libremercado/2012-05-22/olivas-tres-decadas-de-politico-banquero-1276459262/"
-    ]
+      "https://www.libertaddigital.com/libremercado/2012-05-22/olivas-tres-decadas-de-politico-banquero-1276459262/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valencia-condena-a-10-anos-y-5-meses-de-prision-al-expresidente-de-la-Generalitat-Eduardo-Zaplana-por-el--caso-Erial-",
+      "https://www.vozpopuli.com/espana/comunidad-valenciana/fiscal-zaplana-17-anos-prision.html",
+      "https://www.biografiasyvidas.com/biografia/o/olivas.htm"
+    ],
+    "party": "pp"
   },
   {
     "id": 214,
@@ -9042,6 +9146,1261 @@
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-impone-condenas-de-tres-anos-y-medio-y-tres-anos-de-carcel-a-dos-exaltos-cargos-de-la-Junta-de-Andalucia-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-a-Surcolor",
       "https://www.ultimahora.es/noticias/comunidades/2025/01/09/2302697/absueltos-fernandez-barbera-marquez-pieza-ere-surcolor-condenados-rivas-daniel-rivera.html",
       "https://www.ultimahora.es/noticias/comunidades/2023/10/24/2036915/fiscalia-rebaja-peticion-pena-para-lanzas-testaferro-daniel-rivera-rivas-pieza-surcolor-ere.html"
+    ]
+  },
+  {
+    "id": 269,
+    "suspect": "Álvaro Pérez",
+    "title": "Empresario, responsable de Orange Market (trama Gürtel en Valencia)",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Gürtel",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "cohecho",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "malversación",
+          "cohecho",
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2023-04-10",
+          "prisonMonths": 81,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-01",
+    "summary": "8-may-2018: el Supremo confirma 12a3m (Fitur) por malversación, cohecho, tráfico de influencias y asociación ilícita. 25-nov-2020: la AN le condena a 6a9m por el contrato de RTVV para la visita del Papa (2006); el Supremo lo confirmó (10-abr-2023).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-todas-las-condenas-del--caso-Gurtel-Fitur---primer-juicio-a-la-trama",
+      "https://www.eldiario.es/comunitat-valenciana/politica/supremo-confirma-penas-cabecillas-gurtel-irregularidades-visita-papa-valencia-2006_1_9987256.html",
+      "https://www.noticiasdenavarra.com/politica/2020/11/25/penas-15-anos-red-guertel-2210487.html"
+    ]
+  },
+  {
+    "id": 270,
+    "suspect": "Ricardo Costa",
+    "title": "ex-Secretario general del PP de la Comunitat Valenciana",
+    "categories": [
+      "partido"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Gürtel",
+        "status": "condenado",
+        "charges": [
+          "falsedad documental"
+        ],
+        "convictions": [
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2018-06-11",
+          "prisonMonths": 48,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-01",
+    "summary": "11-jun-2018: la AN le condena a 4 años por la financiación irregular del PPCV en las campañas de 2007 y 2008 (delitos electorales y falsedad documental continuada). La sentencia es firme desde 2019.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-4-meses-y-6-anos-y-9-meses-a-dieciocho-de-los-acusados-por-la-trama-valenciana-del-caso-Gurtel",
+      "https://valenciaplaza.com/declaran-firme-la-sentencia-del-dopaje-electoral-del-pp-de-francisco-camps"
+    ]
+  },
+  {
+    "id": 271,
+    "suspect": "David Serra",
+    "title": "ex-Vicesecretario del PP de la Comunitat Valenciana",
+    "categories": [
+      "partido"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Gürtel",
+        "status": "condenado",
+        "charges": [
+          "falsedad documental"
+        ],
+        "convictions": [
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2018-06-11",
+          "prisonMonths": 44,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-01",
+    "summary": "11-jun-2018: la AN le condena a 3a8m por la financiación irregular del PPCV en las campañas de 2007 y 2008 (delitos electorales y falsedad documental continuada). La sentencia es firme desde 2019.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-4-meses-y-6-anos-y-9-meses-a-dieciocho-de-los-acusados-por-la-trama-valenciana-del-caso-Gurtel",
+      "https://valenciaplaza.com/declaran-firme-la-sentencia-del-dopaje-electoral-del-pp-de-francisco-camps"
+    ]
+  },
+  {
+    "id": 272,
+    "suspect": "Cristina Ibáñez",
+    "title": "ex-Gerente del PP de la Comunitat Valenciana",
+    "categories": [
+      "partido"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Gürtel",
+        "status": "condenado",
+        "charges": [
+          "falsedad documental"
+        ],
+        "convictions": [
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2018-06-11",
+          "prisonMonths": 40,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-01",
+    "summary": "11-jun-2018: la AN le condena a 3a4m por la financiación irregular del PPCV en las campañas de 2007 y 2008 (delitos electorales y falsedad documental continuada). La sentencia es firme desde 2019.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-4-meses-y-6-anos-y-9-meses-a-dieciocho-de-los-acusados-por-la-trama-valenciana-del-caso-Gurtel",
+      "https://valenciaplaza.com/declaran-firme-la-sentencia-del-dopaje-electoral-del-pp-de-francisco-camps"
+    ]
+  },
+  {
+    "id": 273,
+    "suspect": "Rafael Blasco",
+    "title": "ex-Conseller de Solidaridad y Ciudadanía de la Generalitat Valenciana",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Cooperación",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental",
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2024-02-20",
+          "prisonMonths": 18,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2013,
+    "lastUpdated": "2026-12-01",
+    "summary": "Desvío de ayudas a ONG (2008-2011). TSJCV 2014: 8 años; el Supremo la rebajó a 6a6m (5-jun-2015). Piezas 2 y 3: 1 año (24-abr-2020), elevado a 1a6m (20-feb-2024) tras casación; el Supremo fijó un máximo de 8 años de cumplimiento.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/valenciaplaza/el-tribunal-supremo-confirma-la-condena-al-exconseller-blasco-por-el-caso-cooperacion",
+      "https://valenciaplaza.com/cvalenciana/rafael-blasco-condenado-a-seis-anos-y-medio-de-prision",
+      "https://valenciaplaza.com/audiencia-amplia-6-meses-condena-rafael-blasco-tras-revision-supremo",
+      "https://valenciaplaza.com/la-audiencia-impone-un-ano-de-carcel-a-blasco-y-otros-dos-a-tauroni-por-malversar-ayudas-a-ongs",
+      "https://valenciaplaza.com/cvalenciana/la-jueza-imputa-por-presunta-falsedad-documental-al-exjefe-de-gabinete-de-blasco"
+    ]
+  },
+  {
+    "id": 274,
+    "suspect": "Augusto César Tauroni",
+    "title": "Empresario, cabecilla de la trama del caso Cooperación",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Cooperación",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental",
+          "cohecho",
+          "blanqueo de capitales"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental",
+          "cohecho",
+          "blanqueo de capitales"
+        ],
+        "sentence": {
+          "date": "2020-04-24",
+          "prisonMonths": 24,
+          "fineEur": 40000,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-01",
+    "summary": "24-abr-2020: la Audiencia de Valencia le condena a 2 años en las piezas 2 y 3 por malversar ayudas a ONG. El Supremo (20-dic-2022) confirmó la pieza 1 y ordenó recalcular sus penas.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/la-audiencia-impone-un-ano-de-carcel-a-blasco-y-otros-dos-a-tauroni-por-malversar-ayudas-a-ongs",
+      "https://valenciaplaza.com/valenciaplaza/el-tribunal-supremo-confirma-la-condena-al-exconseller-blasco-por-el-caso-cooperacion"
+    ]
+  },
+  {
+    "id": 275,
+    "suspect": "Consuelo Císcar",
+    "title": "ex-Directora del IVAM (Generalitat Valenciana)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso IVAM",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental",
+          "estafa"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2021-08-07",
+          "prisonMonths": 18,
+          "disqualificationMonths": 30,
+          "suspended": true,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ago-2021: acepta por conformidad 1a6m de prisión (suspendida) y 2a6m de inhabilitación por malversar fondos del IVAM en favor de la carrera de su hijo. 17-dic-2021: absuelta en la pieza de las obras de Gerardo Rueda.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/consuelo-ciscar-reconoce-que-malverso-en-el-ivam-y-acepta-un-ano-y-medio-de-carcel",
+      "https://valenciaplaza.com/la-audiencia-de-valencia-absuelve-a-consuelo-ciscar-por-la-compra-de-las-obras-de-rueda"
+    ]
+  },
+  {
+    "id": 276,
+    "suspect": "Enrique Crespo",
+    "title": "ex-Vicepresidente de la Diputación de Valencia y ex-Presidente de Emarsa",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Emarsa",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "falsedad documental",
+          "malversación"
+        ],
+        "convictions": [
+          "prevaricación",
+          "falsedad documental",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2018-06-22",
+          "prisonMonths": 120,
+          "firm": true
+        },
+        "amount": 23500000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-01",
+    "summary": "22-jun-2018: la Audiencia de Valencia le condena a 10 años por el saqueo de la depuradora de Pinedo (desvío de 23,5 M€): prevaricación y falsedad continuadas en concurso con malversación. El Supremo lo confirmó (9-oct-2020).",
+    "sourceUrls": [
+      "https://valenciaplaza.com/sentencia-caso-emarsa",
+      "https://valenciaplaza.com/supremo-ratifica-penas-emarsa",
+      "https://valenciaplaza.com/la-fiscalia-consigue-una-condena-historica-en-el-caso-emarsa",
+      "https://valenciaplaza.com/cvalenciana/enrique-crespo-niega-haber-ordenado-contrataciones-y-culpa-de-todo-al-exgerente-esteban-cuesta"
+    ]
+  },
+  {
+    "id": 277,
+    "suspect": "Esteban Cuesta",
+    "title": "ex-Gerente de Emarsa",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Emarsa",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "cohecho",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2018-06-22",
+          "prisonMonths": 150,
+          "firm": true
+        },
+        "amount": 23500000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-01",
+    "summary": "22-jun-2018: la Audiencia de Valencia le impone 12 años y medio, la pena más alta del caso Emarsa, por cohecho continuado y falsedad. El Supremo confirmó la condena (9-oct-2020).",
+    "sourceUrls": [
+      "https://valenciaplaza.com/sentencia-caso-emarsa",
+      "https://valenciaplaza.com/supremo-ratifica-penas-emarsa"
+    ]
+  },
+  {
+    "id": 278,
+    "suspect": "José Juan Morenilla",
+    "title": "ex-Gerente de la EPSAR (Generalitat Valenciana)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Emarsa",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "falsedad documental",
+          "malversación"
+        ],
+        "convictions": [
+          "prevaricación",
+          "falsedad documental",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2018-06-22",
+          "prisonMonths": 108,
+          "firm": true
+        },
+        "amount": 23500000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-01",
+    "summary": "22-jun-2018: la Audiencia de Valencia le condena a 9 años por prevaricación, falsedad y malversación en el caso Emarsa como gerente de la EPSAR. El Supremo lo confirmó (9-oct-2020).",
+    "sourceUrls": [
+      "https://valenciaplaza.com/sentencia-caso-emarsa",
+      "https://valenciaplaza.com/supremo-ratifica-penas-emarsa"
+    ]
+  },
+  {
+    "id": 279,
+    "suspect": "Alfonso Rus",
+    "title": "ex-Presidente de la Diputación de Valencia",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2023-11-13",
+          "prisonMonths": 60,
+          "disqualificationMonths": 168,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-01",
+    "summary": "13-nov-2023: la Audiencia de Valencia le condena a 5 años y 14 de inhabilitación por la contratación de trabajadores 'zombis' en Imelsa y Ciegsa (malversación, prevaricación y falsedad). El Supremo lo confirmó (18-nov-2026).",
+    "sourceUrls": [
+      "https://valenciaplaza.com/alfonso-rus-condenado-cinco-anos-carcel-zombies-imelsa",
+      "https://www.moncloa.com/2026/11/18/alfonso-rus-prision-3470219/",
+      "https://www.libertaddigital.com/personajes/alfonso-rus/",
+      "https://valenciaplaza.com/abren-juicio-zombies-taula"
+    ]
+  },
+  {
+    "id": 280,
+    "suspect": "Marcos Benavent",
+    "title": "ex-Gerente de Imelsa (Diputación de Valencia)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2023-11-13",
+          "prisonMonths": 60,
+          "disqualificationMonths": 168,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-01",
+    "summary": "13-nov-2023: la Audiencia de Valencia le condena a 5 años y 14 de inhabilitación por los 'zombis' de Imelsa y Ciegsa. El Supremo lo confirmó (18-nov-2026) con un voto particular que le habría absuelto.",
+    "sourceUrls": [
+      "https://www.moncloa.com/2026/11/18/alfonso-rus-prision-3470219/",
+      "https://www.elespanol.com/va/valencia/20260627/el-suprem-avala-els-audios-que-donaren-origen-al-cas-taula-mes-duna-decada-despres-no-veu-nullitat-de-la-causa/1003744301591_0.html"
+    ]
+  },
+  {
+    "id": 281,
+    "suspect": "Máximo Caturla",
+    "title": "ex-consejero y exgerente de Ciegsa; ex-secretario autonómico de Educación (Generalitat Valenciana)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2023-11-13",
+          "prisonMonths": 60,
+          "disqualificationMonths": 168,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-01",
+    "summary": "20-abr-2018: investigado en la pieza de Imelsa sobre las adjudicaciones de Ciegsa. 13-nov-2023: la Audiencia de Valencia le condena a 5 años y 14 de inhabilitación por los 'zombis' de Imelsa y Ciegsa. El Supremo lo confirmó (18-nov-2026).",
+    "sourceUrls": [
+      "https://www.moncloa.com/2026/11/18/alfonso-rus-prision-3470219/",
+      "https://valenciaplaza.com/caturla-declaracion-alzamiento-bienes",
+      "https://valenciaplaza.com/valenciaplaza/conformidades-zombis",
+      "https://valenciaplaza.com/valenciaplaza/CaturlaselavalasmanosconCiegsayechalatodaculpadelasadjudicacionesalostcnicos",
+      "https://valenciaplaza.com/caturla-declaracion-juicio-zombis",
+      "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/maximo-caturla-pacta-11-meses-de-carcel-por-ocultar-patrimonio-tras-ser-investigado-en-taula"
+    ]
+  },
+  {
+    "id": 282,
+    "suspect": "Mónica Oltra",
+    "title": "ex-Vicepresidenta de la Generalitat y ex-Consellera de Igualdad y Políticas Inclusivas",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Oltra",
+        "status": "procesado",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 15 de Valencia",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-01",
+    "summary": "Presunto encubrimiento (2016-2017) de los abusos de su entonces marido a una menor tutelada por la Conselleria. Archivada dos veces por el juzgado; la Audiencia ordenó abrir juicio oral (24-feb-2026) y la jueza lo abrió (5-mar-2026).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valencia-ordena-abrir-juicio-oral-contra-la-exvicepresidenta-de-la-Generalitat-y-otros-12-acusados-por-el-presunto-encubrimiento-de-los-abusos-sexuales-a-una-menor-tutelada",
+      "https://www.eldebate.com/espana/comunidad-valenciana/20260305/jueza-abre-juicio-contra-monica-oltra-supuesto-encubrimiento-abusos-sexuales-exmarido_392372.html",
+      "https://es.ara.cat/politica/audiencia-valencia-reabre-causa-monica-oltra_1_5066675.html",
+      "https://www.elespanol.com/valencia/20260225/compromis-resolucion-audiencia-ordena-abrir-juicio-oral-monica-oltra-persecucion-politica/1003744145442_0.html"
+    ]
+  },
+  {
+    "id": 283,
+    "suspect": "Rubén Trenzano",
+    "title": "ex-Director general de Política Lingüística de la Generalitat Valenciana",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Francis Puig",
+        "status": "absuelto",
+        "charges": [
+          "falsedad documental",
+          "prevaricación",
+          "tráfico de influencias"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-01",
+    "summary": "22-oct-2021: absuelto de falsedad por defender las ayudas al valenciano a empresas de Francis Puig; el TSJCV lo confirmó (dic-2021). 12-jun-2023: archivo definitivo de prevaricación y tráfico de influencias en la causa principal.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/la-audiencia-de-valencia-absuelve-a-trenzanode-falsedad-al-defender-las-ayudas-al-hermano-de-puig",
+      "https://www.eldiario.es/comunitat-valenciana/tsj-confirma-absolucion-ruben-trenzano-ayudas-valenciano-empresas-francis-puig_1_8623633.html",
+      "https://valenciaplaza.com/valenciaplaza/la-audiencia-de-valencia-archiva-definitivamente-a-ruben-trenzano-la-causa-de-francis-puig",
+      "https://valenciaplaza.com/juez-apertura-oficial-juicio-trenzano"
+    ]
+  },
+  {
+    "id": 284,
+    "suspect": "Francis Puig",
+    "title": "Hermano del expresidente de la Generalitat Ximo Puig",
+    "categories": [
+      "familia"
+    ],
+    "causes": [
+      {
+        "name": "Caso Francis Puig",
+        "status": "procesado",
+        "charges": [
+          "estafa",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2025,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ene-2025: procesado por estafa agravada y falsedad en las ayudas de la Generalitat al valenciano cobradas por sus empresas. 16-abr-2026: la Audiencia rechaza los recursos y confirma la apertura de juicio; Anticorrupción pide 4 años.",
+    "sourceUrls": [
+      "https://www.ultimahora.es/noticias/comunidades/2025/01/31/2317179/juzgado-procesa-francis-puig-por-estafa-falsedad-documental-ayudas-valenciano-generalitat.html",
+      "https://www.elespanol.com/valencia/20260416/audiencia-valencia-rechaza-recursos-apertura-juicio-francis-puig-sienta-banquillo/1003744209486_0.html"
+    ]
+  },
+  {
+    "id": 285,
+    "suspect": "Iñaki Urdangarin",
+    "title": "ex-presidente del Instituto Nóos",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Nóos",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación",
+          "tráfico de influencias",
+          "fraude a la administración",
+          "fraude a la Hacienda Pública",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación",
+          "tráfico de influencias",
+          "fraude a la administración",
+          "fraude a la Hacienda Pública"
+        ],
+        "sentence": {
+          "date": "2018-06-12",
+          "prisonMonths": 70,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-01",
+    "summary": "Nóos: la Audiencia de Baleares le condenó (17-feb-2017) a 6 años y 3 meses; el Supremo (12-jun-2018) fijó 5 años y 10 meses por malversación, prevaricación, fraude, dos delitos fiscales y tráfico de influencias, y le absolvió de falsedad. Sentencia firme.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Inaki-Urdangarin-a-5-anos-y-10-meses-de-prision-por-malversacion--prevaricacion--fraude--dos-delitos-fiscales-y-trafico-de-influencias-en-el--caso-Noos-",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-"
+    ]
+  },
+  {
+    "id": 286,
+    "suspect": "Diego Torres",
+    "title": "ex-socio y administrador del Instituto Nóos",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Nóos",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación",
+          "tráfico de influencias",
+          "fraude a la Hacienda Pública",
+          "blanqueo de capitales"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación",
+          "fraude a la Hacienda Pública"
+        ],
+        "sentence": {
+          "date": "2018-06-12",
+          "prisonMonths": 68,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-01",
+    "summary": "Nóos: la Audiencia de Baleares le condenó (17-feb-2017) a 8 años y 6 meses y multas de 1,72 M€; el Supremo (12-jun-2018) rebajó la pena a 5 años y 8 meses y le absolvió de blanqueo. Sentencia firme.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Inaki-Urdangarin-a-5-anos-y-10-meses-de-prision-por-malversacion--prevaricacion--fraude--dos-delitos-fiscales-y-trafico-de-influencias-en-el--caso-Noos-",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-"
+    ]
+  },
+  {
+    "id": 287,
+    "suspect": "Cristina de Borbón y Grecia",
+    "title": "Infanta de España; esposa de Iñaki Urdangarin",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Nóos",
+        "status": "absuelto",
+        "charges": [
+          "fraude a la Hacienda Pública"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Illes Balears",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-01",
+    "summary": "Nóos: juzgada como cooperadora en dos delitos fiscales de Urdangarin; la Audiencia de Baleares la absolvió (17-feb-2017) y la declaró partícipe a título lucrativo hasta 265.088 €, solidariamente con Urdangarin.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-",
+      "https://www.vozpopuli.com/espana/infanta_0_1000401103.html"
+    ]
+  },
+  {
+    "id": 288,
+    "suspect": "José Luis Ballester Tuliesa",
+    "title": "ex-director general de Deportes del Govern balear",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Nóos",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental",
+          "fraude a la administración"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental",
+          "fraude a la administración"
+        ],
+        "sentence": {
+          "date": "2018-06-12",
+          "prisonMonths": 15,
+          "disqualificationMonths": 54,
+          "firm": true
+        }
+      },
+      {
+        "name": "Caso Palma Arena",
+        "status": "condenado",
+        "charges": [
+          "prevaricación"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2017-10-16",
+          "disqualificationMonths": 48,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-01",
+    "summary": "Nóos: pactó confesión (feb-2016); condenado (17-feb-2017) a 15 meses sustituidos por multa y 4 años y 6 meses de inhabilitación; el Supremo resolvió los recursos (12-jun-2018). Palma Arena (piezas 8-9): 4 años de inhabilitación por prevaricación (16-oct-2017).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Balears-condena-a-8-anos-de-inhabilitacion-a-Jaume-Matas-por-prevaricacion",
+      "https://www.periodicodeibiza.es/noticias/baleares/2016/02/09/175596/pepote-ballester-escenificara-este-martes-pacto-confesion-acusando-matas.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Inaki-Urdangarin-a-5-anos-y-10-meses-de-prision-por-malversacion--prevaricacion--fraude--dos-delitos-fiscales-y-trafico-de-influencias-en-el--caso-Noos-"
+    ]
+  },
+  {
+    "id": 289,
+    "suspect": "Gonzalo Bernal García",
+    "title": "ex-gerente de la Fundación Illesport (Govern balear)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Nóos",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental",
+          "fraude a la administración"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental",
+          "fraude a la administración"
+        ],
+        "sentence": {
+          "date": "2018-06-12",
+          "prisonMonths": 15,
+          "disqualificationMonths": 54,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-01",
+    "summary": "Nóos: pactó confesión (feb-2016); la Audiencia de Baleares le condenó (17-feb-2017) a 15 meses de prisión sustituidos por multa e inhabilitación; el Supremo resolvió los recursos de la causa (12-jun-2018).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-",
+      "https://www.periodicodeibiza.es/noticias/baleares/2016/02/09/175596/pepote-ballester-escenificara-este-martes-pacto-confesion-acusando-matas.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Inaki-Urdangarin-a-5-anos-y-10-meses-de-prision-por-malversacion--prevaricacion--fraude--dos-delitos-fiscales-y-trafico-de-influencias-en-el--caso-Noos-"
+    ]
+  },
+  {
+    "id": 290,
+    "suspect": "Juan Carlos Alía Pino",
+    "title": "ex-gerente del Ibatur (Govern balear)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Nóos",
+        "status": "condenado",
+        "charges": [
+          "falsedad documental",
+          "prevaricación"
+        ],
+        "convictions": [
+          "falsedad documental",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2018-06-12",
+          "prisonMonths": 12,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-01",
+    "summary": "Nóos: pactó confesión (feb-2016); la Audiencia de Baleares le condenó (17-feb-2017) a 1 año y 2 días de prisión, sustituidos por multa, por falsedad; el Supremo resolvió los recursos de la causa (12-jun-2018).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-",
+      "https://www.periodicodeibiza.es/noticias/baleares/2016/02/09/175596/pepote-ballester-escenificara-este-martes-pacto-confesion-acusando-matas.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Inaki-Urdangarin-a-5-anos-y-10-meses-de-prision-por-malversacion--prevaricacion--fraude--dos-delitos-fiscales-y-trafico-de-influencias-en-el--caso-Noos-"
+    ]
+  },
+  {
+    "id": 291,
+    "suspect": "José María Rodríguez",
+    "title": "ex-conseller de Interior del Govern balear; ex-secretario general del PP balear",
+    "categories": [
+      "gobierno",
+      "partido"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Over Marketing",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2019-06-14",
+          "prisonMonths": 42,
+          "disqualificationMonths": 108,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Over Marketing: imputado (6-nov-2012) por el pago con fondos del Govern de trabajos de campaña del PP (2003-2007). La Audiencia de Baleares le condenó (14-jun-2019) a 3 años y 6 meses y 9 de inhabilitación; el Supremo lo confirmó (11-jul-2022).",
+    "sourceUrls": [
+      "https://okdiario.com/espana/ex-dirigente-del-pp-balear-jose-maria-rodriguez-condenado-mas-tres-anos-prevaricacion-4250624/amp",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-el-expresidente-del-Govern-balear-por-el--caso-Over-",
+      "https://www.periodicodeibiza.es/pitiusas/ibiza/2012/11/06/84923/matas-rodriguez-areal-imputados-caso-over.html",
+      "https://www.noudiari.es/?p=388726",
+      "https://www.ultimahora.es/noticias/local/2022/04/17/1722817/tribunal-supremo-olvida-jose-maria-rodriguez-condena.html"
+    ]
+  },
+  {
+    "id": 292,
+    "suspect": "Miquel Nadal",
+    "title": "ex-conseller de Turismo del Govern balear; ex-presidente de UM",
+    "categories": [
+      "gobierno",
+      "partido"
+    ],
+    "party": "um",
+    "causes": [
+      {
+        "name": "Caso Voltor",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2012-10-22",
+          "prisonMonths": 48,
+          "disqualificationMonths": 96,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Illes Balears",
+    "startYear": 2010,
+    "lastUpdated": "2026-12-01",
+    "summary": "Voltor: imputado (feb-2010) por desvío de fondos del Inestur, ente del Govern, cuando era conseller de Turismo. La Audiencia de Palma le condenó (22-oct-2012) a 4 años de prisión y 8 de inhabilitación absoluta por malversación. Inadmisión de la casación sin verificar.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Documentos-de-Interes/La-Audiencia-de-Palma-condena-a-ex-conseller-de-Turismo-y-ex-dirigente-de-UM-a-4-anos-de-carcel-por-el-caso-Voltor",
+      "https://www.ultimahora.es/noticias/local/2010/02/06/2279/imputan-a-miquel-nadal-un-delito-de-prevaricacion-y-le-detienen-en-cort.html",
+      "https://www.ultimahora.es/noticias/local/2007/11/04/464071/nadal-intenta-consensuar-candidatura-unica-presidencia-um.html"
+    ]
+  },
+  {
+    "id": 293,
+    "suspect": "Josep Juan Cardona",
+    "title": "ex-conseller de Comercio, Industria y Energía del Govern balear (2003-2007)",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Scala",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental",
+          "fraude a la administración"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental",
+          "fraude a la administración"
+        ],
+        "sentence": {
+          "date": "2013-07-29",
+          "prisonMonths": 192,
+          "fineEur": 2255537,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2011,
+    "lastUpdated": "2026-12-01",
+    "summary": "Scala: conseller del último Govern de Matas (2003-2007); la Fiscalía le acusó (2011) de dirigir una trama en el consorcio CDEIB del Govern. La Audiencia de Palma le condenó (29-jul-2013) a 16 años de prisión y multa de 2,26 M€; el Supremo lo confirmó (29-may-2014).",
+    "sourceUrls": [
+      "https://www.periodicodeibiza.es/pitiusas/ibiza/2013/07/29/104991/cardona-condenado-anos-carcel.html",
+      "https://www.periodicodeibiza.es/pitiusas/ibiza/2011/05/23/41269/la-fiscalia-pide-21-anos-de-prision-para-cardona-por-el-caso-scala.html",
+      "https://www.periodicodeibiza.es/pitiusas/ibiza/2014/05/29/125265/supremo-confirma-anos-carcel-para-cardona.html",
+      "https://www.menorca.info/balears/noticias/2014/05/29/1473214/supremo-confirma-anos-carcel-para-cardona-1.html"
+    ]
+  },
+  {
+    "id": 294,
+    "suspect": "Damià Vidal",
+    "title": "ex-director gerente de Bitel (empresa pública del Govern balear)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Bitel",
+        "status": "condenado",
+        "charges": [
+          "malversación"
+        ],
+        "convictions": [
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2012-12-21",
+          "prisonMonths": 60,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Illes Balears",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Bitel: juzgado (mar-2012) acusado de defraudar 699.342 € de la empresa pública que dirigía. Condenado (dic-2012) a 5 años por malversación; el Supremo confirmó la pena e ingresó en prisión (mar-2014).",
+    "sourceUrls": [
+      "https://derechos.org/nizkor/espana/doc/pp6.html",
+      "https://www.noudiari.es/?p=61069",
+      "https://www.periodicodeibiza.es/pitiusas/ibiza/2012/03/04/65483/comienza-este-lunes-el-juicio-contra-el-exgerente-de-bitel.html"
+    ]
+  },
+  {
+    "id": 295,
+    "suspect": "Alejandro Jurado",
+    "title": "jefe de gabinete de la presidenta del Govern balear",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso chófer de la presidenta",
+        "status": "investigado",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 3 de Palma",
+    "startYear": 2026,
+    "lastUpdated": "2026-12-01",
+    "summary": "Imputado (14-ene-2026) por prevaricación por la contratación de un familiar como chófer de la presidenta Marga Prohens; citado a declarar como investigado.",
+    "sourceUrls": [
+      "https://www.elindependiente.com/espana/2026/01/14/imputado-por-prevaricacion-el-jefe-de-gabinete-de-prohens-por-la-contratacion-del-chofer-de-la-presidenta-balear/"
+    ]
+  },
+  {
+    "id": 296,
+    "suspect": "Ruth Mateu",
+    "title": "ex-consellera de Cultura del Govern balear",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Garau",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "tráfico de influencias"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 12 de Palma",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-01",
+    "summary": "Contratos del Govern a empresas de Jaume Garau: querella de Anticorrupción admitida (oct-2017); el Juzgado de Instrucción 12 de Palma archivó la causa (7-oct-2020) al no hallar prueba contra ella.",
+    "sourceUrls": [
+      "https://www.menorca.info/balears/noticias/2020/10/07/1635576/archivado-caso-contratos-1.html",
+      "https://www.menorca.info/balears/noticias/2017/10/17/1553664/juez-admite-tramite-querella-anticorrupcion-por-contratos-mes-garau.html"
+    ]
+  },
+  {
+    "id": 297,
+    "suspect": "Jaume Gomila",
+    "title": "ex-director general de Cultura del Govern balear",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Garau",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 12 de Palma",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-01",
+    "summary": "Contratos del Govern a empresas de Jaume Garau: investigado junto a la consellera Ruth Mateu; el Juzgado de Instrucción 12 de Palma archivó la causa (7-oct-2020).",
+    "sourceUrls": [
+      "https://www.menorca.info/balears/noticias/2020/10/07/1635576/archivado-caso-contratos-1.html"
+    ]
+  },
+  {
+    "id": 298,
+    "suspect": "Celso Perdomo",
+    "title": "ex-director general de Industria y Energía del Gobierno de Canarias",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Eólico",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "malversación",
+          "revelación de secretos"
+        ],
+        "convictions": [
+          "cohecho",
+          "malversación",
+          "revelación de secretos"
+        ],
+        "sentence": {
+          "date": "2018-09-07",
+          "prisonMonths": 28,
+          "disqualificationMonths": 69,
+          "fineEur": 259000,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Las Palmas",
+    "startYear": 2006,
+    "lastUpdated": "2026-12-01",
+    "summary": "Director general de Industria del Gobierno de Canarias en el concurso eólico de 2004. Prisión provisional sin fianza (14-feb-2006). La Audiencia de Las Palmas le condenó (nota CGPJ 7-sep-2018) a 2 años y 4 meses por cohecho, malversación y revelación de secretos. No firme.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/High-Courts-of-Justice/HCJ-Canary-Islands/Pressroom/Press-Archive/La-Audiencia-de-Las-Palmas-condena-a-dos-anos-y-cuatro-meses-de-carcel-al-principal-imputado-en-el--caso-eolico--",
+      "https://www.eldiario.es/canariasahora/tribunales/guia-caso-eolico-jose-manuel-soria-esquivel-celso-perdomo-canarias_1_2076824.html",
+      "https://www.lavozdelanzarote.com/en/news/politics/judge-parramon-issues-an-order-of-provisional-imprisonment-without-bail-for-celso-perdomo-and-monica-quintana_38276_102.html"
+    ]
+  },
+  {
+    "id": 299,
+    "suspect": "Mónica Quintana",
+    "title": "funcionaria del Cabildo de Gran Canaria, cooperadora en el caso Eólico",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Eólico",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "malversación"
+        ],
+        "convictions": [
+          "cohecho",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2018-09-07",
+          "prisonMonths": 11,
+          "fineEur": 14000,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Las Palmas",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-01",
+    "summary": "Funcionaria del Cabildo de Gran Canaria. La Audiencia de Las Palmas la condenó (nota CGPJ 7-sep-2018) en el caso Eólico como cooperadora necesaria de cohecho (7 meses y 12.000 €) y por malversación (4 meses y 2.000 €). Sentencia no firme.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/High-Courts-of-Justice/HCJ-Canary-Islands/Pressroom/Press-Archive/La-Audiencia-de-Las-Palmas-condena-a-dos-anos-y-cuatro-meses-de-carcel-al-principal-imputado-en-el--caso-eolico--"
+    ]
+  },
+  {
+    "id": 300,
+    "suspect": "Antoni Manchado",
+    "title": "ex-director general de Multimedia de les Illes Balears (empresa pública del Govern)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Multimedia",
+        "status": "condenado",
+        "charges": [
+          "fraude a la administración"
+        ],
+        "convictions": [
+          "fraude a la administración"
+        ],
+        "sentence": {
+          "date": "2024-10-15",
+          "prisonMonths": 15,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Illes Balears",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-01",
+    "summary": "Caso Multimedia (empresa pública del Govern balear): en el juicio en la Audiencia de Baleares aceptó por conformidad (15-oct-2024) 15 meses de prisión por fraude a la administración.",
+    "sourceUrls": [
+      "https://www.ultimahora.es/noticias/local/2024/10/15/2259365/caso-multimedia-condenas-menores-para-antiguos-altos-cargos-del-psib.html",
+      "https://www.mallorcadiario.com/arranca-el-juicio-del-caso-multimedia-que-sienta-en-el-banquillo-a-excargos-del-psib",
+      "https://www.mallorcadiario.com/imputado-el-exsenador-del-psib-antoni-manchado"
+    ]
+  },
+  {
+    "id": 301,
+    "suspect": "José Antonio Santos",
+    "title": "ex-director general del Govern balear (caso Multimedia)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Multimedia",
+        "status": "condenado",
+        "charges": [
+          "fraude a la administración"
+        ],
+        "convictions": [
+          "fraude a la administración"
+        ],
+        "sentence": {
+          "date": "2024-10-15",
+          "prisonMonths": 15,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Illes Balears",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-01",
+    "summary": "Caso Multimedia (empresa pública del Govern balear): en el juicio en la Audiencia de Baleares aceptó por conformidad (15-oct-2024) 15 meses de prisión por fraude a la administración.",
+    "sourceUrls": [
+      "https://www.ultimahora.es/noticias/local/2024/10/15/2259365/caso-multimedia-condenas-menores-para-antiguos-altos-cargos-del-psib.html"
+    ]
+  },
+  {
+    "id": 302,
+    "suspect": "Francesc Buils",
+    "title": "ex-conseller de Turismo del Govern balear",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Voltor",
+        "status": "condenado",
+        "charges": [
+          "malversación"
+        ],
+        "convictions": [
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2016-05-10",
+          "prisonMonths": 12,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Illes Balears",
+    "startYear": 2011,
+    "lastUpdated": "2026-12-01",
+    "summary": "Voltor (fondos del Inestur, ente del Govern): imputado (23-feb-2011). El Supremo confirmó 3 años de prisión en una pieza (19-jul-2013); aceptó 9 meses por malversar 30.000 € (30-nov-2015) y la última sentencia (10-may-2016) le impuso 12 meses sustituidos.",
+    "sourceUrls": [
+      "https://www.ultimahora.es/historia/caso-inestur.html",
+      "https://www.ultimahora.es/noticias/local/2011/02/23/33425/la-juez-del-caso-voltor-abre-una-nueva-pieza-y-cita-a-buils-como-imputado.html"
+    ]
+  },
+  {
+    "id": 303,
+    "suspect": "José Domingo Fernández Herrera",
+    "title": "ex-director general de Lucha contra el Cambio Climático del Gobierno de Canarias",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Mediador",
+        "status": "investigado",
+        "charges": [
+          "cohecho",
+          "tráfico de influencias",
+          "prevaricación",
+          "revelación de secretos"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción de Santa Cruz de Tenerife",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-01",
+    "summary": "Caso Mediador: la jueza le citó como investigado (10-jul-2024) por cohecho, tráfico de influencias, prevaricación y revelación de secretos.",
+    "sourceUrls": [
+      "https://rtvc.es/la-juez-de-mediador-cita-como-imputado-a-otro-exdirector-general-del-gobierno-de-canarias/"
     ]
   }
 ]
