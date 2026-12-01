@@ -2,7 +2,7 @@
   {
     "date": "2026-12-01",
     "prs": [],
-    "summary": "Revisión semanal: se investigaron las 27 causas activas con una pasada de descubrimiento desde el 20-nov-2026; no se hizo el repaso mensual de las causas resueltas (el último fue el 10-nov). Cambios: sentencia del Caso Pujol (30-nov), amnistía aplicada en el Caso procés (23-nov) y nueva causa de Correos contra Leire Díez y Juan Manuel Serrano (16-nov). El buscador devolvió poco posterior a mediados de noviembre, por lo que las causas sin novedad se leen como no verificadas. Total: 184 registros. Revisión de partido: de los 102 registros sin partido se asignó el PSOE a 6 por militancia, cargo orgánico o candidatura documentada en una fuente que cubre el periodo de los hechos; 96 siguen sin partido, sobre todo empresarios, funcionarios, policías, cargos nombrados y familiares sin militancia acreditada, vínculos descritos solo como «cercano» o «afín», una única fuente partidista, o afiliación posterior a los hechos (Francisco Martínez, Toni Comín).",
+    "summary": "Revisión semanal: se investigaron las 27 causas activas con una pasada de descubrimiento desde el 20-nov-2026; no se hizo el repaso mensual de las causas resueltas (el último fue el 10-nov). Cambios: sentencia del Caso Pujol (30-nov), amnistía aplicada en el Caso procés (23-nov) y nueva causa de Correos contra Leire Díez y Juan Manuel Serrano (16-nov). El buscador devolvió poco posterior a mediados de noviembre, por lo que las causas sin novedad se leen como no verificadas. Total: 184 registros. Revisión de partido: de los 102 registros sin partido se asignó el PSOE a 6 por militancia, cargo orgánico o candidatura documentada en una fuente que cubre el periodo de los hechos; 96 siguen sin partido, sobre todo empresarios, funcionarios, policías, cargos nombrados y familiares sin militancia acreditada, vínculos descritos solo como «cercano» o «afín», una única fuente partidista, o afiliación posterior a los hechos (Francisco Martínez, Toni Comín). Recuperación nacional desde 2000 (lote 1 de 5): se revisaron por periodo de gobierno las causas del Gobierno, las Cortes, las empresas y organismos estatales, los reguladores, Caja Madrid/Bankia y la financiación nacional de todos los partidos. Se añaden 58 registros en 13 causas (PSOE 14, PP 8, IU 1, sin partido 35) y se actualizan 2. Sin causa abierta por un juez sobre la financiación nacional de Vox, Sumar, IU, Cs, ERC, PNV, Junts ni Podemos (fuera de Neurona y Niñera); la pieza de pagos en metálico del PSOE no tiene imputados. Total: 242 registros.",
     "changes": [
       {
         "kind": "actualizado",
@@ -119,6 +119,256 @@
         "sourceUrls": [
           "https://www.vozpopuli.com/espana/comunidad-valenciana/el-psoe-valenciano-suspende-de-militancia-al-ex-presidente-de-enusa-investigado-en-la-trama-de-leire-diez.html"
         ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          187,
+          188
+        ],
+        "description": "Caso Gómez de la Serna: se añaden 2 registros — Pedro Gómez de la Serna (PP), Gustavo de Arístegui (PP).",
+        "rationale": "Recuperación de causas nacionales desde 2000 (periodo: Rajoy). Estado y condena confirmados con dos fuentes o una página de poderjudicial.es o de un medio preferente; partido solo con militancia, cargo orgánico o candidatura que cubre los hechos.",
+        "sourceUrls": [
+          "https://www.eldiario.es/1_c0df9c",
+          "https://www.periodicodeibiza.es/noticias/nacional/2016/04/08/186340/audiencia-nacional-imputa-aristegui-serna-por-cobro-comisiones.html",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1204819"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          189
+        ],
+        "description": "Caso Campeón: se añaden 1 registro — José Blanco (PSOE).",
+        "rationale": "Recuperación de causas nacionales desde 2000 (periodo: Zapatero). Estado y condena confirmados con dos fuentes o una página de poderjudicial.es o de un medio preferente; partido solo con militancia, cargo orgánico o candidatura que cubre los hechos.",
+        "sourceUrls": [
+          "https://noticias.juridicas.com/actualidad/noticias/2973-el-tribunal-supremo-archiva-las-actuaciones-por-trafico-de-influencias-contra-jose-blanco-por-el-caso-campeon/",
+          "https://valenciaplaza.com/valenciaplaza/nacional/el-tribunal-supremo-investigara-a-jose-blanco-por-la-operacion-campeon",
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1056920"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          190
+        ],
+        "description": "Caso Acuamed: se añaden 1 registro — Arcadio Mateo del Puerto.",
+        "rationale": "Recuperación de causas nacionales desde 2000 (periodo: Rajoy). Estado y condena confirmados con dos fuentes o una página de poderjudicial.es o de un medio preferente; partido solo con militancia, cargo orgánico o candidatura que cubre los hechos.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-de-la-Audiencia-Nacional-procesa-a-42-personas-por-la-adjudicacion-y-ejecucion-irregular-de-obras-hidraulicas-y-medioambientales-en-el--caso-Acuamed-",
+          "https://www.publico.es/politica/juez-dicta-prision-incondicional-maximos-responsables-acuamed-constructor.amp.html",
+          "https://www.vozpopuli.com/espana/audiencia-recursos-acuamed-banquillo-malversacion.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          191
+        ],
+        "description": "Caso Defex: se añaden 1 registro — José Ignacio Encinas Charro.",
+        "rationale": "Recuperación de causas nacionales desde 2000 (periodo: Zapatero). Estado y condena confirmados con dos fuentes o una página de poderjudicial.es o de un medio preferente; partido solo con militancia, cargo orgánico o candidatura que cubre los hechos.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-abre-juicio-oral-a-Defex-y-a-su-excupula-directiva-por-los-contratos-de-material-policial-con-Angola",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-ve-indicios-para-juzgar-a-27-personas-y-a-la-sociedad-Defex-por-los-contratos-de-Angola",
+          "https://www.elindependiente.com/politica/2018/07/13/juez-procesa-27-investigados-caso-defex-angola/",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1132241"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          192
+        ],
+        "description": "Caso Mercasa: se añaden 1 registro — María Jesús Prieto Jiménez.",
+        "rationale": "Recuperación de causas nacionales desde 2000 (periodo: Zapatero). Estado y condena confirmados con dos fuentes o una página de poderjudicial.es o de un medio preferente; partido solo con militancia, cargo orgánico o candidatura que cubre los hechos.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-15-acusados-de-pagar-comisiones-para-obtener-contratos-a-favor-de-Mercasa-para-construir-un-mercado-en-Luanda--Angola-",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-propone-juzgar-a-20-personas-y-a-la-empresa-publica-Mercasa-por-los-contratos-para-la-construccion-de-un-mercado-mayorista-en-Luanda--Angola-",
+          "https://www.vozpopuli.com/espana/mercasa-expresidente-ameijide.html",
+          "https://www.bolsamania.com/noticias/empresas/economia--anticorrupcion-pide-8-anos-por-malversacion-y-6-por-organizacion-criminal-por-mordidas-de-mercasa-en-angola--8008262.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          193,
+          194
+        ],
+        "description": "Caso Tabacalera: se añaden 2 registros — César Alierta, Luis Javier Placer.",
+        "rationale": "Recuperación de causas nacionales desde 2000 (periodo: pre-2000 tail). Estado y condena confirmados con dos fuentes o una página de poderjudicial.es o de un medio preferente; partido solo con militancia, cargo orgánico o candidatura que cubre los hechos.",
+        "sourceUrls": [
+          "https://www.legaltoday.com/practica-juridica/derecho-penal/penal/la-prescripcion-se-debia-a-que-habian-transcurrido-mas-de-cinco-anos-desde-que-se-materializo-el-delito-hasta-que-se-admitio-a-tramite-la-querella-2011-01-13/",
+          "https://www.euribor.com.es/2010/12/22/alierta-culpable-pero-inocente/?amp=1"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201
+        ],
+        "description": "Caso Fondos reservados: se añaden 7 registros — Rafael Vera (PSOE), José María Rodríguez Colorado, Julián Sancristóbal, José Barrionuevo (PSOE), José Luis Corcuera (PSOE), Francisco Álvarez, Juan Ignacio López Rodríguez.",
+        "rationale": "Recuperación de causas nacionales desde 2000 (periodo: pre-2000 tail). Estado y condena confirmados con dos fuentes o una página de poderjudicial.es o de un medio preferente; partido solo con militancia, cargo orgánico o candidatura que cubre los hechos.",
+        "sourceUrls": [
+          "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+          "https://www.libertaddigital.com/nacional/el-supremo-confirma-los-7-anos-de-carcel-para-vera-por-el-uso-irregular-de-los-fondos-reservados-1276235515/",
+          "https://lahemerotecadelbuitre.com/piezas/caso-fondos-reservados-la-audiencia-absuelve-a-los-ex-ministros-barrionuevo-y-corcuera-pero-machaca-a-rafael-vera/",
+          "https://hj.tribunalconstitucional.es/HJ/es/Resolucion/GetDocumentResolucion/6908"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239,
+          240
+        ],
+        "description": "Caso Tarjetas black: se añaden 24 registros — Miguel Blesa, Ildefonso Sánchez Barcoj, José Antonio Moral Santín (IU), Ramón Espinar Gallego (PSOE), Estanislao Rodríguez-Ponga, Rafael Spottorno, Virgilio Zapatero (PSOE), José Manuel Fernández Norniella, Ricardo Romero de Tejada (PP), Jesús Pedroche, Beltrán Gutiérrez Moliner (PP), José Acosta Cubero (PSOE), María Enedina Álvarez Gayol (PSOE), José María de la Riva Ámez (PSOE), Antonio Romero Lázaro (PSOE), Miguel Corsini Freese, Javier de Miguel Sánchez, Pablo Abejas Juárez, José María Arteta Vico (PSOE), Jorge Gómez Moreno (PSOE), Ángel Gómez del Pulgar (PSOE), Francisco José Pérez Fernández (PSOE), Juan José Azcona, Cándido Cerón Escudero.",
+        "rationale": "Recuperación de causas nacionales desde 2000 (periodo: Rajoy). Estado y condena confirmados con dos fuentes o una página de poderjudicial.es o de un medio preferente; partido solo con militancia, cargo orgánico o candidatura que cubre los hechos.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-",
+          "https://www.bolsamania.com/noticias_print/mercados/economia--el-tribunal-supremo-condena-al-fallecido-blesa-a-responder-con-sus-bienes-por-el-uso-de-la-tarjeta-black--2986188.html",
+          "https://www.publico.es/economia/cronologia-caso-tarjetas-black.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-de-Rodrigo-Rato-a-cuatro-anos-y-medio-de-prision-por-las--tarjetas-black-"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          203,
+          204,
+          206,
+          209,
+          210,
+          211,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218
+        ],
+        "description": "Caso Bankia: se añaden 12 registros — Ildefonso Sánchez Barcoj, José Antonio Moral Santín (IU), Estanislao Rodríguez-Ponga, José Manuel Fernández Norniella, Ricardo Romero de Tejada (PP), Jesús Pedroche, José Luis Olivas, Francisco Verdú, Ángel Acebes (PP), Miguel Ángel Fernández Ordóñez, Fernando Restoy, Julio Segura.",
+        "rationale": "Recuperación de causas nacionales desde 2000 (periodo: Rajoy). Estado y condena confirmados con dos fuentes o una página de poderjudicial.es o de un medio preferente; partido solo con militancia, cargo orgánico o candidatura que cubre los hechos.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-de-Rodrigo-Rato-a-cuatro-anos-y-medio-de-prision-por-las--tarjetas-black-",
+          "https://www.elindependiente.com/politica/2018/10/03/lopez-madrid-spottorno-otros-condenados-firme-black/amp/",
+          "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          241
+        ],
+        "description": "Caso Gürtel: se añaden 7 registros — Francisco Correa, Pablo Crespo (PP), Guillermo Ortega (PP), Jesús Sepúlveda (PP), Ángel López de la Mota, José María Gavari, Rosalía Iglesias.",
+        "rationale": "Recuperación de causas nacionales desde 2000 (periodo: Zapatero). Estado y condena confirmados con dos fuentes o una página de poderjudicial.es o de un medio preferente; partido solo con militancia, cargo orgánico o candidatura que cubre los hechos.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+          "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
+          "https://www.publico.es/politica/condenas-delitos-sentencia-guertel.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-lineas-generales-de-la-sentencia-de-la-Audiencia-Nacional-relativa-a-la-pieza-del-caso-Gurtel-que-investigo-contratos-irregulares-de-AENA"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          225,
+          226
+        ],
+        "description": "Caso Cuarteles: se añaden 2 registros — Pedro Vázquez Jarava, Ángel Ramón Tejera de León.",
+        "rationale": "Recuperación de causas nacionales desde 2000 (periodo: Rajoy). Estado y condena confirmados con dos fuentes o una página de poderjudicial.es o de un medio preferente; partido solo con militancia, cargo orgánico o candidatura que cubre los hechos.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/La-Audiencia-de-Madrid-condena-por-cohecho-a-un-teniente-general-de-la-Guardia-Civil-y-a-un-empresario-por-las-adjudicaciones-de-obras-en-cuarteles",
+          "https://www.moncloa.com/2026/10/22/teniente-general-cohecho-3453284/",
+          "https://www.eldiario.es/canariasahora/tribunales/caso-mediador-caso-cuarteles-escandalos-sacuden-guardia-civil-epicentro-canarias_1_10023590.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          227
+        ],
+        "description": "Caso Óscar Sánchez: se añaden 1 registro — Óscar Sánchez Gil.",
+        "rationale": "Recuperación de causas nacionales desde 2000 (periodo: Sánchez). Estado y condena confirmados con dos fuentes o una página de poderjudicial.es o de un medio preferente; partido solo con militancia, cargo orgánico o candidatura que cubre los hechos.",
+        "sourceUrls": [
+          "https://www.elindependiente.com/espana/2026/05/12/audiencia-nacional-revoca-procesamiento-narcopoli-de-la-udef-y-reprocha-al-juez-una-investigacion-inconclusa/amp/",
+          "https://www.elespanol.com/espana/tribunales/20260306/procesado-audiencia-nacional-exjefe-udef-emparedados-casa-trafico-drogas/1003744159293_0.html",
+          "https://www.eldebate.com/espana/20260512/juez-tumba-procesamiento-exjefe-udef-acusado-colaborar-introduccion-73-toneladas-cocaina_416715.html",
+          "https://maldita.es/desinfo/20260528/comisario-udef-audiencia-nacional-libre/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          242,
+          243,
+          244
+        ],
+        "description": "Caso Faisán: se añaden 3 registros — Enrique Pamiés, José María Ballesteros, Víctor García Hidalgo.",
+        "rationale": "Recuperación de causas nacionales desde 2000 (periodo: Zapatero). Estado y condena confirmados con dos fuentes o una página de poderjudicial.es o de un medio preferente; partido solo con militancia, cargo orgánico o candidatura que cubre los hechos.",
+        "sourceUrls": [
+          "https://www.eldiario.es/canariasahora/nacional/procesados-policias-caso-faisan_1_5175611.html",
+          "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/pamies-y-ballesteros-condenados-a-un-ano-y-medio-de-carcel-por-el-chivatazo-a-eta-2013-10-16/",
+          "https://www.ultimahora.es/noticias/nacional/2013/10/16/110529/ano-medio-prision-para-dos-policias-del-caso-faisan.html",
+          "https://orain.eus/es/politica/2014/07/15/caso-faisan--el-ts-confirma-penas-pamies-ballesteros/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          78
+        ],
+        "description": "Rodrigo Rato: Caso Tarjetas black recibe el importe de la causa, 12.000.000 €, igual en todos sus encausados.",
+        "rationale": "Importe de la nota del CGPJ sobre la sentencia de la Audiencia Nacional.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          49
+        ],
+        "description": "José Manuel Villarejo: se añade el Caso Dina; condenado por la Audiencia Nacional el 5-may-2026 a 3 años y 6 meses por revelación de secretos como funcionario, no firme.",
+        "rationale": "Abuso del cargo por un funcionario público: entra con la regla vigente desde #95.",
+        "sourceUrls": [
+          "https://www.eldiario.es/politica/audiencia-nacional-condena-villarejo-tres-anos-medio-carcel-filtrar-datos-movil-dina-bousselham-periodistas_1_13196935.html",
+          "https://www.eldebate.com/espana/20260505/villarejo-condenado-3-anos-medio-carcel-revelar-contenido-movil-asesora-pablo-iglesias_414346_amp.html"
+        ]
       }
     ],
     "notAdded": [
@@ -136,6 +386,401 @@
         "who": "Cristian Corvillo, Andrea de la Torre y otros detenidos del 5-nov-2026",
         "cause": "Caso Koldo (pieza Transportes-Adif)",
         "reason": "El secreto se levantó el 12-nov, pero ninguna fuente indica imputación formal; se añadirán cuando conste."
+      },
+      {
+        "who": "Rosendo Naseiro",
+        "cause": "Caso Naseiro",
+        "reason": "Fuera de ventana: causa archivada por nulidad de escuchas antes de 2000; ninguna actuación judicial posterior a 2000-01-01 hallada."
+      },
+      {
+        "who": "Carlos Rodríguez Bono",
+        "cause": "Caso Filesa (rama Viajes Ceres)",
+        "reason": "Consejero privado de Viajes Ceres; en la rama reabierta por el Supremo en 2022 ningún cargo público ni del partido está encausado y los consejeros aún no han sido juzgados. Revisar si hay juicio o sentencia."
+      },
+      {
+        "who": "8 personas",
+        "cause": "Caso Filesa (rama Viajes Ceres)",
+        "reason": "Resto del consejo de Viajes Ceres: actores privados no juzgados (el archivo de Juan José Hidalgo fue por defecto formal)."
+      },
+      {
+        "who": "8 personas",
+        "cause": "Caso Filesa",
+        "reason": "Condenados por el Supremo el 28-oct-1997: causa resuelta antes de 2000-01-01 (fuera de ventana)."
+      },
+      {
+        "who": "Federico Ramos de Armas",
+        "cause": "Caso Acuamed",
+        "reason": "Ex-secretario de Estado de Medio Ambiente y presidente de Acuamed; dimitió en ene-2016 pero no consta imputación judicial (no figura entre los 42 procesados)."
+      },
+      {
+        "who": "38 personas",
+        "cause": "Caso Acuamed",
+        "reason": "Resto de los 42 procesados: empresarios de constructoras y otros privados aún no juzgados. Los directivos Mañueco, Gómez Pastor y Martín Mira pasan a held (auditoría)."
+      },
+      {
+        "who": "21 personas",
+        "cause": "Caso Defex",
+        "reason": "Resto de los acusados en juicio oral (2019): intermediarios y empresarios aún sin sentencia. Los exdirectivos Manuel Iglesias y Ángel María Larumbe pasan a held (auditoría)."
+      },
+      {
+        "who": "exdirector comercial de Defex",
+        "cause": "Caso Defex (pieza Camerún)",
+        "reason": "Condenado a 2 años (confirmado por el Supremo) solo por corrupción en las transacciones comerciales internacionales, delito fuera del enum CRIMES; nombre no verificado."
+      },
+      {
+        "who": "José Herrero de Egaña",
+        "cause": "Caso Mercasa",
+        "reason": "Intermediario comisionista (1%), absuelto; actor periférico."
+      },
+      {
+        "who": "10 personas",
+        "cause": "Caso Mercasa",
+        "reason": "Resto de absueltos el 28-abr-2026 sin nombre en las fuentes."
+      },
+      {
+        "who": "Pablo González",
+        "cause": "Caso Mercasa",
+        "reason": "Director de Estrategia de Mercasa; no figura entre los procesados (archivado)."
+      },
+      {
+        "who": "21 personas",
+        "cause": "Caso Gómez de la Serna",
+        "reason": "Resto de los 23 enviados a juicio (incl. directivos de Elecnor Germán Junquera Palomares y Ramón López Lax, y el hijo de Arístegui): actores privados aún no juzgados. Revisar al llegar sentencia."
+      },
+      {
+        "who": "Manuel Bran",
+        "cause": "Caso Campeón",
+        "reason": "Primo político de Blanco, presunto intermediario; sin imputación verificada."
+      },
+      {
+        "who": "Luis Ramallo",
+        "cause": "Caso Gescartera",
+        "reason": "Ex-vicepresidente de la CNMV: el tribunal no le tomó declaración; el sobreseimiento del Juzgado nº 17 de Madrid es otro procedimiento."
+      },
+      {
+        "who": "Pilar Valiente",
+        "cause": "Caso Gescartera",
+        "reason": "Presidenta de la CNMV: nunca declaró como imputada ni como testigo."
+      },
+      {
+        "who": "2 personas",
+        "cause": "Caso Gescartera",
+        "reason": "García de la Chica y Salvador Alcaraz, empleados de la agencia imputados en 2001: periféricos."
+      },
+      {
+        "who": "36 personas",
+        "cause": "Caso Tarjetas black",
+        "reason": "Usuarios sin cargo público ni de partido en ningún momento (cribado de los 65 acusados con el fallo de la STS 438/2018): directivos de Caja Madrid y consejeros o miembros de la Comisión de Control propuestos por PP, PSOE, IU, CCOO, UGT o CEIM. Incluye a José María Buenaventura Zabala (id 63, 7 meses firmes, jefe de gabinete: personal de confianza) y Manuel José Rodríguez González. Ser propuesto por un partido no es militancia ni cargo."
+      },
+      {
+        "who": "Gerardo Díaz Ferrán",
+        "cause": "Caso Tarjetas black",
+        "reason": "Expresidente de la CEOE, sin cargo público ni de partido: usuario periférico (2 años, firme)."
+      },
+      {
+        "who": "Arturo Fernández",
+        "cause": "Caso Tarjetas black",
+        "reason": "Expresidente de la patronal CEIM, sin cargo público ni de partido: usuario periférico (también absuelto en Bankia)."
+      },
+      {
+        "who": "Javier López-Madrid",
+        "cause": "Caso Tarjetas black",
+        "reason": "Empresario y consejero, sin cargo público ni de partido: usuario periférico (también absuelto en Bankia)."
+      },
+      {
+        "who": "19 personas",
+        "cause": "Caso Bankia",
+        "reason": "Consejeros, miembros de comisiones, interventor y auditor de BFA-Bankia absueltos el 29-sep-2020 sin cargo público ni de partido en las fuentes (Soria, Ibáñez, Mora, Bedía, Pellicer, García Fuster, De la Riva, Suárez, Ros, Serra, Tirado, Baquero, Ferrando, Agustín González, Villanueva, Durá, Celma, Arturo Fernández, López-Madrid)."
+      },
+      {
+        "who": "Mercedes Rojo",
+        "cause": "Caso Bankia",
+        "reason": "Falleció antes del juicio; consejera propuesta por el PP, sin cargo acreditado."
+      },
+      {
+        "who": "Bankia, BFA y Deloitte (personas jurídicas)",
+        "cause": "Caso Bankia",
+        "reason": "Personas jurídicas: no son registros de sospechoso."
+      },
+      {
+        "who": "14 personas",
+        "cause": "Caso Gürtel",
+        "reason": "Empleados, testaferros y empresarios de la trama condenados en la primera época sin cargo público (Izquierdo, Rodríguez Quijano, Jordán, De Miguel, Villaverde, Mínguez, Yáñez, Gabarra, Sanchís Perales, Sanchís Herrero, Gallo, Calvo Soria, Gordón, García Pozuelo)."
+      },
+      {
+        "who": "Ana Mato",
+        "cause": "Caso Gürtel",
+        "reason": "Solo partícipe a título lucrativo (responsabilidad civil, 27.857,53 €); nunca investigada por delito."
+      },
+      {
+        "who": "Gema Matamoros",
+        "cause": "Caso Gürtel",
+        "reason": "Solo partícipe a título lucrativo (responsabilidad civil); nunca investigada por delito."
+      },
+      {
+        "who": "Partido Popular (persona jurídica)",
+        "cause": "Caso Gürtel",
+        "reason": "Persona jurídica, partícipe a título lucrativo: no es un registro de sospechoso."
+      },
+      {
+        "who": "Laura Montero",
+        "cause": "Caso Papeles de Bárcenas",
+        "reason": "Empleada de Unifica, absuelta: periférica."
+      },
+      {
+        "who": "Partido Popular (persona jurídica)",
+        "cause": "Caso Papeles de Bárcenas",
+        "reason": "Responsable civil subsidiario: persona jurídica, no es un registro de sospechoso."
+      },
+      {
+        "who": "Partido Popular (persona jurídica)",
+        "cause": "Discos duros de Bárcenas",
+        "reason": "Persona jurídica procesada y absuelta (2019): no es un registro de sospechoso."
+      },
+      {
+        "who": "Carmen Navarro",
+        "cause": "Discos duros de Bárcenas",
+        "reason": "Tesorera del PP (cargo de partido, no público). Daños informáticos y encubrimiento: fuera del enum CRIMES. Absuelta en 2019."
+      },
+      {
+        "who": "Alberto Durán",
+        "cause": "Discos duros de Bárcenas",
+        "reason": "Abogado del PP sin cargo público; daños informáticos y encubrimiento, fuera del enum CRIMES. Absuelto en 2019."
+      },
+      {
+        "who": "José Manuel Moreno",
+        "cause": "Discos duros de Bárcenas",
+        "reason": "Técnico informático; cargos fuera del enum. Absuelto en 2019."
+      },
+      {
+        "who": "Miguel Blesa",
+        "cause": "Caja Madrid - compra del City National Bank of Florida",
+        "reason": "Imputado por administración desleal (fuera del enum); la falsedad solo consta en una búsqueda sin verificar. Archivada el 21-oct-2015."
+      },
+      {
+        "who": "Miguel Blesa",
+        "cause": "Caja Madrid - sobresueldos",
+        "reason": "Única acusación: administración desleal, fuera del enum. Murió antes de la sentencia."
+      },
+      {
+        "who": "Ildefonso Sánchez Barcoj",
+        "cause": "Caja Madrid - sobresueldos",
+        "reason": "Única acusación: administración desleal, fuera del enum."
+      },
+      {
+        "who": "2 personas",
+        "cause": "Caso Óscar Sánchez",
+        "reason": "Esposa y cuñada procesadas (después revocado) por blanqueo: familiares sin cargo público; corte de acusados periféricos."
+      },
+      {
+        "who": "Canarycork SL, Angrasurcor SL, Solocorcho SL",
+        "cause": "Caso Cuarteles",
+        "reason": "Personas jurídicas condenadas con Tejera; el dataset solo recoge personas."
+      },
+      {
+        "who": "Luis Pérez Fernández ('Alvise')",
+        "cause": "Investigación del Tribunal Supremo a Alvise Pérez (100.000 € de Álvaro Romillo)",
+        "reason": "Investigado en el Supremo (diligencias previas 21-may-2025; suplicatorio 14-oct-2025; auto 10-jul-2026 tras levantar el PE la inmunidad). El auto de incoación citaba estafa, apropiación indebida, blanqueo y falsedad, pero el suplicatorio se pidió solo por financiación ilegal de partidos (art. 304 bis CP) y delito electoral (art. 149 LOREG), ambos fuera de CRIMES. Entraría si se añade 'financiación ilegal de partidos' al enum (decisión del usuario; afectaría también a otros casos). SALF era agrupación de electores en las europeas de 2024 (moncloa.com 12-jul-2026), así que no procede newParties."
+      },
+      {
+        "who": "Álvaro Romillo ('CryptoSpain')",
+        "cause": "Investigación del Tribunal Supremo a Alvise Pérez (100.000 € de Álvaro Romillo)",
+        "reason": "Donante privado; investigado con Alvise por los mismos delitos fuera de CRIMES. Mismo caso que Alvise."
+      },
+      {
+        "who": "0 personas",
+        "cause": "Pieza de pagos en metálico del PSOE (Audiencia Nacional, juez Ismael Moreno)",
+        "reason": "Pieza separada secreta abierta en dic-2025; ninguna persona imputada identificada en fuentes. El PSOE como persona jurídica no está investigado en esa pieza. La gerente del PSOE (id 21), Cerdán (id 6) y Zarrías (id 20) ya figuran por la causa de Pedraz (Caso Leire Díez)."
+      },
+      {
+        "who": "0 personas",
+        "cause": "Préstamo del banco húngaro MBH a Vox",
+        "reason": "Sin causa judicial abierta: ninguna imputación ni diligencias judiciales contra cargos de Vox encontradas."
+      },
+      {
+        "who": "Partido Popular (persona jurídica)",
+        "cause": "Caso primarias de Mañueco (PP de Salamanca)",
+        "reason": "Partido como persona jurídica: no es un sospechoso persona."
+      },
+      {
+        "who": "CDC / PDeCAT (persona jurídica)",
+        "cause": "Caso del 3% (línea Pedraz, CDC)",
+        "reason": "Partido como persona jurídica: no es un sospechoso persona."
+      },
+      {
+        "who": "Pablo Iglesias",
+        "cause": "Caso Dina (Podemos)",
+        "reason": "Perjudicado; nunca imputado (el Supremo rechazó investigarlo en 2021). Villarejo, el funcionario condenado, entra por appendCauses (id 49)."
+      },
+      {
+        "who": "Alberto Pozas",
+        "cause": "Caso Dina (Podemos)",
+        "reason": "Periodista de Interviú en los hechos (2016), sin cargo público entonces: particular. Juzgado con Villarejo; la Fiscalía y la acusación retiraron los cargos tras el perdón de los ofendidos."
+      },
+      {
+        "who": "Luis Rendueles",
+        "cause": "Caso Dina (Podemos)",
+        "reason": "Periodista de Interviú, particular sin cargo público; cargos retirados tras el perdón de los ofendidos."
+      },
+      {
+        "who": "Enrique Giménez-Reyna",
+        "cause": "Caso Gescartera",
+        "reason": "Pendiente de fuentes: Imputado el 27-sep-2001 (Libertad Digital, verificado). Faltan: delito formal imputado (solo 'se le podría imputar tráfico de influencias') y fuente directa del sobreseimiento (El País 18-sep-2007 solo vía agregador losgenoveses.net: excluido del auto de apertura, recurso rechazado dic-2005)."
+      },
+      {
+        "who": "Antonio Camacho",
+        "cause": "Caso Gescartera",
+        "reason": "Pendiente de fuentes: Condena firme verificada (11 años, apropiación indebida y falsedad; AN 27-mar-2008, Supremo 2009). La causa solo entra si se fija la pieza del cargo público (Giménez-Reyna); por sí sola es un fraude privado. Fecha de la sentencia del Supremo sin confirmar."
+      },
+      {
+        "who": "José María Ruiz de la Serna",
+        "cause": "Caso Gescartera",
+        "reason": "Pendiente de fuentes: Igual que Camacho; además la pena del Supremo es ambigua (legaltoday 2010)."
+      },
+      {
+        "who": "Pilar Giménez-Reyna",
+        "cause": "Caso Gescartera",
+        "reason": "Pendiente de fuentes: Igual que Camacho (3a6m como cómplice, confirmada por el Supremo)."
+      },
+      {
+        "who": "Francisco Javier de la Sierra Flor",
+        "cause": "Caso Gescartera",
+        "reason": "Pendiente de fuentes: Rol y fecha de sentencia no verificados; depende de la pieza pública."
+      },
+      {
+        "who": "Jorge Dorribo",
+        "cause": "Caso Campeón",
+        "reason": "Pendiente de fuentes: Actor privado principal de la pieza de Lugo; estado procesal y sentencia no encontrados."
+      },
+      {
+        "who": "Eduardo Ameijide",
+        "cause": "Caso Mercasa",
+        "reason": "Pendiente de fuentes: Presidente de Mercasa 2012-2017: procesado nov-2019 y excluido del juicio por Pedraz (vozpopuli y verangola, mar-2022) -> sobreseido; faltan los delitos que se le imputaban (ninguna fuente los individualiza)."
+      },
+      {
+        "who": "Francisco Javier Pardo de Santayana",
+        "cause": "Caso Mercasa",
+        "reason": "Pendiente de fuentes: Absuelto 28-abr-2026 (verificado); falta su papel en Incatema para decidir si es actor principal o comisionista periférico (2% de los contratos)."
+      },
+      {
+        "who": "José Manuel Pardo de Santayana",
+        "cause": "Caso Mercasa",
+        "reason": "Pendiente de fuentes: Igual que su hermano; 'presidente de Incatema Consulting' solo en snippet."
+      },
+      {
+        "who": "Arturo Cortés de la Cruz",
+        "cause": "Caso Mercasa",
+        "reason": "Pendiente de fuentes: Ex-secretario general de Mercasa, procesado (vozpopuli 2022); no consta si fue juzgado y absuelto en 2026."
+      },
+      {
+        "who": "dos tenientes coroneles de Intendencia; exdirector general de Ucalsa; administrador de Tecnove",
+        "cause": "Corrupción en el Ejército de Tierra (MALE)",
+        "reason": "Pendiente de fuentes: Nombres no verificados en ninguna fuente leída (solo 'Eusebio Ramírez' en snippet). Los militares fueron condenados por un delito contra el patrimonio militar (fuera del enum); los empresarios por cohecho (2018), pena y tribunal no indicados."
+      },
+      {
+        "who": "Javier Aríztegui",
+        "cause": "Caso Bankia",
+        "reason": "Pendiente de fuentes: No consta que la Sala ordenara investigarlo: algunas fuentes lo citan y otras no. Falta el auto de 2017."
+      },
+      {
+        "who": "Cargos previos de 19 consejeros absueltos",
+        "cause": "Caso Bankia",
+        "reason": "Pendiente de fuentes: No se ha comprobado si tenían un cargo público anterior (p. ej. Agustín González, José Rafael García Fuster)."
+      },
+      {
+        "who": "Jesús Merino",
+        "cause": "Caso Gürtel",
+        "reason": "Pendiente de fuentes: Exdiputado del PP por Segovia; 3a7m firmes (tabla del Supremo). No hay desglose de delitos por persona."
+      },
+      {
+        "who": "Ricardo Galeote",
+        "cause": "Caso Gürtel",
+        "reason": "Pendiente de fuentes: Exconcejal de Estepona; 6a6m firmes. Faltan sus delitos y la militancia."
+      },
+      {
+        "who": "Carlos Clemente",
+        "cause": "Caso Gürtel",
+        "reason": "Pendiente de fuentes: Exviceconsejero de Inmigración de Madrid. La AN le impuso 5a9m y el Supremo figura con 7a9m. Faltan sus delitos."
+      },
+      {
+        "who": "José Luis Peñas, Juan José Moreno, Roberto Fernández, José Javier Nombela, Pedro Rodríguez Pendás",
+        "cause": "Caso Gürtel",
+        "reason": "Pendiente de fuentes: Exconcejales y exasesores municipales o autonómicos condenados en la primera época. Faltan sus delitos."
+      },
+      {
+        "who": "7 absueltos de la primera época (Sáenz Jiménez, Valor, Jacobo Ortega, García Moreno, Martín Sánchez, Hernández Rodríguez, Mostaza)",
+        "cause": "Caso Gürtel",
+        "reason": "Pendiente de fuentes: No se ha comprobado si tenían cargo público."
+      },
+      {
+        "who": "Cristóbal Páez",
+        "cause": "Caso Papeles de Bárcenas",
+        "reason": "Pendiente de fuentes: Exgerente del PP, absuelto por la AN (28-oct-2021) de cómplice de falsedad y delito fiscal. Falta el año de su imputación (startYear)."
+      },
+      {
+        "who": "Gonzalo Urquijo, Belén García",
+        "cause": "Caso Papeles de Bárcenas",
+        "reason": "Pendiente de fuentes: Arquitecto y socia de Unifica, condenados. Las notas solo dan iniciales, y falta saber si el Supremo mantuvo la falsedad para cada uno (9 meses por delito fiscal)."
+      },
+      {
+        "who": "Álvaro Lapuerta",
+        "cause": "Caso Papeles de Bárcenas",
+        "reason": "Pendiente de fuentes: Extesorero del PP. Causa archivada por demencia «hasta que recobre la salud»; murió en 2018. No se ha verificado su estado en esta causa."
+      },
+      {
+        "who": "Miguel Blesa",
+        "cause": "Caja Madrid y Bancaja - participaciones preferentes",
+        "reason": "Pendiente de fuentes: Andreu vio indicios de estafa (17-sep-2014). No consta el estado posterior (archivo o extinción por muerte)."
+      },
+      {
+        "who": "Francisco Espinosa (id 143), Antonio Bautista (id 144)",
+        "cause": "Caso Mediador",
+        "reason": "Pendiente de fuentes: weekly update: suspensión de la pena de 9 meses por 2 años solo en diariodeavisos (no fuente preferida); eldiario.es no la menciona. Si se confirma, añadir suspended:true. Firmeza sin confirmar."
+      },
+      {
+        "who": "teniente coronel (titular de rtvc.es 21-oct-2026)",
+        "cause": "Caso Cuarteles",
+        "reason": "Pendiente de fuentes: Identidad sin verificar; la nota del CGPJ del 10-nov-2026 solo cita dos condenados (Pedro V. J. y Ángel Ramón T. de L.), por lo que el titular probablemente confunde al teniente general. Comprobar en la próxima pasada."
+      },
+      {
+        "who": "Rubén Cruz Orive",
+        "cause": "Caso Tarjetas black",
+        "reason": "Pendiente de fuentes: STS 438/2018: 2a6m firmes (verificado). Cargo: solo El Salto dice 'diputado por IU en 1995' (sin cámara); Público solo 'nombrado a propuesta de IU'. Falta una segunda fuente del cargo y la militancia en IU durante 2003-2012."
+      },
+      {
+        "who": "Mañueco, Gómez Pastor, Martín Mira (directivos de Acuamed)",
+        "cause": "Caso Acuamed",
+        "reason": "Pendiente de fuentes: Directivos de empresa pública procesados: verificar delitos y estado de cada uno (mismo corte que Prieto en Mercasa)."
+      },
+      {
+        "who": "Manuel Iglesias, Ángel María Larumbe (exdirectivos de Defex)",
+        "cause": "Caso Defex",
+        "reason": "Pendiente de fuentes: Verificar delitos y estado de cada uno (mismo corte que Prieto/López de la Mota)."
+      },
+      {
+        "who": "16 imputados de la pieza de Lugo, incl. el alcalde de Lugo",
+        "cause": "Caso Campeón",
+        "reason": "Pendiente de fuentes: Snippet no verificado; el nivel municipal no excluye dentro de una causa nacional. Verificar imputaciones y estado."
+      },
+      {
+        "who": "Caso Hulla / Montepío del carbón",
+        "reason": "Fuera del lote nacional (regional (Asturias)): Subvención de 30,9 M€ a la residencia de Felechosa; juzgado asturiano; ningún cargo nacional ni del IRMC investigado. Fernández Villa sobreseído (abr-2024) por deterioro cognitivo; Postigo y otros 14 a juicio (Fiscalía, ago-2026). Sindicalistas/empresarios: revisar en lote regional Asturias."
+      },
+      {
+        "who": "Fondos mineros (Victorino Alonso)",
+        "reason": "Fuera del lote nacional (regional (Castilla y León)): Su causa conocida es la mina Nueva Julia (delito ambiental, fuera del enum CRIMES; AP León), sin vínculo verificado con el IRMC."
+      },
+      {
+        "who": "Caso Gürtel",
+        "reason": "Fuera del lote nacional (regional): Piezas valencianas (visita del Papa, Fitur Valencia, financiación del PP valenciano; Álvaro Pérez 'El Bigotes', absuelto en la primera época) van al lote regional; Camps (68) y Milagrosa Martínez (67) ya existen."
+      },
+      {
+        "who": "Caso del 3% (línea Pedraz: comisiones del Servicio Catalán de Salud a CDC; Boi Ruiz, Josep Maria Padrosa, Francesc Brosa, David Madí investigados 2025)",
+        "reason": "Fuera del lote nacional (regional): Contratos de la sanidad catalana (Generalitat); financiación de un partido autonómico. Caso 3% ya en el dataset (Gordó, id 104): tratar en el lote regional catalán con estos cuatro nombres."
+      },
+      {
+        "who": "Caso primarias de Mañueco (financiación ilegal del PP de Salamanca)",
+        "reason": "Fuera del lote nacional (regional/provincial): Hechos del PP provincial de Salamanca (cuotas de primarias autonómicas). Javier Iglesias (presidente provincial) e Isabel Sánchez García (gerente) imputados 2022 por financiación ilegal, delito fuera de CRIMES; estado actual sin confirmar. Revisar en el lote de Castilla y León."
       }
     ],
     "unverifiable": [
@@ -144,7 +789,9 @@
       "Caso Faffe",
       "Caso Mascarillas Canarias",
       "Caso Hidrocarburos",
-      "Caso Leire Díez"
+      "Caso Leire Díez",
+      "Caso Gescartera",
+      "Corrupción en el Ejército de Tierra (MALE)"
     ],
     "watchlist": [
       {
@@ -251,6 +898,39 @@
           130,
           135,
           141
+        ]
+      },
+      {
+        "text": "Caso Gómez de la Serna: juicio pendiente en la Audiencia Nacional (auto de 29-sep-2025).",
+        "ids": [
+          187,
+          188
+        ]
+      },
+      {
+        "text": "Caso Acuamed y Caso Defex: juicio o sentencia pendientes en la Audiencia Nacional.",
+        "ids": [
+          190,
+          191
+        ]
+      },
+      {
+        "text": "Caso Cuarteles: recurso contra la condena de 2026 (no firme).",
+        "ids": [
+          225,
+          226
+        ]
+      },
+      {
+        "text": "Caso Óscar Sánchez: nuevo auto de procesamiento al cierre de la instrucción.",
+        "ids": [
+          227
+        ]
+      },
+      {
+        "text": "Caso Dina: firmeza de la condena a Villarejo (cabe casación).",
+        "ids": [
+          49
         ]
       }
     ]

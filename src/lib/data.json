@@ -1481,16 +1481,33 @@
           "cohecho",
           "malversación"
         ]
+      },
+      {
+        "name": "Caso Dina",
+        "status": "condenado",
+        "charges": [
+          "revelación de secretos"
+        ],
+        "convictions": [
+          "revelación de secretos"
+        ],
+        "sentence": {
+          "date": "2026-05-05",
+          "prisonMonths": 42,
+          "firm": false
+        }
       }
     ],
     "court": "Audiencia Nacional",
     "startYear": 2018,
-    "lastUpdated": "2026-10-07",
-    "summary": "Juzgado en la Audiencia Nacional (6-abr a 28-jul-2026) por el espionaje a Bárcenas con fondos reservados; visto para sentencia, sin fallo a 7-oct-2026. Anticorrupción pide 19 años por cohecho, malversación, encubrimiento y contra la intimidad.",
+    "lastUpdated": "2026-12-01",
+    "summary": "Kitchen: juzgado en la AN (6-abr a 28-jul-2026) por el espionaje a Bárcenas con fondos reservados; visto para sentencia. Anticorrupción pide 19 años. Caso Dina: el 5-may-2026 la AN lo condenó a 3 años y 6 meses por revelar, como funcionario, el contenido del móvil de Dina Bousselham; no firme.",
     "sourceUrls": [
       "https://www.telecinco.es/noticias/espana/20260728/fin-juicio-caso-kitchen-cuatro-meses_18_019827260.html",
       "https://www.moncloa.com/2026/07/27/operacion-kitchen-juicio-villarejo-19-anos-3406279/",
-      "https://rtvc.es/el-juez-procesa-al-exministro-del-interior-jorge-fernandez-diaz-y-deja-fuera-a-maria-dolores-de-cospedal/"
+      "https://rtvc.es/el-juez-procesa-al-exministro-del-interior-jorge-fernandez-diaz-y-deja-fuera-a-maria-dolores-de-cospedal/",
+      "https://www.eldiario.es/politica/audiencia-nacional-condena-villarejo-tres-anos-medio-carcel-filtrar-datos-movil-dina-bousselham-periodistas_1_13196935.html",
+      "https://www.eldebate.com/espana/20260505/villarejo-condenado-3-anos-medio-carcel-revelar-contenido-movil-asesora-pablo-iglesias_414346_amp.html"
     ]
   },
   {
@@ -2460,7 +2477,8 @@
           "date": "2018-10-03",
           "prisonMonths": 54,
           "firm": true
-        }
+        },
+        "amount": 12000000
       },
       {
         "name": "Caso Bankia",
@@ -2472,12 +2490,13 @@
     ],
     "court": "Audiencia Provincial de Madrid",
     "startYear": 2015,
-    "lastUpdated": "2026-10-07",
+    "lastUpdated": "2026-12-01",
     "summary": "20-dic-2024: condenado a 4a9m y más de 2 M€ de multa por tres delitos fiscales, blanqueo y corrupción entre particulares; casación pendiente. Tarjetas black: 4,5 años firmes (Supremo, 3-oct-2018). Salida a bolsa de Bankia: absuelto (AN 2020, confirmado por el Supremo).",
     "sourceUrls": [
       "https://www.elespanol.com/espana/tribunales/20241220/justicia-condena-rodrigo-rato-exvicepresidente-economico-pp-anos-carcel-fraude-fiscal/910159133_0.html",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-de-Rodrigo-Rato-a-cuatro-anos-y-medio-de-prision-por-las--tarjetas-black-",
-      "https://www.publico.es/politica/supremo-confirma-absolucion-acusados-salida-bolsa-bankia.html"
+      "https://www.publico.es/politica/supremo-confirma-absolucion-acusados-salida-bolsa-bankia.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
     ]
   },
   {
@@ -6105,6 +6124,2050 @@
     "sourceUrls": [
       "https://www.eldiario.es/politica/juez-caso-leire-imputa-presidenta-sepi-24-personas-supuestos-amanos-contratacion-publica_1_13342324.html",
       "https://www.navarraconfidencial.com/navarra/mikel-arraras-el-penultimo-empleado-de-servinabar-imputado/"
+    ]
+  },
+  {
+    "id": 187,
+    "suspect": "Pedro Gómez de la Serna",
+    "title": "ex-diputado del PP",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Gómez de la Serna",
+        "status": "procesado",
+        "charges": [
+          "cohecho",
+          "falsedad documental",
+          "organización criminal"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-01",
+    "summary": "Imputado por la AN el 8-abr-2016 por cobrar comisiones para que empresas españolas lograran obras públicas en Argelia (480 M€ en contratos). El 29-sep-2025 el juez Pedraz lo envió a juicio; Anticorrupción pide 21 años. Sin fecha de juicio conocida.",
+    "sourceUrls": [
+      "https://www.eldiario.es/1_c0df9c",
+      "https://www.periodicodeibiza.es/noticias/nacional/2016/04/08/186340/audiencia-nacional-imputa-aristegui-serna-por-cobro-comisiones.html",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1204819"
+    ]
+  },
+  {
+    "id": 188,
+    "suspect": "Gustavo de Arístegui",
+    "title": "ex-diputado del PP y ex-embajador",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Gómez de la Serna",
+        "status": "procesado",
+        "charges": [
+          "cohecho",
+          "falsedad documental",
+          "organización criminal"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-01",
+    "summary": "Portavoz del PP en Exteriores y luego embajador. Imputado por la AN el 8-abr-2016 por comisiones de obras en Argelia (480 M€ en contratos). El 29-sep-2025 el juez Pedraz lo envió a juicio junto a su hijo; Anticorrupción pide 21 años.",
+    "sourceUrls": [
+      "https://www.eldiario.es/1_c0df9c",
+      "https://www.periodicodeibiza.es/noticias/nacional/2016/04/08/186340/audiencia-nacional-imputa-aristegui-serna-por-cobro-comisiones.html",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1204819"
+    ]
+  },
+  {
+    "id": 189,
+    "suspect": "José Blanco",
+    "title": "ex-Ministro de Fomento",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Campeón",
+        "status": "sobreseido",
+        "charges": [
+          "cohecho",
+          "tráfico de influencias"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2011,
+    "lastUpdated": "2026-12-01",
+    "summary": "El Supremo asumió la causa el 28-dic-2011 por indicios de cohecho y tráfico de influencias en la Operación Campeón. Descartado el cohecho, la Sala de lo Penal archivó el tráfico de influencias en jul-2013: mediar para una reunión no encaja en el delito.",
+    "sourceUrls": [
+      "https://noticias.juridicas.com/actualidad/noticias/2973-el-tribunal-supremo-archiva-las-actuaciones-por-trafico-de-influencias-contra-jose-blanco-por-el-caso-campeon/",
+      "https://valenciaplaza.com/valenciaplaza/nacional/el-tribunal-supremo-investigara-a-jose-blanco-por-la-operacion-campeon",
+      "https://laadministracionaldia.inap.es/noticia.asp?id=1056920"
+    ]
+  },
+  {
+    "id": 190,
+    "suspect": "Arcadio Mateo del Puerto",
+    "title": "ex-director general de Acuamed",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Acuamed",
+        "status": "procesado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "cohecho",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-01",
+    "summary": "Director general de la sociedad estatal Acuamed desde 2012. En prisión provisional en ene-2016 por amaño de obras hidráulicas. Procesado el 25-abr-2023 con otras 41 personas; la AN rechazó los recursos en dic-2023. Sin fecha de juicio conocida.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-de-la-Audiencia-Nacional-procesa-a-42-personas-por-la-adjudicacion-y-ejecucion-irregular-de-obras-hidraulicas-y-medioambientales-en-el--caso-Acuamed-",
+      "https://www.publico.es/politica/juez-dicta-prision-incondicional-maximos-responsables-acuamed-constructor.amp.html",
+      "https://www.vozpopuli.com/espana/audiencia-recursos-acuamed-banquillo-malversacion.html"
+    ]
+  },
+  {
+    "id": 191,
+    "suspect": "José Ignacio Encinas Charro",
+    "title": "ex-presidente de Defex",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Defex",
+        "status": "procesado",
+        "charges": [
+          "malversación",
+          "apropiación indebida",
+          "blanqueo de capitales",
+          "falsedad documental",
+          "organización criminal"
+        ],
+        "amount": 41464729
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2014,
+    "lastUpdated": "2026-12-01",
+    "summary": "Presidente de la empresa pública Defex. En prisión jul-sep-2014. Procesado en jul-2018 por 41,5 M€ en comisiones del contrato de material policial con Angola; juicio oral abierto el 20-may-2019. Anticorrupción pide 50 años. Sin sentencia constatada a 1-dic-2026.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-abre-juicio-oral-a-Defex-y-a-su-excupula-directiva-por-los-contratos-de-material-policial-con-Angola",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-ve-indicios-para-juzgar-a-27-personas-y-a-la-sociedad-Defex-por-los-contratos-de-Angola",
+      "https://www.elindependiente.com/politica/2018/07/13/juez-procesa-27-investigados-caso-defex-angola/",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1132241"
+    ]
+  },
+  {
+    "id": 192,
+    "suspect": "María Jesús Prieto Jiménez",
+    "title": "ex-secretaria general de Mercasa",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Mercasa",
+        "status": "absuelto",
+        "charges": [
+          "malversación",
+          "blanqueo de capitales",
+          "falsedad documental",
+          "organización criminal"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2019,
+    "lastUpdated": "2026-12-01",
+    "summary": "Directiva de la empresa pública Mercasa. El juez propuso juzgarla en nov-2019 por comisiones en el mercado mayorista de Luanda (Angola). Absuelta con los otros 14 acusados por la Sección Cuarta de la AN el 28-abr-2026; recurrible.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-15-acusados-de-pagar-comisiones-para-obtener-contratos-a-favor-de-Mercasa-para-construir-un-mercado-en-Luanda--Angola-",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-propone-juzgar-a-20-personas-y-a-la-empresa-publica-Mercasa-por-los-contratos-para-la-construccion-de-un-mercado-mayorista-en-Luanda--Angola-",
+      "https://www.vozpopuli.com/espana/mercasa-expresidente-ameijide.html",
+      "https://www.bolsamania.com/noticias/empresas/economia--anticorrupcion-pide-8-anos-por-malversacion-y-6-por-organizacion-criminal-por-mordidas-de-mercasa-en-angola--8008262.html"
+    ]
+  },
+  {
+    "id": 193,
+    "suspect": "César Alierta",
+    "title": "ex-presidente de Tabacalera",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tabacalera",
+        "status": "absuelto",
+        "charges": [
+          "uso de información privilegiada"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2003,
+    "lastUpdated": "2026-12-01",
+    "summary": "Acusado de comprar y vender acciones de Tabacalera en 1997, cuando la presidía y era mayoritariamente estatal. Querella admitida en jun-2003. La Audiencia de Madrid lo absolvió por prescripción (2009) y el Supremo lo confirmó (dic-2010).",
+    "sourceUrls": [
+      "https://www.legaltoday.com/practica-juridica/derecho-penal/penal/la-prescripcion-se-debia-a-que-habian-transcurrido-mas-de-cinco-anos-desde-que-se-materializo-el-delito-hasta-que-se-admitio-a-tramite-la-querella-2011-01-13/",
+      "https://www.euribor.com.es/2010/12/22/alierta-culpable-pero-inocente/?amp=1"
+    ]
+  },
+  {
+    "id": 194,
+    "suspect": "Luis Javier Placer",
+    "title": "sobrino de César Alierta",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tabacalera",
+        "status": "absuelto",
+        "charges": [
+          "uso de información privilegiada"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2003,
+    "lastUpdated": "2026-12-01",
+    "summary": "Coacusado con su tío César Alierta por la compraventa de acciones de Tabacalera en 1997. Absuelto por prescripción en la Audiencia de Madrid (2009); el Supremo confirmó la absolución (dic-2010).",
+    "sourceUrls": [
+      "https://www.legaltoday.com/practica-juridica/derecho-penal/penal/la-prescripcion-se-debia-a-que-habian-transcurrido-mas-de-cinco-anos-desde-que-se-materializo-el-delito-hasta-que-se-admitio-a-tramite-la-querella-2011-01-13/",
+      "https://www.euribor.com.es/2010/12/22/alierta-culpable-pero-inocente/?amp=1"
+    ]
+  },
+  {
+    "id": 195,
+    "suspect": "Rafael Vera",
+    "title": "ex-Secretario de Estado de Seguridad",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Fondos reservados",
+        "status": "condenado",
+        "charges": [
+          "malversación"
+        ],
+        "convictions": [
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2004-10-18",
+          "prisonMonths": 84,
+          "disqualificationMonths": 216,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 1994,
+    "lastUpdated": "2026-12-01",
+    "summary": "Administrador de hecho de los fondos reservados de Interior. La Audiencia de Madrid lo condenó el 21-ene-2002 a 7 años y 18 de inhabilitación por malversación continuada (141 M de pesetas para sí); el Supremo lo confirmó en oct-2004. Pidió la baja en el PSOE.",
+    "sourceUrls": [
+      "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+      "https://www.libertaddigital.com/nacional/el-supremo-confirma-los-7-anos-de-carcel-para-vera-por-el-uso-irregular-de-los-fondos-reservados-1276235515/",
+      "https://lahemerotecadelbuitre.com/piezas/caso-fondos-reservados-la-audiencia-absuelve-a-los-ex-ministros-barrionuevo-y-corcuera-pero-machaca-a-rafael-vera/",
+      "https://hj.tribunalconstitucional.es/HJ/es/Resolucion/GetDocumentResolucion/6908"
+    ]
+  },
+  {
+    "id": 196,
+    "suspect": "José María Rodríguez Colorado",
+    "title": "ex-director general de la Policía",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Fondos reservados",
+        "status": "condenado",
+        "charges": [
+          "malversación"
+        ],
+        "convictions": [
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2004-10-18",
+          "prisonMonths": 72,
+          "disqualificationMonths": 180,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 1994,
+    "lastUpdated": "2026-12-01",
+    "summary": "Condenado por la Audiencia de Madrid el 21-ene-2002 a 6 años de prisión y 15 de inhabilitación por malversación de fondos reservados de Interior; el Supremo confirmó la pena en oct-2004.",
+    "sourceUrls": [
+      "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+      "https://www.libertaddigital.com/nacional/el-supremo-confirma-los-7-anos-de-carcel-para-vera-por-el-uso-irregular-de-los-fondos-reservados-1276235515/",
+      "https://lahemerotecadelbuitre.com/piezas/caso-fondos-reservados-la-audiencia-absuelve-a-los-ex-ministros-barrionuevo-y-corcuera-pero-machaca-a-rafael-vera/",
+      "https://hj.tribunalconstitucional.es/HJ/es/Resolucion/GetDocumentResolucion/6908"
+    ]
+  },
+  {
+    "id": 197,
+    "suspect": "Julián Sancristóbal",
+    "title": "ex-director de la Seguridad del Estado",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Fondos reservados",
+        "status": "condenado",
+        "charges": [
+          "malversación"
+        ],
+        "convictions": [
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2002-01-21",
+          "prisonMonths": 48,
+          "disqualificationMonths": 120,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Madrid",
+    "startYear": 1994,
+    "lastUpdated": "2026-12-01",
+    "summary": "Condenado por la Audiencia de Madrid el 21-ene-2002 a 4 años de prisión y 10 de inhabilitación por malversación de fondos reservados, rebajados tras devolver 66 M de pesetas. No recurrió; el Supremo confirmó las penas del resto en oct-2004.",
+    "sourceUrls": [
+      "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+      "https://www.libertaddigital.com/nacional/el-supremo-confirma-los-7-anos-de-carcel-para-vera-por-el-uso-irregular-de-los-fondos-reservados-1276235515/",
+      "https://lahemerotecadelbuitre.com/piezas/caso-fondos-reservados-la-audiencia-absuelve-a-los-ex-ministros-barrionuevo-y-corcuera-pero-machaca-a-rafael-vera/",
+      "https://hj.tribunalconstitucional.es/HJ/es/Resolucion/GetDocumentResolucion/6908"
+    ]
+  },
+  {
+    "id": 198,
+    "suspect": "José Barrionuevo",
+    "title": "ex-Ministro del Interior",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Fondos reservados",
+        "status": "absuelto",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Madrid",
+    "startYear": 1994,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ministro del Interior del PSOE y diputado por su lista de Madrid. Juzgado por el uso de los fondos reservados de Interior: la Audiencia de Madrid lo absolvió el 21-ene-2002 por no constar que conociera y consintiera las sustracciones.",
+    "sourceUrls": [
+      "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+      "https://lahemerotecadelbuitre.com/piezas/caso-fondos-reservados-la-audiencia-absuelve-a-los-ex-ministros-barrionuevo-y-corcuera-pero-machaca-a-rafael-vera/",
+      "https://hj.tribunalconstitucional.es/HJ/es/Resolucion/GetDocumentResolucion/6908",
+      "https://www.boe.es/boe/dias/1993/05/11/pdfs/A13981-14076.pdf"
+    ]
+  },
+  {
+    "id": 199,
+    "suspect": "José Luis Corcuera",
+    "title": "ex-Ministro del Interior",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Fondos reservados",
+        "status": "absuelto",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 1994,
+    "lastUpdated": "2026-12-01",
+    "summary": "Juzgado por el uso de los fondos reservados de Interior. Absuelto por la Audiencia de Madrid el 21-ene-2002; el Supremo rechazó en oct-2004 el recurso de la acusación popular que pedía su condena.",
+    "sourceUrls": [
+      "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+      "https://www.libertaddigital.com/nacional/el-supremo-confirma-los-7-anos-de-carcel-para-vera-por-el-uso-irregular-de-los-fondos-reservados-1276235515/",
+      "https://lahemerotecadelbuitre.com/piezas/caso-fondos-reservados-la-audiencia-absuelve-a-los-ex-ministros-barrionuevo-y-corcuera-pero-machaca-a-rafael-vera/",
+      "https://hj.tribunalconstitucional.es/HJ/es/Resolucion/GetDocumentResolucion/6908",
+      "https://www.publico.es/politica/exministro-corcuera-da-baja-del.html"
+    ]
+  },
+  {
+    "id": 200,
+    "suspect": "Francisco Álvarez",
+    "title": "ex-jefe del Mando Único de la Lucha Contraterrorista",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Fondos reservados",
+        "status": "absuelto",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 1994,
+    "lastUpdated": "2026-12-01",
+    "summary": "Condenado por la Audiencia de Madrid el 21-ene-2002 a 11 meses por malversación de fondos reservados; el Supremo lo absolvió en oct-2004.",
+    "sourceUrls": [
+      "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+      "https://www.libertaddigital.com/nacional/el-supremo-confirma-los-7-anos-de-carcel-para-vera-por-el-uso-irregular-de-los-fondos-reservados-1276235515/",
+      "https://hj.tribunalconstitucional.es/HJ/es/Resolucion/GetDocumentResolucion/6908"
+    ]
+  },
+  {
+    "id": 201,
+    "suspect": "Juan Ignacio López Rodríguez",
+    "title": "ex-gobernador civil de Vizcaya",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Fondos reservados",
+        "status": "absuelto",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 1994,
+    "lastUpdated": "2026-12-01",
+    "summary": "Condenado por la Audiencia de Madrid el 21-ene-2002 a 10 meses por malversación de fondos reservados; el Supremo lo absolvió en oct-2004.",
+    "sourceUrls": [
+      "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+      "https://www.libertaddigital.com/nacional/el-supremo-confirma-los-7-anos-de-carcel-para-vera-por-el-uso-irregular-de-los-fondos-reservados-1276235515/",
+      "https://hj.tribunalconstitucional.es/HJ/es/Resolucion/GetDocumentResolucion/6908"
+    ]
+  },
+  {
+    "id": 202,
+    "suspect": "Miguel Blesa",
+    "title": "ex-Presidente de Caja Madrid",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2017-02-23",
+          "prisonMonths": 72,
+          "firm": false
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2014,
+    "lastUpdated": "2026-12-01",
+    "summary": "Tarjetas black: la AN le condenó a 6 años por apropiación indebida (23-feb-2017). Murió el 19-jul-2017, antes del recurso ante el Supremo: su responsabilidad penal se extinguió y la condena nunca fue firme; sus herederos responden civilmente.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-",
+      "https://www.bolsamania.com/noticias_print/mercados/economia--el-tribunal-supremo-condena-al-fallecido-blesa-a-responder-con-sus-bienes-por-el-uso-de-la-tarjeta-black--2986188.html",
+      "https://www.publico.es/economia/cronologia-caso-tarjetas-black.html"
+    ]
+  },
+  {
+    "id": 203,
+    "suspect": "Ildefonso Sánchez Barcoj",
+    "title": "ex-director financiero de Caja Madrid",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 11,
+          "firm": true
+        },
+        "amount": 12000000
+      },
+      {
+        "name": "Caso Bankia",
+        "status": "absuelto",
+        "charges": [
+          "estafa"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Tarjetas black: la AN le condenó a 2a6m como cómplice (23-feb-2017); el Supremo lo rebajó a un año menos un día por apropiación indebida continuada (3-oct-2018, firme). Salida a bolsa de Bankia: absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-de-Rodrigo-Rato-a-cuatro-anos-y-medio-de-prision-por-las--tarjetas-black-",
+      "https://www.elindependiente.com/politica/2018/10/03/lopez-madrid-spottorno-otros-condenados-firme-black/amp/",
+      "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia"
+    ]
+  },
+  {
+    "id": 204,
+    "suspect": "José Antonio Moral Santín",
+    "title": "ex-vicepresidente de Caja Madrid, consejero por IU y ex-diputado de la Asamblea de Madrid",
+    "categories": [
+      "institucional",
+      "partido"
+    ],
+    "party": "iu",
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 48,
+          "firm": true
+        },
+        "amount": 12000000
+      },
+      {
+        "name": "Caso Bankia",
+        "status": "absuelto",
+        "charges": [
+          "estafa"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Tarjetas black: 4 años de prisión por apropiación indebida, confirmados por el Supremo (3-oct-2018, firme). IU le suspendió de afiliación. Salida a bolsa de Bankia: absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
+    "sourceUrls": [
+      "https://www.elindependiente.com/politica/2018/10/03/lopez-madrid-spottorno-otros-condenados-firme-black/amp/",
+      "https://www.publico.es/economia/cronologia-caso-tarjetas-black.html",
+      "https://www.eldiario.es/politica/iucm-psm-santin-antonio-romero_1_5112917.amp.html",
+      "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia",
+      "https://www.libertaddigital.com/espana/2022-10-28/supremo-confirma-absolucion-rato-otros-33-acusados-salida-bolsa-bankia-6948133/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 205,
+    "suspect": "Ramón Espinar Gallego",
+    "title": "ex-presidente de la Asamblea de Madrid, ex-consejero regional y ex-consejero de Caja Madrid",
+    "categories": [
+      "gobierno",
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 11,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Alcalde de Leganés, presidente de la Asamblea y consejero de la Comunidad de Madrid; militante del PSOE y consejero de Caja Madrid. Tarjetas black: la AN le condenó a un año (23-feb-2017); el Supremo lo rebajó a un año menos un día (3-oct-2018, firme). Murió el 3-sep-2026.",
+    "sourceUrls": [
+      "https://www.elindependiente.com/politica/2018/10/03/lopez-madrid-spottorno-otros-condenados-firme-black/amp/",
+      "https://www.eldebate.com/obituarios/20260903/socialista-vieja-politica_455134_amp.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-",
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.eldiario.es/politica/sanchez-psoe-socialista-caja-madrid_1_4609240.amp.html",
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf"
+    ]
+  },
+  {
+    "id": 206,
+    "suspect": "Estanislao Rodríguez-Ponga",
+    "title": "ex-Secretario de Estado de Hacienda y ex-consejero de Caja Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 38,
+          "firm": true
+        },
+        "amount": 12000000
+      },
+      {
+        "name": "Caso Bankia",
+        "status": "absuelto",
+        "charges": [
+          "estafa"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Tarjetas black: 3a2m de prisión por apropiación indebida; el Supremo mantuvo la pena (3-oct-2018, firme). Salida a bolsa de Bankia: absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
+    "sourceUrls": [
+      "https://www.elindependiente.com/politica/2018/10/03/lopez-madrid-spottorno-otros-condenados-firme-black/amp/",
+      "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia",
+      "https://www.libertaddigital.com/espana/2022-10-28/supremo-confirma-absolucion-rato-otros-33-acusados-salida-bolsa-bankia-6948133/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 207,
+    "suspect": "Rafael Spottorno",
+    "title": "ex-jefe de la Casa del Rey y ex-consejero de Caja Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 24,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Tarjetas black: su causa fue archivada y reabierta por la AN; condenado a 2 años por apropiación indebida, pena que el Supremo mantuvo (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.elindependiente.com/politica/2018/10/03/lopez-madrid-spottorno-otros-condenados-firme-black/amp/",
+      "https://www.publico.es/economia/cronologia-caso-tarjetas-black.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 208,
+    "suspect": "Virgilio Zapatero",
+    "title": "ex-Ministro de Relaciones con las Cortes y ex-vicepresidente de Caja Madrid",
+    "categories": [
+      "gobierno",
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 4,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Tarjetas black: la AN le condenó a 8 meses; el Supremo rebajó la pena a 4 meses por apropiación indebida (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.elindependiente.com/politica/2018/10/03/lopez-madrid-spottorno-otros-condenados-firme-black/amp/",
+      "https://www.publico.es/economia/cronologia-caso-tarjetas-black.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-",
+      "https://www.menorca.info/actualidad/nacional/2014/10/14/1482144/psoe-echa-militantes-tarjetas-opacas-entre-ellos-virgilio-zapatero-1.html"
+    ]
+  },
+  {
+    "id": 209,
+    "suspect": "José Manuel Fernández Norniella",
+    "title": "ex-Secretario de Estado de Comercio y ex-consejero de Bankia",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 11,
+          "firm": true
+        },
+        "amount": 12000000
+      },
+      {
+        "name": "Caso Bankia",
+        "status": "absuelto",
+        "charges": [
+          "estafa"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Tarjetas black: un año menos un día de prisión por apropiación indebida, firme tras la sentencia del Supremo (3-oct-2018). Salida a bolsa de Bankia: absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
+    "sourceUrls": [
+      "https://www.elindependiente.com/politica/2018/10/03/lopez-madrid-spottorno-otros-condenados-firme-black/amp/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-34-acusados-en-el-juicio-por-la-salida-a-Bolsa-de-Bankia",
+      "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia",
+      "https://www.libertaddigital.com/espana/2022-10-28/supremo-confirma-absolucion-rato-otros-33-acusados-salida-bolsa-bankia-6948133/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 210,
+    "suspect": "Ricardo Romero de Tejada",
+    "title": "ex-alcalde de Majadahonda, ex-secretario general del PP de Madrid y ex-consejero de Caja Madrid",
+    "categories": [
+      "institucional",
+      "partido"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 11,
+          "firm": true
+        },
+        "amount": 12000000
+      },
+      {
+        "name": "Caso Bankia",
+        "status": "absuelto",
+        "charges": [
+          "estafa"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Tarjetas black: un año menos un día de prisión por apropiación indebida, firme tras la sentencia del Supremo (3-oct-2018). Salida a bolsa de Bankia: absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
+    "sourceUrls": [
+      "https://www.bolsamania.com/noticias/justicia/listado-de-condenados-en-firme-por-el-supremo-por-el-caso-de-las-tarjetas-black-en-bankia-y-caja-madrid-parte-2--3520606.html",
+      "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia",
+      "https://www.libertaddigital.com/espana/2022-10-28/supremo-confirma-absolucion-rato-otros-33-acusados-salida-bolsa-bankia-6948133/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-",
+      "https://www.elindependiente.com/espana/2025/07/23/hacienda-indaga-si-equipo-economico-desvio-fondos-a-una-empresa-de-romero-de-tejada-exsecretario-del-pp-madrileno/amp/",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black"
+    ]
+  },
+  {
+    "id": 211,
+    "suspect": "Jesús Pedroche",
+    "title": "ex-presidente de la Asamblea de Madrid, ex-consejero regional y ex-consejero de Caja Madrid",
+    "categories": [
+      "gobierno",
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 10,
+          "firm": true
+        },
+        "amount": 12000000
+      },
+      {
+        "name": "Caso Bankia",
+        "status": "absuelto",
+        "charges": [
+          "estafa"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Tarjetas black: 10 meses de prisión por apropiación indebida, firme tras la sentencia del Supremo (3-oct-2018). Salida a bolsa de Bankia: absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
+    "sourceUrls": [
+      "https://www.bolsamania.com/noticias/justicia/listado-de-condenados-en-firme-por-el-supremo-por-el-caso-de-las-tarjetas-black-en-bankia-y-caja-madrid-parte-2--3520606.html",
+      "https://nuevecuatrouno.com/2018/10/04/jesus-pedroche-actualmente-la-unir-condenado-por-las-tarjetas-black/",
+      "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia",
+      "https://www.libertaddigital.com/espana/2022-10-28/supremo-confirma-absolucion-rato-otros-33-acusados-salida-bolsa-bankia-6948133/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 212,
+    "suspect": "Beltrán Gutiérrez Moliner",
+    "title": "ex-gerente del PP de Madrid y ex-miembro de la Comisión de Control de Caja Madrid",
+    "categories": [
+      "partido"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 8,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Tarjetas black: 8 meses de prisión por apropiación indebida; el Supremo mantuvo la condena (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.elindependiente.com/politica/2018/10/03/lopez-madrid-spottorno-otros-condenados-firme-black/amp/",
+      "https://www.bolsamania.com/noticias/justicia/listado-de-condenados-en-firme-por-el-supremo-por-el-caso-de-las-tarjetas-black-en-bankia-y-caja-madrid-parte-2--3520606.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 213,
+    "suspect": "José Luis Olivas",
+    "title": "ex-presidente de la Generalitat Valenciana y ex-vicepresidente de Bankia",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Bankia",
+        "status": "absuelto",
+        "charges": [
+          "estafa"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex-presidente de la Generalitat Valenciana. Salida a bolsa de Bankia (estafa a inversores y falsedad contable): absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
+    "sourceUrls": [
+      "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-34-acusados-en-el-juicio-por-la-salida-a-Bolsa-de-Bankia",
+      "https://www.libertaddigital.com/espana/2022-10-28/supremo-confirma-absolucion-rato-otros-33-acusados-salida-bolsa-bankia-6948133/",
+      "https://www.legaltoday.com/rincon-de-reuters/la-audiencia-investigara-a-rato-y-otros-ex-directivos-de-bankia-2012-07-05/",
+      "https://www.libertaddigital.com/libremercado/2012-05-22/olivas-tres-decadas-de-politico-banquero-1276459262/"
+    ]
+  },
+  {
+    "id": 214,
+    "suspect": "Francisco Verdú",
+    "title": "ex-vicepresidente de Bankia",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Bankia",
+        "status": "absuelto",
+        "charges": [
+          "estafa"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Salida a bolsa de Bankia (estafa a inversores y falsedad contable): absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
+    "sourceUrls": [
+      "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-34-acusados-en-el-juicio-por-la-salida-a-Bolsa-de-Bankia",
+      "https://www.elindependiente.com/espana/2022/10/28/el-supremo-ratifica-la-absolucion-de-rato-y-el-resto-de-los-acusados-por-la-salida-a-bolsa-de-bankia/amp/"
+    ]
+  },
+  {
+    "id": 215,
+    "suspect": "Ángel Acebes",
+    "title": "ex-Ministro del Interior, diputado del PP y ex-consejero de BFA-Bankia",
+    "categories": [
+      "gobierno",
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Bankia",
+        "status": "absuelto",
+        "charges": [
+          "estafa"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Salida a bolsa de Bankia: procesado como miembro de las comisiones de auditoría de BFA; absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
+    "sourceUrls": [
+      "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia",
+      "https://avilared.com/archive/26336/angel-acebes-y-agustin-gonzalez-procesados-en-el-caso-bankia",
+      "https://www.libertaddigital.com/nacional/el-regreso-de-acebes-a-la-actividad-parlamentaria-1276394785/",
+      "https://www.libertaddigital.com/espana/2022-10-28/supremo-confirma-absolucion-rato-otros-33-acusados-salida-bolsa-bankia-6948133/"
+    ]
+  },
+  {
+    "id": 216,
+    "suspect": "Miguel Ángel Fernández Ordóñez",
+    "title": "ex-Gobernador del Banco de España",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Bankia",
+        "status": "sobreseido",
+        "charges": [
+          "estafa"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-01",
+    "summary": "Salida a bolsa de Bankia: investigado por orden de la Sala de lo Penal de la AN (feb-2017); la Sala ratificó el 15-sep-2017 que no fuera a juicio, al entender que la supervisión no era cooperación delictiva.",
+    "sourceUrls": [
+      "https://www.eldiario.es/economia/audiencia-nacional-bankia-espana-cnmv_1_3195632.amp.html",
+      "https://www.publico.es/economia/cronologia-proceso-judicial-salida-bolsa-bankia.html",
+      "https://www.bankinter.com/blog/lo-ultimo/andreu-cita-fernandez-ordonez-julio-segura-restoy-entre-marzo-para-declarar-por-caso-bankia"
+    ]
+  },
+  {
+    "id": 217,
+    "suspect": "Fernando Restoy",
+    "title": "ex-Subgobernador del Banco de España",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Bankia",
+        "status": "sobreseido",
+        "charges": [
+          "estafa"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-01",
+    "summary": "Salida a bolsa de Bankia: investigado por orden de la Sala de lo Penal de la AN (feb-2017); la Sala ratificó el 15-sep-2017 que no fuera a juicio, al entender que la supervisión no era cooperación delictiva.",
+    "sourceUrls": [
+      "https://www.eldiario.es/economia/audiencia-nacional-bankia-espana-cnmv_1_3195632.amp.html",
+      "https://www.publico.es/economia/cronologia-proceso-judicial-salida-bolsa-bankia.html",
+      "https://www.bankinter.com/blog/lo-ultimo/andreu-cita-fernandez-ordonez-julio-segura-restoy-entre-marzo-para-declarar-por-caso-bankia"
+    ]
+  },
+  {
+    "id": 218,
+    "suspect": "Julio Segura",
+    "title": "ex-Presidente de la CNMV",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Bankia",
+        "status": "sobreseido",
+        "charges": [
+          "estafa"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-01",
+    "summary": "Salida a bolsa de Bankia: investigado por orden de la Sala de lo Penal de la AN (feb-2017); la Sala ratificó el 15-sep-2017 que no fuera a juicio, al entender que la ley penal no castiga la inacción del supervisor.",
+    "sourceUrls": [
+      "https://www.eldiario.es/economia/audiencia-nacional-bankia-espana-cnmv_1_3195632.amp.html",
+      "https://www.publico.es/economia/cronologia-proceso-judicial-salida-bolsa-bankia.html",
+      "https://www.bankinter.com/blog/lo-ultimo/andreu-cita-fernandez-ordonez-julio-segura-restoy-entre-marzo-para-declarar-por-caso-bankia"
+    ]
+  },
+  {
+    "id": 219,
+    "suspect": "Francisco Correa",
+    "title": "cabecilla de la trama Gürtel",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Gürtel",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "prevaricación",
+          "falsedad documental",
+          "malversación",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "cohecho",
+          "prevaricación",
+          "falsedad documental",
+          "malversación",
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2020-10-14",
+          "prisonMonths": 612,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2009,
+    "lastUpdated": "2026-12-01",
+    "summary": "Gürtel, primera época: la AN le condenó a 51a11m (may-2018); el Supremo fijó 51 años (14-oct-2020, firme). Pieza AENA (Fitur 2001-02): 6a9m en la AN (27-may-2019), rebajados por el Supremo a 6a3m (2021).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+      "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
+      "https://www.publico.es/politica/condenas-delitos-sentencia-guertel.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-lineas-generales-de-la-sentencia-de-la-Audiencia-Nacional-relativa-a-la-pieza-del-caso-Gurtel-que-investigo-contratos-irregulares-de-AENA",
+      "https://valenciaplaza.com/valenciaplaza/la-audiencia-nacional-condena-a-6-anos-y-9-meses-de-carcel-a-correa-por-la-trama-gurtel"
+    ]
+  },
+  {
+    "id": 220,
+    "suspect": "Pablo Crespo",
+    "title": "número dos de la trama Gürtel y ex-secretario de organización del PP de Galicia",
+    "categories": [
+      "entorno"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Gürtel",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "falsedad documental",
+          "malversación"
+        ],
+        "convictions": [
+          "cohecho",
+          "falsedad documental",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2020-10-14",
+          "prisonMonths": 440,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2009,
+    "lastUpdated": "2026-12-01",
+    "summary": "Gürtel, primera época: la AN le condenó a 37a6m (may-2018) por asociación ilícita, fraude, cohecho, falsedad y malversación; el Supremo fijó 36a8m (14-oct-2020, firme).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+      "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
+      "https://www.publico.es/politica/condenas-delitos-sentencia-guertel.html",
+      "https://www.elindependiente.com/politica/2017/04/02/pablo-crespo-los-secretarios-generales-del-pp-conocian-perfectamente-lo-hacia-barcenas/amp/"
+    ]
+  },
+  {
+    "id": 221,
+    "suspect": "Guillermo Ortega",
+    "title": "ex-alcalde de Majadahonda",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Gürtel",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "malversación",
+          "prevaricación",
+          "blanqueo de capitales",
+          "falsedad documental",
+          "fraude a la Hacienda Pública"
+        ],
+        "convictions": [
+          "cohecho",
+          "malversación",
+          "prevaricación",
+          "blanqueo de capitales",
+          "falsedad documental",
+          "fraude a la Hacienda Pública"
+        ],
+        "sentence": {
+          "date": "2020-10-14",
+          "prisonMonths": 483,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2009,
+    "lastUpdated": "2026-12-01",
+    "summary": "Gürtel, primera época: la AN le condenó a 38a3m (may-2018) por asociación ilícita, cohecho, fraude, malversación, prevaricación, blanqueo, falsedad y delito fiscal; el Supremo fijó 40a3m (14-oct-2020, firme).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+      "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
+      "https://www.publico.es/politica/condenas-delitos-sentencia-guertel.html",
+      "https://www.eldiario.es/politica/gurtel-empresario-correa-politicos-pp_1_2106205.html"
+    ]
+  },
+  {
+    "id": 222,
+    "suspect": "Jesús Sepúlveda",
+    "title": "ex-alcalde de Pozuelo de Alarcón y ex-senador",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Gürtel",
+        "status": "condenado",
+        "charges": [
+          "blanqueo de capitales",
+          "falsedad documental",
+          "cohecho",
+          "prevaricación",
+          "tráfico de influencias",
+          "malversación"
+        ],
+        "convictions": [
+          "blanqueo de capitales",
+          "falsedad documental",
+          "cohecho",
+          "prevaricación",
+          "tráfico de influencias",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2020-10-14",
+          "prisonMonths": 172,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2009,
+    "lastUpdated": "2026-12-01",
+    "summary": "Gürtel, primera época: la AN le condenó a 14a4m (may-2018) por blanqueo, falsedad, cohecho, fraude, prevaricación, tráfico de influencias y malversación; el Supremo mantuvo la pena (14-oct-2020, firme). Dimitió como alcalde en 2009.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+      "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
+      "https://www.publico.es/politica/condenas-delitos-sentencia-guertel.html",
+      "https://www.eldiario.es/politica/gurtel-empresario-correa-politicos-pp_1_2106205.html",
+      "https://www.publico.es/actualidad/dimiten-alcaldes-arganda-pozuelo-implicacion-caso-guertel.html"
+    ]
+  },
+  {
+    "id": 223,
+    "suspect": "Ángel López de la Mota",
+    "title": "ex-director de Comunicación de AENA",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Gürtel",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "prevaricación"
+        ],
+        "convictions": [
+          "cohecho",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2021-07-28",
+          "prisonMonths": 60,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Pieza AENA de Gürtel (22 contratos, Fitur 2001-02): la AN le condenó a 5 años por cohecho pasivo, prevaricación y fraude (27-may-2019); el Supremo mantuvo la pena (2021, firme).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-lineas-generales-de-la-sentencia-de-la-Audiencia-Nacional-relativa-a-la-pieza-del-caso-Gurtel-que-investigo-contratos-irregulares-de-AENA",
+      "https://valenciaplaza.com/valenciaplaza/la-audiencia-nacional-condena-a-6-anos-y-9-meses-de-carcel-a-correa-por-la-trama-gurtel",
+      "https://www.bankinter.com/blog/lo-ultimo/correa-condenado-casi-anos-carcel-por-las-irregularidades-con-aena",
+      "https://www.deia.eus/politica/2021/09/02/confirman-pena-6-anos-carcel-1936804.html"
+    ]
+  },
+  {
+    "id": 224,
+    "suspect": "José María Gavari",
+    "title": "ex-empleado de Centros Logísticos Aeroportuarios (AENA)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Gürtel",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "prevaricación"
+        ],
+        "convictions": [
+          "cohecho",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2021-07-28",
+          "prisonMonths": 60,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Pieza AENA de Gürtel (22 contratos, Fitur 2001-02): la AN le condenó a 5 años por cohecho pasivo, prevaricación y fraude (27-may-2019); el Supremo mantuvo la pena (2021, firme).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-lineas-generales-de-la-sentencia-de-la-Audiencia-Nacional-relativa-a-la-pieza-del-caso-Gurtel-que-investigo-contratos-irregulares-de-AENA",
+      "https://valenciaplaza.com/valenciaplaza/la-audiencia-nacional-condena-a-6-anos-y-9-meses-de-carcel-a-correa-por-la-trama-gurtel",
+      "https://www.bankinter.com/blog/lo-ultimo/correa-condenado-casi-anos-carcel-por-las-irregularidades-con-aena",
+      "https://www.deia.eus/politica/2021/09/02/confirman-pena-6-anos-carcel-1936804.html"
+    ]
+  },
+  {
+    "id": 225,
+    "suspect": "Pedro Vázquez Jarava",
+    "title": "teniente general de la Guardia Civil, ex-subdirector general de Apoyo",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Cuarteles",
+        "status": "condenado",
+        "charges": [
+          "cohecho"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2026-11-10",
+          "prisonMonths": 12,
+          "disqualificationMonths": 12,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Madrid",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-01",
+    "summary": "Subdirector general de Apoyo de la Guardia Civil en 2016-2017, investigado desde 2023 por obras en cuarteles adjudicadas a 'Mon'. Tras el veredicto de un jurado (oct-2026), la Audiencia Provincial de Madrid lo condenó (nota del 10-nov-2026) a 1 año de prisión por cohecho. No firme.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/La-Audiencia-de-Madrid-condena-por-cohecho-a-un-teniente-general-de-la-Guardia-Civil-y-a-un-empresario-por-las-adjudicaciones-de-obras-en-cuarteles",
+      "https://www.moncloa.com/2026/10/22/teniente-general-cohecho-3453284/",
+      "https://www.eldiario.es/canariasahora/tribunales/caso-mediador-caso-cuarteles-escandalos-sacuden-guardia-civil-epicentro-canarias_1_10023590.html"
+    ]
+  },
+  {
+    "id": 226,
+    "suspect": "Ángel Ramón Tejera de León",
+    "title": "empresario de Lanzarote, 'Mon'",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Cuarteles",
+        "status": "condenado",
+        "charges": [
+          "cohecho"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2026-11-10",
+          "prisonMonths": 12,
+          "disqualificationMonths": 12,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Madrid",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-01",
+    "summary": "Empresario cuyas sociedades facturaron 1,38 M€ en obras de cuarteles de la Guardia Civil en 2016. Tras el veredicto de un jurado (oct-2026), la Audiencia Provincial de Madrid lo condenó (nota del 10-nov-2026) a 1 año de prisión por cohecho activo. No firme.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/La-Audiencia-de-Madrid-condena-por-cohecho-a-un-teniente-general-de-la-Guardia-Civil-y-a-un-empresario-por-las-adjudicaciones-de-obras-en-cuarteles",
+      "https://www.moncloa.com/2026/10/22/teniente-general-cohecho-3453284/",
+      "https://www.eldiario.es/canariasahora/tribunales/caso-mediador-caso-cuarteles-escandalos-sacuden-guardia-civil-epicentro-canarias_1_10023590.html"
+    ]
+  },
+  {
+    "id": 227,
+    "suspect": "Óscar Sánchez Gil",
+    "title": "ex-jefe de la UDEF de la Policía Nacional en Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Óscar Sánchez",
+        "status": "investigado",
+        "charges": [
+          "cohecho",
+          "blanqueo de capitales",
+          "revelación de secretos"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-01",
+    "summary": "Detenido en nov-2024. Procesado el 6-mar-2026 por el juez De Jorge (Audiencia Nacional) por narcotráfico, blanqueo, cohecho y revelación de secretos; la Sala de lo Penal revocó el procesamiento el 12-may-2026 por prematuro y sigue investigado. La policía atribuye pagos de la red de más de 32 M€.",
+    "sourceUrls": [
+      "https://www.elindependiente.com/espana/2026/05/12/audiencia-nacional-revoca-procesamiento-narcopoli-de-la-udef-y-reprocha-al-juez-una-investigacion-inconclusa/amp/",
+      "https://www.elespanol.com/espana/tribunales/20260306/procesado-audiencia-nacional-exjefe-udef-emparedados-casa-trafico-drogas/1003744159293_0.html",
+      "https://www.eldebate.com/espana/20260512/juez-tumba-procesamiento-exjefe-udef-acusado-colaborar-introduccion-73-toneladas-cocaina_416715.html",
+      "https://maldita.es/desinfo/20260528/comisario-udef-audiencia-nacional-libre/"
+    ]
+  },
+  {
+    "id": 228,
+    "suspect": "José Acosta Cubero",
+    "title": "ex-diputado del PSOE en el Congreso y ex-consejero de Caja Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 12,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Diputado del PSOE en las Cortes hasta 2008 y consejero de Caja Madrid. Tarjetas black: la AN le condenó a un año por apropiación indebida (23-feb-2017); el Supremo rechazó su recurso (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1176364",
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 229,
+    "suspect": "María Enedina Álvarez Gayol",
+    "title": "ex-diputada del PSOE en el Congreso y ex-consejera de Caja Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 24,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Diputada del PSOE en el Congreso (1994-2000) y consejera de Caja Madrid a propuesta del PSOE, que la expulsó en oct-2014. Tarjetas black: 2 años por apropiación indebida; el Supremo rechazó su recurso (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.menorca.info/actualidad/nacional/2014/10/14/1482144/psoe-echa-militantes-tarjetas-opacas-entre-ellos-virgilio-zapatero-1.html",
+      "https://www.bolsamania.com/noticias_print/justicia/listado-de-condenados-en-firme-por-el-supremo-por-el-caso-de-las-tarjetas-black-en-bankia-y-caja-madrid-parte-2--3520606.html",
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 230,
+    "suspect": "José María de la Riva Ámez",
+    "title": "ex-concejal del PSOE en Madrid y ex-consejero de Caja Madrid",
+    "categories": [
+      "institucional",
+      "partido"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 36,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Concejal del PSOE en Madrid (1981-1999) y miembro de su Comité Federal hasta 2001; consejero de Caja Madrid. El PSOE lo expulsó en oct-2014. Tarjetas black: 3 años por apropiación indebida; el Supremo rechazó su recurso (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.menorca.info/actualidad/nacional/2014/10/14/1482144/psoe-echa-militantes-tarjetas-opacas-entre-ellos-virgilio-zapatero-1.html",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1176364",
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 231,
+    "suspect": "Antonio Romero Lázaro",
+    "title": "ex-secretario de organización del PSM y ex-consejero de Caja Madrid",
+    "categories": [
+      "partido"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 38,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex-secretario de organización del PSOE de Madrid y consejero de Caja Madrid (1993-2010). Tarjetas black: 3 años y 2 meses por apropiación indebida; el Supremo rechazó su recurso (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.eldiario.es/gastos_tarjetas_black/antonio-romero-restaurantes-incluso-perfumeria_1_4595461.amp.html",
+      "https://www.eldiario.es/politica/iucm-psm-santin-antonio-romero_1_5112917.amp.html",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1176364",
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 232,
+    "suspect": "Miguel Corsini Freese",
+    "title": "ex-presidente de Renfe y ex-consejero de Caja Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 4,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Presidente de Renfe (1996-2004) y después consejero de Caja Madrid y Bankia. Tarjetas black: 4 meses de prisión por apropiación indebida; el Supremo rechazó su recurso (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.bolsamania.com/noticias_print/justicia/listado-de-condenados-en-firme-por-el-supremo-por-el-caso-de-las-tarjetas-black-en-bankia-y-caja-madrid-parte-2--3520606.html",
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 233,
+    "suspect": "Javier de Miguel Sánchez",
+    "title": "ex-alcalde de El Escorial y ex-miembro de la Comisión de Control de Caja Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 30,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Alcalde de El Escorial (1995-2003) y miembro de la Comisión de Control de Caja Madrid hasta 2010. Tarjetas black: 2 años y 6 meses por apropiación indebida; el Supremo rechazó su recurso (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1176364",
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 234,
+    "suspect": "Pablo Abejas Juárez",
+    "title": "ex-director general de Economía de la Comunidad de Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 11,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex-director general de Economía de la Comunidad de Madrid, presidente de Avalmadrid y de la Comisión de Control de Caja Madrid. Tarjetas black: el Supremo le rebajó la pena a un año menos un día por apropiación indebida (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.publico.es/economia/asi-gastaron-86-caja-madrid.html",
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 235,
+    "suspect": "José María Arteta Vico",
+    "title": "ex-alcalde de Móstoles y ex-consejero de Caja Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 10,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Alcalde de Móstoles desde 1995 y consejero de Caja Madrid a propuesta del PSOE, que lo expulsó en oct-2014. Tarjetas black: la AN le condenó a 1a6m; el Supremo apreció la reparación del daño y lo rebajó a 10 meses (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.menorca.info/actualidad/nacional/2014/10/14/1482144/psoe-echa-militantes-tarjetas-opacas-entre-ellos-virgilio-zapatero-1.html",
+      "https://www.bolsamania.com/noticias_print/justicia/listado-de-condenados-en-firme-por-el-supremo-por-el-caso-de-las-tarjetas-black-en-bankia-y-caja-madrid-parte-2--3520606.html",
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 236,
+    "suspect": "Jorge Gómez Moreno",
+    "title": "ex-concejal del PSOE en Madrid y ex-consejero de Caja Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 38,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Concejal en Madrid (1991-1995) y consejero de Caja Madrid a propuesta del PSOE, partido que dejó tras ser imputado. Tarjetas black: 3 años y 2 meses por apropiación indebida; el Supremo rechazó su recurso (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 237,
+    "suspect": "Ángel Gómez del Pulgar",
+    "title": "ex-miembro de la Ejecutiva del PSOE de Madrid y ex-consejero de Caja Madrid",
+    "categories": [
+      "partido"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 30,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Vocal de la Comisión Ejecutiva Regional del PSM hasta su dimisión el 3-oct-2014 y consejero de Caja Madrid; el PSOE lo expulsó en oct-2014. Tarjetas black: 2 años y 6 meses por apropiación indebida; el Supremo rechazó su recurso (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.menorca.info/actualidad/nacional/2014/10/14/1482144/psoe-echa-militantes-tarjetas-opacas-entre-ellos-virgilio-zapatero-1.html",
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 238,
+    "suspect": "Francisco José Pérez Fernández",
+    "title": "ex-secretario general del PSOE de Madrid y ex-consejero de Caja Madrid",
+    "categories": [
+      "partido"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 30,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Secretario general del PSOE de Madrid hasta 2008 y miembro de los órganos de Caja Madrid a propuesta del PSOE. Tarjetas black: 2 años y 6 meses por apropiación indebida; el Supremo rechazó su recurso (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 239,
+    "suspect": "Juan José Azcona",
+    "title": "ex-consejero de Caja Madrid a propuesta de CCOO",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 24,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Consejero de Caja Madrid a propuesta de CCOO (1993-2012); CCOO le suspendió de afiliación por las tarjetas (oct-2014). Tarjetas black: 2 años por apropiación indebida; el Supremo rechazó su recurso (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.publico.es/actualidad/azcona-exconsejero-ccoo-caja-madrid.html",
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-",
+      "https://www.publico.es/actualidad/ccoo-expedienta-azcona-rey-explicar-gastos-tarjeta-black.html"
+    ]
+  },
+  {
+    "id": 240,
+    "suspect": "Cándido Cerón Escudero",
+    "title": "ex-consejero delegado de ICM y ex-representante de la Comunidad de Madrid en Caja Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 8,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex-consejero delegado de la Agencia de Informática y Comunicaciones de la Comunidad de Madrid (ICM) y representante del Gobierno regional en la Comisión de Control de Caja Madrid. Tarjetas black: la AN le condenó a 1a8m; el Supremo apreció la reparación y lo rebajó a 8 meses (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.bolsamania.com/noticias_print/justicia/listado-de-condenados-en-firme-por-el-supremo-por-el-caso-de-las-tarjetas-black-en-bankia-y-caja-madrid-parte-2--3520606.html",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+    ]
+  },
+  {
+    "id": 241,
+    "suspect": "Rosalía Iglesias",
+    "title": "esposa de Luis Bárcenas, ex-tesorero del PP",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Gürtel",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida",
+          "blanqueo de capitales",
+          "fraude a la Hacienda Pública",
+          "estafa"
+        ],
+        "convictions": [
+          "apropiación indebida",
+          "blanqueo de capitales",
+          "fraude a la Hacienda Pública"
+        ],
+        "sentence": {
+          "date": "2020-10-14",
+          "prisonMonths": 155,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Esposa de Luis Bárcenas. Gürtel: la AN le condenó a 15a1m (may-2018) por delitos fiscales, blanqueo y cooperar en la apropiación de fondos de la caja B del PP; el Supremo lo rebajó a 12a11m y la absolvió de estafa procesal (14-oct-2020, firme).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/National-High-Court/Pressroom/Press-Archive/La-Audiencia-Nacional-condena-a-penas-de-hasta-51-anos-de-prision-a-29-de-los-37-acusados-en-el--caso-Gurtel-",
+      "https://www.que.es/2020/10/14/supremo-rebaja-pena-barcenas-mujer-rosalia-iglesias/",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1100338"
+    ]
+  },
+  {
+    "id": 242,
+    "suspect": "Enrique Pamiés",
+    "title": "ex-jefe superior de Policía del País Vasco",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Faisán",
+        "status": "condenado",
+        "charges": [
+          "revelación de secretos"
+        ],
+        "convictions": [
+          "revelación de secretos"
+        ],
+        "sentence": {
+          "date": "2013-10-16",
+          "prisonMonths": 18,
+          "disqualificationMonths": 48,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2010,
+    "lastUpdated": "2026-12-01",
+    "summary": "Chivatazo a ETA en el bar Faisán (4-may-2006). Procesado por la AN el 13-jul-2011. 16-oct-2013: la AN lo condena como autor a 1 año y 6 meses de prisión y 4 años de inhabilitación por revelación de secretos y lo absuelve de colaboración con ETA. El Supremo lo confirmó en jul-2014.",
+    "sourceUrls": [
+      "https://www.eldiario.es/canariasahora/nacional/procesados-policias-caso-faisan_1_5175611.html",
+      "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/pamies-y-ballesteros-condenados-a-un-ano-y-medio-de-carcel-por-el-chivatazo-a-eta-2013-10-16/",
+      "https://www.ultimahora.es/noticias/nacional/2013/10/16/110529/ano-medio-prision-para-dos-policias-del-caso-faisan.html",
+      "https://orain.eus/es/politica/2014/07/15/caso-faisan--el-ts-confirma-penas-pamies-ballesteros/",
+      "https://www.diariocritico.com/noticia/459505/nacional/tribunal-supremo/chivatazo-eta/enrique-pamies"
+    ]
+  },
+  {
+    "id": 243,
+    "suspect": "José María Ballesteros",
+    "title": "ex-inspector jefe de la Brigada de Información de Álava",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Faisán",
+        "status": "condenado",
+        "charges": [
+          "revelación de secretos"
+        ],
+        "convictions": [
+          "revelación de secretos"
+        ],
+        "sentence": {
+          "date": "2013-10-16",
+          "prisonMonths": 18,
+          "disqualificationMonths": 48,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2010,
+    "lastUpdated": "2026-12-01",
+    "summary": "Chivatazo a ETA en el bar Faisán (4-may-2006). Procesado por la AN el 13-jul-2011. 16-oct-2013: la AN lo condena como cooperador necesario a 1 año y 6 meses de prisión y 4 años de inhabilitación por revelación de secretos y lo absuelve de colaboración con ETA. El Supremo lo confirmó en jul-2014.",
+    "sourceUrls": [
+      "https://www.eldiario.es/canariasahora/nacional/procesados-policias-caso-faisan_1_5175611.html",
+      "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/pamies-y-ballesteros-condenados-a-un-ano-y-medio-de-carcel-por-el-chivatazo-a-eta-2013-10-16/",
+      "https://www.ultimahora.es/noticias/nacional/2013/10/16/110529/ano-medio-prision-para-dos-policias-del-caso-faisan.html",
+      "https://orain.eus/es/politica/2014/07/15/caso-faisan--el-ts-confirma-penas-pamies-ballesteros/",
+      "https://www.diariocritico.com/noticia/459505/nacional/tribunal-supremo/chivatazo-eta/enrique-pamies"
+    ]
+  },
+  {
+    "id": 244,
+    "suspect": "Víctor García Hidalgo",
+    "title": "ex-director general de la Policía",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Faisán",
+        "status": "sobreseido",
+        "charges": [
+          "revelación de secretos"
+        ]
+      }
+    ],
+    "court": "Juzgado Central de Instrucción nº 5",
+    "startYear": 2010,
+    "lastUpdated": "2026-12-01",
+    "summary": "Imputado por el chivatazo a ETA en el bar Faisán (4-may-2006). 13-jul-2011: procesado por la AN, auto revocado por la Sala en sep-2011. 11-oct-2012: el juez Ruz rechaza procesarlo de nuevo por falta de indicios y archiva la investigación contra él.",
+    "sourceUrls": [
+      "https://www.libertaddigital.com/nacional/la-audiencia-nacional-ordena-a-garzon-que-siga-investigando-el-chivatazo-1276384654/",
+      "https://www.eldiario.es/canariasahora/nacional/procesados-policias-caso-faisan_1_5175611.html",
+      "https://laadministracionaldia.inap.es/noticia.asp?id=1105289",
+      "https://laadministracionaldia.inap.es/noticia.asp?id=1105392",
+      "https://laadministracionaldia.inap.es/noticia.asp?id=1106497"
     ]
   }
 ]
