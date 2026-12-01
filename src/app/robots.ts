@@ -7,7 +7,8 @@ export const dynamic = "force-static";
 // Emitted as a static /robots.txt.
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: { userAgent: "*", allow: "/" },
+    // /detalle/ is the leaderboard's per-row JSON; the same content is indexable on /sospechoso/.
+    rules: { userAgent: "*", allow: "/", disallow: "/detalle/" },
     sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }

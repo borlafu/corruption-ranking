@@ -2,12 +2,12 @@
 
 import { useMemo } from "react";
 import { Bar, BarChart, CartesianGrid, Cell, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
-import type { SuspectView } from "@/lib/schema";
+import type { RowView } from "@/lib/schema";
 import { NO_PARTY, statusCounts, yearPartyRows, type PartyKey } from "@/lib/insights";
 import { partyLabel, statusConfig } from "@/lib/status-ui";
 import { YearInfo } from "@/components/info-popover";
 
-type Props = { cases: SuspectView[] };
+type Props = { cases: RowView[] };
 
 const CHART_HEIGHT = 260;
 

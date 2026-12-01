@@ -1,6 +1,6 @@
 import { Euro, Users } from "lucide-react";
 import { badgeVariants } from "@/components/ui/badge";
-import type { CaseStatus } from "@/lib/schema";
+import type { CaseStatus, ListedSuspect } from "@/lib/schema";
 import type { CauseOverview } from "@/lib/filters";
 import { formatEur, statusConfig, statusCount, statusTally } from "@/lib/status-ui";
 
@@ -14,7 +14,7 @@ export function StatusCounts({ statuses }: { statuses: CaseStatus[] }) {
 }
 
 /** Summary of one cause, shown above the table while filtering by `caso`. */
-export function CaseBanner({ cause }: { cause: CauseOverview }) {
+export function CaseBanner({ cause }: { cause: CauseOverview<ListedSuspect> }) {
   return (
     <section aria-labelledby="case-banner-title" className="mb-4 rounded-lg border bg-card/80 p-4">
       <h2 id="case-banner-title" className="font-headline text-2xl uppercase tracking-wide">

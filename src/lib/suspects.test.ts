@@ -1,6 +1,6 @@
 import { strict as assert } from "node:assert";
 import { test } from "node:test";
-import { DataSchema } from "./schema";
+import { DataSchema, deriveFromCauses, deriveView, toRow } from "./schema";
 import { causePath, pagePath, partyPath, slugCollisions, suspectPath, suspectPaths, suspectSlug } from "./suspects";
 import data from "./data.json";
 
@@ -55,4 +55,17 @@ test("maps a single-facet filter to its own page, anything else to none", () => 
   assert.equal(pagePath({ partido: ["psoe", "pp"] }), undefined);
   assert.equal(pagePath({ caso: "caso-ere", partido: ["pp"] }), undefined);
   assert.equal(pagePath({ delito: ["cohecho"] }), undefined);
+});
+
+test("the slim leaderboard row derives the same view the suspect pages show", () => {
+  const full = deriveView(DataSchema.parse(data));
+  for (const s of DataSchema.parse(data)) {
+    const row = toRow(s);
+    assert.ok(!("summary" in row) && !("sourceUrls" in row) && !("lastUpdated" in row), `${s.id} ships heavy fields`);
+    const view = full.find((v) => v.id === s.id)!;
+    const listed = { ...row, ...deriveFromCauses(row.causes) };
+    for (const key of ["status", "caseName", "crimes", "accusations", "sentences", "penaltyMonths", "sentence", "clemency", "court", "party"] as const)
+      assert.deepEqual(listed[key], view[key], `${s.id}.${key}`);
+    assert.equal(row.sourceCount, s.sourceUrls.length);
+  }
 });
