@@ -2,12 +2,13 @@
 
 import { useState, useMemo, useEffect, useCallback, useRef, useSyncExternalStore } from "react";
 import { PARTIES, STATUSES, deriveFromCauses, type RowView, type SuspectRow } from "@/lib/schema";
-import { applyPatch, filterCases, findCause, parseFilters, toSearch, type Filters } from "@/lib/filters";
+import { applyPatch, filterCases, findCause, parseFilters, slug, toSearch, type Filters } from "@/lib/filters";
 import { LeaderboardTable } from "@/components/leaderboard-table";
 import { FilterBar } from "@/components/filter-bar";
 import { CaseBanner } from "@/components/case-banner";
 import { InsightsPanel } from "@/components/insights-panel";
-import { NavContext, SuspectLink, type Nav } from "@/components/nav";
+import { FilterLink, NavContext, SuspectLink, type Nav } from "@/components/nav";
+import { partyLabel } from "@/lib/status-ui";
 import { pagePath, suspectPath } from "@/lib/suspects";
 
 type Props = {
@@ -39,6 +40,10 @@ export function CaseLeaderboardPage({ rows, lastUpdated, lastReviewed }: Props) 
   // Derived here rather than shipped: the root HTML carries each record once, in its slim form.
   const cases: RowView[] = useMemo(() => rows.map((r) => ({ ...r, ...deriveFromCauses(r.causes) })), [rows]);
   const byName = useMemo(() => [...cases].sort((a, b) => a.suspect.localeCompare(b.suspect, "es")), [cases]);
+  const causeNames = useMemo(() => {
+    const bySlug = new Map(cases.flatMap((c) => c.causes.map((k) => [slug(k.name), k.name] as const)));
+    return [...bySlug].sort(([, a], [, b]) => a.localeCompare(b, "es"));
+  }, [cases]);
   const [filters, setFilters] = useState<Filters>({});
   const [openId, setOpenId] = useState<number | null>(null);
   const hydrated = useHydrated();
@@ -176,6 +181,32 @@ export function CaseLeaderboardPage({ rows, lastUpdated, lastReviewed }: Props) 
                 <SuspectLink id={c.id} className="hover:underline">
                   {c.suspect}
                 </SuspectLink>
+              </li>
+            ))}
+          </ul>
+        </details>
+
+        {/* Every cause and party page as a plain link in the static HTML; the prerendered rows reach
+            only some of them. A plain click filters the table like any other FilterLink. */}
+        <details className="mt-2 rounded-lg border bg-card/40">
+          <summary className="cursor-pointer px-4 py-2 text-sm text-muted-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+            Índice de causas ({causeNames.length}) y partidos ({parties.length})
+          </summary>
+          <ul className="columns-2 md:columns-4 gap-4 px-4 pb-2 text-sm">
+            {causeNames.map(([key, name]) => (
+              <li key={key}>
+                <FilterLink patch={{ caso: key }} className="hover:underline">
+                  {name}
+                </FilterLink>
+              </li>
+            ))}
+          </ul>
+          <ul className="flex flex-wrap gap-x-4 px-4 pb-4 text-sm">
+            {parties.map((p) => (
+              <li key={p}>
+                <FilterLink patch={{ partido: [p] }} className="hover:underline">
+                  {partyLabel[p]}
+                </FilterLink>
               </li>
             ))}
           </ul>
