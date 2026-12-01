@@ -24,10 +24,15 @@ Schema and JSDoc live in `src/lib/schema.ts`. Summary:
   - Facts only as mayor or councillor are out even when the person later held regional or national office (Casero, Pedro Antonio Sánchez's Auditorio).
   - Concurrency counts: a municipal, diputación, consell or cabildo cause is in when a defendant held a regional or national seat or office at the time of the facts. Before the 2007 Balearic reform the Consell de Mallorca was made of the Parlament deputies elected for Mallorca (Ley 8/2000), so its members held a Parlament seat (Munar, Can Domenge and Maquillaje; Montelongo, secretaria segunda del Parlamento de Canarias, Patronato). Office taken only after the facts still does not count (Zerolo, Las Teresitas: facts 1998, seat from 2003).
   - Pieces of one macro-cause share its cause name ("Caso ERE"); further pieces go in the summary and the stored sentence is the most recent. Separately instructed causes (Umax, cursos de formación) get their own name.
+  - Piezas separadas tried and reported under their own name keep it (Nóos and Over Marketing, both opened inside Palma Arena).
+  - Grant recipients are in when an officeholder of the granting body is a defendant in the same cause (Francis Puig, with director general Trenzano); otherwise out (UGT-A, FIE).
+  - An official charged with prevaricación or malversación for acts in office qualifies on that limb even when the core charges are outside `CRIMES` (Oltra); only the `CRIMES` charges are stored.
+  - A private actor tried in the main piece of a venal cause is added even when acquitted (Cristina de Borbón, Nóos).
   - Grant recipients with no officeholder in the cause (UGT-A, FIE) are out.
   - Deceased defendants are added with the last status a court reached and "fallecido" plus the year in `title` and `summary`. Extinction of liability by death before any ruling is `sobreseido`.
   - When only the publication date of a sentence is known, use it as `sentence.date`. A conformidad is `firm: true`.
   - A consortium counts as a regional body when the regional government is a member. Savings banks (cajas) do not.
+  - A public company counts as a regional body when the regional government owns it wholly or by majority (Ciegsa, EPSAR). A minority stake does not (Terra Mítica).
   - Each cause is stored under the closest `CRIMES` value, e.g. prevaricación ambiental (art. 329 CP) is `prevaricación`.
   - `startYear` is the earliest verified court stage. Correct it when an earlier one is found.
   - Appointed officials (directores generales, secretarios generales técnicos, foundation managers) get `party` only with the same documented proof as anyone else.
