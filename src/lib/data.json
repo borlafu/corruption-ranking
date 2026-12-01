@@ -2565,7 +2565,6 @@
     "categories": [
       "gobierno"
     ],
-    "party": "pp",
     "causes": [
       {
         "name": "Caso Novo Carthago",
@@ -4269,7 +4268,6 @@
     "categories": [
       "institucional"
     ],
-    "party": "psoe",
     "causes": [
       {
         "name": "Caso ERE",
@@ -4328,7 +4326,6 @@
     "categories": [
       "institucional"
     ],
-    "party": "psoe",
     "causes": [
       {
         "name": "Caso ERE",
@@ -4413,7 +4410,6 @@
     "categories": [
       "institucional"
     ],
-    "party": "psoe",
     "causes": [
       {
         "name": "Caso ERE",
@@ -8795,6 +8791,7 @@
     "categories": [
       "gobierno"
     ],
+    "party": "pp",
     "causes": [
       {
         "name": "Caso Novo Carthago",
@@ -8812,7 +8809,8 @@
     "sourceUrls": [
       "https://www.eldiario.es/murcia/politica/audiencia-absuelve-acusados-caso-novo-carthago_1_12782915.amp.html",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Archivo-de-notas-de-prensa/La-Audiencia-de-Murcia-absuelve-a-todos-los-acusados-en-el-caso-Novo-Carthago-",
-      "https://murciatoday.com/former-murcia-government-ministers-on-trial-in-the-novo-carthago-case_1000240037-a.html"
+      "https://murciatoday.com/former-murcia-government-ministers-on-trial-in-the-novo-carthago-case_1000240037-a.html",
+      "https://www.eldiario.es/murcia/tres-exalumnos-maristas-denuncian-abusos-ex-delegado-gobierno-pp-murcia-profesor_1_9651944.html"
     ]
   },
   {
@@ -8921,6 +8919,94 @@
   },
   {
     "id": 266,
+    "suspect": "Francisco Javier Guerrero",
+    "title": "ex-Director General de Trabajo de la Junta de Andalucía (fallecido en 2020)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso ERE",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2019-11-19",
+          "prisonMonths": 95,
+          "disqualificationMonths": 234,
+          "firm": false
+        },
+        "amount": 680000000
+      },
+      {
+        "name": "Caso Umax",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2023-06-15",
+          "prisonMonths": 69,
+          "disqualificationMonths": 120,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2019,
+    "lastUpdated": "2026-12-01",
+    "summary": "Ex-director general de Trabajo de la Junta. Caso ERE: condenado (19-nov-2019) a 7 años, 11 meses y 1 día y 19 años y 6 meses de inhabilitación; falleció (11-oct-2020) con la casación pendiente. Umax: el Supremo confirmó (15-jun-2023) 5 años y 9 meses; sus herederos mantuvieron el recurso.",
+    "sourceUrls": [
+      "https://www.que.es/2020/10/11/muere-francisco-javier-guerrero-principales-imputados-caso-ere/",
+      "https://valenciaplaza.com/valenciaplaza/muere-francisco-javier-guerrero-uno-de-los-principales-imputados-del-caso-ere",
+      "https://www.elindependiente.com/politica/2019/11/19/el-cerebro-de-los-ere-era-plenamente-consciente-de-la-palmaria-ilegalidad/amp/",
+      "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad"
+    ]
+  },
+  {
+    "id": 267,
+    "suspect": "Ángel Ojeda",
+    "title": "ex-Consejero de Hacienda de la Junta de Andalucía y empresario (fallecido en 2021)",
+    "categories": [
+      "gobierno",
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso cursos de formación",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 6 de Sevilla",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-01",
+    "summary": "Exconsejero de Hacienda de la Junta y empresario. Investigado por 33,3 M en subvenciones a sus sociedades (cursos de formación). Falleció en dic-2021 y el juzgado declaró extinguida su responsabilidad penal (auto 18-ene-2022); la causa sigue contra los exconsejeros Fernández y Recio.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-abre-juicio-oral-contra-dos-exconsejeros-de-Empleo-de-la-Junta-y-otros-seis-acusados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-de-Hacienda",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-continua-el-procedimiento-contra-dos-exconsejeros-de-Empleo-de-la-Junta-de-Andalucia-y-otros-seis-investigados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-Angel-Ojeda",
+      "https://theobjective.com/espana/tribunales/2023-10-17/exconsejeros-andalucia-juicio-subvenciones/"
+    ]
+  },
+  {
+    "id": 268,
     "suspect": "Antonio Rivas",
     "title": "ex-Delegado provincial de Empleo de la Junta de Andalucía en Sevilla",
     "categories": [
