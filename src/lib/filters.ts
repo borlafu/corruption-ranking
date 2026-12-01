@@ -1,4 +1,4 @@
-import { CATEGORIES, CRIMES, PARTIES, STATUSES, normalize, type Allegiance, type Party, type Cause, type CaseStatus, type Crime, type SuspectView } from "@/lib/schema";
+import { CATEGORIES, CRIMES, PARTIES, STATUSES, normalize, type Allegiance, type Party, type Cause, type CaseStatus, type Crime, type ListedSuspect, type SuspectView } from "@/lib/schema";
 import { formatEur, statusCount, statusTally } from "@/lib/status-ui";
 
 /**
@@ -100,7 +100,7 @@ export function applyPatch(f: Filters, patch: Filters): Filters {
 const anyOf = <T,>(selected: T[] | undefined, matches: (value: T) => boolean): boolean =>
   !selected?.length || selected.some(matches);
 
-export function filterCases(cases: SuspectView[], f: Filters): SuspectView[] {
+export function filterCases<T extends ListedSuspect>(cases: T[], f: Filters): T[] {
   const q = f.q ? normalize(f.q) : "";
   return cases.filter(
     (c) =>
@@ -114,15 +114,15 @@ export function filterCases(cases: SuspectView[], f: Filters): SuspectView[] {
   );
 }
 
-export type CauseOverview = {
+export type CauseOverview<T extends ListedSuspect = SuspectView> = {
   name: string;
   amount?: number;
   /** Each member with their own record of this cause: status, charges, sentence. */
-  members: { suspect: SuspectView; status: CaseStatus; cause: Cause }[];
+  members: { suspect: T; status: CaseStatus; cause: Cause }[];
 };
 
 /** Everyone in one cause, with their status in that cause. Undefined if the slug matches nothing. */
-export function findCause(cases: SuspectView[], caso: string): CauseOverview | undefined {
+export function findCause<T extends ListedSuspect>(cases: T[], caso: string): CauseOverview<T> | undefined {
   const inCause = cases.flatMap((s) =>
     s.causes.filter((k) => slug(k.name) === caso).map((k) => ({ suspect: s, cause: k }))
   );
@@ -146,7 +146,7 @@ const byFrequency = <T,>(xs: T[]): T[] => {
  * A cause's summary in prose, from its members' own records of it. Courts come only from members
  * whose single cause this is: `court` is per suspect, so a multi-cause suspect's may be another's.
  */
-export function describeCause(c: CauseOverview): string {
+export function describeCause(c: CauseOverview<ListedSuspect>): string {
   const n = c.members.length;
   const tally = statusTally(c.members.map((m) => m.status)).map(({ status, n: k }) => statusCount(status, k));
   const charges = byFrequency(c.members.flatMap((m) => m.cause.charges));

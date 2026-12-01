@@ -11,6 +11,9 @@ export const suspectSlug = (suspect: string): string => slug(suspect);
 /** Canonical path of a suspect's own page. */
 export const suspectPath = (suspect: string): string => `/sospechoso/${suspectSlug(suspect)}`;
 
+/** Static JSON with a record's `SuspectDetail`, fetched when its leaderboard row is opened. */
+export const detailPath = (id: number): string => `/detalle/${id}.json`;
+
 /** Canonical path of a cause's own page, keyed like the `caso` filter. */
 export const causePath = (cause: string): string => `/caso/${slug(cause)}`;
 

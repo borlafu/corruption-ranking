@@ -227,11 +227,10 @@ export type Clemency = NonNullable<Cause["clemency"]>[number];
 export type Cause = z.infer<typeof CauseSchema>;
 export type Suspect = z.infer<typeof SuspectSchema>;
 
-/** Suspect plus fields derived for the UI. */
-export type SuspectView = Suspect & {
+/** Fields derived from a record's causes alone, cheap enough to recompute in the browser. */
+export type CauseDerived = {
   status: CaseStatus;
   caseName: string;
-  relatedIds: number[];
   /** Distinct crimes charged across causes. */
   crimes: Crime[];
   /** crimes.length */
@@ -244,9 +243,31 @@ export type SuspectView = Suspect & {
   sentence?: Sentence;
   /** Clemency on that same cause, oldest first, shown beside its penalty. */
   clemency?: Clemency[];
-  /** Changelog entries that changed this record, newest first. */
-  history: { date: string; kind: ChangeKind }[];
 };
+
+/** Suspect plus fields derived for the UI. */
+export type SuspectView = Suspect &
+  CauseDerived & {
+    /** Changelog entries that changed this record, newest first. */
+    history: { date: string; kind: ChangeKind }[];
+  };
+
+/**
+ * What the leaderboard ships per record in the root HTML: the table, filters, search, charts and
+ * cause banner read only these. The rest is `SuspectDetail`, fetched when a row is opened.
+ */
+export type SuspectRow = Pick<Suspect, "id" | "suspect" | "title" | "categories" | "party" | "causes" | "startYear" | "court"> & {
+  sourceCount: number;
+};
+
+/** A row's heavy fields, emitted per record at `detailPath(id)` and fetched on demand. */
+export type SuspectDetail = Pick<SuspectView, "summary" | "sourceUrls" | "history">;
+
+/** A leaderboard row in the browser. */
+export type RowView = SuspectRow & CauseDerived;
+
+/** What both views share: the fields filters, search, insights and the cause banner read. */
+export type ListedSuspect = Omit<RowView, "sourceCount">;
 
 /** Lower-case, accent-stripped key for comparisons. */
 export function normalize(text: string): string {
@@ -259,6 +280,42 @@ export function worstStatus(causes: Cause[]): CaseStatus {
 
 const unique = <T,>(xs: T[]): T[] => [...new Set(xs)];
 
+export function deriveFromCauses(causes: Cause[]): CauseDerived {
+  const crimes = unique(causes.flatMap((c) => c.charges));
+  const sentences = causes.map((c) => c.sentence).filter((x): x is Sentence => Boolean(x));
+  const max = (pick: (x: Sentence) => number | undefined) => Math.max(0, ...sentences.map((x) => pick(x) ?? 0));
+  return {
+    status: worstStatus(causes),
+    caseName: causes.map((c) => c.name).join(" / "),
+    crimes,
+    accusations: crimes.length,
+    sentences: unique(causes.flatMap((c) => c.convictions ?? [])).length,
+    penaltyMonths: max((x) => x.prisonMonths) || max((x) => x.disqualificationMonths),
+    sentence: sentences[0],
+    clemency: causes.find((c) => c.sentence && c.sentence === sentences[0])?.clemency,
+  };
+}
+
+/** Everyone else sharing at least one cause name with `s`. */
+export function relatedTo<T extends Pick<Suspect, "id" | "causes">>(s: Pick<Suspect, "id" | "causes">, all: T[]): T[] {
+  const keys = (x: Pick<Suspect, "causes">) => x.causes.map((c) => normalize(c.name));
+  const mine = new Set(keys(s));
+  return all.filter((o) => o.id !== s.id && keys(o).some((k) => mine.has(k)));
+}
+
+/** The record cut down to `SuspectRow`. Absent optionals are left out, not sent as undefined. */
+export const toRow = (s: Suspect): SuspectRow => ({
+  id: s.id,
+  suspect: s.suspect,
+  title: s.title,
+  categories: s.categories,
+  ...(s.party && { party: s.party }),
+  causes: s.causes,
+  startYear: s.startYear,
+  ...(s.court && { court: s.court }),
+  sourceCount: s.sourceUrls.length,
+});
+
 export function deriveView(suspects: Suspect[], changelog: ChangelogEntry[] = []): SuspectView[] {
   const history = new Map<number, SuspectView["history"]>();
   for (const e of changelog)
@@ -268,26 +325,7 @@ export function deriveView(suspects: Suspect[], changelog: ChangelogEntry[] = []
         // One line per entry: a record touched twice in one run shows once.
         if (mine.at(-1)?.date !== e.date) history.set(id, [...mine, { date: e.date, kind: c.kind }]);
       }
-  const keys = (s: Suspect) => s.causes.map((c) => normalize(c.name));
-  return suspects.map((s) => {
-    const mine = new Set(keys(s));
-    const crimes = unique(s.causes.flatMap((c) => c.charges));
-    const sentences = s.causes.map((c) => c.sentence).filter((x): x is Sentence => Boolean(x));
-    const max = (pick: (x: Sentence) => number | undefined) => Math.max(0, ...sentences.map((x) => pick(x) ?? 0));
-    return {
-      ...s,
-      status: worstStatus(s.causes),
-      caseName: s.causes.map((c) => c.name).join(" / "),
-      relatedIds: suspects.filter((o) => o.id !== s.id && keys(o).some((k) => mine.has(k))).map((o) => o.id),
-      crimes,
-      accusations: crimes.length,
-      sentences: unique(s.causes.flatMap((c) => c.convictions ?? [])).length,
-      penaltyMonths: max((x) => x.prisonMonths) || max((x) => x.disqualificationMonths),
-      sentence: sentences[0],
-      clemency: s.causes.find((c) => c.sentence && c.sentence === sentences[0])?.clemency,
-      history: history.get(s.id) ?? [],
-    };
-  });
+  return suspects.map((s) => ({ ...s, ...deriveFromCauses(s.causes), history: history.get(s.id) ?? [] }));
 }
 
 function formatMonths(months: number): string {

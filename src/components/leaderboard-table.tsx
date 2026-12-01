@@ -6,15 +6,17 @@ import { Button } from "@/components/ui/button";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { badgeVariants } from "@/components/ui/badge";
 import { ArrowDown, ArrowUp, ArrowUpDown, ChevronDown, ChevronUp } from "lucide-react";
-import { formatPenalty, type SuspectView } from "@/lib/schema";
+import { formatPenalty, relatedTo, type RowView } from "@/lib/schema";
 import { slug } from "@/lib/filters";
 import { categoryConfig, clemencySuffix, partyLabel, statusConfig } from "@/lib/status-ui";
 import { CaseDetailRow } from "@/components/case-detail-row";
+import { useDetail } from "@/lib/detail";
+import { suspectPath } from "@/lib/suspects";
 import { FilterLink, SuspectLink } from "@/components/nav";
 import { YearInfo } from "@/components/info-popover";
 import { SourceList } from "@/components/source-list";
 
-type SortKey = keyof Pick<SuspectView, "suspect" | "accusations" | "sentences" | "startYear" | "penaltyMonths">;
+type SortKey = keyof Pick<RowView, "suspect" | "accusations" | "sentences" | "startYear" | "penaltyMonths">;
 type SortDirection = "asc" | "desc";
 
 const COLUMN_COUNT = 10;
@@ -54,20 +56,22 @@ function SortableHeader({
   );
 }
 
-function compareBy(key: SortKey, a: SuspectView, b: SuspectView): number {
+function compareBy(key: SortKey, a: RowView, b: RowView): number {
   const x = a[key];
   const y = b[key];
   return typeof x === "string" ? x.localeCompare(y as string, "es") : x - (y as number);
 }
 
 type Props = {
-  cases: SuspectView[];
-  allCases: SuspectView[];
+  cases: RowView[];
+  allCases: RowView[];
   openId: number | null;
   onToggle: (id: number) => void;
+  /** Render only the first `rowLimit` sorted rows (the static HTML); all when undefined. */
+  rowLimit?: number;
 };
 
-export function LeaderboardTable({ cases, allCases, openId, onToggle }: Props) {
+export function LeaderboardTable({ cases, allCases, openId, onToggle, rowLimit }: Props) {
   const [sortKey, setSortKey] = useState<SortKey>("sentences");
   const [sortDirection, setSortDirection] = useState<SortDirection>("desc");
 
@@ -94,6 +98,7 @@ export function LeaderboardTable({ cases, allCases, openId, onToggle }: Props) {
   };
 
   const sortProps = { direction: sortDirection, onSort: handleSort };
+  const shownCases = sortedCases.slice(0, rowLimit);
 
   return (
     <div className="w-full overflow-x-auto">
@@ -143,8 +148,8 @@ export function LeaderboardTable({ cases, allCases, openId, onToggle }: Props) {
           </TableRow>
         </TableHeader>
         <TableBody>
-          {sortedCases.length > 0 ? (
-            sortedCases.map((c, index) => {
+          {shownCases.length > 0 ? (
+            shownCases.map((c, index) => {
               const status = statusConfig[c.status];
               const isExpanded = openId === c.id;
               return (
@@ -156,8 +161,8 @@ export function LeaderboardTable({ cases, allCases, openId, onToggle }: Props) {
                   >
                     <TableCell className="text-center text-muted-foreground font-medium">{index + 1}</TableCell>
                     <TableCell className="font-medium">
-                      {/* A real href to the record's own page, so all 154 are crawlable from this
-                          HTML; a plain click is intercepted and expands the row instead. */}
+                      {/* A real href to the record's own page; a plain click is intercepted and
+                          expands the row instead. */}
                       <div>
                         <SuspectLink id={c.id} title={`Ficha de ${c.suspect}`}>
                           {c.suspect}
@@ -237,14 +242,14 @@ export function LeaderboardTable({ cases, allCases, openId, onToggle }: Props) {
                             variant="outline"
                             size="sm"
                             className="font-mono text-xs h-7 min-w-[2rem]"
-                            aria-label={`Ver ${c.sourceUrls.length} fuentes de ${c.suspect}`}
+                            aria-label={`Ver ${c.sourceCount} fuentes de ${c.suspect}`}
                           >
-                            {c.sourceUrls.length}
+                            {c.sourceCount}
                           </Button>
                         </PopoverTrigger>
                         <PopoverContent className="w-72 p-3" align="end">
-                          <p className="text-xs font-semibold mb-2 text-muted-foreground">Fuentes ({c.sourceUrls.length})</p>
-                          <SourceList urls={c.sourceUrls} />
+                          <p className="text-xs font-semibold mb-2 text-muted-foreground">Fuentes ({c.sourceCount})</p>
+                          <LazySources row={c} />
                         </PopoverContent>
                       </Popover>
                     </TableCell>
@@ -266,7 +271,7 @@ export function LeaderboardTable({ cases, allCases, openId, onToggle }: Props) {
                   {isExpanded && (
                     <TableRow className="hover:bg-transparent">
                       <TableCell colSpan={COLUMN_COUNT} className="p-0">
-                        <CaseDetailRow caseData={c} allCases={allCases} />
+                        <LazyDetailRow row={c} allCases={allCases} />
                       </TableCell>
                     </TableRow>
                   )}
@@ -284,4 +289,33 @@ export function LeaderboardTable({ cases, allCases, openId, onToggle }: Props) {
       </Table>
     </div>
   );
+}
+
+/** Shown while a row's detail is loading, or with a link to its page if loading failed. */
+function DetailStatus({ row, failed }: { row: RowView; failed: boolean }) {
+  return (
+    <p role="status" className="p-4 text-sm text-muted-foreground">
+      {failed ? (
+        <>
+          No se pudo cargar el detalle.{" "}
+          <a href={suspectPath(row.suspect)} className="text-primary underline underline-offset-2">
+            Ver la ficha de {row.suspect}
+          </a>
+        </>
+      ) : (
+        "Cargando…"
+      )}
+    </p>
+  );
+}
+
+function LazyDetailRow({ row, allCases }: { row: RowView; allCases: RowView[] }) {
+  const { detail, failed } = useDetail(row.id);
+  if (!detail) return <DetailStatus row={row} failed={failed} />;
+  return <CaseDetailRow caseData={{ ...row, ...detail }} related={relatedTo(row, allCases)} />;
+}
+
+function LazySources({ row }: { row: RowView }) {
+  const { detail, failed } = useDetail(row.id);
+  return detail ? <SourceList urls={detail.sourceUrls} /> : <DetailStatus row={row} failed={failed} />;
 }

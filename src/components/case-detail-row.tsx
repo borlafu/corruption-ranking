@@ -2,20 +2,19 @@ import { Scale, Euro, Gavel } from "lucide-react";
 import { badgeVariants } from "@/components/ui/badge";
 import { FilterLink, SuspectLink } from "@/components/nav";
 import { SourceList } from "@/components/source-list";
-import { formatPenalty, type SuspectView } from "@/lib/schema";
+import { formatPenalty, type ListedSuspect, type Suspect, type SuspectDetail } from "@/lib/schema";
 import { slug } from "@/lib/filters";
 import { KIND_LABEL, clemencyClassName, clemencyLabel, entryId, formatDate, formatEur, statusConfig } from "@/lib/status-ui";
 
 type Props = {
-  caseData: SuspectView;
-  allCases: SuspectView[];
+  caseData: ListedSuspect & SuspectDetail;
+  /** Suspects sharing a cause with this one (`relatedTo`). */
+  related: Pick<Suspect, "id" | "suspect">[];
 };
 
 const chip = `${badgeVariants({ variant: "outline" })} gap-1 font-medium hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring`;
 
-export function CaseDetailRow({ caseData: c, allCases }: Props) {
-  const relatedCases = allCases.filter((a) => c.relatedIds.includes(a.id));
-
+export function CaseDetailRow({ caseData: c, related: relatedCases }: Props) {
   return (
     <div id={`detail-${c.id}`} className="p-4 border-t border-border/40 bg-muted/10">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

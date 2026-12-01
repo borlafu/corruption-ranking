@@ -1,12 +1,12 @@
 "use client";
 
 import { Suspense, lazy, useState } from "react";
-import type { SuspectView } from "@/lib/schema";
+import type { RowView } from "@/lib/schema";
 
 // Code-split: recharts stays out of the first-load bundle until the panel is opened.
 const Charts = lazy(() => import("@/components/insights-charts"));
 
-type Props = { cases: SuspectView[] };
+type Props = { cases: RowView[] };
 
 /**
  * Charts of the currently filtered set. Collapsed by default, and the charts are

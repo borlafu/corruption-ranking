@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { badgeVariants } from "@/components/ui/badge";
 import { CaseDetailRow } from "@/components/case-detail-row";
 import { StaticNav } from "@/components/static-nav";
-import { DataSchema, deriveView, type SuspectView } from "@/lib/schema";
+import { DataSchema, deriveView, relatedTo, type SuspectView } from "@/lib/schema";
 import { changelog } from "@/lib/changelog";
 import { formatDate, partyLabel, statusConfig } from "@/lib/status-ui";
 import { OG_IMAGE, SITE_NAME, SITE_URL, META_MAX, clampDescription } from "@/lib/site";
@@ -80,7 +80,8 @@ export default async function SuspectPage({ params }: Props) {
   const status = statusConfig[c.status];
   const path = suspectPath(c.suspect);
   // Only the ids reachable from this page, so the whole map does not ride along in the payload.
-  const paths = Object.fromEntries(c.relatedIds.map((id) => [id, pathsById[id]]));
+  const related = relatedTo(c, cases);
+  const paths = Object.fromEntries(related.map((r) => [r.id, pathsById[r.id]]));
 
   const jsonLd = [
     {
@@ -136,7 +137,7 @@ export default async function SuspectPage({ params }: Props) {
 
       <div className="rounded-lg border bg-card/80 shadow-lg overflow-hidden">
         <StaticNav paths={paths}>
-          <CaseDetailRow caseData={c} allCases={cases} />
+          <CaseDetailRow caseData={c} related={related.map(({ id, suspect }) => ({ id, suspect }))} />
         </StaticNav>
       </div>
 
