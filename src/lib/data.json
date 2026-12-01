@@ -7236,6 +7236,7 @@
     "categories": [
       "entorno"
     ],
+    "party": "pp",
     "causes": [
       {
         "name": "Caso Gürtel",
@@ -7264,7 +7265,8 @@
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
       "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
-      "https://www.publico.es/politica/condenas-delitos-sentencia-guertel.html"
+      "https://www.publico.es/politica/condenas-delitos-sentencia-guertel.html",
+      "https://www.elindependiente.com/politica/2017/04/02/pablo-crespo-los-secretarios-generales-del-pp-conocian-perfectamente-lo-hacia-barcenas/amp/"
     ]
   },
   {
@@ -7954,9 +7956,9 @@
   {
     "id": 239,
     "suspect": "Juan José Azcona",
-    "title": "ex-secretario general del PCE de Madrid y ex-consejero de Caja Madrid",
+    "title": "ex-consejero de Caja Madrid a propuesta de CCOO",
     "categories": [
-      "partido"
+      "institucional"
     ],
     "causes": [
       {
@@ -7979,19 +7981,20 @@
     "court": "Tribunal Supremo",
     "startYear": 2015,
     "lastUpdated": "2026-12-01",
-    "summary": "Dirigente de CCOO y del PCE, del que llegó a ser secretario general en Madrid; consejero de Caja Madrid a propuesta de CCOO (1993-2012). Tarjetas black: 2 años por apropiación indebida; el Supremo rechazó su recurso (3-oct-2018, firme).",
+    "summary": "Consejero de Caja Madrid a propuesta de CCOO (1993-2012); CCOO le suspendió de afiliación por las tarjetas (oct-2014). Tarjetas black: 2 años por apropiación indebida; el Supremo rechazó su recurso (3-oct-2018, firme).",
     "sourceUrls": [
       "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
       "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
       "https://www.publico.es/actualidad/azcona-exconsejero-ccoo-caja-madrid.html",
       "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
-      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-",
+      "https://www.publico.es/actualidad/ccoo-expedienta-azcona-rey-explicar-gastos-tarjeta-black.html"
     ]
   },
   {
     "id": 240,
     "suspect": "Cándido Cerón Escudero",
-    "title": "ex-director gerente de ICM y ex-representante de la Comunidad de Madrid en Caja Madrid",
+    "title": "ex-consejero delegado de ICM y ex-representante de la Comunidad de Madrid en Caja Madrid",
     "categories": [
       "institucional"
     ],
@@ -8016,7 +8019,7 @@
     "court": "Tribunal Supremo",
     "startYear": 2015,
     "lastUpdated": "2026-12-01",
-    "summary": "Ex-director gerente de Informática de la Comunidad de Madrid (ICM) y representante del Gobierno regional en la Comisión de Control de Caja Madrid. Tarjetas black: la AN le condenó a 1a8m; el Supremo apreció la reparación y lo rebajó a 8 meses (3-oct-2018, firme).",
+    "summary": "Ex-consejero delegado de la Agencia de Informática y Comunicaciones de la Comunidad de Madrid (ICM) y representante del Gobierno regional en la Comisión de Control de Caja Madrid. Tarjetas black: la AN le condenó a 1a8m; el Supremo apreció la reparación y lo rebajó a 8 meses (3-oct-2018, firme).",
     "sourceUrls": [
       "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
       "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
