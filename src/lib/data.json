@@ -10042,16 +10042,61 @@
           "disqualificationMonths": 96,
           "firm": false
         }
+      },
+      {
+        "name": "Caso Can Domenge",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "fraude a la administración",
+          "cohecho"
+        ],
+        "convictions": [
+          "prevaricación",
+          "fraude a la administración",
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2016-10-21",
+          "prisonMonths": 22,
+          "fineEur": 3000000,
+          "firm": false
+        }
+      },
+      {
+        "name": "Caso Maquillaje",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2013-09-26",
+          "prisonMonths": 31,
+          "firm": true
+        }
       }
     ],
     "court": "Audiencia Provincial de Illes Balears",
     "startYear": 2010,
     "lastUpdated": "2026-12-01",
-    "summary": "Voltor: imputado (feb-2010) por desvío de fondos del Inestur, ente del Govern, cuando era conseller de Turismo. La Audiencia de Palma le condenó (22-oct-2012) a 4 años de prisión y 8 de inhabilitación absoluta por malversación. Inadmisión de la casación sin verificar.",
+    "summary": "Voltor: condenado (22-oct-2012) a 4 años y 8 de inhabilitación por malversación como conseller de Turismo. Maquillaje: el Supremo confirmó (26-sep-2013) 2 años y 7 meses. Can Domenge: 4 años (23-jul-2013, firmes en 2014) y 1 año y 10 meses por cohecho (21-oct-2016, no firme).",
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Documentos-de-Interes/La-Audiencia-de-Palma-condena-a-ex-conseller-de-Turismo-y-ex-dirigente-de-UM-a-4-anos-de-carcel-por-el-caso-Voltor",
       "https://www.ultimahora.es/noticias/local/2010/02/06/2279/imputan-a-miquel-nadal-un-delito-de-prevaricacion-y-le-detienen-en-cort.html",
-      "https://www.ultimahora.es/noticias/local/2007/11/04/464071/nadal-intenta-consensuar-candidatura-unica-presidencia-um.html"
+      "https://www.ultimahora.es/noticias/local/2007/11/04/464071/nadal-intenta-consensuar-candidatura-unica-presidencia-um.html",
+      "https://ultimahora.es/noticias/local/2013/07/23/104539/munar-condenada-seis-anos-carcel-por-caso-can-domenge.html",
+      "https://ultimahora.es/noticias/local/2014/05/26/125011/supremo-confima-anos-carcel-impuestos-munar-por-caso-can-domenge.html",
+      "https://diariodeavisos.elespanol.com/2016/10/la-audiencia-condena-tres-anos-carcel-munar-soborno-can-domenge/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Palma-condena-a-la-ex-presidenta-de-Unio-Mallorquina-a-cinco-anos-y-medio-de-carcel",
+      "https://www.poderjudicial.es/cgpj/gl/Poder-Xudicial/Novidades/TS-confirma-la-pena-de-5-anos-y-medio-para-Munar--ex-presidenta-del-Consell-de-Mallorca--por-malversacion--prevaricacion--fraude-y-falsedad",
+      "https://www.ultimahora.es/noticias/local/2010/01/14/1083/dos-imputados-en-el-caso-maquillaje-niegan-que-obtuvieran-beneficios-con-video-u.html"
     ]
   },
   {
@@ -10403,6 +10448,212 @@
     "summary": "Caso Mediador: la jueza le citó como investigado (10-jul-2024) por cohecho, tráfico de influencias, prevaricación y revelación de secretos.",
     "sourceUrls": [
       "https://rtvc.es/la-juez-de-mediador-cita-como-imputado-a-otro-exdirector-general-del-gobierno-de-canarias/"
+    ]
+  },
+  {
+    "id": 304,
+    "suspect": "Maria Antònia Munar",
+    "title": "ex-presidenta del Parlament balear y del Consell de Mallorca; ex-presidenta de UM",
+    "categories": [
+      "institucional",
+      "partido"
+    ],
+    "party": "um",
+    "causes": [
+      {
+        "name": "Caso Can Domenge",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "fraude a la administración",
+          "revelación de secretos",
+          "cohecho"
+        ],
+        "convictions": [
+          "prevaricación",
+          "fraude a la administración",
+          "revelación de secretos",
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2018-01-19",
+          "prisonMonths": 30,
+          "disqualificationMonths": 96,
+          "fineEur": 5000000,
+          "firm": true
+        }
+      },
+      {
+        "name": "Caso Maquillaje",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación",
+          "fraude a la administración",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación",
+          "fraude a la administración",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2013-09-26",
+          "prisonMonths": 66,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-01",
+    "summary": "Presidenta del Consell (1995-2007, con escaño en el Parlament) y del Parlament (2007-10). Maquillaje: 5 años y medio, confirmados por el Supremo (26-sep-2013). Can Domenge: 6 años (23-jul-2013, firmes en 2014) y 2 años y medio por cohecho, confirmados por el Supremo (19-ene-2018).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-confirma-la-condena-de-la-expresidenta-del-Consell-de-Mallorca-Maria-Antonia-Munar-por-la-adjudicacion-de-los-terrenos-de--Can-Domenge-",
+      "https://ultimahora.es/noticias/local/2013/07/23/104539/munar-condenada-seis-anos-carcel-por-caso-can-domenge.html",
+      "https://ultimahora.es/noticias/local/2014/05/26/125011/supremo-confima-anos-carcel-impuestos-munar-por-caso-can-domenge.html",
+      "https://diariodeavisos.elespanol.com/2016/10/la-audiencia-condena-tres-anos-carcel-munar-soborno-can-domenge/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Palma-condena-a-la-ex-presidenta-de-Unio-Mallorquina-a-cinco-anos-y-medio-de-carcel",
+      "https://www.poderjudicial.es/cgpj/gl/Poder-Xudicial/Novidades/TS-confirma-la-pena-de-5-anos-y-medio-para-Munar--ex-presidenta-del-Consell-de-Mallorca--por-malversacion--prevaricacion--fraude-y-falsedad",
+      "https://laadministracionaldia.inap.es/noticia.asp?id=1101319",
+      "https://www.enciclopedia.cat/gran-enciclopedia-catalana/maria-antonia-munar-i-riutort",
+      "https://vlex.es/vid/ley-consejos-insulares-16301146"
+    ]
+  },
+  {
+    "id": 305,
+    "suspect": "Bartomeu Vicens",
+    "title": "ex-conseller de Territorio del Consell de Mallorca; ex-diputado del Parlament balear",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Can Domenge",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "cohecho"
+        ],
+        "convictions": [
+          "prevaricación",
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2016-10-21",
+          "prisonMonths": 18,
+          "fineEur": 2000000,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Illes Balears",
+    "startYear": 2013,
+    "lastUpdated": "2026-12-01",
+    "summary": "Can Domenge (venta de suelo del Consell de Mallorca, 2006): la Audiencia de Palma le condenó (23-jul-2013) a 8 meses por prevaricación y, en la pieza de cohecho, el jurado (21-oct-2016) a 1 año y medio y multa de 2 millones. No firme.",
+    "sourceUrls": [
+      "https://ultimahora.es/noticias/local/2013/07/23/104539/munar-condenada-seis-anos-carcel-por-caso-can-domenge.html",
+      "https://diariodeavisos.elespanol.com/2016/10/la-audiencia-condena-tres-anos-carcel-munar-soborno-can-domenge/",
+      "https://majorcadailybulletin.com/news/local/2013/12/24/23106/coalition-government-saved-the-last-minute-vicens-resigns.html"
+    ]
+  },
+  {
+    "id": 306,
+    "suspect": "Miquel Àngel Flaquer",
+    "title": "ex-conseller de Economía del Consell de Mallorca; ex-presidente y exresponsable de finanzas de UM",
+    "categories": [
+      "institucional",
+      "partido"
+    ],
+    "party": "um",
+    "causes": [
+      {
+        "name": "Caso Can Domenge",
+        "status": "condenado",
+        "charges": [
+          "prevaricación"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2013-07-23",
+          "prisonMonths": 12,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Illes Balears",
+    "startYear": 2013,
+    "lastUpdated": "2026-12-01",
+    "summary": "Can Domenge (venta de suelo del Consell de Mallorca, 2006): la Audiencia de Palma le condenó (23-jul-2013) a 1 año de prisión por prevaricación como exconseller de Economía. Firmeza no verificada.",
+    "sourceUrls": [
+      "https://ultimahora.es/noticias/local/2013/07/23/104539/munar-condenada-seis-anos-carcel-por-caso-can-domenge.html",
+      "https://www.ultimahora.es/historia/caso-inestur.html",
+      "https://laadministracionaldia.inap.es/noticia.asp?id=1056356"
+    ]
+  },
+  {
+    "id": 307,
+    "suspect": "Román Sanahuja",
+    "title": "empresario, adjudicatario de los terrenos de Can Domenge",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Can Domenge",
+        "status": "condenado",
+        "charges": [
+          "cohecho"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2016-10-21",
+          "prisonMonths": 9,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Illes Balears",
+    "startYear": 2013,
+    "lastUpdated": "2026-12-01",
+    "summary": "Can Domenge (venta de suelo del Consell de Mallorca, 2006): la Audiencia de Palma le condenó (23-jul-2013) a 1 año por cohecho y, en la pieza de cohecho, el jurado (21-oct-2016) a 9 meses. No firme.",
+    "sourceUrls": [
+      "https://ultimahora.es/noticias/local/2013/07/23/104539/munar-condenada-seis-anos-carcel-por-caso-can-domenge.html",
+      "https://diariodeavisos.elespanol.com/2016/10/la-audiencia-condena-tres-anos-carcel-munar-soborno-can-domenge/"
+    ]
+  },
+  {
+    "id": 308,
+    "suspect": "Águeda Montelongo",
+    "title": "ex-secretaria segunda del Parlamento de Canarias; ex-vicepresidenta del Patronato de Turismo de Fuerteventura; presidenta del PP de Fuerteventura",
+    "categories": [
+      "institucional",
+      "partido"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Patronato de Turismo de Fuerteventura",
+        "status": "investigado",
+        "charges": [
+          "malversación",
+          "prevaricación",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Tribunal Superior de Justicia de Canarias",
+    "startYear": 2014,
+    "lastUpdated": "2026-12-01",
+    "summary": "Patronato de Turismo de Fuerteventura: pagos con fondos públicos de viajes y hoteles del PP en 2010, cuando era secretaria segunda del Parlamento. mar-2014: el juez remite la causa al TSJC por su aforamiento. feb-2015: Anticorrupción pide juzgarla. Resultado posterior no localizado.",
+    "sourceUrls": [
+      "https://www.eldiario.es/canariasahora/especial/caso_patronato/caso-patronato-pp-canario-dinero-publico-agueda-montelongo-fuerteventura_1_4968174.html",
+      "https://www.eldiario.es/canariasahora/especial/caso_patronato/presidenta-pp-fuerteventura-juzgada-publico_1_4361203.amp.html"
     ]
   }
 ]
