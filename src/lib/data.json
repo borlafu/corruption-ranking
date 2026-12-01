@@ -42,6 +42,7 @@
     "categories": [
       "familia"
     ],
+    "party": "psoe",
     "causes": [
       {
         "name": "Caso Begoña Gómez",
@@ -54,13 +55,15 @@
     ],
     "court": "Audiencia Provincial de Madrid",
     "startYear": 2024,
-    "lastUpdated": "2026-10-07",
+    "lastUpdated": "2026-12-01",
     "summary": "El 21-sep-2026 el juez Peinado dictó auto de apertura de juicio oral con jurado popular por tráfico de influencias y malversación (cátedra UCM y contratos públicos). La Audiencia Provincial de Madrid fijará fecha. Sin medidas cautelares.",
     "sourceUrls": [
       "https://rtvc.es/el-juez-peinado-envia-a-juicio-con-jurado-a-begona-gomez-21-septiembre-2026/",
       "https://www.diariodeleon.es/nacional/260921/2098014/juez-peinado-envia-nuevo-juicio-begona-gomez-presuntos-delitos-malversacion-trafico-influencias.html",
       "https://es.euronews.com/2026/09/08/el-juez-que-investiga-a-begona-gomez-concluye-la-instruccion",
-      "https://www.rtve.es/noticias/20260716/audiencia-madrid-mantiene-juicio-con-jurado-popular-contra-begona-gomez-ordena-devolucion-su-pasaporte/17158645.shtml"
+      "https://www.rtve.es/noticias/20260716/audiencia-madrid-mantiene-juicio-con-jurado-popular-contra-begona-gomez-ordena-devolucion-su-pasaporte/17158645.shtml",
+      "https://www.articulo14.es/politica/begona-gomez-sevilla-20261112.html",
+      "https://valenciaplaza.com/valenciaplaza/pedro-sanchez-llega-al-mitin-del-psoe-en-malaga-acompanado-de-su-mujer-begona-gomez"
     ]
   },
   {
@@ -565,6 +568,7 @@
     "categories": [
       "gobierno"
     ],
+    "party": "psoe",
     "causes": [
       {
         "name": "Caso DANA",
@@ -576,12 +580,15 @@
     ],
     "court": "Tribunal Supremo",
     "startYear": 2025,
-    "lastUpdated": "2026-10-07",
+    "lastUpdated": "2026-12-01",
     "summary": "El Tribunal Supremo archivó las querellas contra Ribera por la gestión de la DANA de octubre de 2024 (auto de 5-mar-2026, tras archivos previos en 2025), al considerar que los hechos no son constitutivos de delito.",
     "sourceUrls": [
       "https://www.eldiario.es/comunitat-valenciana/supremo-archiva-querella-teresa-ribera-dana-barranco-poyo_1_13076149.html",
       "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/el-supremo-archiva-otra-querella-contra-teresa-ribera-por-la-dana-y-el-barranco-del-poyo",
-      "https://www.elindependiente.com/espana/2025/07/30/supremo-archiva-denuncias-sanchez-ministros-dana/"
+      "https://www.elindependiente.com/espana/2025/07/30/supremo-archiva-denuncias-sanchez-ministros-dana/",
+      "https://www.que.es/2024/01/17/teresa-ribera-ejecutiva-federal/",
+      "https://www.ultimahora.es/noticias/nacional/2024/01/21/2090241/psoe-estos-son-miembros-ejecutiva-federal.html",
+      "https://www.noticiasdenavarra.com/politica/2024/04/24/vicepresidenta-teresa-ribera-sera-candidata-8154591.amp.html"
     ]
   },
   {
@@ -703,6 +710,7 @@
     "categories": [
       "institucional"
     ],
+    "party": "psoe",
     "causes": [
       {
         "name": "Caso Leire Díez",
@@ -715,11 +723,12 @@
     ],
     "court": "Audiencia Nacional",
     "startYear": 2026,
-    "lastUpdated": "2026-10-07",
+    "lastUpdated": "2026-12-01",
     "summary": "Imputada el 2-jul-2026 por el juez Pedraz por prevaricación administrativa continuada y delito contra la Administración de Justicia, por las investigaciones internas abiertas contra agentes de la UCO que investigaban al PSOE. Declaró el 16-jul-2026.",
     "sourceUrls": [
       "https://www.estrelladigital.es/articulo/tribunales/que-delitos-imputa-pedraz-mercedes-gonzalez-dao-guardia-civil-uco-caso-leire/20260702132039448229.html",
-      "https://www.infobae.com/espana/2026/10/07/el-juez-del-caso-leire-diez-reclama-a-la-guardia-civil-que-aclare-que-sabia-su-directora-de-las-tres-investigaciones-abiertas-por-el-dao-contra-agentes-de-la-uco/"
+      "https://www.infobae.com/espana/2026/10/07/el-juez-del-caso-leire-diez-reclama-a-la-guardia-civil-que-aclare-que-sabia-su-directora-de-las-tres-investigaciones-abiertas-por-el-dao-contra-agentes-de-la-uco/",
+      "https://www.vozpopuli.com/dolcevita/asi-es-mercedes-gonzalez-directora-de-la-guardia-civil-su-pareja-su-hija-sueldo-su-relacion-con-el-psoe-y-pedro-sanchez-y-su-trayectoria.html"
     ]
   },
   {
@@ -1329,6 +1338,7 @@
     "categories": [
       "institucional"
     ],
+    "party": "psoe",
     "causes": [
       {
         "name": "Caso Begoña Gómez",
@@ -1340,12 +1350,13 @@
     ],
     "court": "Juzgado de Instrucción nº 41 de Madrid",
     "startYear": 2025,
-    "lastUpdated": "2026-10-07",
+    "lastUpdated": "2026-12-01",
     "summary": "Imputado por Peinado en may-2025 por malversación, tras querella de Vox, por la contratación de la asesora Cristina Álvarez. La Audiencia Provincial de Madrid estimó en dic-2025 los recursos de Fiscalía y Abogacía del Estado por falta de indicios y Peinado acordó el sobreseimiento libre.",
     "sourceUrls": [
       "https://www.vozpopuli.com/tribunales/la-audiencia-de-madrid-rechaza-que-el-juez-del-caso-begona-investigue-al-delegado-del-gobierno.html",
       "https://www.vozpopuli.com/tribunales/el-juez-del-caso-begona-gomez-archiva-la-causa-contra-el-delegado-del-gobierno-en-madrid.html",
-      "https://www.eldiario.es/politica/delegado-gobierno-madrid-niega-haber-participado-contratacion-asesora-begona-gomez_1_12298144.amp.html"
+      "https://www.eldiario.es/politica/delegado-gobierno-madrid-niega-haber-participado-contratacion-asesora-begona-gomez_1_12298144.amp.html",
+      "https://www.publico.es/politica/ayuso-gestion-perspectiva-futuro.amp.html"
     ]
   },
   {
@@ -4355,6 +4366,7 @@
     "categories": [
       "institucional"
     ],
+    "party": "psoe",
     "causes": [
       {
         "name": "Caso Faffe",
@@ -4377,12 +4389,14 @@
     ],
     "court": "Audiencia Provincial de Sevilla",
     "startYear": 2018,
-    "lastUpdated": "2026-10-08",
+    "lastUpdated": "2026-12-01",
     "summary": "Exdirector de la FAFFE. El 21-sep-2023 un jurado lo condenó a 6 años por gastar 32.375 € de la fundación en prostíbulos; el TSJA rebajó esa pena el 24-abr-2026. El 30-abr-2025 fue condenado además a 3 años y 6 meses por enchufar al exalcalde de Lebrija, con 359.973 € a devolver.",
     "sourceUrls": [
       "https://okdiario.com/andalucia/socialista-que-gasto-32-000-prostibulos-condenado-nuevo-prision-enchufes-faffe-14693661",
       "https://www.eldiario.es/agencias/abren-juicio-exdirectivos-faffe-gastos-prostibulos_1_8930628.html",
-      "https://www.eldiario.es/andalucia/exdirectora-contable-faffe-niega-conociese-pagos-prostibulos-siente-totalmente-enganada_1_10252434.html"
+      "https://www.eldiario.es/andalucia/exdirectora-contable-faffe-niega-conociese-pagos-prostibulos-siente-totalmente-enganada_1_10252434.html",
+      "https://www.elindependiente.com/politica/2018/05/16/director-fundacion-junta-pago-error-puticlub/amp/",
+      "https://www.eldebate.com/espana/andalucia/20230922/fernando-villen-socialista-gasto-prostibulos-mas-32-000-euros-tarjetas-junta-andalucia_141560.html"
     ]
   },
   {
@@ -5642,6 +5656,7 @@
     "categories": [
       "institucional"
     ],
+    "party": "psoe",
     "causes": [
       {
         "name": "Caso Leire Díez",
@@ -5656,12 +5671,13 @@
     ],
     "court": "Audiencia Nacional",
     "startYear": 2026,
-    "lastUpdated": "2026-11-10",
+    "lastUpdated": "2026-12-01",
     "summary": "El 29-jun-2026 el juez Pedraz lo cita como investigado en la pieza SEPI del Caso Leire Díez (contratos de Enusa y Acciona); el auto no detalla delitos por persona. Sin fecha de declaración.",
     "sourceUrls": [
       "https://www.elespanol.com/espana/tribunales/20260629/juez-pedraz-suma-investigada-caso-leire-actual-presidenta-sepi-rescate-tubos-reunidos/1003744303872_0.html",
       "https://www.vozpopuli.com/tribunales/la-audiencia-imputa-en-la-trama-leire-diez-a-varios-exdirigentes-socialistas-colocados-en-empresas-publicas.html",
-      "https://orain.eus/es/politica/2026/06/29/caso-leire-imputados-la-presidenta-la-sepi-el-expresidente-el-director-tubos-reunidos/"
+      "https://orain.eus/es/politica/2026/06/29/caso-leire-imputados-la-presidenta-la-sepi-el-expresidente-el-director-tubos-reunidos/",
+      "https://www.vozpopuli.com/espana/comunidad-valenciana/el-psoe-valenciano-suspende-de-militancia-al-ex-presidente-de-enusa-investigado-en-la-trama-de-leire-diez.html"
     ]
   },
   {

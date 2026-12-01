@@ -2,7 +2,7 @@
   {
     "date": "2026-12-01",
     "prs": [],
-    "summary": "Revisión semanal: se investigaron las 27 causas activas con una pasada de descubrimiento desde el 20-nov-2026; no se hizo el repaso mensual de las causas resueltas (el último fue el 10-nov). Cambios: sentencia del Caso Pujol (30-nov), amnistía aplicada en el Caso procés (23-nov) y nueva causa de Correos contra Leire Díez y Juan Manuel Serrano (16-nov). El buscador devolvió poco posterior a mediados de noviembre, por lo que las causas sin novedad se leen como no verificadas. Total: 184 registros.",
+    "summary": "Revisión semanal: se investigaron las 27 causas activas con una pasada de descubrimiento desde el 20-nov-2026; no se hizo el repaso mensual de las causas resueltas (el último fue el 10-nov). Cambios: sentencia del Caso Pujol (30-nov), amnistía aplicada en el Caso procés (23-nov) y nueva causa de Correos contra Leire Díez y Juan Manuel Serrano (16-nov). El buscador devolvió poco posterior a mediados de noviembre, por lo que las causas sin novedad se leen como no verificadas. Total: 184 registros. Revisión de partido: de los 102 registros sin partido se asignó el PSOE a 6 por militancia, cargo orgánico o candidatura documentada en una fuente que cubre el periodo de los hechos; 96 siguen sin partido, sobre todo empresarios, funcionarios, policías, cargos nombrados y familiares sin militancia acreditada, vínculos descritos solo como «cercano» o «afín», una única fuente partidista, o afiliación posterior a los hechos (Francisco Martínez, Toni Comín).",
     "changes": [
       {
         "kind": "actualizado",
@@ -48,6 +48,76 @@
         "sourceUrls": [
           "https://es.euronews.com/2026/11/25/una-juez-imputa-a-leire-diez-y-al-exjefe-de-gabinete-de-sanchez-por-irregularidades-en-cor",
           "https://www.elperiodicodeceuta.es/una-juez-de-madrid-investiga-a-leire-diez-y-al-expresidente-de-correos-juan-manuel-serrano-y-los-cita-a-declarar-el-9-de-diciembre/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          2
+        ],
+        "description": "Begoña Gómez: se asigna el partido PSOE (militancia documentada durante el periodo de los hechos).",
+        "rationale": "Fuente: «Como una militante más de base del PSOE me dirijo a vosotros.»",
+        "sourceUrls": [
+          "https://www.articulo14.es/politica/begona-gomez-sevilla-20261112.html",
+          "https://valenciaplaza.com/valenciaplaza/pedro-sanchez-llega-al-mitin-del-psoe-en-malaga-acompanado-de-su-mujer-begona-gomez"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          16
+        ],
+        "description": "Teresa Ribera Rodríguez: se asigna el partido PSOE (cargo orgánico documentada durante el periodo de los hechos).",
+        "rationale": "Fuente: «Teresa Ribera, entrará en la dirección del PSOE como vocal de la Ejecutiva»",
+        "sourceUrls": [
+          "https://www.que.es/2024/01/17/teresa-ribera-ejecutiva-federal/",
+          "https://www.ultimahora.es/noticias/nacional/2024/01/21/2090241/psoe-estos-son-miembros-ejecutiva-federal.html",
+          "https://www.noticiasdenavarra.com/politica/2024/04/24/vicepresidenta-teresa-ribera-sera-candidata-8154591.amp.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          22
+        ],
+        "description": "Mercedes González: se asigna el partido PSOE (militancia documentada durante el periodo de los hechos).",
+        "rationale": "Fuente: «Es militante del PSOE desde hace muchos años, perteneció a las Juventudes Socialistas.»",
+        "sourceUrls": [
+          "https://www.vozpopuli.com/dolcevita/asi-es-mercedes-gonzalez-directora-de-la-guardia-civil-su-pareja-su-hija-sueldo-su-relacion-con-el-psoe-y-pedro-sanchez-y-su-trayectoria.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          44
+        ],
+        "description": "Francisco Martín Aguirre: se asigna el partido PSOE (militancia documentada durante el periodo de los hechos).",
+        "rationale": "Fuente: «Es militante del PSOE de Madrid y forma parte de la dirección que lidera Juan Lobato.»",
+        "sourceUrls": [
+          "https://www.publico.es/politica/ayuso-gestion-perspectiva-futuro.amp.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          129
+        ],
+        "description": "Fernando José Villén Rueda: se asigna el partido PSOE (cargo orgánico documentada durante el periodo de los hechos).",
+        "rationale": "Fuente: «ex secretario de Empleo en la comisión ejecutiva regional del PSOE-A»",
+        "sourceUrls": [
+          "https://www.elindependiente.com/politica/2018/05/16/director-fundacion-junta-pago-error-puticlub/amp/",
+          "https://www.eldebate.com/espana/andalucia/20230922/fernando-villen-socialista-gasto-prostibulos-mas-32-000-euros-tarjetas-junta-andalucia_141560.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          171
+        ],
+        "description": "José Vicente Berlanga Arona: se asigna el partido PSOE (militancia documentada durante el periodo de los hechos).",
+        "rationale": "Fuente: «tras conocer la imputación de Jose Vicente Berlanga, militante de la federación valenciana, ha solicitado su suspensión inmediata de militancia»",
+        "sourceUrls": [
+          "https://www.vozpopuli.com/espana/comunidad-valenciana/el-psoe-valenciano-suspende-de-militancia-al-ex-presidente-de-enusa-investigado-en-la-trama-de-leire-diez.html"
         ]
       }
     ],
