@@ -2,7 +2,7 @@
   {
     "date": "2026-12-02",
     "prs": [],
-    "summary": "Lote 4 del repaso de los años 2000: Cataluña, Aragón, Navarra y País Vasco (gobiernos y parlamentos autonómicos, empresas y organismos públicos regionales; causas municipales, provinciales o forales solo si un acusado tenía escaño o cargo autonómico o estatal durante los hechos). Se añaden 43 sospechosos y a Oriol Pujol se le suma el Caso Pujol (absuelto). Por partido: PSC 3, UPN 3, UDC 2, CDC 2, PSOE 2, sin partido 31. Nuevos valores de partido: CDC, UDC, PSC y UPN, porque cada persona figura con el partido al que pertenecía en la fecha de los hechos. Ningún tribunal imputó financiación ilegal de partidos en estas causas: Pallerols y Palau son hechos anteriores a 2015. Quedan fuera por ser solo municipales o forales Pretoria, Altafulla, Esparreguera, La Muela, Jamón de Teruel, Bidegi y Zubieta; quedan pendientes de verificar Clotilde, Innova, Sant Pau, Adigsa y Volhov, entre otras. Buscadas sin resultado: causas judiciales de altos cargos de ICV, CHA, PAR, PP, EA, EH Bildu y PSE en estas comunidades. Las cajas de ahorros entran cuando el acusado es cargo público, dirigente de partido o consejero nombrado por un gobierno o parlamento: por eso entran Miguel Sanz y Álvaro Miranda (dietas de Caja Navarra). Las causas municipales entran cuando el ayuntamiento es capital de provincia: por eso entra Enrique Maya, alcalde de Pamplona. Oriol Pujol y Daniel Osàcar pasan de Junts a CDC, y Laura Borràs queda sin partido.",
+    "summary": "Lote 4 del repaso de los años 2000: Cataluña, Aragón, Navarra y País Vasco (gobiernos y parlamentos autonómicos, empresas y organismos públicos regionales; causas municipales, provinciales o forales solo si un acusado tenía escaño o cargo autonómico o estatal durante los hechos). Se añaden 43 sospechosos y a Oriol Pujol se le suma el Caso Pujol (absuelto). Por partido: PSC 4, UPN 3, UDC 2, CDC 2, PSOE 2, ERC 1, PNV 1, sin partido 28. Nuevos valores de partido: CDC, UDC, PSC y UPN, porque cada persona figura con el partido al que pertenecía en la fecha de los hechos. Ningún tribunal imputó financiación ilegal de partidos en estas causas: Pallerols y Palau son hechos anteriores a 2015. Quedan fuera por ser solo municipales o forales Pretoria, Altafulla, Esparreguera, La Muela, Jamón de Teruel, Bidegi y Zubieta; quedan pendientes de verificar Clotilde, Innova, Sant Pau, Adigsa y Volhov, entre otras. Buscadas sin resultado: causas judiciales de altos cargos de ICV, CHA, PAR, PP, EA, EH Bildu y PSE en estas comunidades. Las cajas de ahorros entran cuando el acusado es cargo público, dirigente de partido o consejero nombrado por un gobierno o parlamento: por eso entran Miguel Sanz y Álvaro Miranda (dietas de Caja Navarra). Las causas municipales entran cuando el ayuntamiento es capital de provincia: por eso entra Enrique Maya, alcalde de Pamplona. Oriol Pujol y Daniel Osàcar pasan de Junts a CDC, y Laura Borràs queda sin partido. Desde este lote, una etiqueta de prensa («consellera de ERC», «consejero (PNV)») vale como prueba de partido si la persona ocupaba ese cargo electo o de gobierno durante los hechos: Vergés (ERC), Ayerdi (PNV) y Elena Pérez (PSC). Los cargos de designación (viceconsejeros, directores) siguen necesitando prueba documental.",
     "changes": [
       {
         "kind": "nuevo",
@@ -302,7 +302,7 @@
         "ids": [
           334
         ],
-        "description": "María Elena Pérez García (Caso Mercurio, condenado): Pieza Montcada del caso Mercurio: como alcaldesa nombró en mayo de 2012 a la persona propuesta. Condenada por el TSJC por prevaricación; el Supremo confirmó 7 años de inhabilitación para cargo electivo local (22-feb-2016).",
+        "description": "María Elena Pérez García (Caso Mercurio, condenado): Pieza Montcada del caso Mercurio: como alcaldesa nombró en mayo de 2012 a la persona propuesta. Condenada por el TSJC por prevaricación; el Supremo confirmó 7 años de inhabilitación para cargo electivo local (22-feb-2016). Partido por etiqueta con cargo durante los hechos: nota del CGPJ «condenas a exdirigentes del PSC»; «para satisfacer los deseos de su superior en el PSC» (24-feb-2016); era alcaldesa en 2012.",
         "sourceUrls": [
           "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-las-condenas-a-exdirigentes-del-PSC-por-trafico-de-influencias-en-un-nombramiento",
           "https://naciodigital.cat/sabadell/el-cas-mercuri-compleix-4-anys-amb-nomes-una-sentencia-ferma_242634_102.html"
@@ -313,11 +313,12 @@
         "ids": [
           335
         ],
-        "description": "Alba Vergés (Caso vacunación covid a policías y guardias civiles, absuelto): Investigada (nov-2023) por prevaricación por el retraso en vacunar contra la covid a policías nacionales y guardias civiles en 2021. La Audiencia de Barcelona la absolvió (5-oct-2026), junto a Argimon, Comella, Ramentol y Rodríguez.",
+        "description": "Alba Vergés (Caso vacunación covid a policías y guardias civiles, absuelto): Investigada (nov-2023) por prevaricación por el retraso en vacunar contra la covid a policías nacionales y guardias civiles en 2021. La Audiencia de Barcelona la absolvió (5-oct-2026), junto a Argimon, Comella, Ramentol y Rodríguez. Partido por etiqueta de prensa con cargo durante los hechos: «ERC, el partido de Vergés» (Ara, 9-nov-2023); era consellera de Salut en 2021.",
         "sourceUrls": [
           "https://es.ara.cat/politica/verges-argimon-absueltos-causa-vacunacion-covid-19-policias-guardias-civiles_1_5870272.html",
           "https://www.deia.eus/politica/2023/11/09/imputada-consejera-catalana-salud-supuesto-7489952.amp.html",
-          "https://www.redaccionmedica.com/autonomias/cataluna/imputados-cinco-ex-altos-cargos-de-salut-por-no-vacunar-a-policias-5116"
+          "https://www.redaccionmedica.com/autonomias/cataluna/imputados-cinco-ex-altos-cargos-de-salut-por-no-vacunar-a-policias-5116",
+          "https://es.ara.cat/sociedad/salud/alba-verges-investigada-retraso-vacunacion-policias-espanoles_1_4852797.amp.html"
         ]
       },
       {
@@ -412,11 +413,12 @@
         "ids": [
           343
         ],
-        "description": "Manu Ayerdi (Caso Davalor, sobreseido): Investigado por los seis préstamos de Sodena a Davalor Salud (2015–2017). 5-may-2023: citado como investigado por el Juzgado de Instrucción nº 2 de Pamplona. La causa se archivó y en 2025 la Audiencia de Navarra ratificó el archivo.",
+        "description": "Manu Ayerdi (Caso Davalor, sobreseido): Investigado por los seis préstamos de Sodena a Davalor Salud (2015–2017). 5-may-2023: citado como investigado por el Juzgado de Instrucción nº 2 de Pamplona. La causa se archivó y en 2025 la Audiencia de Navarra ratificó el archivo. Partido por etiqueta de prensa con cargo durante los hechos: «Manu Ayerdi Olaizola (PNV)» (El Independiente, 14-dic-2020); era consejero en 2015-2017.",
         "sourceUrls": [
           "https://orain.eus/es/politica/2023/05/05/la-jueza-del-caso-davalor-cita-a-declarar-como-investigados-a-manu-ayerdi-y-cinco-personas-mas-en-septiembre/",
           "https://www.ondavasca.com/archivan-la-causa-contra-el-exconsejero-del-gobierno-de-navarra-manu-ayerdi-tras-no-ver-indicios-de-delito/",
-          "https://orain.eus/es/politica/2021/01/21/el-supremo-abre-diligencias-ayerdi-presunta-prevaricacion-malversacion/"
+          "https://orain.eus/es/politica/2021/01/21/el-supremo-abre-diligencias-ayerdi-presunta-prevaricacion-malversacion/",
+          "https://www.elindependiente.com/espana/2020/12/14/el-supremo-abre-causa-por-malversacion-y-prevaricacion-a-un-consejero-navarro-del-pnv/amp/"
         ]
       },
       {
