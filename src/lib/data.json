@@ -9068,16 +9068,24 @@
           "firm": false
         },
         "amount": 680000000
+      },
+      {
+        "name": "Caso Mercasevilla",
+        "status": "absuelto",
+        "charges": [
+          "cohecho"
+        ]
       }
     ],
     "court": "Audiencia Provincial de Sevilla",
-    "startYear": 2023,
-    "lastUpdated": "2026-12-01",
-    "summary": "Ex-delegado de Empleo de la Junta en Sevilla. Pieza Surcolor del caso ERE: la Audiencia de Sevilla le condenó (7-ene-2025) a 3 años y 6 meses y 7 de inhabilitación absoluta como cooperador necesario de prevaricación con malversación; absuelto de tráfico de influencias. Recurrible en casación.",
+    "startYear": 2014,
+    "lastUpdated": "2026-12-02",
+    "summary": "Ex-delegado de Empleo de la Junta en Sevilla. ERE (pieza Surcolor): 3 años y 6 meses y 7 de inhabilitación absoluta por prevaricación y malversación (Audiencia de Sevilla, 7-ene-2025), recurrible en casación. Mercasevilla: el Supremo anula su condena por cohecho (3-jun-2014).",
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-impone-condenas-de-tres-anos-y-medio-y-tres-anos-de-carcel-a-dos-exaltos-cargos-de-la-Junta-de-Andalucia-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-a-Surcolor",
       "https://www.ultimahora.es/noticias/comunidades/2025/01/09/2302697/absueltos-fernandez-barbera-marquez-pieza-ere-surcolor-condenados-rivas-daniel-rivera.html",
-      "https://www.ultimahora.es/noticias/comunidades/2023/10/24/2036915/fiscalia-rebaja-peticion-pena-para-lanzas-testaferro-daniel-rivera-rivas-pieza-surcolor-ere.html"
+      "https://www.ultimahora.es/noticias/comunidades/2023/10/24/2036915/fiscalia-rebaja-peticion-pena-para-lanzas-testaferro-daniel-rivera-rivas-pieza-surcolor-ere.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-anula-la-condena-a-Antonio-Rivas-por-el-caso-Mercasevilla"
     ]
   },
   {
@@ -10811,16 +10819,26 @@
           "fineEur": 4120540,
           "firm": true
         }
+      },
+      {
+        "name": "Caso Hotel del Palau",
+        "status": "absuelto",
+        "charges": [
+          "tráfico de influencias"
+        ]
       }
     ],
     "court": "Tribunal Supremo",
     "startYear": 2009,
     "lastUpdated": "2026-12-02",
-    "summary": "29-dic-2017: la Audiencia de Barcelona le condena a 9 años y 8 meses por malversación y apropiación indebida continuadas, tráfico de influencias, blanqueo y delito fiscal, y 4,12 M€ de multa; por el Palau pasaron las comisiones de Ferrovial a CDC. 30-abr-2020: el Supremo confirma la condena.",
+    "summary": "29-dic-2017: la Audiencia de Barcelona le condena a 9 años y 8 meses por malversación, apropiación indebida, tráfico de influencias, blanqueo y delito fiscal, y 4,12 M€ de multa (comisiones de Ferrovial a CDC); el Supremo lo confirma (30-abr-2020). Hotel del Palau: absuelto (TS, jun-2016).",
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
-      "https://www.eldiario.es/catalunya/politica/supremo-confirma-convergencia-comisiones-palau_1_1261438.amp.html"
+      "https://www.eldiario.es/catalunya/politica/supremo-confirma-convergencia-comisiones-palau_1_1261438.amp.html",
+      "https://naciodigital.cat/societat/felix-millet-i-jordi-montull-absolts-pel-cas-de-lhotel-del-palau.html",
+      "https://www.vozpopuli.com/espana/caso_palau-felix_millet-tribunal_supremo-felix_millet-jordi_montull_0_924507571.html",
+      "https://www.3cat.cat/3catinfo/laudiencia-condemna-a-un-any-de-preso-millet-i-montull-i-absol-lantiga-cupula-durbanisme-pel-cas-hotel-palau/noticia-amp/2409234/"
     ]
   },
   {
@@ -10853,16 +10871,26 @@
           "fineEur": 2998285,
           "firm": true
         }
+      },
+      {
+        "name": "Caso Hotel del Palau",
+        "status": "absuelto",
+        "charges": [
+          "tráfico de influencias"
+        ]
       }
     ],
     "court": "Tribunal Supremo",
     "startYear": 2009,
     "lastUpdated": "2026-12-02",
-    "summary": "29-dic-2017: la Audiencia de Barcelona le condena a 7 años y 6 meses por malversación, tráfico de influencias, blanqueo y delito fiscal en el saqueo del Palau, y 3 M€ de multa. 30-abr-2020: el Supremo confirma la condena.",
+    "summary": "29-dic-2017: la Audiencia de Barcelona le condena a 7 años y 6 meses por malversación, tráfico de influencias, blanqueo y delito fiscal en el saqueo del Palau, y 3 M€ de multa; el Supremo lo confirma (30-abr-2020). Hotel del Palau: condenado en 2014, absuelto por el Supremo (jun-2016).",
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
-      "https://www.eldiario.es/catalunya/politica/supremo-confirma-convergencia-comisiones-palau_1_1261438.amp.html"
+      "https://www.eldiario.es/catalunya/politica/supremo-confirma-convergencia-comisiones-palau_1_1261438.amp.html",
+      "https://naciodigital.cat/societat/felix-millet-i-jordi-montull-absolts-pel-cas-de-lhotel-del-palau.html",
+      "https://www.vozpopuli.com/espana/caso_palau-felix_millet-tribunal_supremo-felix_millet-jordi_montull_0_924507571.html",
+      "https://www.3cat.cat/3catinfo/laudiencia-condemna-a-un-any-de-preso-millet-i-montull-i-absol-lantiga-cupula-durbanisme-pel-cas-hotel-palau/noticia-amp/2409234/"
     ]
   },
   {
@@ -12269,5 +12297,2847 @@
       "https://www.elindependiente.com/economia/2018/10/03/quien-es-quien-en-el-caso-de-las-tarjetas-black/"
     ],
     "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": 360,
+    "suspect": "Luis Díaz Alperi",
+    "title": "ex-alcalde de Alicante",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Brugal",
+        "status": "absuelto",
+        "charges": [
+          "cohecho",
+          "tráfico de influencias",
+          "revelación de secretos"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza PGOU de Alicante del caso Brugal. 14-jul-2021: la Audiencia de Alicante le multó con 6.000 € por cohecho impropio (viaje a Creta, ago-2008); absuelto del resto. 6-may-2024: el Supremo le absuelve por prescripción.",
+    "sourceUrls": [
+      "https://alicanteplaza.es/alicanteplaza/brugal8",
+      "https://alicanteplaza.es/ts-ratifica-exculpaciones-pgou-alicante-amplia-alperi",
+      "https://www.eldebate.com/espana/comunidad-valenciana/20240506/exalcaldes-alicante-sonia-castedo-diaz-alperi-quedan-absueltos-delitos-cohecho_194723.html"
+    ]
+  },
+  {
+    "id": 361,
+    "suspect": "Sonia Castedo",
+    "title": "ex-alcaldesa de Alicante",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Brugal",
+        "status": "absuelto",
+        "charges": [
+          "cohecho",
+          "tráfico de influencias",
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza PGOU de Alicante del caso Brugal. 14-jul-2021: la Audiencia de Alicante la absolvió (cohecho impropio prescrito: chaqueta regalada en Navidad de 2008). 6-may-2024: el Supremo confirma la absolución.",
+    "sourceUrls": [
+      "https://alicanteplaza.es/alicanteplaza/brugal8",
+      "https://www.eldebate.com/espana/comunidad-valenciana/20240506/exalcaldes-alicante-sonia-castedo-diaz-alperi-quedan-absueltos-delitos-cohecho_194723.html",
+      "https://alicanteplaza.es/ts-ratifica-exculpaciones-pgou-alicante-amplia-alperi"
+    ]
+  },
+  {
+    "id": 362,
+    "suspect": "Enrique Ortiz",
+    "title": "empresario promotor (Alicante)",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Brugal",
+        "status": "condenado",
+        "charges": [
+          "cohecho"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2024-05-06",
+          "fineEur": 18000,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza PGOU de Alicante del caso Brugal. 14-jul-2021: la Audiencia de Alicante le condena a 18.000 € de multa por cohecho (regalo a la alcaldesa Castedo, Navidad de 2008). 6-may-2024: el Supremo desestima su recurso.",
+    "sourceUrls": [
+      "https://www.eldebate.com/espana/comunidad-valenciana/20240506/exalcaldes-alicante-sonia-castedo-diaz-alperi-quedan-absueltos-delitos-cohecho_194723.html",
+      "https://alicanteplaza.es/ts-ratifica-exculpaciones-pgou-alicante-amplia-alperi",
+      "https://alicanteplaza.es/alicanteplaza/brugal8"
+    ]
+  },
+  {
+    "id": 363,
+    "suspect": "Gabriel Echávarri",
+    "title": "ex-alcalde de Alicante (2015-2018)",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Comercio de Alicante",
+        "status": "condenado",
+        "charges": [
+          "prevaricación"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2022-05-11",
+          "disqualificationMonths": 102,
+          "firm": true
+        }
+      },
+      {
+        "name": "Caso despido de Alicante",
+        "status": "condenado",
+        "charges": [
+          "prevaricación"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2022-05-11",
+          "disqualificationMonths": 54,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-02",
+    "summary": "11-may-2022: el Supremo confirma sus condenas por prevaricación: 8 años y medio de inhabilitación por fraccionar contratos de Comercio (rebaja de 12) y 4 años y medio por el cese de una funcionaria interina, cuñada de Luis Barcala, entonces portavoz del PP y hoy alcalde.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-comision-de-delito-de-prevaricacion-por-el-exalcalde-de-Alicante-en-dos-causas",
+      "https://alicanteplaza.es/elsupremoratificalascondenasaechavarriporelcasocomercioyelcasodespidoconpenareducida",
+      "https://valenciaplaza.com/EchvarriprimerexalcaldedeAlicantecondenadoalaesperadeBrugal"
+    ]
+  },
+  {
+    "id": 364,
+    "suspect": "Pedro de Gea",
+    "title": "ex-asesor de la concejalía de Comercio de Alicante",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Comercio de Alicante",
+        "status": "condenado",
+        "charges": [
+          "prevaricación"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2022-05-11",
+          "disqualificationMonths": 102,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-02",
+    "summary": "11-may-2022: el Supremo estima en parte su recurso y fija en 8 años y medio la inhabilitación por prevaricación (fraccionamiento de contratos de Comercio del Ayuntamiento de Alicante), rebajada desde 12.",
+    "sourceUrls": [
+      "https://alicanteplaza.es/elsupremoratificalascondenasaechavarriporelcasocomercioyelcasodespidoconpenareducida",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-comision-de-delito-de-prevaricacion-por-el-exalcalde-de-Alicante-en-dos-causas"
+    ]
+  },
+  {
+    "id": 365,
+    "suspect": "Francisco Tomás Sánchez Luna",
+    "title": "ex-concejal de Modernización de Estructuras Municipales de Alicante",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Telecentros",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "cohecho",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2016-09-14",
+          "disqualificationMonths": 102,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Adjudicación de los telecentros municipales de Alicante. Sep-2016: el Supremo le condena a 8 años y medio de inhabilitación por prevaricación continuada, anula la prisión de la Audiencia y le absuelve de cohecho y falsedad.",
+    "sourceUrls": [
+      "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/condenado-a-ocho-anos-y-medio-de-inhabilitacion-por-prevaricacion-un-exconcejal-de-alicante-por-la-adjudicacion-de-los-telecentros-municipales-2016-09-14/"
+    ]
+  },
+  {
+    "id": 366,
+    "suspect": "Santiago Colomo",
+    "title": "ex-asesor del concejal de Modernización de Alicante",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Telecentros",
+        "status": "condenado",
+        "charges": [
+          "prevaricación"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2016-09-14",
+          "disqualificationMonths": 102,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Adjudicación de los telecentros municipales de Alicante. Sep-2016: el Supremo le condena por prevaricación a 8 años y medio de inhabilitación como asesor del concejal Sánchez Luna.",
+    "sourceUrls": [
+      "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/condenado-a-ocho-anos-y-medio-de-inhabilitacion-por-prevaricacion-un-exconcejal-de-alicante-por-la-adjudicacion-de-los-telecentros-municipales-2016-09-14/"
+    ]
+  },
+  {
+    "id": 367,
+    "suspect": "Juan Carlos Eslava",
+    "title": "empresario adjudicatario de los telecentros de Alicante",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Telecentros",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2016-09-14",
+          "prisonMonths": 7,
+          "disqualificationMonths": 54,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Adjudicación de los telecentros municipales de Alicante. Sep-2016: el Supremo le condena por falsedad y prevaricación (7 meses de prisión y 4 años y medio de inhabilitación).",
+    "sourceUrls": [
+      "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/condenado-a-ocho-anos-y-medio-de-inhabilitacion-por-prevaricacion-un-exconcejal-de-alicante-por-la-adjudicacion-de-los-telecentros-municipales-2016-09-14/"
+    ]
+  },
+  {
+    "id": 368,
+    "suspect": "Andrés Llorens",
+    "title": "ex-concejal de Atención Urbana de Alicante",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Plan E de Alicante",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Alicante",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-02",
+    "summary": "Amaño de obras del Plan E en Alicante. 1-mar-2022: la Audiencia de Alicante le absuelve; la Fiscalía pedía 4 años. Condena a un funcionario de Atención Urbana y a un contratista.",
+    "sourceUrls": [
+      "https://alicanteplaza.es/la-audiencia-absuelve-al-exedil-llorens-por-el-amano-en-las-obras-del-plan-e-de-alicante"
+    ]
+  },
+  {
+    "id": 369,
+    "suspect": "José Lidón",
+    "title": "ex-funcionario de Atención Urbana del Ayuntamiento de Alicante",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Plan E de Alicante",
+        "status": "condenado",
+        "charges": [
+          "prevaricación"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2022-03-01",
+          "disqualificationMonths": 51,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Alicante",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-02",
+    "summary": "Amaño de obras del Plan E en Alicante. 1-mar-2022: la Audiencia de Alicante le condena por prevaricación continuada a 4 años y 3 meses de inhabilitación. Firmeza no verificada.",
+    "sourceUrls": [
+      "https://alicanteplaza.es/la-audiencia-absuelve-al-exedil-llorens-por-el-amano-en-las-obras-del-plan-e-de-alicante"
+    ]
+  },
+  {
+    "id": 370,
+    "suspect": "José Manuel Valdivieso",
+    "title": "representante de Becsa",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Plan E de Alicante",
+        "status": "condenado",
+        "charges": [
+          "prevaricación"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2022-03-01",
+          "disqualificationMonths": 25,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Alicante",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-02",
+    "summary": "Amaño de obras del Plan E en Alicante. 1-mar-2022: la Audiencia de Alicante le condena a 2 años y 1 mes de inhabilitación como representante de la contratista Becsa. Firmeza no verificada.",
+    "sourceUrls": [
+      "https://alicanteplaza.es/la-audiencia-absuelve-al-exedil-llorens-por-el-amano-en-las-obras-del-plan-e-de-alicante"
+    ]
+  },
+  {
+    "id": 371,
+    "suspect": "Javier Álvarez",
+    "title": "representante de CCMS",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Plan E de Alicante",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Alicante",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-02",
+    "summary": "Amaño de obras del Plan E en Alicante. 1-mar-2022: la Audiencia de Alicante absuelve al representante de la contratista CCMS.",
+    "sourceUrls": [
+      "https://alicanteplaza.es/la-audiencia-absuelve-al-exedil-llorens-por-el-amano-en-las-obras-del-plan-e-de-alicante"
+    ]
+  },
+  {
+    "id": 372,
+    "suspect": "Alfonso Grau",
+    "title": "ex-vicealcalde de Valencia",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "cohecho",
+          "blanqueo de capitales"
+        ],
+        "convictions": [
+          "malversación",
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2024-07-30",
+          "prisonMonths": 54,
+          "disqualificationMonths": 108,
+          "fineEur": 5000000,
+          "firm": false
+        }
+      },
+      {
+        "name": "Caso Transvia",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "blanqueo de capitales"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2022-05-30",
+          "prisonMonths": 9,
+          "disqualificationMonths": 24,
+          "firm": true
+        }
+      },
+      {
+        "name": "Caso Azud",
+        "status": "procesado",
+        "charges": [
+          "cohecho"
+        ]
+      },
+      {
+        "name": "Caso Nóos",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Taula (pieza A): 30-jul-2024, 4 años y medio, 9 de inhabilitación y 5 M€ de multa por malversación y cohecho; recurrible. Transvia: TS 30-may-2022, 9 meses y 1 día y 2 años y 1 día de suspensión por cohecho. Azud: procesado (3-sep-2026). Nóos: absuelto (2017).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/-La-Audiencia-de-Valencia-condena-a-cuatro-anos-y-medio-de-prision-al-exvicealcalde-de-Valencia-por-malversacion-y-cohecho",
+      "https://valenciaplaza.com/la-audiencia-rechaza-el-recurso-de-grau-y-confirma-su-procesamiento-en-la-causa-del-pitufeo",
+      "https://es.ara.cat/valencia/condenan-ex-mano-derecha-rita-barbera_1_5104165.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-por-cohecho-al-exprimer-teniente-de-alcalde-de-Valencia-y-le-absuelve-de-un-delito-de-blanqueo-de-capitales",
+      "https://valenciaplaza.com/alfonso-grau-condenado",
+      "https://www.vozpopuli.com/espana/comunidad-valenciana/procesan-al-exvicealcalde-de-valencia-al-cunado-de-barbera-y-al-exsubdelegado-del-gobierno-por-el-caso-azud.html",
+      "https://valenciaplaza.com/jueza-prision-rafa-rubio-alfonso-grau",
+      "https://alicanteplaza.es/alicanteplaza/AlfonsoGrauyelrestodevalencianosabsueltosenelcasoNos",
+      "https://www.periodicodeibiza.es/noticias/baleares/2017/02/17/249268/rama-valenciana-exculpada.html"
+    ]
+  },
+  {
+    "id": 373,
+    "suspect": "Urbano Catalán",
+    "title": "empresario, apoderado de Transvia",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Transvia",
+        "status": "condenado",
+        "charges": [
+          "cohecho"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2022-05-30",
+          "prisonMonths": 9,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2019,
+    "lastUpdated": "2026-12-02",
+    "summary": "Contratista de transporte del Ayuntamiento de Valencia. 6-jun-2019: la Audiencia de Valencia le condena a 9 meses por cohecho (relojes regalados al vicealcalde Grau). 30-may-2022: el Supremo desestima su recurso.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-por-cohecho-al-exprimer-teniente-de-alcalde-de-Valencia-y-le-absuelve-de-un-delito-de-blanqueo-de-capitales",
+      "https://valenciaplaza.com/alfonso-grau-condenado"
+    ]
+  },
+  {
+    "id": 374,
+    "suspect": "José Salinas",
+    "title": "ex-director gerente de la Fundació Turisme València Convention Bureau",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "condenado",
+        "charges": [
+          "malversación"
+        ],
+        "convictions": [
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2024-07-30",
+          "prisonMonths": 48,
+          "disqualificationMonths": 96,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza A del caso Taula. 30-jul-2024: la Audiencia de Valencia le condena a 4 años de prisión y 8 de inhabilitación como cooperador necesario de malversación continuada; responde de 210.000 €. Recurrible en casación.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/-La-Audiencia-de-Valencia-condena-a-cuatro-anos-y-medio-de-prision-al-exvicealcalde-de-Valencia-por-malversacion-y-cohecho",
+      "https://es.ara.cat/valencia/condenan-ex-mano-derecha-rita-barbera_1_5104165.html"
+    ]
+  },
+  {
+    "id": 375,
+    "suspect": "Mari Carmen García Fuster",
+    "title": "ex-secretaria del grupo municipal del PP en Valencia",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "absuelto",
+        "charges": [
+          "cohecho",
+          "malversación",
+          "falsedad documental",
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza A del caso Taula. 30-jul-2024: la Audiencia de Valencia la absuelve por falta de pruebas de cohecho, malversación y falsedad. Recurrible.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/-La-Audiencia-de-Valencia-condena-a-cuatro-anos-y-medio-de-prision-al-exvicealcalde-de-Valencia-por-malversacion-y-cohecho",
+      "https://valenciaplaza.com/valenciaplaza/la-audiencia-archiva-el-procesamiento-del-pp-en-la-causa-del-pitufeo-de-valencia"
+    ]
+  },
+  {
+    "id": 376,
+    "suspect": "Juan Eduardo Santón",
+    "title": "ex-director del Centro de Estrategias y Desarrollo (CEyD)",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "absuelto",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza A del caso Taula. 30-jul-2024: la Audiencia de Valencia le absuelve de malversación por falta de pruebas. Recurrible.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/-La-Audiencia-de-Valencia-condena-a-cuatro-anos-y-medio-de-prision-al-exvicealcalde-de-Valencia-por-malversacion-y-cohecho",
+      "https://valenciaplaza.com/valenciaplaza/la-audiencia-archiva-el-procesamiento-del-pp-en-la-causa-del-pitufeo-de-valencia"
+    ]
+  },
+  {
+    "id": 377,
+    "suspect": "Rita Barberá",
+    "title": "ex-alcaldesa de Valencia y senadora (fallecida en 2016)",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "sobreseido",
+        "charges": [
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "2016: el Supremo abre causa a la senadora y exalcaldesa por blanqueo en el grupo municipal del PP (pitufeo, operación Taula). Fallecida el 23-nov-2016; el Supremo archiva por extinción de la responsabilidad penal.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/valenciaplaza/ElSupremoarchivalacausadeBarbertrasrecibirelcertificadodefuncin",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-investigara-a-la-senadora-Rita-Barbera-por-blanqueo-de-capitales",
+      "https://www.publico.es/politica/supremo-abre-causa-rita-barbera.html"
+    ]
+  },
+  {
+    "id": 378,
+    "suspect": "Jorge Bellver",
+    "title": "ex-concejal de Urbanismo de Valencia; ex-director general de Transparencia de la Generalitat",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Azud",
+        "status": "investigado",
+        "charges": [
+          "cohecho",
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2019,
+    "lastUpdated": "2026-12-02",
+    "summary": "Caso Azud (subpieza colegios): investigado desde el auto de 1-oct-2019 por cohecho y prevaricación (regalos del constructor Febrer). 8-jun-2026: la Audiencia de Valencia confirma su imputación; dimite como director general y el PP inicia su suspensión de militancia.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2026-06-08/audiencia-imputacion-exconcejal-pp-jorge-bellver/",
+      "https://www.elespanol.com/valencia/20260608/audiencia-valencia-ratifica-imputacion-jorge-bellver-caso-azud-no-ve-prescripcion-nulidad/1003744277383_0.html",
+      "https://www.vozpopuli.com/espana/comunidad-valenciana/llorca-suspende-de-militancia-en-el-pp-al-director-general-de-transparencia-tras-ser-imputado-por-el-caso-azud.html",
+      "https://www.vozpopuli.com/espana/comunidad-valenciana/procesan-al-exvicealcalde-de-valencia-al-cunado-de-barbera-y-al-exsubdelegado-del-gobierno-por-el-caso-azud.html"
+    ]
+  },
+  {
+    "id": 379,
+    "suspect": "Enric Nomdedéu",
+    "title": "ex-concejal de Castelló (Bloc-Compromís); ex-secretario autonómico de Empleo",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso de los sobres",
+        "status": "absuelto",
+        "charges": [
+          "malversación",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Castellón",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-02",
+    "summary": "Caso de los sobres: envío de propaganda del Bloc-Compromís en sobres franqueados por el Ayuntamiento de Castelló (europeas 2014). 14-ene-2022: el jurado de la Audiencia de Castellón le absuelve; la Fiscalía no acusaba.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/nomdedeuybrancalabsueltosenelcasodelossobres",
+      "https://valenciaplaza.com/valenciaplaza/eljuezdelcasodelossobrescriticaalaacusacionestabaabocadaalfracasoporfaltadepruebas",
+      "https://valenciaplaza.com/valenciaplaza/enricnomdedeuserajuzgadoapartirdel12deeneroporelcasodelossobres"
+    ]
+  },
+  {
+    "id": 380,
+    "suspect": "Ali Brancal",
+    "title": "ex-concejal y ex-vicealcalde de Castelló",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso de los sobres",
+        "status": "absuelto",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Castellón",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-02",
+    "summary": "Caso de los sobres: envío de propaganda del Bloc-Compromís en sobres franqueados por el Ayuntamiento de Castelló (europeas 2014). 14-ene-2022: el jurado de la Audiencia de Castellón le absuelve; la Fiscalía no acusaba.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/nomdedeuybrancalabsueltosenelcasodelossobres",
+      "https://valenciaplaza.com/valenciaplaza/eljuezdelcasodelossobrescriticaalaacusacionestabaabocadaalfracasoporfaltadepruebas",
+      "https://valenciaplaza.com/valenciaplaza/enricnomdedeuserajuzgadoapartirdel12deeneroporelcasodelossobres"
+    ]
+  },
+  {
+    "id": 381,
+    "suspect": "Miquel Torres",
+    "title": "ex-asesor del grupo municipal Bloc-Compromís de Castelló",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso de los sobres",
+        "status": "absuelto",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Castellón",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-02",
+    "summary": "Caso de los sobres (Ayuntamiento de Castelló, europeas 2014). 14-ene-2022: el jurado de la Audiencia de Castellón absuelve al exasesor del grupo municipal; la Fiscalía no acusaba.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/nomdedeuybrancalabsueltosenelcasodelossobres",
+      "https://valenciaplaza.com/valenciaplaza/eljuezdelcasodelossobrescriticaalaacusacionestabaabocadaalfracasoporfaltadepruebas",
+      "https://valenciaplaza.com/valenciaplaza/enricnomdedeuserajuzgadoapartirdel12deeneroporelcasodelossobres"
+    ]
+  },
+  {
+    "id": 382,
+    "suspect": "Miguel Ángel Cámara",
+    "title": "ex-alcalde de Murcia",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Umbra",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "uso de información privilegiada"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Murcia",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-02",
+    "summary": "27-nov-2015: sobreseimiento provisional en la pieza general del caso Umbra. Pieza Nueva Condomina: absuelto de prevaricación continuada (Penal 5 de Murcia, 8-jun-2018), confirmado por la Audiencia (23-abr-2021) sin recurso.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-confirma-la-absolucion-del-exalcalde-de-Murcia-en-el-caso-Nueva-Condomina",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-ordena-continuar-el-caso-Umbra-contra-18-imputados-por-46-presuntos-delitos-relacionados-con-la-corrupcion",
+      "https://www.euroweeklynews.com/2015/03/09/murcia-s-mayor-to-stand-down/"
+    ]
+  },
+  {
+    "id": 383,
+    "suspect": "Fernando Berberena",
+    "title": "ex-concejal de Urbanismo de Murcia",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Umbra",
+        "status": "investigado",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción 8 de Murcia",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza Teatro Circo del caso Umbra (convenio urbanístico de 2006). 10-oct-2018: el Juzgado de Instrucción 8 de Murcia concluye la instrucción y mantiene la causa contra él por cohecho (relojes de lujo del constructor). Apertura de juicio oral no verificada.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Concluye-la-instruccion-de-la-pieza-de-Teatro-Circo-del-caso-Umbra-en-Murcia",
+      "https://alicanteplaza.es/ElilicitanoRamnSalvadorprocesadoporregalarrelojesdelujoalexedildeUrbanismodeMurcia"
+    ]
+  },
+  {
+    "id": 384,
+    "suspect": "Alberto Guerra",
+    "title": "ex-gerente de Urbanismo de Murcia",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Umbra",
+        "status": "investigado",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción 8 de Murcia",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza Teatro Circo del caso Umbra (convenio urbanístico de 2006). 10-oct-2018: el Juzgado de Instrucción 8 de Murcia concluye la instrucción y mantiene la causa contra él por cohecho. Apertura de juicio oral no verificada.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Concluye-la-instruccion-de-la-pieza-de-Teatro-Circo-del-caso-Umbra-en-Murcia",
+      "https://alicanteplaza.es/ElilicitanoRamnSalvadorprocesadoporregalarrelojesdelujoalexedildeUrbanismodeMurcia"
+    ]
+  },
+  {
+    "id": 385,
+    "suspect": "Joaquín Peñalver",
+    "title": "ex-jefe de Planeamiento del Ayuntamiento de Murcia",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Umbra",
+        "status": "investigado",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción 8 de Murcia",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-02",
+    "summary": "Caso Umbra. Nueva Condomina: absuelto (8-jun-2018, confirmado 23-abr-2021). Pieza Teatro Circo: sigue investigado tras concluir la instrucción (10-oct-2018). Apertura de juicio oral no verificada.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Concluye-la-instruccion-de-la-pieza-de-Teatro-Circo-del-caso-Umbra-en-Murcia",
+      "https://alicanteplaza.es/ElilicitanoRamnSalvadorprocesadoporregalarrelojesdelujoalexedildeUrbanismodeMurcia",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-confirma-la-absolucion-del-exalcalde-de-Murcia-en-el-caso-Nueva-Condomina"
+    ]
+  },
+  {
+    "id": 386,
+    "suspect": "Manuel del Moral",
+    "title": "ex-concejal de Mantenimiento Urbano de Jaén",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Matinsreg",
+        "status": "condenado",
+        "charges": [
+          "malversación"
+        ],
+        "convictions": [
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2026-02-11",
+          "prisonMonths": 48,
+          "disqualificationMonths": 120,
+          "firm": true
+        },
+        "amount": 3465372.9
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-02",
+    "summary": "15-jul-2021: la Audiencia de Jaén le condena a 4 años y 10 de inhabilitación absoluta por malversación (facturas de mantenimiento a Matinsreg, 2012-2013). 11-feb-2026: el Supremo confirma las condenas; firme.",
+    "sourceUrls": [
+      "https://www.horajaen.com/2026/02/24/el-supremo-ratifica-las-penas-del-caso-matinsreg-y-da-por-cerrada-la-causa-por-fraude-en-servicios-municipales-de-jaen/",
+      "https://lacontradejaen.eldiario.es/condena-jaen-supremo-pp-matinsreg/",
+      "https://lacontradejaen.eldiario.es/sentencia-matinsreg/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-absuelve-al-exalcalde-de-Jaen-y-condena-a-siete-personas-por-delitos-de-malversacion-y-falsedad"
+    ]
+  },
+  {
+    "id": 387,
+    "suspect": "Miguel Ángel García Anguita",
+    "title": "ex-concejal del Ayuntamiento de Jaén",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Matinsreg",
+        "status": "absuelto",
+        "charges": [
+          "malversación"
+        ],
+        "amount": 3465372.9
+      }
+    ],
+    "court": "Tribunal Superior de Justicia de Andalucía",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-02",
+    "summary": "15-jul-2021: condenado por la Audiencia de Jaén por malversación en el caso Matinsreg; 2023: el TSJA le absuelve en apelación.",
+    "sourceUrls": [
+      "https://lacontradejaen.eldiario.es/condena-jaen-supremo-pp-matinsreg/",
+      "https://lacontradejaen.eldiario.es/sentencia-matinsreg/",
+      "https://www.horajaen.com/2026/02/24/el-supremo-ratifica-las-penas-del-caso-matinsreg-y-da-por-cerrada-la-causa-por-fraude-en-servicios-municipales-de-jaen/"
+    ]
+  },
+  {
+    "id": 388,
+    "suspect": "José Enrique Fernández de Moya",
+    "title": "ex-alcalde de Jaén (2011-2015); ex-secretario de Estado de Hacienda",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Matinsreg",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ],
+        "amount": 3465372.9
+      }
+    ],
+    "court": "Audiencia Provincial de Jaén",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-02",
+    "summary": "15-jul-2021: la Audiencia de Jaén le absuelve en la pieza principal del caso Matinsreg. 21-dic-2022: la Audiencia reabre una pieza separada por malversación por el procedimiento del jurado; resultado no verificado.",
+    "sourceUrls": [
+      "https://lacontradejaen.eldiario.es/sentencia-matinsreg/",
+      "https://archivo.horajaen.com/2022/12/21/el-ex-alcalde-jose-enrique-fernandez-de-moya-volvera-al-juzgado-por-el-caso-matinsreg/",
+      "https://www.horajaen.com/2026/02/24/el-supremo-ratifica-las-penas-del-caso-matinsreg-y-da-por-cerrada-la-causa-por-fraude-en-servicios-municipales-de-jaen/"
+    ]
+  },
+  {
+    "id": 389,
+    "suspect": "Isabel Nieto",
+    "title": "ex-concejala de Urbanismo de Granada",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Nazarí",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2022-11-10",
+          "disqualificationMonths": 84,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza Serrallo del caso Nazarí: 21-jul-2020, la Audiencia de Granada la condena a 7 años de inhabilitación por prevaricación; el Supremo lo confirma (10-nov-2022). Absuelta en la pieza Obispo Hurtado; pieza Mulhacén pendiente.",
+    "sourceUrls": [
+      "https://www.moncloa.com/2020/07/21/exalcalde-granada-absuelto-serrallo-274274/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-confirma-las-penas-de-inhabilitacion-que-impuso-la-Audiencia-de-Granada-a-tres-condenados-por-el-caso--Serrallo-",
+      "https://www.moncloa.com/2024/05/23/ts-absolucion-exalcalde-granada-2620683/",
+      "https://theobjective.com/espana/tribunales/2023-07-19/la-justicia-exculpa-al-exalcalde-de-granada-al-que-rajoy-obligo-a-dimitir-por-corrupcion/"
+    ]
+  },
+  {
+    "id": 390,
+    "suspect": "José Torres Hurtado",
+    "title": "ex-alcalde de Granada",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Nazarí",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "tráfico de influencias"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-02",
+    "summary": "Caso Nazarí: absuelto en la pieza Serrallo (Audiencia de Granada, 21-jul-2020) y en la de Obispo Hurtado (2021; el Supremo inadmite el último recurso, may-2024). Pieza Mulhacén sobreseída para él (jul-2023).",
+    "sourceUrls": [
+      "https://www.moncloa.com/2020/07/21/exalcalde-granada-absuelto-serrallo-274274/",
+      "https://www.moncloa.com/2024/05/23/ts-absolucion-exalcalde-granada-2620683/",
+      "https://theobjective.com/espana/tribunales/2023-07-19/la-justicia-exculpa-al-exalcalde-de-granada-al-que-rajoy-obligo-a-dimitir-por-corrupcion/"
+    ]
+  },
+  {
+    "id": 391,
+    "suspect": "Manuel Gómez Lobo",
+    "title": "ex-concejal del Ayuntamiento de Sevilla",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Fitonovo",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2023-01-09",
+          "prisonMonths": 9,
+          "fineEur": 1800,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-02",
+    "summary": "Mordidas de Fitonovo por contratos de Parques y Jardines de Sevilla. 9-ene-2023: la Audiencia Nacional le condena por conformidad a 9 meses y 1.800 € de multa por cohecho.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2023-01-10/psoe-iu-fitonovo-sevilla/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-2-y-9-meses-de-carcel-a-10-de-los-17-acusados-por-las-adjudicaciones-a-Fitonovo-en-Sevilla-y-Algeciras-",
+      "https://www.eldebate.com/espana/andalucia/20230110/audiencia-nacional-absuelve-psoe-e-iu-mordidas-ayuntamiento-sevilla_85128_amp.html",
+      "https://www.que.es/2022/10/17/exconcejal-exasesor-psoe-sevilla-confiesan-recibieron-dinero-fitonovo-cambio-adjudicarle-contratos/"
+    ]
+  },
+  {
+    "id": 392,
+    "suspect": "Francisco Amores",
+    "title": "ex-jefe de Parques y Jardines del Ayuntamiento de Sevilla",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Fitonovo",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2023-01-09",
+          "prisonMonths": 9,
+          "fineEur": 1800,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-02",
+    "summary": "Mordidas de Fitonovo por contratos de Parques y Jardines de Sevilla. 9-ene-2023: la Audiencia Nacional le condena a 9 meses y 1.800 € de multa por cohecho. Firmeza no verificada.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2023-01-10/psoe-iu-fitonovo-sevilla/",
+      "https://www.eldebate.com/espana/andalucia/20221019/claves-caso-fitonovo-guertel-psoe-ayuntamiento-sevilla_66856.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-2-y-9-meses-de-carcel-a-10-de-los-17-acusados-por-las-adjudicaciones-a-Fitonovo-en-Sevilla-y-Algeciras-"
+    ]
+  },
+  {
+    "id": 393,
+    "suspect": "Domingo Enrique Castaño",
+    "title": "ex-asesor del grupo municipal socialista de Sevilla",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Fitonovo",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2023-01-09",
+          "prisonMonths": 9,
+          "fineEur": 1800,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-02",
+    "summary": "Mordidas de Fitonovo por contratos de Parques y Jardines de Sevilla. 9-ene-2023: la Audiencia Nacional le condena por conformidad a 9 meses y 1.800 € de multa por cohecho.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2023-01-10/psoe-iu-fitonovo-sevilla/",
+      "https://www.que.es/2022/10/17/exconcejal-exasesor-psoe-sevilla-confiesan-recibieron-dinero-fitonovo-cambio-adjudicarle-contratos/"
+    ]
+  },
+  {
+    "id": 394,
+    "suspect": "Antonio Miguel Ruiz Carmona",
+    "title": "ex-asesor del grupo municipal de IU en Sevilla",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Fitonovo",
+        "status": "condenado",
+        "charges": [
+          "cohecho"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2023-01-09",
+          "prisonMonths": 6,
+          "fineEur": 360,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-02",
+    "summary": "Mordidas de Fitonovo por contratos de Parques y Jardines de Sevilla. 9-ene-2023: la Audiencia Nacional le condena por conformidad a 6 meses y 360 € de multa por cohecho.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2023-01-10/psoe-iu-fitonovo-sevilla/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-2-y-9-meses-de-carcel-a-10-de-los-17-acusados-por-las-adjudicaciones-a-Fitonovo-en-Sevilla-y-Algeciras-"
+    ]
+  },
+  {
+    "id": 395,
+    "suspect": "Joaquín Guillermo Peña Barragán",
+    "title": "ex-concejal del Ayuntamiento de Sevilla; ex-director general de Medio Ambiente",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Fitonovo",
+        "status": "absuelto",
+        "charges": [
+          "tráfico de influencias"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-02",
+    "summary": "Mordidas de Fitonovo por contratos de Parques y Jardines de Sevilla. 9-ene-2023: la Audiencia Nacional le absuelve de tráfico de influencias al no probarse su intermediación.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2023-01-10/psoe-iu-fitonovo-sevilla/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-2-y-9-meses-de-carcel-a-10-de-los-17-acusados-por-las-adjudicaciones-a-Fitonovo-en-Sevilla-y-Algeciras-"
+    ]
+  },
+  {
+    "id": 396,
+    "suspect": "Antonio Rodrigo Torrijos",
+    "title": "ex-primer teniente de alcalde de Sevilla y ex-portavoz municipal de IU",
+    "categories": [
+      "institucional"
+    ],
+    "party": "iu",
+    "causes": [
+      {
+        "name": "Caso Fitonovo",
+        "status": "absuelto",
+        "charges": [
+          "cohecho",
+          "tráfico de influencias"
+        ]
+      },
+      {
+        "name": "Caso Mercasevilla",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Mercasevilla (venta de suelos): absuelto por el Penal 13 de Sevilla (21-jun-2017). Fitonovo: absuelto por la Audiencia Nacional (9-ene-2023) tras retirar la Fiscalía la acusación.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2023-01-10/psoe-iu-fitonovo-sevilla/",
+      "https://www.elindependiente.com/?p=159548",
+      "https://www.eldiario.es/sevilla/caso-mercasevilla_1_3330825.amp.html"
+    ]
+  },
+  {
+    "id": 397,
+    "suspect": "Fernando Mellet",
+    "title": "ex-director general de Mercasevilla",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Mercasevilla",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "prevaricación"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2014-06-03",
+          "disqualificationMonths": 21,
+          "fineEur": 600000,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-02",
+    "summary": "Mercasevilla (empresa municipal): jurado de la Audiencia de Sevilla culpable de cohecho (24-oct-2012) por pedir 450.000 € por la escuela de hostelería; el Supremo confirma multa de 600.000 € y 21 meses de suspensión (3-jun-2014). Absuelto en la venta de suelos (2017).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-anula-la-condena-a-Antonio-Rivas-por-el-caso-Mercasevilla",
+      "https://laadministracionaldia.inap.es/noticia.asp?id=1105718",
+      "https://www.elindependiente.com/?p=159548"
+    ]
+  },
+  {
+    "id": 398,
+    "suspect": "Daniel Ponce",
+    "title": "ex-subdirector general de Mercasevilla",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Mercasevilla",
+        "status": "condenado",
+        "charges": [
+          "cohecho"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2014-06-03",
+          "disqualificationMonths": 21,
+          "fineEur": 600000,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-02",
+    "summary": "Mercasevilla (empresa municipal): jurado culpable de cohecho (24-oct-2012) por pedir 450.000 € por la escuela de hostelería; el Supremo confirma multa de 600.000 € y 21 meses de suspensión de cargo público (3-jun-2014).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-anula-la-condena-a-Antonio-Rivas-por-el-caso-Mercasevilla",
+      "https://laadministracionaldia.inap.es/noticia.asp?id=1105718"
+    ]
+  },
+  {
+    "id": 399,
+    "suspect": "Gonzalo Crespo",
+    "title": "ex-concejal de Sevilla y ex-presidente de Mercasevilla",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Mercasevilla",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Juzgado de lo Penal 13 de Sevilla",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Mercasevilla (venta de suelos al grupo Sando): el Juzgado de lo Penal 13 de Sevilla le absuelve (21-jun-2017) junto a los otros nueve acusados por 'meras sospechas'.",
+    "sourceUrls": [
+      "https://www.elindependiente.com/?p=159548"
+    ]
+  },
+  {
+    "id": 400,
+    "suspect": "José María González 'Kichi'",
+    "title": "ex-alcalde de Cádiz (2015-2023)",
+    "categories": [
+      "institucional"
+    ],
+    "party": "podemos",
+    "causes": [
+      {
+        "name": "Caso asesor de Cádiz",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "revelación de secretos"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción 2 de Cádiz",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-02",
+    "summary": "Contratación de un asesor del grupo Por Cádiz Sí Se Puede con acceso a información reservada (2018-2019). Investigado (24-jun-2024); 25-feb-2026: el juzgado cierra la instrucción y sigue la causa por procedimiento abreviado. 7-sep-2026: la Fiscalía pide 18 años de inhabilitación y multa.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2026-02-25/procesan-exalcalde-cadiz-kichi-asesor-ayuntamiento/",
+      "https://www.elespanol.com/espana/andalucia/20260907/kichi-enfrenta-anos-inhabilitacion-caso-asesor-fantasma-contratado-ayuntamiento-cadiz/1003744375333_0.html",
+      "https://www.infobae.com/espana/2024/06/24/el-exalcalde-de-cadiz-kichi-declara-como-investigado-por-prevaricacion-por-el-trabajo-de-un-asesor/",
+      "https://www.publico.es/politica/kichi-dificilmente-perdonar-equivoquemos-bando.html"
+    ]
+  },
+  {
+    "id": 401,
+    "suspect": "David Navarro",
+    "title": "ex-concejal de Personal de Cádiz",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso asesor de Cádiz",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "revelación de secretos"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción 2 de Cádiz",
+    "startYear": 2026,
+    "lastUpdated": "2026-12-02",
+    "summary": "Contratación de un asesor del grupo municipal Por Cádiz Sí Se Puede con acceso a información reservada (2018-2019). 25-feb-2026: el Juzgado de Instrucción 2 de Cádiz sigue la causa por procedimiento abreviado por prevaricación y revelación de secretos.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2026-02-25/procesan-exalcalde-cadiz-kichi-asesor-ayuntamiento/",
+      "https://www.elespanol.com/espana/andalucia/20260907/kichi-enfrenta-anos-inhabilitacion-caso-asesor-fantasma-contratado-ayuntamiento-cadiz/1003744375333_0.html"
+    ]
+  },
+  {
+    "id": 402,
+    "suspect": "Laura Jiménez Ortega",
+    "title": "ex-concejala de Turismo de Cádiz",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso asesor de Cádiz",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "revelación de secretos"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción 2 de Cádiz",
+    "startYear": 2026,
+    "lastUpdated": "2026-12-02",
+    "summary": "Contratación de un asesor del grupo municipal Por Cádiz Sí Se Puede con acceso a información reservada (2018-2019). 25-feb-2026: el Juzgado de Instrucción 2 de Cádiz sigue la causa por procedimiento abreviado por prevaricación y revelación de secretos.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2026-02-25/procesan-exalcalde-cadiz-kichi-asesor-ayuntamiento/",
+      "https://www.elespanol.com/espana/andalucia/20260907/kichi-enfrenta-anos-inhabilitacion-caso-asesor-fantasma-contratado-ayuntamiento-cadiz/1003744375333_0.html"
+    ]
+  },
+  {
+    "id": 403,
+    "suspect": "José Vicente Barcia Magaz",
+    "title": "ex-jefe de Gabinete de la Alcaldía de Cádiz",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso asesor de Cádiz",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "revelación de secretos"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción 2 de Cádiz",
+    "startYear": 2026,
+    "lastUpdated": "2026-12-02",
+    "summary": "Contratación de un asesor del grupo municipal Por Cádiz Sí Se Puede con acceso a información reservada (2018-2019). 25-feb-2026: el Juzgado de Instrucción 2 de Cádiz sigue la causa por procedimiento abreviado por prevaricación y revelación de secretos.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2026-02-25/procesan-exalcalde-cadiz-kichi-asesor-ayuntamiento/",
+      "https://www.elespanol.com/espana/andalucia/20260907/kichi-enfrenta-anos-inhabilitacion-caso-asesor-fantasma-contratado-ayuntamiento-cadiz/1003744375333_0.html"
+    ]
+  },
+  {
+    "id": 404,
+    "suspect": "José Ramón Páez Pareja",
+    "title": "ex-asesor de la Alcaldía de Cádiz",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso asesor de Cádiz",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "revelación de secretos"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción 2 de Cádiz",
+    "startYear": 2026,
+    "lastUpdated": "2026-12-02",
+    "summary": "Contratación de un asesor del grupo municipal Por Cádiz Sí Se Puede con acceso a información reservada (2018-2019). 25-feb-2026: el Juzgado de Instrucción 2 de Cádiz sigue la causa por procedimiento abreviado por prevaricación y revelación de secretos.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2026-02-25/procesan-exalcalde-cadiz-kichi-asesor-ayuntamiento/",
+      "https://www.elespanol.com/espana/andalucia/20260907/kichi-enfrenta-anos-inhabilitacion-caso-asesor-fantasma-contratado-ayuntamiento-cadiz/1003744375333_0.html"
+    ]
+  },
+  {
+    "id": 405,
+    "suspect": "Miguel Zerolo",
+    "title": "ex-Alcalde de Santa Cruz de Tenerife y ex-senador",
+    "categories": [
+      "institucional"
+    ],
+    "party": "cc",
+    "causes": [
+      {
+        "name": "Caso Las Teresitas",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2019-03-28",
+          "prisonMonths": 84,
+          "firm": true,
+          "disqualificationMonths": 210
+        },
+        "amount": 61600000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Abr-2017: la Audiencia de Santa Cruz de Tenerife lo condena a 7 años de prisión y 17 años y 6 meses de inhabilitación por malversación y prevaricación en la compra de Las Teresitas (2001). 28-mar-2019: el Supremo confirma la condena; indemnización de 61,6 M€ al Ayuntamiento.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-dictada-por-la-Audiencia-de-Tenerife-en-el-caso--Las-Teresitas-",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Santa-Cruz-de-Tenerife-condena-a-7-anos-de-carcel-al-exsenador-Miguel-Zerolo-por-el--caso-Teresitas-",
+      "https://www.publico.es/politica/caso-teresitas-ts-confirma-penas-prision-implicados-caso-teresitas.html"
+    ]
+  },
+  {
+    "id": 406,
+    "suspect": "Manuel Parejo",
+    "title": "ex-teniente de alcalde y concejal de Urbanismo de Santa Cruz de Tenerife",
+    "categories": [
+      "institucional"
+    ],
+    "party": "cc",
+    "causes": [
+      {
+        "name": "Caso Las Teresitas",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2019-03-28",
+          "prisonMonths": 84,
+          "firm": true
+        },
+        "amount": 61600000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Abr-2017: condenado por la Audiencia de Santa Cruz de Tenerife a 7 años de prisión por malversación y prevaricación en la compra de Las Teresitas. 28-mar-2019: el Supremo confirma la condena; abr-2019, ingreso en prisión por riesgo de fuga.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-dictada-por-la-Audiencia-de-Tenerife-en-el-caso--Las-Teresitas-",
+      "https://www.publico.es/politica/caso-teresitas-ts-confirma-penas-prision-implicados-caso-teresitas.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/Los-condenados-del-caso--Las-Teresitas---a-prision-inmediata-por-riesgo-de-fuga-"
+    ]
+  },
+  {
+    "id": 407,
+    "suspect": "José Tomás Martín González",
+    "title": "ex-gerente de Urbanismo del Ayuntamiento de Santa Cruz de Tenerife",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Las Teresitas",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2019-03-28",
+          "prisonMonths": 48,
+          "firm": true
+        },
+        "amount": 61600000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Abr-2017: condenado por la Audiencia de Santa Cruz de Tenerife por malversación y prevaricación en la compra de Las Teresitas. 28-mar-2019: el Supremo confirma 4 años de prisión.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-dictada-por-la-Audiencia-de-Tenerife-en-el-caso--Las-Teresitas-",
+      "https://www.publico.es/politica/caso-teresitas-ts-confirma-penas-prision-implicados-caso-teresitas.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/Los-condenados-del-caso--Las-Teresitas---a-prision-inmediata-por-riesgo-de-fuga-"
+    ]
+  },
+  {
+    "id": 408,
+    "suspect": "Víctor Reyes",
+    "title": "ex-secretario delegado de la Gerencia de Urbanismo de Santa Cruz de Tenerife",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Las Teresitas",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2019-03-28",
+          "prisonMonths": 54,
+          "firm": true
+        },
+        "amount": 61600000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Abr-2017: condenado por la Audiencia de Santa Cruz de Tenerife por malversación y prevaricación en la compra de Las Teresitas. 28-mar-2019: el Supremo confirma 4 años y 6 meses de prisión.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-dictada-por-la-Audiencia-de-Tenerife-en-el-caso--Las-Teresitas-",
+      "https://www.publico.es/politica/caso-teresitas-ts-confirma-penas-prision-implicados-caso-teresitas.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/Los-condenados-del-caso--Las-Teresitas---a-prision-inmediata-por-riesgo-de-fuga-"
+    ]
+  },
+  {
+    "id": 409,
+    "suspect": "Antonio Plasencia",
+    "title": "empresario, ex-presidente de Fepeco, vendedor de los terrenos de Las Teresitas",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Las Teresitas",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2019-03-28",
+          "prisonMonths": 63,
+          "firm": true
+        },
+        "amount": 61600000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Abr-2017: condenado por la Audiencia de Santa Cruz de Tenerife como partícipe en la malversación y prevaricación de la compra de Las Teresitas. 28-mar-2019: el Supremo confirma 5 años y 3 meses de prisión.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-dictada-por-la-Audiencia-de-Tenerife-en-el-caso--Las-Teresitas-",
+      "https://www.publico.es/politica/caso-teresitas-ts-confirma-penas-prision-implicados-caso-teresitas.html"
+    ]
+  },
+  {
+    "id": 410,
+    "suspect": "Ignacio González Martín",
+    "title": "empresario, ex-presidente de la Cámara de Comercio de Santa Cruz de Tenerife",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Las Teresitas",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "prevaricación"
+        ],
+        "convictions": [
+          "malversación",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2019-03-28",
+          "prisonMonths": 63,
+          "firm": true
+        },
+        "amount": 61600000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Abr-2017: condenado por la Audiencia de Santa Cruz de Tenerife como partícipe en la malversación y prevaricación de la compra de Las Teresitas. 28-mar-2019: el Supremo confirma 5 años y 3 meses de prisión.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-dictada-por-la-Audiencia-de-Tenerife-en-el-caso--Las-Teresitas-",
+      "https://www.publico.es/politica/caso-teresitas-ts-confirma-penas-prision-implicados-caso-teresitas.html"
+    ]
+  },
+  {
+    "id": 411,
+    "suspect": "Inmaculada Medina",
+    "title": "ex-concejala de Servicios Públicos del Ayuntamiento de Las Palmas de Gran Canaria",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Valka",
+        "status": "investigado",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Tribunal de Instancia de Las Palmas de Gran Canaria, Sección de Instrucción nº 2",
+    "startYear": 2025,
+    "lastUpdated": "2026-12-02",
+    "summary": "13-nov-2025: el juez del caso Valka la investiga por malversación en el suministro de agua de riego de Parques y Jardines (2015-2022); dimite. 30-jul-2026: el juez transforma la causa en sumario ordinario por la gravedad del perjuicio al Ayuntamiento.",
+    "sourceUrls": [
+      "https://rtvc.es/edil-inmaculada-medina-investigada-caso-valka-13-noviembre-2025/",
+      "https://rtvc.es/inmaculada-medina-es-citada-como-imputada-en-el-caso-valka-19-noviembre-2025/",
+      "https://www.eldiario.es/canariasahora/tribunales/juez-eleva-sumario-caso-valka-importante-perjuicio-economico-ocasionado-ayuntamiento-palmas_1_13418396.html"
+    ]
+  },
+  {
+    "id": 412,
+    "suspect": "Ada Colau",
+    "title": "ex-Alcaldesa de Barcelona",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso subvenciones de Colau",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "tráfico de influencias",
+          "fraude a la administración"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 21 de Barcelona",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-02",
+    "summary": "Mar-2022: declara como investigada por subvenciones municipales a entidades sociales. Jul-2022: archivo; nov-2022 la Audiencia de Barcelona lo revoca. 12-mar-2025: archivo definitivo al no hallar indicio alguno de su participación.",
+    "sourceUrls": [
+      "https://www.vilaweb.cat/noticies/jutjat-arxiva-cas-colau-subvencionse-entitats-socials/",
+      "https://www.3cat.cat/3catinfo/arxivada-definitivament-la-causa-contra-colau-per-les-subvencions-a-entitats-socials/noticia/3340512/",
+      "https://es.ara.cat/sociedad/juez-investiga-colau-subvenciones-entidades-proximas-alcaldesa_1_4244699.html",
+      "https://theobjective.com/espana/tribunales/2022-11-04/audiencia-barcelona-causa-colau/"
+    ]
+  },
+  {
+    "id": 413,
+    "suspect": "Ramon García-Bragado",
+    "title": "ex-teniente de alcalde de Urbanismo del Ayuntamiento de Barcelona",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Hotel del Palau",
+        "status": "absuelto",
+        "charges": [
+          "tráfico de influencias"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Barcelona",
+    "startYear": 2010,
+    "lastUpdated": "2026-12-02",
+    "summary": "2010: imputado por la modificación urbanística del hotel junto al Palau de la Música. May-2014: la Audiencia de Barcelona absuelve a la antigua cúpula de Urbanismo y condena a Millet y Montull (absueltos después por el Supremo, jun-2016).",
+    "sourceUrls": [
+      "https://www.3cat.cat/3catinfo/laudiencia-condemna-a-un-any-de-preso-millet-i-montull-i-absol-lantiga-cupula-durbanisme-pel-cas-hotel-palau/noticia-amp/2409234/",
+      "https://www.eldiario.es/catalunya/laudiencia-condemna-millet-lantiga-durbanisme_1_4859491.html",
+      "https://www.3cat.cat/3catinfo/Imputats-els-maxims-responsables-dUrbanisme-de-lAjuntament-i-larquitecte-de-lhotel-del-Palau/noticia/748068/"
+    ]
+  },
+  {
+    "id": 414,
+    "suspect": "Ramon Massaguer",
+    "title": "ex-gerente de Urbanismo del Ayuntamiento de Barcelona",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Hotel del Palau",
+        "status": "absuelto",
+        "charges": [
+          "tráfico de influencias"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Barcelona",
+    "startYear": 2010,
+    "lastUpdated": "2026-12-02",
+    "summary": "2010: imputado por la modificación urbanística del hotel junto al Palau de la Música. May-2014: la Audiencia de Barcelona absuelve a la antigua cúpula de Urbanismo del Ayuntamiento.",
+    "sourceUrls": [
+      "https://www.3cat.cat/3catinfo/laudiencia-condemna-a-un-any-de-preso-millet-i-montull-i-absol-lantiga-cupula-durbanisme-pel-cas-hotel-palau/noticia-amp/2409234/",
+      "https://www.eldiario.es/catalunya/laudiencia-condemna-millet-lantiga-durbanisme_1_4859491.html"
+    ]
+  },
+  {
+    "id": 415,
+    "suspect": "Josep Fèlix Ballesteros",
+    "title": "ex-Alcalde de Tarragona",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psc",
+    "causes": [
+      {
+        "name": "Caso Inipro",
+        "status": "procesado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Tarragona",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-02",
+    "summary": "May-2020: enviado a juicio por el caso Inipro, desvío de fondos del IMSST a una empresa que hacía campaña para él (2011-2012); el PSC suspende su militancia. 18-sep-2026: arranca el juicio; la Fiscalía pide 5 años y 8 meses.",
+    "sourceUrls": [
+      "https://es.ara.cat/tarragona/punto-macrojuicio-ballesteros-psc-sombra-corrupcion-ayuntamiento-tarragona_1_5853237.html",
+      "https://es.ara.cat/tarragona/acusados-caso-inipro-alegan-desconocimiento-manipulacion-pruebas_1_5916063.html",
+      "https://www.diaridetarragona.com/tarragona/el-exalcalde-de-tarragona-josep-flix-ballesteros-ira-a-juicio-por-el-caso-inipro-20200527-0034-FHDT202005270034",
+      "https://www.diaridetarragona.com/tarragona/163712/el-psc-suspende-temporalmente-de-militancia-a-ballesteros-siguiendo-los-estatutos-20200528-0022-nhdt202005280022.html"
+    ]
+  },
+  {
+    "id": 416,
+    "suspect": "Begoña Floria",
+    "title": "ex-teniente de alcalde de Tarragona y ex-portavoz del grupo municipal del PSC",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psc",
+    "causes": [
+      {
+        "name": "Caso Inipro",
+        "status": "procesado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Tarragona",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-02",
+    "summary": "Acusada en el caso Inipro como teniente de alcalde y responsable de Comunicación; el PSC suspendió su militancia en may-2020. 18-sep-2026: arranca el juicio; la Fiscalía pide 5 años y 5 meses.",
+    "sourceUrls": [
+      "https://es.ara.cat/tarragona/punto-macrojuicio-ballesteros-psc-sombra-corrupcion-ayuntamiento-tarragona_1_5853237.html",
+      "https://es.ara.cat/tarragona/acusados-caso-inipro-alegan-desconocimiento-manipulacion-pruebas_1_5916063.html",
+      "https://www.diaridetarragona.com/tarragona/163712/el-psc-suspende-temporalmente-de-militancia-a-ballesteros-siguiendo-los-estatutos-20200528-0022-nhdt202005280022.html"
+    ]
+  },
+  {
+    "id": 417,
+    "suspect": "Gustavo Cuadrado",
+    "title": "ex-jefe de gabinete del alcalde de Tarragona",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Inipro",
+        "status": "procesado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Tarragona",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-02",
+    "summary": "Acusado en el caso Inipro como jefe de gabinete del alcalde Ballesteros. 18-sep-2026: arranca el juicio; la Fiscalía pide 5 años y 10 meses. 19-nov-2026: alega que los correos que le implican están manipulados.",
+    "sourceUrls": [
+      "https://es.ara.cat/tarragona/punto-macrojuicio-ballesteros-psc-sombra-corrupcion-ayuntamiento-tarragona_1_5853237.html",
+      "https://es.ara.cat/tarragona/acusados-caso-inipro-alegan-desconocimiento-manipulacion-pruebas_1_5916063.html"
+    ]
+  },
+  {
+    "id": 418,
+    "suspect": "Antonio Muñoz Olivares",
+    "title": "ex-director gerente del Institut Municipal de Serveis Socials de Tarragona",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Inipro",
+        "status": "procesado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Tarragona",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-02",
+    "summary": "Acusado en el caso Inipro como director gerente del IMSST, que contrató a Inipro. Juicio desde el 18-sep-2026; la Fiscalía pide 5 años y 10 meses. 19-nov-2026: alega desconocimiento.",
+    "sourceUrls": [
+      "https://es.ara.cat/tarragona/punto-macrojuicio-ballesteros-psc-sombra-corrupcion-ayuntamiento-tarragona_1_5853237.html",
+      "https://es.ara.cat/tarragona/acusados-caso-inipro-alegan-desconocimiento-manipulacion-pruebas_1_5916063.html"
+    ]
+  },
+  {
+    "id": 419,
+    "suspect": "Juan Alberto Belloch",
+    "title": "ex-Alcalde de Zaragoza y ex-ministro de Justicia e Interior",
+    "categories": [
+      "gobierno",
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Auzsa",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Zaragoza",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Ene-2016: el juez admite la querella e investiga por prevaricación y malversación al gobierno municipal de Belloch por pagar con dinero municipal el ERE de Auzsa (2011). Sep-2016: la Audiencia de Zaragoza archiva la causa.",
+    "sourceUrls": [
+      "https://www.publico.es/politica/juez-investiga-belloch-y-equipo.html",
+      "https://www.publico.es/politica/jueces-tensan-debate-remunicipalizacion-zaragoza.html"
+    ]
+  },
+  {
+    "id": 420,
+    "suspect": "Fernando Gimeno",
+    "title": "ex-vicealcalde de Zaragoza y ex-consejero de Hacienda de Aragón",
+    "categories": [
+      "gobierno",
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Auzsa",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Zaragoza",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Ene-2016: el juez admite la querella e investiga por prevaricación y malversación al gobierno municipal de Belloch por pagar con dinero municipal el ERE de Auzsa (2011). Sep-2016: la Audiencia de Zaragoza archiva la causa.",
+    "sourceUrls": [
+      "https://www.publico.es/politica/juez-investiga-belloch-y-equipo.html",
+      "https://www.publico.es/politica/jueces-tensan-debate-remunicipalizacion-zaragoza.html"
+    ]
+  },
+  {
+    "id": 421,
+    "suspect": "Roberto Fernández",
+    "title": "ex-concejal del Ayuntamiento de Zaragoza",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Auzsa",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Zaragoza",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Ene-2016: el juez admite la querella e investiga por prevaricación y malversación al gobierno municipal de Belloch por pagar con dinero municipal el ERE de Auzsa (2011). Sep-2016: la Audiencia de Zaragoza archiva la causa.",
+    "sourceUrls": [
+      "https://www.publico.es/politica/juez-investiga-belloch-y-equipo.html",
+      "https://www.publico.es/politica/jueces-tensan-debate-remunicipalizacion-zaragoza.html"
+    ]
+  },
+  {
+    "id": 422,
+    "suspect": "Lola Ranera",
+    "title": "ex-concejala del Ayuntamiento de Zaragoza",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Auzsa",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Zaragoza",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Ene-2016: el juez admite la querella e investiga por prevaricación y malversación al gobierno municipal de Belloch por pagar con dinero municipal el ERE de Auzsa (2011). Sep-2016: la Audiencia de Zaragoza archiva la causa.",
+    "sourceUrls": [
+      "https://www.publico.es/politica/juez-investiga-belloch-y-equipo.html",
+      "https://www.publico.es/politica/jueces-tensan-debate-remunicipalizacion-zaragoza.html"
+    ]
+  },
+  {
+    "id": 423,
+    "suspect": "Carmen Dueso",
+    "title": "ex-concejala del Ayuntamiento de Zaragoza",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Auzsa",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Zaragoza",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Ene-2016: el juez admite la querella e investiga por prevaricación y malversación al gobierno municipal de Belloch por pagar con dinero municipal el ERE de Auzsa (2011). Sep-2016: la Audiencia de Zaragoza archiva la causa.",
+    "sourceUrls": [
+      "https://www.publico.es/politica/juez-investiga-belloch-y-equipo.html",
+      "https://www.publico.es/politica/jueces-tensan-debate-remunicipalizacion-zaragoza.html"
+    ]
+  },
+  {
+    "id": 424,
+    "suspect": "Jerónimo Blasco",
+    "title": "ex-concejal del Ayuntamiento de Zaragoza",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Auzsa",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Zaragoza",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Ene-2016: el juez admite la querella e investiga por prevaricación y malversación al gobierno municipal de Belloch por pagar con dinero municipal el ERE de Auzsa (2011). Sep-2016: la Audiencia de Zaragoza archiva la causa.",
+    "sourceUrls": [
+      "https://www.publico.es/politica/juez-investiga-belloch-y-equipo.html",
+      "https://www.publico.es/politica/jueces-tensan-debate-remunicipalizacion-zaragoza.html"
+    ]
+  },
+  {
+    "id": 425,
+    "suspect": "José Manuel Molina",
+    "title": "ex-Alcalde de Toledo",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso basuras de Toledo",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Primera Instancia e Instrucción nº 3 de Toledo",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Nov-2016: citado como investigado por prevaricación por la adjudicación del contrato de basuras de Toledo a Sufi (Junta de Gobierno, 2007), vinculada a una anotación de los papeles de Bárcenas. Jun-2017: el juzgado archiva la causa.",
+    "sourceUrls": [
+      "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/un-juez-de-toledo-cita-a-la-excupula-municipal-del-pp-por-el-contrato-vinculado-con-una-donacion-a-cospedal-2016-11-15/",
+      "https://www.elindependiente.com/politica/2016/11/14/citan-declarar-al-ex-alcalde-toledo-una-supuesta-mordida-del-caso-barcenas/amp/",
+      "https://www.elindependiente.com/?p=150934"
+    ]
+  },
+  {
+    "id": 426,
+    "suspect": "Lamberto García Pineda",
+    "title": "ex-concejal de Hacienda de Toledo",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso basuras de Toledo",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Primera Instancia e Instrucción nº 3 de Toledo",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Nov-2016: citado como investigado por prevaricación por la adjudicación del contrato de basuras de Toledo a Sufi (2007), ligada a los papeles de Bárcenas. Jun-2017: el juzgado archiva la causa.",
+    "sourceUrls": [
+      "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/un-juez-de-toledo-cita-a-la-excupula-municipal-del-pp-por-el-contrato-vinculado-con-una-donacion-a-cospedal-2016-11-15/",
+      "https://www.elindependiente.com/?p=150934"
+    ]
+  },
+  {
+    "id": 427,
+    "suspect": "José Ángel Cañas",
+    "title": "ex-gerente regional del PP de Castilla-La Mancha",
+    "categories": [
+      "partido"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso basuras de Toledo",
+        "status": "sobreseido",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Juzgado de Primera Instancia e Instrucción nº 3 de Toledo",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Investigado por cohecho por los 200.000 € que Bárcenas dijo haberle entregado, ligados al contrato de basuras de Toledo (2007). Jun-2017: el juzgado archiva al no acreditarse entrega de dinero vinculada al contrato.",
+    "sourceUrls": [
+      "https://www.elindependiente.com/?p=150934"
+    ]
+  },
+  {
+    "id": 428,
+    "suspect": "Francisco Javier León de la Riva",
+    "title": "ex-Alcalde de Valladolid",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso comfort letters",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Tribunal Superior de Justicia de Castilla y León",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Mar-2017: enviado a juicio por prevaricación y falsedad por las cartas de conformidad (2008-2011) que comprometían 100 M€ municipales en el préstamo del soterramiento. 30-jul-2018: absuelto por la Audiencia de Valladolid; 27-nov-2018 el TSJ confirma.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Valladolid-absuelve-a-Leon-de-la-Riva-por-el-caso-de-las--comfort-letters-",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-TSJCyL-confirma-la-absolucion-del-exalcalde-de-Valladolid-y-dos-exconcejales-por-el-caso--Comfort-Letter-",
+      "https://www.publico.es/politica/exalcalde-valladolid-ira-juicio-pagar.html",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1179645"
+    ]
+  },
+  {
+    "id": 429,
+    "suspect": "Manuel Sánchez",
+    "title": "ex-concejal del Ayuntamiento de Valladolid",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso comfort letters",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Tribunal Superior de Justicia de Castilla y León",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-02",
+    "summary": "Juzgado junto al exalcalde León de la Riva por las cartas de conformidad del soterramiento. 30-jul-2018: la Audiencia de Valladolid lo absuelve de prevaricación; 27-nov-2018 el TSJ confirma la absolución.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Valladolid-absuelve-a-Leon-de-la-Riva-por-el-caso-de-las--comfort-letters-",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-TSJCyL-confirma-la-absolucion-del-exalcalde-de-Valladolid-y-dos-exconcejales-por-el-caso--Comfort-Letter-",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1179645"
+    ]
+  },
+  {
+    "id": 430,
+    "suspect": "Alfredo Blanco",
+    "title": "ex-concejal del Ayuntamiento de Valladolid",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso comfort letters",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Tribunal Superior de Justicia de Castilla y León",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-02",
+    "summary": "Juzgado junto al exalcalde León de la Riva por las cartas de conformidad del soterramiento. 30-jul-2018: la Audiencia de Valladolid lo absuelve de prevaricación; 27-nov-2018 el TSJ confirma la absolución.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Valladolid-absuelve-a-Leon-de-la-Riva-por-el-caso-de-las--comfort-letters-",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-TSJCyL-confirma-la-absolucion-del-exalcalde-de-Valladolid-y-dos-exconcejales-por-el-caso--Comfort-Letter-",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1179645"
+    ]
+  },
+  {
+    "id": 431,
+    "suspect": "José Antonio García de Coca",
+    "title": "ex-concejal de Urbanismo del Ayuntamiento de Valladolid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso PGOU de Valladolid",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "falsedad documental",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2019-12-03",
+          "prisonMonths": 24,
+          "disqualificationMonths": 24,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Valladolid",
+    "startYear": 2019,
+    "lastUpdated": "2026-12-02",
+    "summary": "3-dic-2019: la Audiencia de Valladolid lo condena a 2 años de prisión y 2 de inhabilitación por falsedad y prevaricación en la modificación del PGOU de 2003 (más una pena por delito contra el patrimonio histórico); absuelto de tráfico de influencias. Firmeza no confirmada.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Valladolid-condena-al-exconcejal-de-Urbanismo-de-la-capital-por-las-irregularidades-cometidas-en-la-modificacion-del-Plan-General-en-2003",
+      "https://www.elespanol.com/castilla-y-leon/region/valladolid/20191203/puente-caso-pgou-podemos-hablar-corrupcion-urbanistica/449206988_0.html"
+    ]
+  },
+  {
+    "id": 432,
+    "suspect": "Modesto Mezquita",
+    "title": "ex-director del área de Urbanismo del Ayuntamiento de Valladolid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso PGOU de Valladolid",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "falsedad documental",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "prevaricación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2019-12-03",
+          "prisonMonths": 15,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Valladolid",
+    "startYear": 2019,
+    "lastUpdated": "2026-12-02",
+    "summary": "3-dic-2019: la Audiencia de Valladolid lo condena a 1 año y 3 meses de prisión e inhabilitación por falsedad y prevaricación urbanística en la modificación del PGOU de 2003; absuelto de tráfico de influencias. Firmeza no confirmada.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Valladolid-condena-al-exconcejal-de-Urbanismo-de-la-capital-por-las-irregularidades-cometidas-en-la-modificacion-del-Plan-General-en-2003",
+      "https://www.elespanol.com/castilla-y-leon/region/valladolid/20191203/puente-caso-pgou-podemos-hablar-corrupcion-urbanistica/449206988_0.html"
+    ]
+  },
+  {
+    "id": 433,
+    "suspect": "Carlos Sánchez Mato",
+    "title": "ex-concejal de Hacienda del Ayuntamiento de Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Open de Tenis de Madrid",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Madrid",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-02",
+    "summary": "18-may-2022: la Audiencia de Madrid absuelve de prevaricación y malversación a los exconcejales Sánchez Mato y Mayer y a la exgerente de Madrid Destino por los pagos del Open de Tenis; impone las costas al grupo municipal del PP por temeridad y mala fe.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Madrid/Noticias-Judiciales-TSJ-Madrid/La-Audiencia-Provincial-absuelve-a-dos-exconcejales-del-Ayuntamiento-de-Madrid-por-el--caso-Open-de-Tenis-de-Madrid-"
+    ]
+  },
+  {
+    "id": 434,
+    "suspect": "Celia Mayer",
+    "title": "ex-concejala de Cultura del Ayuntamiento de Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Open de Tenis de Madrid",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Madrid",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-02",
+    "summary": "18-may-2022: la Audiencia de Madrid absuelve de prevaricación y malversación a los exconcejales Sánchez Mato y Mayer y a la exgerente de Madrid Destino por los pagos del Open de Tenis; impone las costas al grupo municipal del PP por temeridad y mala fe.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Madrid/Noticias-Judiciales-TSJ-Madrid/La-Audiencia-Provincial-absuelve-a-dos-exconcejales-del-Ayuntamiento-de-Madrid-por-el--caso-Open-de-Tenis-de-Madrid-"
+    ]
+  },
+  {
+    "id": 435,
+    "suspect": "Ana Varela",
+    "title": "ex-gerente de Madrid Destino",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Open de Tenis de Madrid",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Madrid",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-02",
+    "summary": "18-may-2022: la Audiencia de Madrid absuelve de prevaricación y malversación a los exconcejales Sánchez Mato y Mayer y a la exgerente de Madrid Destino por los pagos del Open de Tenis; impone las costas al grupo municipal del PP por temeridad y mala fe.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Madrid/Noticias-Judiciales-TSJ-Madrid/La-Audiencia-Provincial-absuelve-a-dos-exconcejales-del-Ayuntamiento-de-Madrid-por-el--caso-Open-de-Tenis-de-Madrid-"
+    ]
+  },
+  {
+    "id": 436,
+    "suspect": "Mercedes Coghen",
+    "title": "ex-consejera delegada de la candidatura olímpica Madrid 2016",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Nóos",
+        "status": "absuelto",
+        "charges": [
+          "malversación",
+          "falsedad documental",
+          "prevaricación",
+          "tráfico de influencias",
+          "fraude a la administración"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de las Illes Balears",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Juzgada en la pieza principal del caso Nóos por la aportación de 140.000 € de Madrid 2016 a la fundación heredera de Nóos; la Fiscalía pedía 5 años y 3 meses. 17-feb-2017: absuelta por la Audiencia de Palma.",
+    "sourceUrls": [
+      "https://www.libertaddigital.com/espana/2017-02-17/caso-noos-condenas-absoluciones-1276592962/",
+      "https://diariodeavisos.elespanol.com/2017/02/todas-las-condenas-del-caso-noos/",
+      "https://www.periodicodeibiza.es/etiqueta/Mercedes+Coghen.html"
+    ]
+  },
+  {
+    "id": 437,
+    "suspect": "Yolanda Santos",
+    "title": "ex-concejala de Medio Ambiente, Turismo y Comercio del Ayuntamiento de Soria",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Operación Fuentona",
+        "status": "investigado",
+        "charges": [
+          "tráfico de influencias",
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Tribunal de Instancia de Soria, Sección de Instrucción",
+    "startYear": 2026,
+    "lastUpdated": "2026-12-02",
+    "summary": "23-jun-2026: detenida en la Operación Fuentona por contratos municipales con Biosfera Soria, empresa que administró hasta 2019 (226.599 € en 2019-2026); pasa a disposición judicial y queda en libertad. Deja el acta y el PSOE. Secreto prorrogado hasta el 22-dic-2026.",
+    "sourceUrls": [
+      "https://www.elespanol.com/castilla-y-leon/region/soria/20260624/concejala-medio-ambiente-soria-pasa-disposicion-judicial-detenidos-libertad/1003744298050_0.html",
+      "https://www.esdiario.com/castilla-y-leon/260624/191463/edil-psoe-detenida-soria-sale-libertad-provisional-sigue-investigacion-contrataciones.html",
+      "https://www.eldebate.com/espana/castilla-y-leon/20260722/asi-avanza-investigacion-caso-corrupcion-psoe-ayuntamiento-soria_442625.html",
+      "https://en.ara.cat/politics/soria-councilor-arrested-for-corruption-resigns-and-leaves-the-psoe_25_5779021.html",
+      "https://www.infobae.com/espana/agencias/2026/11/23/prorrogado-un-mes-mas-el-secreto-de-actuaciones-en-fuentona-que-llevo-al-registro-del-ayuntamiento-de-soria/"
+    ]
+  },
+  {
+    "id": 438,
+    "suspect": "Francisco Fernández Liñares",
+    "title": "ex-concejal de Economía y Urbanismo de Lugo; ex-presidente de la Confederación Hidrográfica Miño-Sil",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Operación Pokémon",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "prevaricación",
+          "blanqueo de capitales",
+          "revelación de secretos"
+        ],
+        "convictions": [
+          "cohecho",
+          "prevaricación",
+          "blanqueo de capitales",
+          "revelación de secretos"
+        ],
+        "sentence": {
+          "date": "2024-06-24",
+          "prisonMonths": 30,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Lugo",
+    "startYear": 2021,
+    "lastUpdated": "2026-12-02",
+    "summary": "Operación Pokémon. 10-mar-2021: la Audiencia de Lugo le condena a 5 años de prisión y 20 de inhabilitación por cohecho y prevaricación como presidente de la CHMS. 24-jun-2024: conformidad en la pieza de la grúa de Lugo: 2 años y 6 meses de prisión, inhabilitación y multas de más de 100.000 €.",
+    "sourceUrls": [
+      "https://www.eldebate.com/espana/galicia/20240624/pieza-original-operacion-pokemon-cierra-penas-inferiores-tres-anos-11-acusados_207858.html",
+      "https://www.eldiario.es/galicia/11-acusados-pieza-inicial-pokemon-llegan-acuerdo-fiscalia-rebaja-penas_1_10674911.html",
+      "https://www.moncloa.com/2021/03/10/cinco-anos-carcel-expresidente-chms"
+    ]
+  },
+  {
+    "id": 439,
+    "suspect": "Francisco Rodríguez",
+    "title": "ex-Alcalde de Ourense",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Operación Pokémon",
+        "status": "sobreseido",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 2 de Ourense",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-02",
+    "summary": "Sep-2012: detenido e investigado en la Operación Pokémon por el contrato de limpieza del pabellón deportivo de Ourense con Vendex. 6-mar-2023: sobreseimiento provisional y archivo de la pieza por no estar acreditado el delito.",
+    "sourceUrls": [
+      "https://www.eldiario.es/galicia/archivada-pieza-pokemon-candidato-psoe-alcaldia-ourense_1_10111044.html",
+      "https://www.vozpopuli.com/espana/operacion_pokemon-ferrol-galicia-corrupcion_0_709429073.html"
+    ]
+  },
+  {
+    "id": 440,
+    "suspect": "Xosé Fernando Varela Parada",
+    "title": "ex-concejal de Deportes del Ayuntamiento de Ourense",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Operación Pokémon",
+        "status": "sobreseido",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 2 de Ourense",
+    "startYear": 2014,
+    "lastUpdated": "2026-12-02",
+    "summary": "Investigado en la Operación Pokémon por el contrato de limpieza del pabellón deportivo de Ourense (2012). 6-mar-2023: sobreseimiento provisional y archivo de la pieza.",
+    "sourceUrls": [
+      "https://www.eldiario.es/galicia/archivada-pieza-pokemon-candidato-psoe-alcaldia-ourense_1_10111044.html",
+      "https://www.vozpopuli.com/espana/operacion_pokemon-ferrol-galicia-corrupcion_0_709429073.html"
+    ]
+  },
+  {
+    "id": 441,
+    "suspect": "Antonio López",
+    "title": "ex-viceconsejero de Vivienda de Ceuta y ex-gerente de Emvicesa",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Emvicesa",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "prevaricación",
+          "malversación",
+          "organización criminal",
+          "blanqueo de capitales",
+          "tráfico de influencias",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "cohecho",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2024-12-11",
+          "prisonMonths": 60,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Cádiz, Sección VI (Ceuta)",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-02",
+    "summary": "Nov-2018: procedimiento abreviado como cabecilla de la trama de amaño de la lista de 317 VPO de Loma Colmenar. 11-dic-2024: condenado a 5 años de prisión por cohecho continuado y prevaricación en grado de tentativa; recurre. La Fiscalía también recurre en casación.",
+    "sourceUrls": [
+      "https://elfarodeceuta.es/sentencia-gana-folios-proces-sacude-politica-vivienda-caso-emvicesa",
+      "https://okdiario.com/andalucia/cinco-anos-carcel-ex-viceconsejero-ceuta-lista-amanada-antes-del-sorteo-317-vpo-13969922",
+      "https://elfarodeceuta.es/juez-ceuta-caso-emvicesa-viviendas-proteccion/amp/",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1198886"
+    ]
+  },
+  {
+    "id": 442,
+    "suspect": "Susana Román",
+    "title": "ex-consejera de Fomento de Ceuta",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Emvicesa",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Cádiz, Sección VI (Ceuta)",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-02",
+    "summary": "Acusada en el caso Emvicesa como miembro de la Comisión Local de la Vivienda por el amaño de la lista de 317 VPO. 11-dic-2024: absuelta de prevaricación y falsedad; la sentencia constata que no intervino en la lista.",
+    "sourceUrls": [
+      "https://elfarodeceuta.es/sentencia-gana-folios-proces-sacude-politica-vivienda-caso-emvicesa",
+      "https://okdiario.com/andalucia/cinco-anos-carcel-ex-viceconsejero-ceuta-lista-amanada-antes-del-sorteo-317-vpo-13969922"
+    ]
+  },
+  {
+    "id": 443,
+    "suspect": "Rabea Mohamed",
+    "title": "ex-consejera de Asuntos Sociales de Ceuta",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Emvicesa",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Cádiz, Sección VI (Ceuta)",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-02",
+    "summary": "Acusada en el caso Emvicesa como miembro de la Comisión Local de la Vivienda por el amaño de la lista de 317 VPO. 11-dic-2024: absuelta de prevaricación y falsedad; la sentencia constata que no intervino en la lista.",
+    "sourceUrls": [
+      "https://elfarodeceuta.es/sentencia-gana-folios-proces-sacude-politica-vivienda-caso-emvicesa",
+      "https://okdiario.com/andalucia/cinco-anos-carcel-ex-viceconsejero-ceuta-lista-amanada-antes-del-sorteo-317-vpo-13969922"
+    ]
+  },
+  {
+    "id": 444,
+    "suspect": "Mohamed Alí",
+    "title": "ex-diputado de la Asamblea de Ceuta",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Emvicesa",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Cádiz, Sección VI (Ceuta)",
+    "startYear": 2018,
+    "lastUpdated": "2026-12-02",
+    "summary": "Acusado en el caso Emvicesa como miembro de la Comisión Local de la Vivienda por el amaño de la lista de 317 VPO. 11-dic-2024: absuelto de prevaricación y falsedad; la sentencia constata que no intervino en la lista.",
+    "sourceUrls": [
+      "https://elfarodeceuta.es/sentencia-gana-folios-proces-sacude-politica-vivienda-caso-emvicesa",
+      "https://okdiario.com/andalucia/cinco-anos-carcel-ex-viceconsejero-ceuta-lista-amanada-antes-del-sorteo-317-vpo-13969922"
+    ]
+  },
+  {
+    "id": 445,
+    "suspect": "Juan José Imbroda",
+    "title": "ex-Presidente de la Ciudad Autónoma de Melilla y ex-senador",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Abogados",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación"
+        ],
+        "amount": 395000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-02",
+    "summary": "Investigado en el Supremo como aforado por la contratación de un abogado externo por la Ciudad Autónoma (395.000 € hasta 2010). 6-abr-2015: el magistrado instructor archiva la causa al no apreciar una contradicción patente y grosera con el Derecho.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-archiva-la-causa-contra-el-presidente-de-Melilla",
+      "https://www.publico.es/politica/corrupcion-corrupcion-melilla-seis-imputados-gobierno.html"
+    ]
+  },
+  {
+    "id": 446,
+    "suspect": "Mustafa Aberchán",
+    "title": "ex-Presidente de Melilla y líder de Coalición por Melilla",
+    "categories": [
+      "gobierno",
+      "partido"
+    ],
+    "party": "cpm",
+    "causes": [
+      {
+        "name": "Caso Santiago-Rusadir",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "organización criminal",
+          "tráfico de influencias",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 2 de Melilla",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-02",
+    "summary": "6-mar-2024: el Juzgado de Instrucción nº 2 de Melilla acuerda prisión provisional en el caso Santiago-Rusadir, por la presunta adjudicación fraudulenta de 358 contratos menores (7,8 M€) en consejerías gestionadas por CpM (2019-2023).",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2024-03-06/juez-prision-expresidente-melilla-mustafa-aberchan/",
+      "https://elfarodemelilla.es/los-recursos-de-apelacion-de-los-exconsejeros-de-cpm-aun-no-se-han-resuelto"
+    ]
+  },
+  {
+    "id": 447,
+    "suspect": "Mohamed Ahmed Al-lal",
+    "title": "ex-consejero de Distritos, Juventud y Participación Ciudadana de Melilla",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "cpm",
+    "causes": [
+      {
+        "name": "Caso Santiago-Rusadir",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "organización criminal"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 2 de Melilla",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-02",
+    "summary": "6-mar-2024: el Juzgado de Instrucción nº 2 de Melilla acuerda prisión provisional en el caso Santiago-Rusadir, por la presunta adjudicación fraudulenta de 358 contratos menores (7,8 M€) en consejerías gestionadas por CpM (2019-2023).",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2024-03-06/juez-prision-expresidente-melilla-mustafa-aberchan/",
+      "https://elfarodemelilla.es/los-recursos-de-apelacion-de-los-exconsejeros-de-cpm-aun-no-se-han-resuelto"
+    ]
+  },
+  {
+    "id": 448,
+    "suspect": "Hassan Mohatar",
+    "title": "ex-consejero de Melilla",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "cpm",
+    "causes": [
+      {
+        "name": "Caso Santiago-Rusadir",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "organización criminal"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 2 de Melilla",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-02",
+    "summary": "6-mar-2024: el Juzgado de Instrucción nº 2 de Melilla acuerda prisión provisional en el caso Santiago-Rusadir, por la presunta adjudicación fraudulenta de 358 contratos menores (7,8 M€) en consejerías gestionadas por CpM (2019-2023).",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2024-03-06/juez-prision-expresidente-melilla-mustafa-aberchan/",
+      "https://elfarodemelilla.es/los-recursos-de-apelacion-de-los-exconsejeros-de-cpm-aun-no-se-han-resuelto"
+    ]
+  },
+  {
+    "id": 449,
+    "suspect": "Dunia Almansouri",
+    "title": "ex-consejera de Melilla y diputada de la Asamblea",
+    "categories": [
+      "gobierno",
+      "institucional"
+    ],
+    "party": "cpm",
+    "causes": [
+      {
+        "name": "Caso Santiago-Rusadir",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "organización criminal"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 2 de Melilla",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-02",
+    "summary": "6-mar-2024: el Juzgado de Instrucción nº 2 de Melilla acuerda prisión provisional en el caso Santiago-Rusadir, por la presunta adjudicación fraudulenta de 358 contratos menores (7,8 M€) en consejerías gestionadas por CpM (2019-2023).",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2024-03-06/juez-prision-expresidente-melilla-mustafa-aberchan/",
+      "https://elfarodemelilla.es/los-recursos-de-apelacion-de-los-exconsejeros-de-cpm-aun-no-se-han-resuelto"
+    ]
+  },
+  {
+    "id": 450,
+    "suspect": "Rachid Bussian",
+    "title": "ex-consejero de Melilla y diputado de la Asamblea",
+    "categories": [
+      "gobierno",
+      "institucional"
+    ],
+    "party": "cpm",
+    "causes": [
+      {
+        "name": "Caso Santiago-Rusadir",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "malversación",
+          "organización criminal"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 2 de Melilla",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-02",
+    "summary": "6-mar-2024: el Juzgado de Instrucción nº 2 de Melilla acuerda prisión provisional en el caso Santiago-Rusadir, por la presunta adjudicación fraudulenta de 358 contratos menores (7,8 M€) en consejerías gestionadas por CpM (2019-2023).",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2024-03-06/juez-prision-expresidente-melilla-mustafa-aberchan/",
+      "https://elfarodemelilla.es/los-recursos-de-apelacion-de-los-exconsejeros-de-cpm-aun-no-se-han-resuelto"
+    ]
+  },
+  {
+    "id": 451,
+    "suspect": "Yonaida Sellam",
+    "title": "ex-viceconsejera de Melilla",
+    "categories": [
+      "institucional"
+    ],
+    "party": "cpm",
+    "causes": [
+      {
+        "name": "Caso Santiago-Rusadir",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 2 de Melilla",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-02",
+    "summary": "6-mar-2024: el Juzgado de Instrucción nº 2 de Melilla la investiga en el caso Santiago-Rusadir (358 contratos menores, 7,8 M€, 2019-2023) y fija fianza de 5.000 € para eludir la prisión.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2024-03-06/juez-prision-expresidente-melilla-mustafa-aberchan/",
+      "https://elfarodemelilla.es/los-recursos-de-apelacion-de-los-exconsejeros-de-cpm-aun-no-se-han-resuelto"
+    ]
+  },
+  {
+    "id": 452,
+    "suspect": "Jaime Reinares",
+    "title": "ex-primer teniente de alcalde del Ayuntamiento de Oviedo",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Reinares",
+        "status": "condenado",
+        "charges": [
+          "revelación de secretos"
+        ],
+        "convictions": [
+          "revelación de secretos"
+        ],
+        "sentence": {
+          "date": "2015-02-27",
+          "prisonMonths": 12,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Asturias",
+    "startYear": 2014,
+    "lastUpdated": "2026-12-02",
+    "summary": "2014: el Juzgado de lo Penal nº 1 de Oviedo lo condena a 1 año de prisión por revelación de secretos y lo absuelve de injurias y calumnias. 27-feb-2015: la Audiencia Provincial confirma la condena y rebaja la indemnización a 4.000 €.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-a-un-ano-de-prision-un-concejal-del-ayuntamiento-de-Oviedo-por-revelacion-de-secretos",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Un-ano-de-prision-para-el-primer-teniente-de-alcalde-del-ayuntamiento-de-Oviedo-por-un-delito-de-revelacion-de-secretos-"
+    ]
   }
 ]
