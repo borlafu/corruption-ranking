@@ -11486,7 +11486,8 @@
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-las-condenas-a-exdirigentes-del-PSC-por-trafico-de-influencias-en-un-nombramiento",
       "https://naciodigital.cat/sabadell/el-cas-mercuri-compleix-4-anys-amb-nomes-una-sentencia-ferma_242634_102.html"
-    ]
+    ],
+    "party": "psc"
   },
   {
     "id": 335,
@@ -11511,8 +11512,10 @@
     "sourceUrls": [
       "https://es.ara.cat/politica/verges-argimon-absueltos-causa-vacunacion-covid-19-policias-guardias-civiles_1_5870272.html",
       "https://www.deia.eus/politica/2023/11/09/imputada-consejera-catalana-salud-supuesto-7489952.amp.html",
-      "https://www.redaccionmedica.com/autonomias/cataluna/imputados-cinco-ex-altos-cargos-de-salut-por-no-vacunar-a-policias-5116"
-    ]
+      "https://www.redaccionmedica.com/autonomias/cataluna/imputados-cinco-ex-altos-cargos-de-salut-por-no-vacunar-a-policias-5116",
+      "https://naciodigital.cat/Solsona/politica/esquerra-aprova-les-llistes-electorals-per-al-14-f-amb-sara-alarcon-al-vuite-lloc-per-lleida.html"
+    ],
+    "party": "erc"
   },
   {
     "id": 336,
