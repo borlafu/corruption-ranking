@@ -2360,26 +2360,31 @@
           "cohecho",
           "tráfico de influencias",
           "malversación",
-          "falsedad documental"
+          "falsedad documental",
+          "fraude a la administración"
         ],
         "convictions": [
-          "prevaricación"
+          "prevaricación",
+          "fraude a la administración"
         ],
         "sentence": {
           "date": "2026-07-02",
           "prisonMonths": 30,
+          "disqualificationMonths": 102,
           "firm": false
         }
       }
     ],
     "court": "Audiencia Nacional",
     "startYear": 2014,
-    "lastUpdated": "2026-10-07",
+    "lastUpdated": "2026-12-02",
     "summary": "Detenido en oct-2014. Condenado a 2 años por el chivatazo de Púnica (firme, Supremo mar-2019) y a 2a6m por fraude y prevaricación en la pieza de festejos (jul-2026, recurrible). Juicio oral abierto en la pieza de suelo y Metro (may-2026).",
     "sourceUrls": [
       "https://orain.eus/es/politica/2026/07/02/dos-anos-medio-carcel-el-exconsejero-madrileno-francisco-granados-punica/",
       "https://www.infobae.com/espana/2026/06/01/procesados-12-anos-despues-41-ex-politicos-funcionarios-y-empresarios-por-amanar-contratos-en-viviendas-y-metro-una-de-las-tramas-de-corrupcion-del-gobierno-de-esperanza-aguirre/",
-      "https://confilegal.com/20190314-el-supremo-confirma-la-condena-de-dos-anos-de-carcel-para-granados-por-el-chivatazo-de-punica/amp/"
+      "https://confilegal.com/20190314-el-supremo-confirma-la-condena-de-dos-anos-de-carcel-para-granados-por-el-chivatazo-de-punica/amp/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-dos-anos-y-seis-meses-de-carcel-al-exconsejero-de-la-Presidencia-de-la-Comunidad-de-Madrid-Francisco-Granados-por-delitos-de-fraude-continuado-y-prevaricacion",
+      "https://www.infobae.com/espana/2026/07/02/la-audiencia-nacional-condena-a-francisco-granados-a-dos-anos-y-medio-de-carcel-por-amanar-contratos-publicos-en-favor-de-una-empresa-de-festejos-del-caso-punica/"
     ]
   },
   {
@@ -13989,18 +13994,27 @@
           "tráfico de influencias",
           "fraude a la administración"
         ]
+      },
+      {
+        "name": "Caso Superilla del Eixample",
+        "status": "sobreseido",
+        "charges": [
+          "malversación"
+        ]
       }
     ],
     "court": "Juzgado de Instrucción nº 21 de Barcelona",
     "startYear": 2022,
     "lastUpdated": "2026-12-02",
-    "summary": "Mar-2022: declara como investigada por subvenciones municipales a entidades sociales. Jul-2022: archivo; nov-2022 la Audiencia de Barcelona lo revoca. 12-mar-2025: archivo definitivo al no hallar indicio alguno de su participación.",
+    "summary": "Subvenciones: investigada (mar-2022); archivo definitivo (12-mar-2025) sin indicio de su participación. Superilla del Eixample: querella admitida (mar-2023) por malversación; la Audiencia de Barcelona archiva provisionalmente (dic-2023).",
     "sourceUrls": [
       "https://www.vilaweb.cat/noticies/jutjat-arxiva-cas-colau-subvencionse-entitats-socials/",
       "https://www.3cat.cat/3catinfo/arxivada-definitivament-la-causa-contra-colau-per-les-subvencions-a-entitats-socials/noticia/3340512/",
       "https://es.ara.cat/sociedad/juez-investiga-colau-subvenciones-entidades-proximas-alcaldesa_1_4244699.html",
       "https://theobjective.com/espana/tribunales/2022-11-04/audiencia-barcelona-causa-colau/",
-      "https://beteve.cat/politica/cares-noves-llista-colau-municipals-2019/"
+      "https://beteve.cat/politica/cares-noves-llista-colau-municipals-2019/",
+      "https://www.publico.es/politica/jueza-admite-querella-colau-proyectar-ejes-verdes-eixample-barcelona.html",
+      "https://www.publico.es/politica/archivan-causa-ada-colau-abierta-meses-elecciones.html"
     ]
   },
   {
@@ -15356,6 +15370,863 @@
       "https://valenciaplaza.com/audiencia-limita-juicio-blanqueo",
       "https://valenciaplaza.com/valenciaplaza/la-guardia-civil-toma-declaracion-como-investigados-a-los-concejales-del-pp-en-valencia",
       "https://valenciaplaza.com/la-audiencia-de-valencia-archiva-la-causa-del-blanqueo-de-capitales-a-varios-exconcejales-del-pp"
+    ]
+  },
+  {
+    "id": 461,
+    "suspect": "Ángel González Álvarez",
+    "title": "exviceconsejero de Bienestar Social del Principado de Asturias",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso monolitos de la memoria histórica",
+        "status": "condenado",
+        "charges": [
+          "prevaricación"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2015-05-13",
+          "disqualificationMonths": 84,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2014,
+    "lastUpdated": "2026-12-02",
+    "summary": "Como viceconsejero de Bienestar Social (2010) fraccionó los contratos de 81 monolitos de fosas de la Guerra Civil. 6-may-2014: el TSJ de Asturias lo condena a 7 años de inhabilitación especial por prevaricación. 2015: el Supremo confirma la condena.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Supremo-confirma-la-condena-al-exviceconsejero-de-Bienestar-Social-del-Principado-de-Asturias-Angel-Gonzalez-Alvarez-",
+      "https://derechos.org/nizkor/espana/doc/iu15.html"
+    ]
+  },
+  {
+    "id": 462,
+    "suspect": "Francisco Álvarez-Cascos",
+    "title": "fundador y expresidente de Foro Asturias; expresidente del Principado (2011-2012)",
+    "categories": [
+      "gobierno",
+      "partido"
+    ],
+    "party": "fac",
+    "causes": [
+      {
+        "name": "Caso Foro Asturias",
+        "status": "absuelto",
+        "charges": [
+          "apropiación indebida"
+        ]
+      }
+    ],
+    "court": "Tribunal Superior de Justicia de Asturias",
+    "startYear": 2025,
+    "lastUpdated": "2026-12-02",
+    "summary": "Acusado por Foro Asturias de apropiación indebida continuada de fondos del partido que fundó y presidió. 4-feb-2025: la Audiencia Provincial de Oviedo lo absuelve. 29-abr-2025: el TSJ de Asturias ratifica la absolución; firme el 14-may-2025.",
+    "sourceUrls": [
+      "https://www.infobae.com/espana/agencias/2025/05/15/la-sentencia-del-tsja-que-absuelve-a-alvarez-cascos-ya-es-firme-al-no-haber-presentado-las-partes-recurso/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Noticias-Judiciales-TSJ-Asturias/El-TSJ-de-Asturias-ratifica-la-absolucion-de-un-expresidente-del-Principado-del-delito-continuado-de-apropiacion-indebida-del-que-se-le-acusaba",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Instruccion-2-de-Oviedo-convierte-en-procedimiento-abreviado-las-diligencias-abiertas-por-apropiacion-indebida-contra-el-expresidente-del-Gobierno-nacional-y-expresidente-del-Gobierno-regional-Francisco-Alvarez-Cascos-"
+    ]
+  },
+  {
+    "id": 463,
+    "suspect": "Miguel Ángel Díez",
+    "title": "ex-jefe del Servicio de Carreteras Autonómicas del Gobierno de Cantabria",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Carreteras de Cantabria",
+        "status": "condenado",
+        "charges": [
+          "fraude a la administración",
+          "cohecho",
+          "blanqueo de capitales",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "fraude a la administración",
+          "cohecho",
+          "blanqueo de capitales",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2025-11-28",
+          "prisonMonths": 84,
+          "disqualificationMonths": 111,
+          "fineEur": 963227,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Cantabria",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-02",
+    "summary": "Jefe del Servicio de Carreteras Autonómicas de Cantabria, investigado desde feb-2023 por cobrar dádivas de empresas que favorecía en contratos de mantenimiento. 28-nov-2025: la Audiencia de Cantabria le condena por conformidad a 7 años de prisión por fraude, cohecho, blanqueo y falsedad. Firme.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cantabria/Noticias-Judiciales--TSJ-Cantabria/Condenado-a-siete-anos-de-prision-el-funcionario-de-Carreteras-que-favorecio-a-empresas-a-cambio-remuneraciones",
+      "https://www.esdiario.com/nacional/250912/166980/corrupcion-revilla-cantabria-caso-obras-publicas.html",
+      "https://theobjective.com/espana/politica/2023-02-26/cobrar-jefe-carreteras-revilla-ingreso-3-millones-2022-corrupcion-politica/"
+    ]
+  },
+  {
+    "id": 464,
+    "suspect": "María Oliver",
+    "title": "ex-concejala de Educación del Ayuntamiento de València (València en Comú)",
+    "categories": [
+      "institucional"
+    ],
+    "party": "podemos",
+    "causes": [
+      {
+        "name": "Caso convenio del mapa escolar de València",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 19 de València",
+    "startYear": 2019,
+    "lastUpdated": "2026-12-02",
+    "summary": "Concejala de València (Podemos). Citada como investigada (10-abr-2019) por el convenio de su concejalía con la Universitat de València para un estudio del mapa escolar, acusada de prevaricación y malversación. Dic-2019: el juez sobresee y archiva la causa por falta de acusaciones.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/la-concejala-de-valencia-maria-oliver-citada-como-investigada-el-10-de-abril",
+      "https://valenciaplaza.com/la-fiscalia-solicita-el-archivo-de-la-causa-contra-maria-oliver",
+      "https://valenciaplaza.com/la-fiscalia-archiva-la-causa-contra-maria-oliver"
+    ]
+  },
+  {
+    "id": 465,
+    "suspect": "Janet Sanz",
+    "title": "ex-primera teniente de alcaldía del Ayuntamiento de Barcelona",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Superilla del Eixample",
+        "status": "sobreseido",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Barcelona",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-02",
+    "summary": "Mar-2023: el Juzgado de Instrucción nº 26 de Barcelona admite la querella de Josep Antoni Acebillo contra Colau y Sanz por las obras de los ejes verdes del Eixample; investigadas por malversación. Dic-2023: la Audiencia de Barcelona acuerda el archivo provisional.",
+    "sourceUrls": [
+      "https://www.publico.es/politica/jueza-admite-querella-colau-proyectar-ejes-verdes-eixample-barcelona.html",
+      "https://www.publico.es/politica/archivan-causa-ada-colau-abierta-meses-elecciones.html"
+    ]
+  },
+  {
+    "id": 466,
+    "suspect": "Juan Carlos Sacristán",
+    "title": "ex-Consejero delegado de Gesturcal (empresa pública de la Junta de Castilla y León)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Perla Negra",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "fraude a la administración",
+          "revelación de secretos",
+          "malversación",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2025-01-08",
+          "disqualificationMonths": 25,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Valladolid",
+    "startYear": 2025,
+    "lastUpdated": "2026-12-02",
+    "summary": "8-ene-2025: la Audiencia de Valladolid le condena a 2 años, 1 mes y 15 días de inhabilitación por prevaricación administrativa continuada (Perla Negra); absuelto de fraude, revelación de secretos, malversación y tráfico de influencias. No firme, recurrible en casación.",
+    "sourceUrls": [
+      "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html"
+    ]
+  },
+  {
+    "id": 467,
+    "suspect": "Germán José Martín Giraldo",
+    "title": "empresario (Urban Proyecto PM3), condenado en el caso Perla Negra",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Perla Negra",
+        "status": "condenado",
+        "charges": [
+          "revelación de secretos",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "revelación de secretos",
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2025-01-08",
+          "prisonMonths": 11,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Valladolid",
+    "startYear": 2025,
+    "lastUpdated": "2026-12-02",
+    "summary": "8-ene-2025: condenado a 11 meses de prisión por revelación de secretos y tráfico de influencias (Perla Negra), con responsabilidad civil compartida de más de 4,5 M€ con la Junta. No firme. Juzgado también en la trama eólica, vista para sentencia en ene-2026.",
+    "sourceUrls": [
+      "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html",
+      "https://www.eldiario.es/castilla-y-leon/tribunales/once-procesados-cuentas-monaco-empresarios-coaccionados-termina-juicio-trama-eolica-castilla-leon_1_12918228.amp.html"
+    ]
+  },
+  {
+    "id": 468,
+    "suspect": "Ángel Román Montes",
+    "title": "empresario (Urban Proyecto PM3), condenado en el caso Perla Negra",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Perla Negra",
+        "status": "condenado",
+        "charges": [
+          "revelación de secretos",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "revelación de secretos",
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2025-01-08",
+          "prisonMonths": 11,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Valladolid",
+    "startYear": 2025,
+    "lastUpdated": "2026-12-02",
+    "summary": "8-ene-2025: condenado a 11 meses de prisión por revelación de secretos y tráfico de influencias (Perla Negra), con responsabilidad civil compartida de más de 4,5 M€ con la Junta. No firme.",
+    "sourceUrls": [
+      "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html"
+    ]
+  },
+  {
+    "id": 469,
+    "suspect": "Luis Antonio Recio",
+    "title": "empresario (Cementos La Bureba), condenado en el caso Perla Negra",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Perla Negra",
+        "status": "condenado",
+        "charges": [
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2025-01-08",
+          "prisonMonths": 7,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Valladolid",
+    "startYear": 2025,
+    "lastUpdated": "2026-12-02",
+    "summary": "8-ene-2025: condenado a 7 meses de prisión y multa de 1,47 M€ por tráfico de influencias en la operación de los terrenos de Portillo (Perla Negra). No firme.",
+    "sourceUrls": [
+      "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html"
+    ]
+  },
+  {
+    "id": 470,
+    "suspect": "Francisco Esgueva",
+    "title": "empresario (Parque Empresarial Portillo), condenado en el caso Perla Negra",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Perla Negra",
+        "status": "condenado",
+        "charges": [
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2025-01-08",
+          "prisonMonths": 7,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Valladolid",
+    "startYear": 2025,
+    "lastUpdated": "2026-12-02",
+    "summary": "8-ene-2025: condenado a 7 meses de prisión y multa de 1,47 M€ por tráfico de influencias (Perla Negra, terrenos de Portillo). No firme. Juzgado también en la trama eólica, vista para sentencia en ene-2026.",
+    "sourceUrls": [
+      "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html",
+      "https://www.eldiario.es/castilla-y-leon/tribunales/once-procesados-cuentas-monaco-empresarios-coaccionados-termina-juicio-trama-eolica-castilla-leon_1_12918228.amp.html"
+    ]
+  },
+  {
+    "id": 471,
+    "suspect": "Luis Ángel Rodríguez",
+    "title": "empresario (Parque Empresarial Portillo), condenado en el caso Perla Negra",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Perla Negra",
+        "status": "condenado",
+        "charges": [
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2025-01-08",
+          "prisonMonths": 7,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Valladolid",
+    "startYear": 2025,
+    "lastUpdated": "2026-12-02",
+    "summary": "8-ene-2025: condenado a 7 meses de prisión y multa de 1,47 M€ por tráfico de influencias (Perla Negra, terrenos de Portillo). No firme.",
+    "sourceUrls": [
+      "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html"
+    ]
+  },
+  {
+    "id": 472,
+    "suspect": "Carlos González Maestro",
+    "title": "empresario (Parque Empresarial Portillo), condenado en el caso Perla Negra",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Perla Negra",
+        "status": "condenado",
+        "charges": [
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2025-01-08",
+          "prisonMonths": 7,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Valladolid",
+    "startYear": 2025,
+    "lastUpdated": "2026-12-02",
+    "summary": "8-ene-2025: condenado a 7 meses de prisión y multa de 1,47 M€ por tráfico de influencias (Perla Negra, terrenos de Portillo). No firme.",
+    "sourceUrls": [
+      "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html"
+    ]
+  },
+  {
+    "id": 473,
+    "suspect": "José Manuel Fernández Santiago",
+    "title": "ex-Consejero de Fomento de la Junta de Castilla y León y ex-presidente de las Cortes",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Gürtel",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Tribunal Superior de Justicia de Castilla y León",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza castellanoleonesa de Gürtel (variante de Olleros de Alba, Fomento): el TSJCyL sobresee provisionalmente la prevaricación y declara prescrito el cohecho con sobreseimiento libre (11-abr-2012).",
+    "sourceUrls": [
+      "https://laadministracionaldia.inap.es/noticia.asp?id=1058216",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1100827"
+    ]
+  },
+  {
+    "id": 474,
+    "suspect": "José Ramón Gómez Besteiro",
+    "title": "ex-concejal de Urbanismo de Lugo; ex-secretario general del PSdeG y ex-presidente de la Diputación de Lugo",
+    "categories": [
+      "institucional",
+      "partido"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Garañón",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "tráfico de influencias",
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Lugo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-02",
+    "summary": "Jul-2015: la jueza Pilar de Lara le cita como imputado por la operación urbanística de O Garañón, de su etapa como concejal de Urbanismo de Lugo. 3-feb-2021: la Audiencia de Lugo decreta el sobreseimiento provisional y archivo para todos los investigados.",
+    "sourceUrls": [
+      "https://www.eldiario.es/galicia/citan-imputado-psdeg-operacion-urbanistica_1_2587558.amp.html",
+      "https://www.moncloa.com/2021/02/03/archivada-causa-o-garanon-599824/"
+    ]
+  },
+  {
+    "id": 475,
+    "suspect": "Xosé López Orozco",
+    "title": "ex-alcalde de Lugo",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Garañón",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "tráfico de influencias"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Lugo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-02",
+    "summary": "Jul-2015: imputado como exalcalde de Lugo en la causa de la operación urbanística de O Garañón (prevaricación y tráfico de influencias). 3-feb-2021: la Audiencia de Lugo decreta el sobreseimiento provisional y archivo para todos los investigados.",
+    "sourceUrls": [
+      "https://www.moncloa.com/2021/02/03/archivada-causa-o-garanon-599824/",
+      "https://www.eldiario.es/galicia/citan-imputado-psdeg-operacion-urbanistica_1_2587558.html"
+    ]
+  },
+  {
+    "id": 476,
+    "suspect": "Félix Rubial Bernárdez",
+    "title": "ex-director de Asistencia Sanitaria del Servizo Galego de Saúde (Sergas)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso hepatitis C del Sergas",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de A Coruña",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "2016: investigado por homicidio imprudente y prevaricación por el retraso en tratar a enfermos de hepatitis C. Nov-2019: el Juzgado de Instrucción nº 3 de Santiago sobresee la causa. 3-dic-2020: la Audiencia de A Coruña rechaza los recursos y confirma el archivo.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Galicia/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-A-Coruna-decreta-el-archivo-de-la-causa-contra-los-dos-altos-cargos-del-Sergas-investigados-por-la-muerte-de-pacientes-de-hepatitis-C",
+      "https://www.redaccionmedica.com/secciones/derecho/archivada-causa-dos-ex-altos-cargos-sergas-caso-hepatitis-c-5019",
+      "https://www.eldiario.es/galicia/movimientos_sociales/xunta-imputados-homicidio-hepatitis-diligencia_1_3564366.amp.html"
+    ]
+  },
+  {
+    "id": 477,
+    "suspect": "Carolina González-Criado",
+    "title": "ex-subdirectora de Farmacia del Servizo Galego de Saúde (Sergas)",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso hepatitis C del Sergas",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de A Coruña",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "2016: investigada por homicidio imprudente y prevaricación por el retraso en tratar a enfermos de hepatitis C. Nov-2019: el Juzgado de Instrucción nº 3 de Santiago sobresee la causa. 3-dic-2020: la Audiencia de A Coruña rechaza los recursos y confirma el archivo.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Galicia/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-A-Coruna-decreta-el-archivo-de-la-causa-contra-los-dos-altos-cargos-del-Sergas-investigados-por-la-muerte-de-pacientes-de-hepatitis-C",
+      "https://www.redaccionmedica.com/secciones/derecho/archivada-causa-dos-ex-altos-cargos-sergas-caso-hepatitis-c-5019"
+    ]
+  },
+  {
+    "id": 478,
+    "suspect": "Gonzalo Pérez Jácome",
+    "title": "alcalde de Ourense",
+    "categories": [
+      "institucional"
+    ],
+    "party": "do",
+    "causes": [
+      {
+        "name": "Caso Auria TV",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Ourense",
+    "startYear": 2026,
+    "lastUpdated": "2026-12-02",
+    "summary": "14-abr-2026: el Tribunal de Instancia de Ourense le imputa prevaricación continuada por compatibilizar la alcaldía con su televisión privada sin pedir autorización. 26-jun-2026: la Audiencia de Ourense estima su recurso y ordena archivar la causa (no firme).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/La-Audiencia-Provincial-de-Ourense-ordena-archivar-la-causa-en-la-que-se-investiga-al-alcalde-por-un-delito-de-prevaricacion-por-no-solicitar-la-compatibilidad-del-cargo-con-actividades-privadas",
+      "https://www.elespanol.com/treintayseis/actualidad/provincia-de-ourense/20260414/tribunal-instancia-ourense-imputa-jacome-delito-prevaricacion/1003744205906_0.amp.html",
+      "https://www.elsaltodiario.com/galicia/alcalde-ourense-imputado-prevaricacion-al-compatibilizar-cargo-television-privada-aut",
+      "https://es.ara.cat/politica/gonzalo-perez-jacome-jesus-gil-gallego-quiere-acabar-discriminacion-ourense_129_4942657.html"
+    ]
+  },
+  {
+    "id": 479,
+    "suspect": "Pedro Calvo",
+    "title": "ex-consejero de la Comunidad de Madrid, procesado por la compra de Inassa por el Canal (2001)",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Lezo",
+        "status": "procesado",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza Inassa del caso Lezo (compra de la colombiana Inassa por el Canal de Isabel II en 2001), como miembro del consejo de administración del Canal: imputado (27-dic-2017) y procesado; el juez de la AN propuso juzgar a 22 personas por malversación agravada (30-may-2019). Juicio pendiente.",
+    "sourceUrls": [
+      "https://www.asuntoslegales.com.co/actualidad/espana-archiva-investigacion-por-compra-de-inassa-2867870",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-propone-juzgar-a-22-personas-por-la-compra-de-la-sociedad-colombiana-Inassa-",
+      "https://www.publico.es/politica/juez-imputa-cupula-gallardon-canal-primer-pelotazo-2001.html",
+      "https://www.iagua.es/noticias/ep/juez-imputa-cupula-gallardon-canal-presunta-compra-irregular-inassa"
+    ]
+  },
+  {
+    "id": 480,
+    "suspect": "Juan Bravo",
+    "title": "ex-miembro del consejo de administración del Canal de Isabel II (2001) y ex-presidente de Adif",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Lezo",
+        "status": "procesado",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza Inassa del caso Lezo (compra de la colombiana Inassa por el Canal de Isabel II en 2001), como miembro del consejo de administración del Canal: imputado (27-dic-2017) y procesado; el juez de la AN propuso juzgar a 22 personas por malversación agravada (30-may-2019). Juicio pendiente.",
+    "sourceUrls": [
+      "https://www.asuntoslegales.com.co/actualidad/espana-archiva-investigacion-por-compra-de-inassa-2867870",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-propone-juzgar-a-22-personas-por-la-compra-de-la-sociedad-colombiana-Inassa-",
+      "https://www.publico.es/politica/juez-imputa-cupula-gallardon-canal-primer-pelotazo-2001.html",
+      "https://www.iagua.es/noticias/ep/juez-imputa-cupula-gallardon-canal-presunta-compra-irregular-inassa"
+    ]
+  },
+  {
+    "id": 481,
+    "suspect": "Arturo Canalda",
+    "title": "ex-director gerente del Canal de Isabel II",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Lezo",
+        "status": "procesado",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza Inassa del caso Lezo (compra de la colombiana Inassa por el Canal de Isabel II en 2001), como director gerente del Canal que diseñó la operación: imputado (27-dic-2017) y procesado; el juez de la AN propuso juzgar a 22 personas por malversación agravada (30-may-2019). Juicio pendiente.",
+    "sourceUrls": [
+      "https://www.asuntoslegales.com.co/actualidad/espana-archiva-investigacion-por-compra-de-inassa-2867870",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-propone-juzgar-a-22-personas-por-la-compra-de-la-sociedad-colombiana-Inassa-",
+      "https://www.publico.es/politica/juez-imputa-cupula-gallardon-canal-primer-pelotazo-2001.html",
+      "https://www.iagua.es/noticias/ep/juez-imputa-cupula-gallardon-canal-presunta-compra-irregular-inassa"
+    ]
+  },
+  {
+    "id": 482,
+    "suspect": "Alfredo Prada",
+    "title": "ex-Vicepresidente y ex-Consejero de Justicia e Interior de la Comunidad de Madrid",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Campus de la Justicia",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2025-03-12",
+          "prisonMonths": 84,
+          "firm": false
+        },
+        "amount": 40000000
+      }
+    ],
+    "court": "Audiencia Nacional (Sala de Apelación)",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-02",
+    "summary": "Campus de la Justicia (24 contratos, 40 M€): la AN propuso juzgarle (12-nov-2020) y le condenó a 7 años por prevaricación y malversación continuadas (10-sep-2024); la Sala de Apelación confirmó la pena y rebajó la responsabilidad civil de 40 a 10 M€ (12-mar-2025).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Sala-de-Apelacion-de-la-Audiencia-Nacional-confirma-siete-anos-de-carcel-para-el-exvicepresidente-de-la-CAM-por-prevaricacion-y-malversacion-en-la-construccion-del-Campus-de-la-Justicia",
+      "https://www.economistjurist.es/actualidad-juridica/siete-anos-carcel-para-el-exconsejero-justicia-de-la-cam-alfredo-prada-por-malversacion-y-prevaricacion-en-el-campus-de-la-justicia",
+      "https://www.elindependiente.com/espana/2020/11/12/el-ex-consejero-de-madrid-alfredo-prada-al-banquillo-por-la-ciudad-de-la-justicia/amp/"
+    ]
+  },
+  {
+    "id": 483,
+    "suspect": "Alicio de las Heras",
+    "title": "ex-director financiero del Campus de la Justicia de Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Campus de la Justicia",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2025-03-12",
+          "prisonMonths": 42,
+          "firm": false
+        },
+        "amount": 40000000
+      }
+    ],
+    "court": "Audiencia Nacional (Sala de Apelación)",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-02",
+    "summary": "Director financiero del Campus de la Justicia. La AN le condenó a 3 años y 6 meses como cooperador en la prevaricación y malversación del exconsejero Prada (10-sep-2024); la Sala de Apelación confirmó la pena (12-mar-2025).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Sala-de-Apelacion-de-la-Audiencia-Nacional-confirma-siete-anos-de-carcel-para-el-exvicepresidente-de-la-CAM-por-prevaricacion-y-malversacion-en-la-construccion-del-Campus-de-la-Justicia",
+      "https://www.elindependiente.com/espana/2024/09/10/ex-vicepresidente-consejero-esperanza-aguirre-prision-campus-justicia/amp/"
+    ]
+  },
+  {
+    "id": 484,
+    "suspect": "Ildefonso de Miguel Rodríguez",
+    "title": "ex-gerente del Canal de Isabel II",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Lezo",
+        "status": "procesado",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2026,
+    "lastUpdated": "2026-12-02",
+    "summary": "Exgerente del Canal de Isabel II. Acusado en la pieza del campo de golf del caso Lezo: la Fiscalía pide para él la misma pena que para Ignacio González, 6 años (25-dic-2025); juicio en la AN en oct-2026.",
+    "sourceUrls": [
+      "https://www.eldebate.com/espana/20251225/juicio-expresidente-madrileno-ignacio-gonzalez-pieza-caso-lezo-sera-septiembre-2027_368719.html",
+      "https://www.democrata.es/tribunales/esperanza-aguirre-testifica-hoy-juicio-ignacio-gonzalez-caso-lezo/"
+    ]
+  },
+  {
+    "id": 485,
+    "suspect": "Edmundo Rodríguez Sobrino",
+    "title": "ex-presidente de Inassa y mano derecha de Ignacio González",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Lezo",
+        "status": "procesado",
+        "charges": [
+          "malversación",
+          "fraude a la administración"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2019,
+    "lastUpdated": "2026-12-02",
+    "summary": "Mano derecha de Ignacio González y después presidente de Inassa. La AN archivó para él la pieza de la compra de Inassa (30-may-2019) y le sentó en el banquillo en la pieza Emissao por malversación y fraude (19-mar-2020); juicio pendiente.",
+    "sourceUrls": [
+      "https://www.publico.es/politica/ignacio-gonzalez-sentara-banquillo-acusados-caso-lezo.html",
+      "https://www.eldiario.es/politica/archiva-investigacion-Gallardon-Gonzalez-Inassa_0_904659760.html",
+      "https://www.eldiario.es/1_cf2643"
+    ]
+  },
+  {
+    "id": 486,
+    "suspect": "Pablo Manuel González",
+    "title": "hermano de Ignacio González y socio de TCT (Tecnoconcret)",
+    "categories": [
+      "familia",
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Lezo",
+        "status": "procesado",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2026,
+    "lastUpdated": "2026-12-02",
+    "summary": "Hermano del expresidente Ignacio González. Acusado de cohecho como socio de TCT en la pieza del campo de golf del Canal de Isabel II (caso Lezo); juicio en la AN en oct-2026, con petición fiscal de 6 años para todos los acusados.",
+    "sourceUrls": [
+      "https://www.democrata.es/tribunales/esperanza-aguirre-testifica-hoy-juicio-ignacio-gonzalez-caso-lezo/"
+    ]
+  },
+  {
+    "id": 487,
+    "suspect": "Juan José Caballero",
+    "title": "cuñado de Ignacio González y socio de TCT (Tecnoconcret)",
+    "categories": [
+      "familia",
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Lezo",
+        "status": "procesado",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2026,
+    "lastUpdated": "2026-12-02",
+    "summary": "Cuñado del expresidente Ignacio González. Acusado de cohecho como socio de TCT en la pieza del campo de golf del Canal de Isabel II (caso Lezo); juicio en la AN en oct-2026, con petición fiscal de 6 años para todos los acusados.",
+    "sourceUrls": [
+      "https://www.democrata.es/tribunales/esperanza-aguirre-testifica-hoy-juicio-ignacio-gonzalez-caso-lezo/"
+    ]
+  },
+  {
+    "id": 488,
+    "suspect": "José Antonio Clemente",
+    "title": "socio de TCT (Tecnoconcret)",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Lezo",
+        "status": "procesado",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2026,
+    "lastUpdated": "2026-12-02",
+    "summary": "Acusado de cohecho como socio de TCT en la pieza del campo de golf del Canal de Isabel II (caso Lezo); juicio en la AN en oct-2026, con petición fiscal de 6 años para todos los acusados.",
+    "sourceUrls": [
+      "https://www.democrata.es/tribunales/esperanza-aguirre-testifica-hoy-juicio-ignacio-gonzalez-caso-lezo/"
+    ]
+  },
+  {
+    "id": 489,
+    "suspect": "Alberto Ruiz-Gallardón",
+    "title": "ex-Presidente de la Comunidad de Madrid y ex-Ministro de Justicia",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Lezo",
+        "status": "sobreseido",
+        "charges": [
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2019,
+    "lastUpdated": "2026-12-02",
+    "summary": "Investigado en la pieza Inassa del caso Lezo, por la compra de la colombiana Inassa por el Canal de Isabel II en 2001. El juez de la AN archivó la causa contra él por falta de indicios (30-may-2019) y propuso juzgar a 22 personas por malversación.",
+    "sourceUrls": [
+      "https://www.eldiario.es/politica/archiva-investigacion-Gallardon-Gonzalez-Inassa_0_904659760.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-propone-juzgar-a-22-personas-por-la-compra-de-la-sociedad-colombiana-Inassa-",
+      "https://www.eldiario.es/madrid/protagonistas-politica-madrilena-ultimo-cuarto_1_6054395.html"
     ]
   }
 ]

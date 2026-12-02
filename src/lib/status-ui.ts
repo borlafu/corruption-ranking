@@ -41,6 +41,8 @@ export const partyLabel: Record<Party, string> = {
   cc: "CC",
   cpm: "CpM",
   bcomu: "BComú",
+  fac: "Foro",
+  do: "DO",
 };
 
 const UTC_DATE: Intl.DateTimeFormatOptions = { timeZone: "UTC", day: "numeric", month: "short", year: "numeric" };
