@@ -7511,52 +7511,6 @@
     ]
   },
   {
-    "id": 221,
-    "suspect": "Guillermo Ortega",
-    "title": "ex-alcalde de Majadahonda",
-    "categories": [
-      "institucional"
-    ],
-    "party": "pp",
-    "causes": [
-      {
-        "name": "Caso Gürtel",
-        "status": "condenado",
-        "charges": [
-          "cohecho",
-          "malversación",
-          "prevaricación",
-          "blanqueo de capitales",
-          "falsedad documental",
-          "fraude a la Hacienda Pública"
-        ],
-        "convictions": [
-          "cohecho",
-          "malversación",
-          "prevaricación",
-          "blanqueo de capitales",
-          "falsedad documental",
-          "fraude a la Hacienda Pública"
-        ],
-        "sentence": {
-          "date": "2020-10-14",
-          "prisonMonths": 483,
-          "firm": true
-        }
-      }
-    ],
-    "court": "Tribunal Supremo",
-    "startYear": 2009,
-    "lastUpdated": "2026-12-01",
-    "summary": "Gürtel, primera época: la AN le condenó a 38a3m (may-2018) por asociación ilícita, cohecho, fraude, malversación, prevaricación, blanqueo, falsedad y delito fiscal; el Supremo fijó 40a3m (14-oct-2020, firme).",
-    "sourceUrls": [
-      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
-      "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
-      "https://www.publico.es/politica/condenas-delitos-sentencia-guertel.html",
-      "https://www.eldiario.es/politica/gurtel-empresario-correa-politicos-pp_1_2106205.html"
-    ]
-  },
-  {
     "id": 222,
     "suspect": "Jesús Sepúlveda",
     "title": "ex-alcalde de Pozuelo de Alarcón y ex-senador",
