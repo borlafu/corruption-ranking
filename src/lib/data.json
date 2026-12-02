@@ -11966,6 +11966,34 @@
   },
   {
     "id": 351,
+    "suspect": "Enrique Maya",
+    "title": "ex-Alcalde de Pamplona",
+    "categories": [
+      "institucional"
+    ],
+    "party": "upn",
+    "causes": [
+      {
+        "name": "Caso dietas de Caja Navarra",
+        "status": "sobreseido",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 3 de Pamplona",
+    "startYear": 2013,
+    "summary": "Abr-2013: imputado por cohecho por las dietas de la Comisión Permanente de Caja Navarra, cobradas como alcalde de Pamplona; las devuelve. 3-oct-2013: sobreseimiento libre y archivo de la causa.",
+    "sourceUrls": [
+      "https://www.ultimahora.es/noticias/nacional/2013/04/02/95735/jueza-cita-como-imputados-expresidente-sanz-alcalde-pamplona.html",
+      "https://www.eldiario.es/economia/sanz-reuniones-triples-caja-navarra_1_5638738.html",
+      "https://orain.eus/es/politica/2013/04/03/dietas-can--causaran-baja-upn-imputados-decia-barcina/",
+      "https://orain.eus/es/politica/2013/10/03/caso-caja-navarra--la-juez-benito-archiva-toda-causa/"
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": 352,
     "suspect": "Modesto Crespo",
     "title": "ex-presidente de la CAM, consejero del grupo de la Generalitat elegido por las Cortes Valencianas",
     "categories": [
@@ -12003,7 +12031,7 @@
     "lastUpdated": "2026-12-02"
   },
   {
-    "id": 352,
+    "id": 353,
     "suspect": "Luis Esteban Marcos",
     "title": "ex-consejero de la CAM por el grupo de la Generalitat elegido por las Cortes Valencianas",
     "categories": [
@@ -12040,9 +12068,9 @@
     "lastUpdated": "2026-12-02"
   },
   {
-    "id": 353,
+    "id": 354,
     "suspect": "Rubén Cruz Orive",
-    "title": "ex-miembro de la Comisión de Control de Caja Madrid designado por la Asamblea de Madrid",
+    "title": "ex-miembro de la Comisión de Control de Caja Madrid, designado por la Asamblea y el Ayuntamiento de Madrid",
     "categories": [
       "institucional"
     ],
@@ -12066,17 +12094,19 @@
     ],
     "court": "Tribunal Supremo",
     "startYear": 2015,
-    "summary": "Consejero general de Caja Madrid elegido por la Asamblea de Madrid por el grupo de IU (15-jul-1999); miembro de la Comisión de Control. Tarjetas black: gastó 233.763 € (2003-2011); 2 años y 6 meses por apropiación indebida (AN, 23-feb-2017); el Supremo rechazó su recurso (3-oct-2018, firme).",
+    "summary": "Consejero general de Caja Madrid elegido por la Asamblea de Madrid (grupo IU, 15-jul-1999) y después designado por el Ayuntamiento de Madrid (2007-2010). Tarjetas black: gastó 233.763 € (2003-2011); 2 años y 6 meses por apropiación indebida (AN, 23-feb-2017); firme (Supremo, 3-oct-2018).",
     "sourceUrls": [
       "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
       "https://www.asambleamadrid.es/static/doc/publicaciones/BOAM_5_00001.pdf",
       "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
-      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html"
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
+      "https://www.cnmv.es/WebServices/VerDocumento/Ver?e=1nPvL%2FnhTyTCvjKd0xfHi5OmU1NCgp3RdIQgWl9Yyu0DAeVNxCRAwLPil3Xzyzk3",
+      "https://www.cnmv.es/WebServices/VerDocumento/Ver?e=iEHEn5yCrgY3tc6tYz5Dfwm1US83Nhfct5waLY3aimwDAeVNxCRAwLPil3Xzyzk3"
     ],
     "lastUpdated": "2026-12-02"
   },
   {
-    "id": 354,
+    "id": 355,
     "suspect": "Javier Aríztegui",
     "title": "ex-Subgobernador del Banco de España",
     "categories": [
@@ -12099,6 +12129,144 @@
       "https://www.eldiario.es/economia/audiencia-nacional-bankia-espana-cnmv_1_3195632.amp.html",
       "https://es.ara.cat/misc/bankia-al-banco-espana-cnmv_1_1355471.html",
       "https://www.bolsamania.com/noticias/economia/caso-bankia-ariztegui-subgobernador-movia-hilos-banco-espana--3882649.html"
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": 356,
+    "suspect": "Antonio Gil-Terrón Puchades",
+    "title": "ex-vicepresidente de la CAM, consejero designado por el Ayuntamiento de Valencia",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso dietas de la CAM",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2021-04-08",
+          "prisonMonths": 12,
+          "fineEur": 13500,
+          "firm": true
+        },
+        "amount": 600000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2018,
+    "summary": "Consejero general de la CAM designado por el Ayuntamiento de Valencia; vicepresidente y presidente de la Comisión de Retribuciones. Dietas de Tinser Cartera: 1 año y 6 meses por apropiación indebida (Audiencia de Alicante, 20-nov-2018); el Supremo la rebajó a 1 año y multa (8-abr-2021, firme).",
+    "sourceUrls": [
+      "https://www.cnmv.es/webservices/verdocumento/ver?e=iEHEn5yCrgY3tc6tYz5Df+VgAKlEPHtHjAMVrNLkv8QDAeVNxCRAwLPil3Xzyzk3",
+      "https://ddd.uab.cat/pub/infanu/47889/iaCAMa2009ispa.pdf",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-a-directivos-de-la-Caja-de-Ahorros-del-Mediterraneo-por-apropiacion-indebida--aunque-modifica-las-penas",
+      "https://officialpress.es/condenado-a-dos-anos-y-medio-de-prision-al-exdirector-de-la-cam-y-a-9-meses-el-expresidente-por-el-cobro-de-dietas/amp/"
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": 357,
+    "suspect": "Juan Ramón Avilés Olmos",
+    "title": "ex-presidente de la Comisión de Control de la CAM, designado por el Ayuntamiento de Murcia",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso dietas de Tenedora de Inversiones (CAM)",
+        "status": "absuelto",
+        "charges": [
+          "apropiación indebida"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2014,
+    "summary": "Consejero general de la CAM designado por el Ayuntamiento de Murcia y presidente de su Comisión de Control. Juzgado en la AN (feb-2014) por las dietas de Tenedora de Inversiones con López Abad; absuelto de apropiación indebida y administración desleal en la repetición del juicio (dic-2015).",
+    "sourceUrls": [
+      "https://www.cnmv.es/webservices/verdocumento/ver?e=iEHEn5yCrgY3tc6tYz5Df+VgAKlEPHtHjAMVrNLkv8QDAeVNxCRAwLPil3Xzyzk3",
+      "https://valenciaplaza.com/valenciaplaza/la-audiencia-nacional-vuelve-a-absolver-a-lopez-abad-y-a-aviles-por-las-dietas-de-la-cam",
+      "https://www.vozpopuli.com/espana/cam-lopez_abad-juicios_0_671932821.html",
+      "https://alicanteplaza.es/alicanteplaza/el-supremo-confirma-la-absolucion-de-los-exdirectivos-de-cam-por-las-dietas"
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": 358,
+    "suspect": "Fernando Serrano Antón",
+    "title": "ex-presidente de la Comisión de Control de Caja Madrid, designado por el Ayuntamiento de Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 8,
+          "fineEur": 2400,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "summary": "Consejero general de Caja Madrid designado por el Ayuntamiento de Madrid; presidió la Comisión de Control desde 2009. Tarjetas black: gastó 78.592 € (2003-2010); 8 meses y multa por apropiación indebida, con atenuante de reparación (Supremo, 3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.cnmv.es/WebServices/VerDocumento/Ver?e=gMQK30b+%2FyZ4BjWtp2zqWOu4JhaCeOKNHh92FG+KBrIDAeVNxCRAwLPil3Xzyzk3",
+      "https://www.cnmv.es/WebServices/VerDocumento/Ver?e=iEHEn5yCrgY3tc6tYz5Dfwm1US83Nhfct5waLY3aimwDAeVNxCRAwLPil3Xzyzk3",
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black"
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": 359,
+    "suspect": "Alberto Recarte García-Andrade",
+    "title": "ex-consejero de Caja Madrid designado por el Ayuntamiento de Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 10,
+          "fineEur": 3000,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "summary": "Economista, consejero general de Caja Madrid designado por el Ayuntamiento de Madrid. Tarjetas black: gastó 139.878 € (2003-2010); 10 meses y multa por apropiación indebida (Supremo, 3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.cnmv.es/WebServices/VerDocumento/Ver?e=gMQK30b+%2FyZ4BjWtp2zqWOu4JhaCeOKNHh92FG+KBrIDAeVNxCRAwLPil3Xzyzk3",
+      "https://www.cnmv.es/WebServices/VerDocumento/Ver?e=iEHEn5yCrgY3tc6tYz5Dfwm1US83Nhfct5waLY3aimwDAeVNxCRAwLPil3Xzyzk3",
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.elindependiente.com/economia/2018/10/03/quien-es-quien-en-el-caso-de-las-tarjetas-black/"
     ],
     "lastUpdated": "2026-12-02"
   }
