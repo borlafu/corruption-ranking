@@ -31,7 +31,8 @@ Schema and JSDoc live in `src/lib/schema.ts`. Summary:
   - Grant recipients with no officeholder in the cause (UGT-A, FIE) are out.
   - Deceased defendants are added with the last status a court reached and "fallecido" plus the year in `title` and `summary`. Extinction of liability by death before any ruling is `sobreseido`.
   - When only the publication date of a sentence is known, use it as `sentence.date`. A conformidad is `firm: true`.
-  - A consortium counts as a regional body when the regional government is a member. Savings banks (cajas) do not.
+  - A consortium counts as a regional body when the regional government is a member.
+  - A savings bank (caja) cause qualifies when a defendant is a public officeholder, a party official, or a board member appointed by a government or parliament (most caja boards were). Caja staff with no such post (a director general) and municipal officeholders stay out. `party` still needs documented membership (Caja Navarra dietas: Sanz and Miranda in; Maya municipal, Goñi staff out).
   - A public company counts as a regional body when the regional government owns it wholly or by majority (Ciegsa, EPSAR). A minority stake does not (Terra Mítica).
   - Each cause is stored under the closest `CRIMES` value, e.g. prevaricación ambiental (art. 329 CP) is `prevaricación`.
   - `startYear` is the earliest verified court stage. Correct it when an earlier one is found.

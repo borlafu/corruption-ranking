@@ -65,6 +65,7 @@
   --party-cdc: hsl(228 26% 64%);
   --party-udc: hsl(200 20% 50%);
   --party-psc: hsl(4 34% 62%);
+  --party-upn: hsl(244 30% 66%);
   /* Not a party: stays neutral. */
   --party-sin: hsl(0 0% 70%);
 }

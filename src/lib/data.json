@@ -3434,7 +3434,7 @@
       "partido",
       "institucional"
     ],
-    "party": "junts",
+    "party": "cdc",
     "causes": [
       {
         "name": "Caso ITV",
@@ -3485,7 +3485,6 @@
       "institucional",
       "partido"
     ],
-    "party": "junts",
     "causes": [
       {
         "name": "Caso ILC",
@@ -3516,7 +3515,7 @@
     ],
     "court": "Tribunal Superior de Justicia de Cataluña",
     "startYear": 2020,
-    "lastUpdated": "2026-10-13",
+    "lastUpdated": "2026-12-02",
     "summary": "30-mar-2023: condenada por fraccionar contratos de la Institució de les Lletres Catalanes para favorecer a un amigo; 4a6m de prisión, 13 años de inhabilitación y 36.000 € de multa. 28-jul-2026: indulto parcial del Gobierno, que rebaja la prisión a 2 años; 4-sep-2026 el TSJC la da por conmutada.",
     "sourceUrls": [
       "https://www.eldiario.es/catalunya/justicia-da-conmutada-pena-prision-corrupcion-laura-borras-indulto-gobierno_1_13486760.html",
@@ -3532,7 +3531,7 @@
     "categories": [
       "partido"
     ],
-    "party": "junts",
+    "party": "cdc",
     "causes": [
       {
         "name": "Caso Palau de la Música",
@@ -3552,7 +3551,7 @@
     ],
     "court": "Tribunal Supremo",
     "startYear": 2017,
-    "lastUpdated": "2026-10-07",
+    "lastUpdated": "2026-12-02",
     "summary": "15-ene-2018: la Audiencia de Barcelona le condena a 4a5m por blanquear las comisiones que CDC cobró a través del Palau (6,6 millones entre sobres, facturas falsas y convenios ficticios). 30-abr-2020: el Supremo confirma la condena de CDC a devolver 6,6 millones.",
     "sourceUrls": [
       "https://www.eldiario.es/catalunya/politica/tribunal-felix-millet-sentencia-palau_1_2924720.html",
@@ -11983,5 +11982,62 @@
       "https://www.eldiario.es/euskadi/amaia-barredo-diputada-foral-pnv-alava-tranquila-investigacion-penal-prevaricacion_1_10390518.amp.html",
       "https://orain.eus/eu/politika/2024/07/04/amaia-barredo-prebarikazioagatik-ikertzen-ari-den-epaitegiak-eaeko-auzitegi-nagusiaren-esku-utzi-du-ikerketa/"
     ]
+  },
+  {
+    "id": 349,
+    "suspect": "Miguel Sanz",
+    "title": "ex-Presidente del Gobierno de Navarra y de la Comisión Permanente de Caja Navarra",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "upn",
+    "causes": [
+      {
+        "name": "Caso dietas de Caja Navarra",
+        "status": "sobreseido",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 3 de Pamplona",
+    "startYear": 2013,
+    "summary": "Abr-2013: imputado por cohecho por las dietas dobles y triples de la Comisión Permanente de Caja Navarra, que cobraba como miembro del Gobierno foral; anuncia que devolverá unos 39.000 €. 3-oct-2013: sobreseimiento libre y archivo de la causa.",
+    "sourceUrls": [
+      "https://www.ultimahora.es/noticias/nacional/2013/04/02/95735/jueza-cita-como-imputados-expresidente-sanz-alcalde-pamplona.html",
+      "https://www.legaltoday.com/rincon-de-reuters/el-ex-presidente-navarro-sanz-imputado-por-las-dietas-en-caja-navarra-2013-04-02/",
+      "https://www.eldiario.es/economia/sanz-reuniones-triples-caja-navarra_1_5638738.html",
+      "https://orain.eus/es/politica/2013/04/03/dietas-can--causaran-baja-upn-imputados-decia-barcina/",
+      "https://orain.eus/es/politica/2013/10/03/caso-caja-navarra--la-juez-benito-archiva-toda-causa/"
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": 350,
+    "suspect": "Álvaro Miranda",
+    "title": "ex-Consejero de Economía y Hacienda del Gobierno de Navarra",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "upn",
+    "causes": [
+      {
+        "name": "Caso dietas de Caja Navarra",
+        "status": "sobreseido",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 3 de Pamplona",
+    "startYear": 2013,
+    "summary": "Abr-2013: imputado por cohecho por las dietas de la Comisión Permanente de Caja Navarra, cobradas como consejero del Gobierno foral. 3-oct-2013: sobreseimiento libre y archivo de la causa.",
+    "sourceUrls": [
+      "https://www.ultimahora.es/noticias/nacional/2013/04/02/95735/jueza-cita-como-imputados-expresidente-sanz-alcalde-pamplona.html",
+      "https://www.eldiario.es/economia/sanz-reuniones-triples-caja-navarra_1_5638738.html",
+      "https://orain.eus/es/politica/2013/04/03/dietas-can--causaran-baja-upn-imputados-decia-barcina/",
+      "https://orain.eus/es/politica/2013/10/03/caso-caja-navarra--la-juez-benito-archiva-toda-causa/"
+    ],
+    "lastUpdated": "2026-12-02"
   }
 ]
