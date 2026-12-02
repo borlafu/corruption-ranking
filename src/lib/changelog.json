@@ -2,7 +2,7 @@
   {
     "date": "2026-12-02",
     "prs": [],
-    "summary": "Lote 4 del repaso de los años 2000: Cataluña, Aragón, Navarra y País Vasco (gobiernos y parlamentos autonómicos, empresas y organismos públicos regionales; causas municipales, provinciales o forales solo si un acusado tenía escaño o cargo autonómico o estatal durante los hechos). Se añaden 42 sospechosos y a Oriol Pujol se le suma el Caso Pujol (absuelto). Por partido: PSC 3, UDC 2, CDC 2, PSOE 2, UPN 2, sin partido 31. Nuevos valores de partido: CDC, UDC, PSC y UPN, porque cada persona figura con el partido al que pertenecía en la fecha de los hechos. Ningún tribunal imputó financiación ilegal de partidos en estas causas: Pallerols y Palau son hechos anteriores a 2015. Quedan fuera por ser solo municipales o forales Pretoria, Altafulla, Esparreguera, La Muela, Jamón de Teruel, Bidegi y Zubieta; quedan pendientes de verificar Clotilde, Innova, Sant Pau, Adigsa y Volhov, entre otras. Buscadas sin resultado: causas judiciales de altos cargos de ICV, CHA, PAR, PP, EA, EH Bildu y PSE en estas comunidades. Las cajas de ahorros entran cuando el acusado es cargo público, dirigente de partido o consejero nombrado por un gobierno o parlamento: por eso entran Miguel Sanz y Álvaro Miranda (dietas de Caja Navarra). Oriol Pujol y Daniel Osàcar pasan de Junts a CDC, y Laura Borràs queda sin partido. Con la nueva regla se han revisado las cajas de ahorros que quedaron fuera en lotes anteriores y las pistas pendientes (Caja Madrid, Bankia, CatalunyaCaixa, Caixa Penedès, CAM, Bancaja, Novacaixagalicia, CCM, CajaSur, Caja Segovia y otras): entran Modesto Crespo y Luis Esteban Marcos (dietas de la CAM, consejeros del grupo de la Generalitat elegidos por las Cortes Valencianas), Rubén Cruz Orive (Tarjetas black, elegido por la Asamblea de Madrid) y Javier Aríztegui (Caso Bankia, sobreseído como el resto de la cúpula del Banco de España). Las demás quedan fuera por condenas de administración desleal o falsedad contable, que no están en el catálogo, o porque los acusados eran personal de la caja o consejeros por impositores, sindicatos o el tramo municipal.",
+    "summary": "Lote 4 del repaso de los años 2000: Cataluña, Aragón, Navarra y País Vasco (gobiernos y parlamentos autonómicos, empresas y organismos públicos regionales; causas municipales, provinciales o forales solo si un acusado tenía escaño o cargo autonómico o estatal durante los hechos). Se añaden 42 sospechosos y a Oriol Pujol se le suma el Caso Pujol (absuelto). Por partido: PSC 3, UDC 2, CDC 2, PSOE 2, UPN 2, sin partido 31. Nuevos valores de partido: CDC, UDC, PSC y UPN, porque cada persona figura con el partido al que pertenecía en la fecha de los hechos. Ningún tribunal imputó financiación ilegal de partidos en estas causas: Pallerols y Palau son hechos anteriores a 2015. Quedan fuera por ser solo municipales o forales Pretoria, Altafulla, Esparreguera, La Muela, Jamón de Teruel, Bidegi y Zubieta; quedan pendientes de verificar Clotilde, Innova, Sant Pau, Adigsa y Volhov, entre otras. Buscadas sin resultado: causas judiciales de altos cargos de ICV, CHA, PAR, PP, EA, EH Bildu y PSE en estas comunidades. Las cajas de ahorros entran cuando el acusado es cargo público, dirigente de partido o consejero nombrado por un gobierno o parlamento: por eso entran Miguel Sanz y Álvaro Miranda (dietas de Caja Navarra). Oriol Pujol y Daniel Osàcar pasan de Junts a CDC, y Laura Borràs queda sin partido. Con la nueva regla se han revisado las cajas de ahorros que quedaron fuera en lotes anteriores y las pistas pendientes (Caja Madrid, Bankia, CatalunyaCaixa, Caixa Penedès, CAM, Bancaja, Novacaixagalicia, CCM, CajaSur, Caja Segovia y otras): entran Modesto Crespo y Luis Esteban Marcos (dietas de la CAM, consejeros del grupo de la Generalitat elegidos por las Cortes Valencianas), Rubén Cruz Orive (Tarjetas black, elegido por la Asamblea de Madrid) y Javier Aríztegui (Caso Bankia, sobreseído como el resto de la cúpula del Banco de España). Las demás quedan fuera por condenas de administración desleal o falsedad contable, que no están en el catálogo, o porque los acusados eran personal de la caja o consejeros por impositores, sindicatos o el tramo municipal. Al aplicar la regla a los registros que ya estaban se retiran Juan José Azcona (consejero por CCOO) y José María de la Riva (por impositores), y Miguel Blesa pasa a institucional.",
     "changes": [
       {
         "kind": "nuevo",
@@ -598,6 +598,28 @@
         "sourceUrls": [
           "https://www.vozpopuli.com/espana/comunidad-valenciana/muere-jose-luis-olivas-expresidente-de-la-generalitat-valenciana-a-los-73-anos.html"
         ]
+      },
+      {
+        "kind": "eliminado",
+        "ids": [],
+        "description": "Juan José Azcona (Caso Tarjetas black): se retira. Era consejero de Caja Madrid a propuesta de CCOO, sin cargo público ni de partido ni designación de un gobierno o parlamento; con la regla de cajas queda fuera, igual que Baquero, Bedia y el resto de consejeros sindicales.",
+        "rationale": "Decisión del propietario (2-dic-2026) al aplicar la regla de cajas a los registros existentes."
+      },
+      {
+        "kind": "eliminado",
+        "ids": [],
+        "description": "José María de la Riva Ámez (Caso Tarjetas black): se retira. Era vocal de Caja Madrid por el sector de impositores; sus cargos (concejal del PSOE en Madrid hasta 1999, Comité Federal hasta 2001) son anteriores a los hechos (2003-2012), y la militancia sin cargo no basta. Mismo criterio que el resto de consejeros por impositores.",
+        "rationale": "Decisión del propietario (2-dic-2026) al aplicar la regla de cajas a los registros existentes."
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          202
+        ],
+        "description": "Miguel Blesa: pasa de 'entorno' a 'institucional': la Asamblea de Madrid lo designó consejero general de Caja Madrid (BOAM, 22-jul-1999). Se anota su fallecimiento (2017) en el título.",
+        "sourceUrls": [
+          "https://www.asambleamadrid.es/static/doc/publicaciones/BOAM_5_00001.pdf"
+        ]
       }
     ],
     "notAdded": [
@@ -1190,6 +1212,11 @@
         "who": "Mauro Varela; Salvador Fernández Moreda; Pilar Cibrán; Alfonso Zulueta",
         "cause": "Caso indemnizaciones de Novacaixagalicia",
         "reason": "Pendiente de verificar: sobreseídos (13-feb-2014); el dossier no documenta su cargo ni su designación en 2010."
+      },
+      {
+        "who": "Juan José Azcona; José María de la Riva Ámez",
+        "cause": "Caso Tarjetas black",
+        "reason": "Retirados: consejeros por CCOO y por impositores, sin cargo ni puesto de partido durante los hechos."
       }
     ],
     "unverifiable": [
@@ -1565,7 +1592,6 @@
           212,
           228,
           229,
-          230,
           231,
           232,
           233,
@@ -1574,7 +1600,6 @@
           236,
           237,
           238,
-          239,
           240
         ],
         "description": "Caso Tarjetas black: se añaden 24 registros — Miguel Blesa, Ildefonso Sánchez Barcoj, José Antonio Moral Santín (IU), Ramón Espinar Gallego (PSOE), Estanislao Rodríguez-Ponga, Rafael Spottorno, Virgilio Zapatero (PSOE), José Manuel Fernández Norniella, Ricardo Romero de Tejada (PP), Jesús Pedroche, Beltrán Gutiérrez Moliner (PP), José Acosta Cubero (PSOE), María Enedina Álvarez Gayol (PSOE), José María de la Riva Ámez (PSOE), Antonio Romero Lázaro (PSOE), Miguel Corsini Freese, Javier de Miguel Sánchez, Pablo Abejas Juárez, José María Arteta Vico (PSOE), Jorge Gómez Moreno (PSOE), Ángel Gómez del Pulgar (PSOE), Francisco José Pérez Fernández (PSOE), Juan José Azcona, Cándido Cerón Escudero.",

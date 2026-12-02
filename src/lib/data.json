@@ -6796,9 +6796,9 @@
   {
     "id": 202,
     "suspect": "Miguel Blesa",
-    "title": "ex-Presidente de Caja Madrid",
+    "title": "ex-presidente de Caja Madrid, consejero designado por la Asamblea de Madrid (fallecido en 2017)",
     "categories": [
-      "entorno"
+      "institucional"
     ],
     "causes": [
       {
@@ -6820,12 +6820,13 @@
     ],
     "court": "Audiencia Nacional",
     "startYear": 2014,
-    "lastUpdated": "2026-12-01",
+    "lastUpdated": "2026-12-02",
     "summary": "Tarjetas black: la AN le condenó a 6 años por apropiación indebida (23-feb-2017). Murió el 19-jul-2017, antes del recurso ante el Supremo: su responsabilidad penal se extinguió y la condena nunca fue firme; sus herederos responden civilmente.",
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-",
       "https://www.bolsamania.com/noticias_print/mercados/economia--el-tribunal-supremo-condena-al-fallecido-blesa-a-responder-con-sus-bienes-por-el-uso-de-la-tarjeta-black--2986188.html",
-      "https://www.publico.es/economia/cronologia-caso-tarjetas-black.html"
+      "https://www.publico.es/economia/cronologia-caso-tarjetas-black.html",
+      "https://www.asambleamadrid.es/static/doc/publicaciones/BOAM_5_00001.pdf"
     ]
   },
   {
@@ -7848,46 +7849,6 @@
     ]
   },
   {
-    "id": 230,
-    "suspect": "José María de la Riva Ámez",
-    "title": "ex-concejal del PSOE en Madrid y ex-consejero de Caja Madrid",
-    "categories": [
-      "institucional",
-      "partido"
-    ],
-    "party": "psoe",
-    "causes": [
-      {
-        "name": "Caso Tarjetas black",
-        "status": "condenado",
-        "charges": [
-          "apropiación indebida"
-        ],
-        "convictions": [
-          "apropiación indebida"
-        ],
-        "sentence": {
-          "date": "2018-10-03",
-          "prisonMonths": 36,
-          "firm": true
-        },
-        "amount": 12000000
-      }
-    ],
-    "court": "Tribunal Supremo",
-    "startYear": 2015,
-    "lastUpdated": "2026-12-01",
-    "summary": "Concejal del PSOE en Madrid (1981-1999) y miembro de su Comité Federal hasta 2001; consejero de Caja Madrid. El PSOE lo expulsó en oct-2014. Tarjetas black: 3 años por apropiación indebida; el Supremo rechazó su recurso (3-oct-2018, firme).",
-    "sourceUrls": [
-      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
-      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
-      "https://www.menorca.info/actualidad/nacional/2014/10/14/1482144/psoe-echa-militantes-tarjetas-opacas-entre-ellos-virgilio-zapatero-1.html",
-      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1176364",
-      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
-      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
-    ]
-  },
-  {
     "id": 231,
     "suspect": "Antonio Romero Lázaro",
     "title": "ex-secretario de organización del PSM y ex-consejero de Caja Madrid",
@@ -8186,44 +8147,6 @@
       "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
       "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-"
-    ]
-  },
-  {
-    "id": 239,
-    "suspect": "Juan José Azcona",
-    "title": "ex-consejero de Caja Madrid a propuesta de CCOO",
-    "categories": [
-      "institucional"
-    ],
-    "causes": [
-      {
-        "name": "Caso Tarjetas black",
-        "status": "condenado",
-        "charges": [
-          "apropiación indebida"
-        ],
-        "convictions": [
-          "apropiación indebida"
-        ],
-        "sentence": {
-          "date": "2018-10-03",
-          "prisonMonths": 24,
-          "firm": true
-        },
-        "amount": 12000000
-      }
-    ],
-    "court": "Tribunal Supremo",
-    "startYear": 2015,
-    "lastUpdated": "2026-12-01",
-    "summary": "Consejero de Caja Madrid a propuesta de CCOO (1993-2012); CCOO le suspendió de afiliación por las tarjetas (oct-2014). Tarjetas black: 2 años por apropiación indebida; el Supremo rechazó su recurso (3-oct-2018, firme).",
-    "sourceUrls": [
-      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
-      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
-      "https://www.publico.es/actualidad/azcona-exconsejero-ccoo-caja-madrid.html",
-      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html",
-      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-",
-      "https://www.publico.es/actualidad/ccoo-expedienta-azcona-rey-explicar-gastos-tarjeta-black.html"
     ]
   },
   {
