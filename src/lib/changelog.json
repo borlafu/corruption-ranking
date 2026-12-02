@@ -2,7 +2,7 @@
   {
     "date": "2026-12-02",
     "prs": [],
-    "summary": "Lote 4 del repaso de los años 2000: Cataluña, Aragón, Navarra y País Vasco (gobiernos y parlamentos autonómicos, empresas y organismos públicos regionales; causas municipales, provinciales o forales solo si un acusado tenía escaño o cargo autonómico o estatal durante los hechos). Se añaden 42 sospechosos y a Oriol Pujol se le suma el Caso Pujol (absuelto). Por partido: PSC 3, UDC 2, CDC 2, PSOE 2, UPN 2, sin partido 31. Nuevos valores de partido: CDC, UDC, PSC y UPN, porque cada persona figura con el partido al que pertenecía en la fecha de los hechos. Ningún tribunal imputó financiación ilegal de partidos en estas causas: Pallerols y Palau son hechos anteriores a 2015. Quedan fuera por ser solo municipales o forales Pretoria, Altafulla, Esparreguera, La Muela, Jamón de Teruel, Bidegi y Zubieta; quedan pendientes de verificar Clotilde, Innova, Sant Pau, Adigsa y Volhov, entre otras. Buscadas sin resultado: causas judiciales de altos cargos de ICV, CHA, PAR, PP, EA, EH Bildu y PSE en estas comunidades. Las cajas de ahorros entran cuando el acusado es cargo público, dirigente de partido o consejero nombrado por un gobierno o parlamento: por eso entran Miguel Sanz y Álvaro Miranda (dietas de Caja Navarra). Oriol Pujol y Daniel Osàcar pasan de Junts a CDC, y Laura Borràs queda sin partido.",
+    "summary": "Lote 4 del repaso de los años 2000: Cataluña, Aragón, Navarra y País Vasco (gobiernos y parlamentos autonómicos, empresas y organismos públicos regionales; causas municipales, provinciales o forales solo si un acusado tenía escaño o cargo autonómico o estatal durante los hechos). Se añaden 43 sospechosos y a Oriol Pujol se le suma el Caso Pujol (absuelto). Por partido: PSC 3, UPN 3, UDC 2, CDC 2, PSOE 2, sin partido 31. Nuevos valores de partido: CDC, UDC, PSC y UPN, porque cada persona figura con el partido al que pertenecía en la fecha de los hechos. Ningún tribunal imputó financiación ilegal de partidos en estas causas: Pallerols y Palau son hechos anteriores a 2015. Quedan fuera por ser solo municipales o forales Pretoria, Altafulla, Esparreguera, La Muela, Jamón de Teruel, Bidegi y Zubieta; quedan pendientes de verificar Clotilde, Innova, Sant Pau, Adigsa y Volhov, entre otras. Buscadas sin resultado: causas judiciales de altos cargos de ICV, CHA, PAR, PP, EA, EH Bildu y PSE en estas comunidades. Las cajas de ahorros entran cuando el acusado es cargo público, dirigente de partido o consejero nombrado por un gobierno o parlamento: por eso entran Miguel Sanz y Álvaro Miranda (dietas de Caja Navarra). Las causas municipales entran cuando el ayuntamiento es capital de provincia: por eso entra Enrique Maya, alcalde de Pamplona. Oriol Pujol y Daniel Osàcar pasan de Junts a CDC, y Laura Borràs queda sin partido.",
     "changes": [
       {
         "kind": "nuevo",
@@ -505,6 +505,19 @@
         ]
       },
       {
+        "kind": "nuevo",
+        "ids": [
+          351
+        ],
+        "description": "Enrique Maya (Caso dietas de Caja Navarra, sobreseido): Abr-2013: imputado por cohecho por las dietas de la Comisión Permanente de Caja Navarra, cobradas como alcalde de Pamplona; las devuelve. 3-oct-2013: sobreseimiento libre y archivo de la causa.",
+        "sourceUrls": [
+          "https://www.ultimahora.es/noticias/nacional/2013/04/02/95735/jueza-cita-como-imputados-expresidente-sanz-alcalde-pamplona.html",
+          "https://www.eldiario.es/economia/sanz-reuniones-triples-caja-navarra_1_5638738.html",
+          "https://orain.eus/es/politica/2013/04/03/dietas-can--causaran-baja-upn-imputados-decia-barcina/",
+          "https://orain.eus/es/politica/2013/10/03/caso-caja-navarra--la-juez-benito-archiva-toda-causa/"
+        ]
+      },
+      {
         "kind": "actualizado",
         "ids": [
           101
@@ -843,11 +856,6 @@
         "who": "Santiago Cervera",
         "cause": "Caso Santiago Cervera",
         "reason": "Amenazas/chantaje a la CAN: delito fuera de CRIMES; absuelto 2015."
-      },
-      {
-        "who": "Enrique Maya",
-        "cause": "Caso dietas de Caja Navarra",
-        "reason": "Alcalde de Pamplona: municipal, sea cual sea la decisión sobre la causa."
       },
       {
         "who": "Enrique Goñi",

@@ -12039,5 +12039,33 @@
       "https://orain.eus/es/politica/2013/10/03/caso-caja-navarra--la-juez-benito-archiva-toda-causa/"
     ],
     "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": 351,
+    "suspect": "Enrique Maya",
+    "title": "ex-Alcalde de Pamplona",
+    "categories": [
+      "institucional"
+    ],
+    "party": "upn",
+    "causes": [
+      {
+        "name": "Caso dietas de Caja Navarra",
+        "status": "sobreseido",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 3 de Pamplona",
+    "startYear": 2013,
+    "summary": "Abr-2013: imputado por cohecho por las dietas de la Comisión Permanente de Caja Navarra, cobradas como alcalde de Pamplona; las devuelve. 3-oct-2013: sobreseimiento libre y archivo de la causa.",
+    "sourceUrls": [
+      "https://www.ultimahora.es/noticias/nacional/2013/04/02/95735/jueza-cita-como-imputados-expresidente-sanz-alcalde-pamplona.html",
+      "https://www.eldiario.es/economia/sanz-reuniones-triples-caja-navarra_1_5638738.html",
+      "https://orain.eus/es/politica/2013/04/03/dietas-can--causaran-baja-upn-imputados-decia-barcina/",
+      "https://orain.eus/es/politica/2013/10/03/caso-caja-navarra--la-juez-benito-archiva-toda-causa/"
+    ],
+    "lastUpdated": "2026-12-02"
   }
 ]
