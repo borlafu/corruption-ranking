@@ -13975,6 +13975,7 @@
     "categories": [
       "institucional"
     ],
+    "party": "bcomu",
     "causes": [
       {
         "name": "Caso subvenciones de Colau",
@@ -13995,7 +13996,8 @@
       "https://www.vilaweb.cat/noticies/jutjat-arxiva-cas-colau-subvencionse-entitats-socials/",
       "https://www.3cat.cat/3catinfo/arxivada-definitivament-la-causa-contra-colau-per-les-subvencions-a-entitats-socials/noticia/3340512/",
       "https://es.ara.cat/sociedad/juez-investiga-colau-subvenciones-entidades-proximas-alcaldesa_1_4244699.html",
-      "https://theobjective.com/espana/tribunales/2022-11-04/audiencia-barcelona-causa-colau/"
+      "https://theobjective.com/espana/tribunales/2022-11-04/audiencia-barcelona-causa-colau/",
+      "https://beteve.cat/politica/cares-noves-llista-colau-municipals-2019/"
     ]
   },
   {
@@ -14794,7 +14796,6 @@
     "categories": [
       "institucional"
     ],
-    "party": "pp",
     "causes": [
       {
         "name": "Caso Emvicesa",
@@ -14826,8 +14827,7 @@
     "sourceUrls": [
       "https://elfarodeceuta.es/sentencia-gana-folios-proces-sacude-politica-vivienda-caso-emvicesa",
       "https://okdiario.com/andalucia/cinco-anos-carcel-ex-viceconsejero-ceuta-lista-amanada-antes-del-sorteo-317-vpo-13969922",
-      "https://elfarodeceuta.es/juez-ceuta-caso-emvicesa-viviendas-proteccion/amp/",
-      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1198886"
+      "https://elfarodeceuta.es/juez-ceuta-caso-emvicesa-viviendas-proteccion/amp/"
     ]
   },
   {
@@ -15138,6 +15138,221 @@
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-a-un-ano-de-prision-un-concejal-del-ayuntamiento-de-Oviedo-por-revelacion-de-secretos",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Un-ano-de-prision-para-el-primer-teniente-de-alcalde-del-ayuntamiento-de-Oviedo-por-un-delito-de-revelacion-de-secretos-"
+    ]
+  },
+  {
+    "id": 453,
+    "suspect": "María Jesús Puchalt",
+    "title": "ex-concejala del PP en el Ayuntamiento de Valencia",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "sobreseido",
+        "charges": [
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pitufeo del caso Taula (donaciones de 1.000 € al grupo municipal del PP de Valencia para la campaña de 2015). Ene-2016: investigada por blanqueo. 18-nov-2021: la Audiencia de Valencia archiva provisionalmente la causa por falta de indicios.",
+    "sourceUrls": [
+      "https://www.eldebate.com/espana/20211214/justicia-valenciana-archiva-causa-epoca-barbera-falta-indicios.html",
+      "https://officialpress.es/archivan-la-causa-por-pitufeo-contra-varios-concejales-del-pp-en-valencia/",
+      "https://valenciaplaza.com/la-audiencia-de-valencia-archiva-la-causa-del-blanqueo-de-capitales-a-varios-exconcejales-del-pp"
+    ]
+  },
+  {
+    "id": 454,
+    "suspect": "Francisco Lledó",
+    "title": "ex-concejal del PP en el Ayuntamiento de Valencia",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "sobreseido",
+        "charges": [
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pitufeo del caso Taula (donaciones de 1.000 € al grupo municipal del PP de Valencia para la campaña de 2015). Ene-2016: investigado por blanqueo. 18-nov-2021: la Audiencia de Valencia archiva provisionalmente la causa por falta de indicios.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/valenciaplaza/la-guardia-civil-toma-declaracion-como-investigados-a-los-concejales-del-pp-en-valencia",
+      "https://www.eldebate.com/espana/20211214/justicia-valenciana-archiva-causa-epoca-barbera-falta-indicios.html",
+      "https://valenciaplaza.com/la-audiencia-de-valencia-archiva-la-causa-del-blanqueo-de-capitales-a-varios-exconcejales-del-pp"
+    ]
+  },
+  {
+    "id": 455,
+    "suspect": "Vicente Igual",
+    "title": "ex-concejal del PP en el Ayuntamiento de Valencia",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "sobreseido",
+        "charges": [
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pitufeo del caso Taula (donaciones de 1.000 € al grupo municipal del PP de Valencia para la campaña de 2015). Ene-2016: investigado por blanqueo. 18-nov-2021: la Audiencia de Valencia archiva provisionalmente la causa por falta de indicios.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/valenciaplaza/la-guardia-civil-toma-declaracion-como-investigados-a-los-concejales-del-pp-en-valencia",
+      "https://www.eldebate.com/espana/20211214/justicia-valenciana-archiva-causa-epoca-barbera-falta-indicios.html",
+      "https://valenciaplaza.com/la-audiencia-de-valencia-archiva-la-causa-del-blanqueo-de-capitales-a-varios-exconcejales-del-pp"
+    ]
+  },
+  {
+    "id": 456,
+    "suspect": "Lourdes Bernal",
+    "title": "ex-concejala del PP en el Ayuntamiento de Valencia",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "sobreseido",
+        "charges": [
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pitufeo del caso Taula (donaciones de 1.000 € al grupo municipal del PP de Valencia para la campaña de 2015). Ene-2016: investigada por blanqueo. 18-nov-2021: la Audiencia de Valencia archiva provisionalmente la causa por falta de indicios.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/valenciaplaza/la-guardia-civil-toma-declaracion-como-investigados-a-los-concejales-del-pp-en-valencia",
+      "https://www.eldebate.com/espana/20211214/justicia-valenciana-archiva-causa-epoca-barbera-falta-indicios.html",
+      "https://valenciaplaza.com/la-audiencia-de-valencia-archiva-la-causa-del-blanqueo-de-capitales-a-varios-exconcejales-del-pp"
+    ]
+  },
+  {
+    "id": 457,
+    "suspect": "Félix Crespo",
+    "title": "ex-concejal del PP en el Ayuntamiento de Valencia",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "sobreseido",
+        "charges": [
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pitufeo del caso Taula (donaciones de 1.000 € al grupo municipal del PP de Valencia para la campaña de 2015). Ene-2016: investigado por blanqueo. 18-nov-2021: la Audiencia de Valencia archiva provisionalmente la causa por falta de indicios.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/valenciaplaza/la-guardia-civil-toma-declaracion-como-investigados-a-los-concejales-del-pp-en-valencia",
+      "https://www.eldebate.com/espana/20211214/justicia-valenciana-archiva-causa-epoca-barbera-falta-indicios.html",
+      "https://valenciaplaza.com/la-audiencia-de-valencia-archiva-la-causa-del-blanqueo-de-capitales-a-varios-exconcejales-del-pp"
+    ]
+  },
+  {
+    "id": 458,
+    "suspect": "Beatriz Simón",
+    "title": "ex-concejala del PP en el Ayuntamiento de Valencia",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "sobreseido",
+        "charges": [
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pitufeo del caso Taula (donaciones de 1.000 € al grupo municipal del PP de Valencia para la campaña de 2015). Ene-2016: investigada por blanqueo. 18-nov-2021: la Audiencia de Valencia archiva provisionalmente la causa por falta de indicios.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/valenciaplaza/la-guardia-civil-toma-declaracion-como-investigados-a-los-concejales-del-pp-en-valencia",
+      "https://www.eldebate.com/espana/20211214/justicia-valenciana-archiva-causa-epoca-barbera-falta-indicios.html",
+      "https://valenciaplaza.com/la-audiencia-de-valencia-archiva-la-causa-del-blanqueo-de-capitales-a-varios-exconcejales-del-pp"
+    ]
+  },
+  {
+    "id": 459,
+    "suspect": "Silvestre Senent",
+    "title": "ex-concejal del PP en el Ayuntamiento de Valencia",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "sobreseido",
+        "charges": [
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pitufeo del caso Taula (donaciones de 1.000 € al grupo municipal del PP de Valencia para la campaña de 2015). Ene-2016: investigado por blanqueo. 18-nov-2021: la Audiencia de Valencia archiva provisionalmente la causa por falta de indicios.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/valenciaplaza/la-guardia-civil-toma-declaracion-como-investigados-a-los-concejales-del-pp-en-valencia",
+      "https://valenciaplaza.com/la-audiencia-de-valencia-archiva-la-causa-del-blanqueo-de-capitales-a-varios-exconcejales-del-pp"
+    ]
+  },
+  {
+    "id": 460,
+    "suspect": "Ana Albert",
+    "title": "ex-concejala del PP en el Ayuntamiento de Valencia",
+    "categories": [
+      "institucional"
+    ],
+    "party": "pp",
+    "causes": [
+      {
+        "name": "Caso Taula",
+        "status": "sobreseido",
+        "charges": [
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Valencia",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pitufeo del caso Taula (donaciones de 1.000 € al grupo municipal del PP de Valencia para la campaña de 2015). Ene-2016: investigada por blanqueo. 18-nov-2021: la Audiencia de Valencia archiva provisionalmente la causa por falta de indicios.",
+    "sourceUrls": [
+      "https://valenciaplaza.com/audiencia-limita-juicio-blanqueo",
+      "https://valenciaplaza.com/valenciaplaza/la-guardia-civil-toma-declaracion-como-investigados-a-los-concejales-del-pp-en-valencia",
+      "https://valenciaplaza.com/la-audiencia-de-valencia-archiva-la-causa-del-blanqueo-de-capitales-a-varios-exconcejales-del-pp"
     ]
   }
 ]
