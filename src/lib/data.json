@@ -3457,15 +3457,24 @@
           "firm": true
         },
         "amount": 333838
+      },
+      {
+        "name": "Caso Pujol",
+        "status": "absuelto",
+        "charges": [
+          "blanqueo de capitales"
+        ]
       }
     ],
     "court": "Audiencia de Barcelona",
     "startYear": 2013,
-    "lastUpdated": "2026-10-07",
-    "summary": "24-jul-2018: acepta una conformidad con Anticorrupción por el amaño de concesiones de ITV en 2011-2012; admite 443.660 € en comisiones facturadas por su esposa por trabajos inexistentes. 17-ene-2019: ingresa en prisión.",
+    "lastUpdated": "2026-12-02",
+    "summary": "24-jul-2018: conformidad por el amaño de concesiones de ITV en 2011-2012; admite 443.660 € en comisiones. 17-ene-2019: ingresa en prisión. Caso Pujol: 30-nov-2026, la Audiencia Nacional le absuelve, como a sus hermanos salvo Jordi y Josep, de blanqueo y asociación ilícita.",
     "sourceUrls": [
       "https://www.eldiario.es/politica/oriol-pujol-acepta-condena-itv_1_2009715.html",
-      "https://www.eldiario.es/catalunya/politica/audiencia-barcelona-oriol-pujol-ingresar_1_1747719.html"
+      "https://www.eldiario.es/catalunya/politica/audiencia-barcelona-oriol-pujol-ingresar_1_1747719.html",
+      "https://www.eldebate.com/espana/20261130/audiencia-nacional-condena-16-anos-carcel-jordi-pujol-2-anos-8-meses-josep-absuelve-resto-hermanos_486880.html",
+      "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/"
     ]
   },
   {
@@ -10654,6 +10663,1325 @@
     "sourceUrls": [
       "https://www.eldiario.es/canariasahora/especial/caso_patronato/caso-patronato-pp-canario-dinero-publico-agueda-montelongo-fuerteventura_1_4968174.html",
       "https://www.eldiario.es/canariasahora/especial/caso_patronato/presidenta-pp-fuerteventura-juzgada-publico_1_4361203.amp.html"
+    ]
+  },
+  {
+    "id": 309,
+    "suspect": "Lluís Gavaldà",
+    "title": "ex-Director general de Ocupación de la Generalitat de Cataluña (UDC)",
+    "categories": [
+      "institucional"
+    ],
+    "party": "udc",
+    "causes": [
+      {
+        "name": "Caso Pallerols",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "malversación",
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2013-01-17",
+          "prisonMonths": 18,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Barcelona",
+    "startYear": 2010,
+    "lastUpdated": "2026-12-02",
+    "summary": "Desvío a UDC de subvenciones de formación del Departament de Treball (1994-1999). Ene-2013: acuerdo con la Fiscalía que evita el juicio; 1 año y 6 meses por malversación continuada y falsedad documental. Abr-2013: la Audiencia suspende el ingreso en prisión mientras se tramita el indulto.",
+    "sourceUrls": [
+      "https://www.publico.es/espana/perdio-millones-euros-caso-pallerols.html",
+      "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-audiencia-suspende-la-entrada-en-prision-de-pallerols-2013-04-29/",
+      "https://naciodigital.cat/politica/demanen-55-anys-de-preso-a-pallerols-i-membres-dunio-per-financament-irregular-.html"
+    ]
+  },
+  {
+    "id": 310,
+    "suspect": "Vicenç Gavaldà",
+    "title": "ex-Secretario de Organización de UDC",
+    "categories": [
+      "partido"
+    ],
+    "party": "udc",
+    "causes": [
+      {
+        "name": "Caso Pallerols",
+        "status": "condenado",
+        "charges": [
+          "falsedad documental"
+        ],
+        "convictions": [
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2013-01-17",
+          "prisonMonths": 7,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Barcelona",
+    "startYear": 2010,
+    "lastUpdated": "2026-12-02",
+    "summary": "Desvío a UDC de subvenciones de formación del Departament de Treball (1994-1999). Ene-2013: acuerdo con la Fiscalía; 7 meses por fraude de subvenciones y falsedad documental (solo esta figura consta en el catálogo). UDC pagó 388.000 € para cerrar la causa.",
+    "sourceUrls": [
+      "https://www.publico.es/espana/perdio-millones-euros-caso-pallerols.html",
+      "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-audiencia-suspende-la-entrada-en-prision-de-pallerols-2013-04-29/",
+      "https://naciodigital.cat/politica/demanen-55-anys-de-preso-a-pallerols-i-membres-dunio-per-financament-irregular-.html"
+    ]
+  },
+  {
+    "id": 311,
+    "suspect": "Fidel Pallerols",
+    "title": "empresario andorrano de cursos de formación ocupacional",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Pallerols",
+        "status": "condenado",
+        "charges": [
+          "falsedad documental"
+        ],
+        "convictions": [
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2013-01-17",
+          "prisonMonths": 7,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Barcelona",
+    "startYear": 2010,
+    "lastUpdated": "2026-12-02",
+    "summary": "Sus empresas recibieron subvenciones de formación del Departament de Treball que se desviaron a UDC (1994-1999). Ene-2013: acuerdo con la Fiscalía; 7 meses, como Vicenç Gavaldà (fraude de subvenciones y falsedad documental). Aparte, el Supremo le confirmó en 2015 18 meses por delito fiscal.",
+    "sourceUrls": [
+      "https://www.publico.es/espana/perdio-millones-euros-caso-pallerols.html",
+      "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-audiencia-suspende-la-entrada-en-prision-de-pallerols-2013-04-29/"
+    ]
+  },
+  {
+    "id": 312,
+    "suspect": "Josep Maria Servitje",
+    "title": "ex-Secretario general del Departament de Treball de la Generalitat",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Treball",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2009-03-30",
+          "prisonMonths": 54,
+          "disqualificationMonths": 72,
+          "firm": true
+        },
+        "clemency": [
+          {
+            "kind": "indulto",
+            "date": "2012-02-17",
+            "scope": "parcial"
+          }
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Barcelona",
+    "startYear": 2009,
+    "lastUpdated": "2026-12-02",
+    "summary": "30-mar-2009: la Audiencia de Barcelona le condena a 4 años y medio de prisión y 6 de inhabilitación absoluta por prevaricación y malversación en 1994 (estudios adjudicados por Treball). 17-feb-2012: indulto parcial; la prisión se conmuta por un año de multa y se mantiene la inhabilitación.",
+    "sourceUrls": [
+      "https://laadministracionaldia.inap.es/noticia.asp?id=1057524",
+      "https://boe.es/boe/dias/2012/03/13/pdfs/BOE-A-2012-3574.pdf"
+    ]
+  },
+  {
+    "id": 313,
+    "suspect": "Víctor Manuel Lorenzo Acuña",
+    "title": "empresario adjudicatario del Departament de Treball",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Treball",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ],
+        "convictions": [
+          "prevaricación",
+          "malversación"
+        ],
+        "sentence": {
+          "date": "2009-03-30",
+          "prisonMonths": 27,
+          "disqualificationMonths": 48,
+          "firm": true
+        },
+        "clemency": [
+          {
+            "kind": "indulto",
+            "date": "2012-02-17",
+            "scope": "parcial"
+          }
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Barcelona",
+    "startYear": 2009,
+    "lastUpdated": "2026-12-02",
+    "summary": "2009: la Audiencia de Barcelona le condena a 2 años y 3 meses de prisión y 4 de inhabilitación por prevaricación y malversación (estudios de Treball en 1994). 17-feb-2012: indulto parcial que conmuta la prisión por un año de multa.",
+    "sourceUrls": [
+      "https://laadministracionaldia.inap.es/noticia.asp?id=1057524",
+      "https://boe.es/boe/dias/2012/03/13/pdfs/BOE-A-2012-3574.pdf"
+    ]
+  },
+  {
+    "id": 314,
+    "suspect": "Fèlix Millet",
+    "title": "ex-Presidente del Orfeó Català-Palau de la Música",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Palau de la Música",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "apropiación indebida",
+          "tráfico de influencias",
+          "blanqueo de capitales",
+          "fraude a la Hacienda Pública",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "malversación",
+          "apropiación indebida",
+          "tráfico de influencias",
+          "blanqueo de capitales",
+          "fraude a la Hacienda Pública"
+        ],
+        "sentence": {
+          "date": "2020-04-30",
+          "prisonMonths": 116,
+          "fineEur": 4120540,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2009,
+    "lastUpdated": "2026-12-02",
+    "summary": "29-dic-2017: la Audiencia de Barcelona le condena a 9 años y 8 meses por malversación y apropiación indebida continuadas, tráfico de influencias, blanqueo y delito fiscal, y 4,12 M€ de multa; por el Palau pasaron las comisiones de Ferrovial a CDC. 30-abr-2020: el Supremo confirma la condena.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
+      "https://www.eldiario.es/catalunya/politica/supremo-confirma-convergencia-comisiones-palau_1_1261438.amp.html"
+    ]
+  },
+  {
+    "id": 315,
+    "suspect": "Jordi Montull",
+    "title": "ex-Director general del Palau de la Música",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Palau de la Música",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "tráfico de influencias",
+          "blanqueo de capitales",
+          "fraude a la Hacienda Pública",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "malversación",
+          "tráfico de influencias",
+          "blanqueo de capitales",
+          "fraude a la Hacienda Pública"
+        ],
+        "sentence": {
+          "date": "2020-04-30",
+          "prisonMonths": 90,
+          "fineEur": 2998285,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2009,
+    "lastUpdated": "2026-12-02",
+    "summary": "29-dic-2017: la Audiencia de Barcelona le condena a 7 años y 6 meses por malversación, tráfico de influencias, blanqueo y delito fiscal en el saqueo del Palau, y 3 M€ de multa. 30-abr-2020: el Supremo confirma la condena.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
+      "https://www.eldiario.es/catalunya/politica/supremo-confirma-convergencia-comisiones-palau_1_1261438.amp.html"
+    ]
+  },
+  {
+    "id": 316,
+    "suspect": "Gemma Montull",
+    "title": "ex-Directora financiera del Palau de la Música",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Palau de la Música",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "apropiación indebida",
+          "tráfico de influencias",
+          "blanqueo de capitales",
+          "fraude a la Hacienda Pública",
+          "falsedad documental"
+        ],
+        "convictions": [
+          "malversación",
+          "apropiación indebida",
+          "tráfico de influencias",
+          "blanqueo de capitales"
+        ],
+        "sentence": {
+          "date": "2020-04-30",
+          "prisonMonths": 48,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2009,
+    "lastUpdated": "2026-12-02",
+    "summary": "29-dic-2017: la Audiencia de Barcelona le condena a 4 años, 6 meses y 22 días por malversación y apropiación indebida continuadas, tráfico de influencias y blanqueo; absuelta del delito fiscal. 30-abr-2020: el Supremo rebaja la pena a 4 años.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-"
+    ]
+  },
+  {
+    "id": 317,
+    "suspect": "Pedro Buenaventura",
+    "title": "ex-Directivo de Ferrovial",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Palau de la Música",
+        "status": "absuelto",
+        "charges": [
+          "tráfico de influencias"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Barcelona",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Juzgado en la pieza principal del Palau por las comisiones de Ferrovial a CDC a cambio de obra pública. 8-mar-2017: la jueza rechaza la prescripción al inicio del juicio. 29-dic-2017: absuelto por prescripción de los hechos.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+      "https://www.elindependiente.com/politica/2017/03/08/la-juez-rechaza-la-prescripcion-los-delitos-osacar-los-directivos-ferrovial/amp/"
+    ]
+  },
+  {
+    "id": 318,
+    "suspect": "Juan Elízaga",
+    "title": "ex-Directivo de Ferrovial",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Palau de la Música",
+        "status": "absuelto",
+        "charges": [
+          "tráfico de influencias"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Barcelona",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Juzgado en la pieza principal del Palau por las comisiones de Ferrovial a CDC a cambio de obra pública. 8-mar-2017: la jueza rechaza la prescripción al inicio del juicio. 29-dic-2017: absuelto por prescripción de los hechos.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+      "https://www.elindependiente.com/politica/2017/03/08/la-juez-rechaza-la-prescripcion-los-delitos-osacar-los-directivos-ferrovial/amp/"
+    ]
+  },
+  {
+    "id": 319,
+    "suspect": "Andreu Viloca",
+    "title": "ex-Tesorero de Convergència Democràtica de Catalunya",
+    "categories": [
+      "partido"
+    ],
+    "party": "cdc",
+    "causes": [
+      {
+        "name": "Caso 3%",
+        "status": "procesado",
+        "charges": [
+          "cohecho",
+          "prevaricación",
+          "tráfico de influencias",
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-02",
+    "summary": "21-oct-2015: detenido como tesorero de CDC y enviado a prisión provisional por el juez de El Vendrell en la trama del 3%. 8-nov-2022: el juez Pedraz abre juicio oral contra él, CDC, el PDeCAT y otros extesoreros. Juicio señalado del 8-feb al 4-mar-2027.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/2022-11-08/abren-juicio-oral-al-pdecat-cdc-y-tres-de-sus-extesoreros-por-el-caso-del-3/",
+      "https://www.libertaddigital.com/espana/2015-10-21/la-guardia-civil-detiene-a-andreu-viloca-tesorero-de-cdc-1276559617/",
+      "https://beteve.cat/politica/detingut-el-tresorer-de-cdc-andreu-viloca/"
+    ]
+  },
+  {
+    "id": 320,
+    "suspect": "Joan Lluís Quer",
+    "title": "ex-Directivo de GISA, empresa pública de infraestructuras de la Generalitat",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso 3%",
+        "status": "procesado",
+        "charges": [
+          "prevaricación",
+          "fraude a la administración"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza Infraestructuras del Caso 3% (adjudicaciones de GISA). 8-nov-2022: el juez Pedraz abre juicio oral; la Fiscalía pide 5 años. 18-nov-2026: empieza el juicio en la Audiencia Nacional con 17 acusados.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/2022-11-08/abren-juicio-oral-al-pdecat-cdc-y-tres-de-sus-extesoreros-por-el-caso-del-3/",
+      "https://www.democrata.es/tribunales/arranca-en-la-audiencia-nacional-el-juicio-por-la-pieza-infraestructuras-del-caso-3-en-cataluna/"
+    ]
+  },
+  {
+    "id": 321,
+    "suspect": "Josep Antoni Rossell",
+    "title": "ex-Director general de Infraestructures.cat (GISA), empresa de la Generalitat",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso 3%",
+        "status": "procesado",
+        "charges": [
+          "prevaricación",
+          "fraude a la administración"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza Infraestructuras del Caso 3% (adjudicaciones de GISA). 8-nov-2022: el juez Pedraz abre juicio oral; la Fiscalía pide 10 años. 18-nov-2026: empieza el juicio en la Audiencia Nacional con 17 acusados.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/2022-11-08/abren-juicio-oral-al-pdecat-cdc-y-tres-de-sus-extesoreros-por-el-caso-del-3/",
+      "https://www.democrata.es/tribunales/arranca-en-la-audiencia-nacional-el-juicio-por-la-pieza-infraestructuras-del-caso-3-en-cataluna/"
+    ]
+  },
+  {
+    "id": 322,
+    "suspect": "Ricard Puignou",
+    "title": "empresario del sector de las ITV",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso ITV",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "cohecho",
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2018-07-24",
+          "prisonMonths": 5,
+          "firm": true
+        },
+        "amount": 333838
+      }
+    ],
+    "court": "Audiencia de Barcelona",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Amaño de concesiones de ITV de la Generalitat (2011-2012). 29-sep-2017: enviado a juicio con jurado. 24-jul-2018: conformidad ante la Audiencia de Barcelona; 5 meses de prisión por cohecho y tráfico de influencias, sustituibles por 60.000 € de multa.",
+    "sourceUrls": [
+      "https://www.eldiario.es/politica/oriol-pujol-acepta-condena-itv_1_2009715.html",
+      "https://www.diarimes.com/es/actualidad/cataluna/170929/la-jueza-envia-oriol-pujol-un-juicio-con-jurado-popular-por-trama-las-itv_36179.html",
+      "https://www.diarimes.com/es/actualidad/180502/oriol-pujol-mujer-tendran-que-juicio-por-caso-las-itv_25861.html"
+    ]
+  },
+  {
+    "id": 323,
+    "suspect": "Sergi Pastor",
+    "title": "empresario del sector de las ITV",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso ITV",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "cohecho",
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2018-07-24",
+          "prisonMonths": 5,
+          "firm": true
+        },
+        "amount": 333838
+      }
+    ],
+    "court": "Audiencia de Barcelona",
+    "startYear": 2017,
+    "lastUpdated": "2026-12-02",
+    "summary": "Amaño de concesiones de ITV de la Generalitat (2011-2012). 29-sep-2017: enviado a juicio con jurado. 24-jul-2018: conformidad ante la Audiencia de Barcelona; 5 meses de prisión por cohecho y tráfico de influencias, sustituibles por 60.000 € de multa.",
+    "sourceUrls": [
+      "https://www.eldiario.es/politica/oriol-pujol-acepta-condena-itv_1_2009715.html",
+      "https://www.diarimes.com/es/actualidad/cataluna/170929/la-jueza-envia-oriol-pujol-un-juicio-con-jurado-popular-por-trama-las-itv_36179.html",
+      "https://www.diarimes.com/es/actualidad/180502/oriol-pujol-mujer-tendran-que-juicio-por-caso-las-itv_25861.html"
+    ]
+  },
+  {
+    "id": 324,
+    "suspect": "Marta Pujol Ferrusola",
+    "title": "hija de Jordi Pujol, ex-presidente de la Generalitat",
+    "categories": [
+      "familia"
+    ],
+    "causes": [
+      {
+        "name": "Caso Pujol",
+        "status": "absuelto",
+        "charges": [
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-02",
+    "summary": "Jul-2020: procesado/a con sus padres y hermanos por la fortuna oculta en Andorra; la Fiscalía pedía 8 años. 30-nov-2026: la Audiencia Nacional absuelve a los hermanos Pujol Ferrusola, salvo Jordi y Josep, de blanqueo y asociación ilícita. Recurrible.",
+    "sourceUrls": [
+      "https://www.eldebate.com/espana/20261130/audiencia-nacional-condena-16-anos-carcel-jordi-pujol-2-anos-8-meses-josep-absuelve-resto-hermanos_486880.html",
+      "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/",
+      "https://www.eldebate.com/espana/cataluna/20260514/juicio-fortuna-oculta-clan-pujol-queda-visto-sentencia_417715.html"
+    ]
+  },
+  {
+    "id": 325,
+    "suspect": "Mireia Pujol Ferrusola",
+    "title": "hija de Jordi Pujol, ex-presidente de la Generalitat",
+    "categories": [
+      "familia"
+    ],
+    "causes": [
+      {
+        "name": "Caso Pujol",
+        "status": "absuelto",
+        "charges": [
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-02",
+    "summary": "Jul-2020: procesado/a con sus padres y hermanos por la fortuna oculta en Andorra; la Fiscalía pedía 8 años. 30-nov-2026: la Audiencia Nacional absuelve a los hermanos Pujol Ferrusola, salvo Jordi y Josep, de blanqueo y asociación ilícita. Recurrible.",
+    "sourceUrls": [
+      "https://www.eldebate.com/espana/20261130/audiencia-nacional-condena-16-anos-carcel-jordi-pujol-2-anos-8-meses-josep-absuelve-resto-hermanos_486880.html",
+      "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/",
+      "https://www.eldebate.com/espana/cataluna/20260514/juicio-fortuna-oculta-clan-pujol-queda-visto-sentencia_417715.html"
+    ]
+  },
+  {
+    "id": 326,
+    "suspect": "Oleguer Pujol Ferrusola",
+    "title": "hijo de Jordi Pujol, ex-presidente de la Generalitat",
+    "categories": [
+      "familia"
+    ],
+    "causes": [
+      {
+        "name": "Caso Pujol",
+        "status": "absuelto",
+        "charges": [
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2014,
+    "lastUpdated": "2026-12-02",
+    "summary": "Jul-2020: procesado/a con sus padres y hermanos por la fortuna oculta en Andorra; la Fiscalía pedía 8 años. 30-nov-2026: la Audiencia Nacional absuelve a los hermanos Pujol Ferrusola, salvo Jordi y Josep, de blanqueo y asociación ilícita. Recurrible.",
+    "sourceUrls": [
+      "https://www.eldebate.com/espana/20261130/audiencia-nacional-condena-16-anos-carcel-jordi-pujol-2-anos-8-meses-josep-absuelve-resto-hermanos_486880.html",
+      "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/",
+      "https://www.eldebate.com/espana/cataluna/20260514/juicio-fortuna-oculta-clan-pujol-queda-visto-sentencia_417715.html",
+      "https://www.legaltoday.com/rincon-de-reuters/la-audiencia-imputa-a-11-personas-relacionados-con-jordi-pujol-ferrusola-2014-10-23/"
+    ]
+  },
+  {
+    "id": 327,
+    "suspect": "Pere Pujol Ferrusola",
+    "title": "hijo de Jordi Pujol, ex-presidente de la Generalitat",
+    "categories": [
+      "familia"
+    ],
+    "causes": [
+      {
+        "name": "Caso Pujol",
+        "status": "absuelto",
+        "charges": [
+          "blanqueo de capitales"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-02",
+    "summary": "Jul-2020: procesado/a con sus padres y hermanos por la fortuna oculta en Andorra; la Fiscalía pedía 8 años. 30-nov-2026: la Audiencia Nacional absuelve a los hermanos Pujol Ferrusola, salvo Jordi y Josep, de blanqueo y asociación ilícita. Recurrible.",
+    "sourceUrls": [
+      "https://www.eldebate.com/espana/20261130/audiencia-nacional-condena-16-anos-carcel-jordi-pujol-2-anos-8-meses-josep-absuelve-resto-hermanos_486880.html",
+      "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/",
+      "https://www.eldebate.com/espana/cataluna/20260514/juicio-fortuna-oculta-clan-pujol-queda-visto-sentencia_417715.html"
+    ]
+  },
+  {
+    "id": 328,
+    "suspect": "Mercè Gironès",
+    "title": "ex-esposa de Jordi Pujol Ferrusola",
+    "categories": [
+      "familia"
+    ],
+    "causes": [
+      {
+        "name": "Caso Pujol",
+        "status": "condenado",
+        "charges": [
+          "falsedad documental",
+          "blanqueo de capitales",
+          "fraude a la Hacienda Pública"
+        ],
+        "convictions": [
+          "falsedad documental"
+        ],
+        "sentence": {
+          "date": "2026-11-30",
+          "prisonMonths": 42,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2014,
+    "lastUpdated": "2026-12-02",
+    "summary": "30-nov-2026: la Audiencia Nacional le condena a 3 años y 6 meses: 2 años por falsedad continuada en documento mercantil y 1a6m por frustración de la ejecución; absuelta de blanqueo, asociación ilícita y de los delitos fiscales de su exmarido. Recurrible en casación.",
+    "sourceUrls": [
+      "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/",
+      "https://www.eldebate.com/espana/cataluna/20260514/juicio-fortuna-oculta-clan-pujol-queda-visto-sentencia_417715.html",
+      "https://www.vozpopuli.com/espana/caso-pujol-fraude-hacienda-merce-girones_0_1312368951.html"
+    ]
+  },
+  {
+    "id": 329,
+    "suspect": "Marta Ferrusola",
+    "title": "esposa de Jordi Pujol, ex-presidente de la Generalitat; fallecida en 2024",
+    "categories": [
+      "familia"
+    ],
+    "causes": [
+      {
+        "name": "Caso Pujol",
+        "status": "sobreseido",
+        "charges": [
+          "blanqueo de capitales",
+          "fraude a la Hacienda Pública"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2020,
+    "lastUpdated": "2026-12-02",
+    "summary": "Jul-2020: procesada por el juez De la Mata con Jordi Pujol y sus hijos por la fortuna oculta en Andorra. May-2021: la Audiencia Nacional archiva la causa para ella por demencia. Fallecida el 8-jul-2024.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/2021-01-25/marta-ferrusola-pide-ser-exculpada-del-caso-pujol-por-demencia-sobrevenida/",
+      "https://naciodigital.cat/politica/laudiencia-nacional-arxiva-la-causa-contra-ferrusola-perque-pateix-demencia.html",
+      "https://www.que.es/2021/05/07/juez-marta-ferrusola-patrimonio-pujol/",
+      "https://theobjective.com/espana/cataluna/2024-07-08/muere-marta-ferrusola-esposa-jordi-pujol/"
+    ]
+  },
+  {
+    "id": 330,
+    "suspect": "Francesc Homs",
+    "title": "ex-Consejero de Presidencia de la Generalitat de Cataluña",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "cdc",
+    "causes": [
+      {
+        "name": "Caso Acción Exterior",
+        "status": "investigado",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ],
+        "amount": 7400,
+        "clemency": [
+          {
+            "kind": "amnistía",
+            "date": "2024-07-19"
+          }
+        ]
+      }
+    ],
+    "court": "Juzgado de Instrucción nº 18 de Barcelona",
+    "startYear": 2022,
+    "lastUpdated": "2026-12-02",
+    "summary": "Gastos de Presidencia de 2011-2012 como secretario general, entre ellos 7.400 € a la Fundació CatDem. 16-feb-2022: la Audiencia de Barcelona ordena investigarle. Jun-2024: ordena abrir juicio oral. 19-jul-2024: la jueza le aplica la amnistía y archiva. Amnistía marcada; el estado no cambia.",
+    "sourceUrls": [
+      "https://www.diaridetarragona.com/internacional/186193/amnistiados-homs-y-florensa-del-delito-de-malversacion-jb20477860.html",
+      "https://naciodigital.cat/politica/laudiencia-de-barcelona-ordena-investigar-francesc-homs-per-laccio-exterior-de-la-generalitat.html",
+      "https://es.ara.cat/politica/audiencia-barcelona-pide-abrir-juicio-francesc-homs-subvenciones-consejero_1_5053696.html",
+      "https://es.ara.cat/politica/juez-desmarca-supremo-amnistia-malversacion-francesc-homs_1_5094216.html",
+      "https://www.eldiario.es/catalunya/jueza-desmarca-tesis-supremo-amnistia-archiva-causa-malversacion-proces_1_11535638.html",
+      "https://naciodigital.cat/osona/politica/francesc-homs-peca-clau-de-la-nova-direccio-sobiranista-de-convergencia.html",
+      "https://www.enciclopedia.cat/gran-enciclopedia-catalana/francesc-homs-i-molist"
+    ]
+  },
+  {
+    "id": 331,
+    "suspect": "Daniel Fernández González",
+    "title": "exsecretario de Organización del PSC y exdiputado en el Congreso",
+    "categories": [
+      "partido",
+      "institucional"
+    ],
+    "party": "psc",
+    "causes": [
+      {
+        "name": "Caso Mercurio",
+        "status": "condenado",
+        "charges": [
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2016-02-22",
+          "prisonMonths": 16,
+          "fineEur": 60000,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo (Sala II)",
+    "startYear": 2012,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza Montcada del caso Mercurio: influyó en mayo de 2012, siendo diputado en el Congreso, en un nombramiento en el Ayuntamiento de Montcada. Investigado (nov-2012); condenado por el TSJC; el Supremo confirmó 1 año y 4 meses y 60.000 € de multa (22-feb-2016).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-las-condenas-a-exdirigentes-del-PSC-por-trafico-de-influencias-en-un-nombramiento",
+      "https://naciodigital.cat/latorredelpalau/politica/dani-fernandez-encartat-en-la-trama-de-corrupcio-a-sabadell-.html",
+      "https://naciodigital.cat/sabadell/el-cas-mercuri-compleix-4-anys-amb-nomes-una-sentencia-ferma_242634_102.html"
+    ]
+  },
+  {
+    "id": 332,
+    "suspect": "Manuel Bustos Garrido",
+    "title": "exalcalde de Sabadell",
+    "categories": [
+      "institucional"
+    ],
+    "party": "psc",
+    "causes": [
+      {
+        "name": "Caso Mercurio",
+        "status": "condenado",
+        "charges": [
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2016-02-22",
+          "prisonMonths": 16,
+          "fineEur": 60000,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo (Sala II)",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza Montcada del caso Mercurio (hechos de mayo de 2012): condenado por el TSJC por tráfico de influencias en un nombramiento en Montcada; el Supremo confirmó 1 año y 4 meses de prisión y 60.000 € de multa (22-feb-2016).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-las-condenas-a-exdirigentes-del-PSC-por-trafico-de-influencias-en-un-nombramiento",
+      "https://naciodigital.cat/sabadell/el-cas-mercuri-compleix-4-anys-amb-nomes-una-sentencia-ferma_242634_102.html"
+    ]
+  },
+  {
+    "id": 333,
+    "suspect": "Francisco Bustos Garrido",
+    "title": "ex primer secretario de la agrupación del PSC del Vallès Occidental Sud",
+    "categories": [
+      "partido"
+    ],
+    "party": "psc",
+    "causes": [
+      {
+        "name": "Caso Mercurio",
+        "status": "condenado",
+        "charges": [
+          "tráfico de influencias"
+        ],
+        "convictions": [
+          "tráfico de influencias"
+        ],
+        "sentence": {
+          "date": "2016-02-22",
+          "prisonMonths": 16,
+          "fineEur": 60000,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo (Sala II)",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Hermano de Manuel Bustos. Pieza Montcada del caso Mercurio (mayo de 2012): condenado por el TSJC por tráfico de influencias; el Supremo confirmó la condena, 1 año y 4 meses de prisión y 60.000 € de multa (22-feb-2016).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-las-condenas-a-exdirigentes-del-PSC-por-trafico-de-influencias-en-un-nombramiento",
+      "https://naciodigital.cat/sabadell/el-cas-mercuri-compleix-4-anys-amb-nomes-una-sentencia-ferma_242634_102.html"
+    ]
+  },
+  {
+    "id": 334,
+    "suspect": "María Elena Pérez García",
+    "title": "exalcaldesa de Montcada i Reixac",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Mercurio",
+        "status": "condenado",
+        "charges": [
+          "prevaricación"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2016-02-22",
+          "disqualificationMonths": 84,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo (Sala II)",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Pieza Montcada del caso Mercurio: como alcaldesa nombró en mayo de 2012 a la persona propuesta. Condenada por el TSJC por prevaricación; el Supremo confirmó 7 años de inhabilitación para cargo electivo local (22-feb-2016).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-las-condenas-a-exdirigentes-del-PSC-por-trafico-de-influencias-en-un-nombramiento",
+      "https://naciodigital.cat/sabadell/el-cas-mercuri-compleix-4-anys-amb-nomes-una-sentencia-ferma_242634_102.html"
+    ]
+  },
+  {
+    "id": 335,
+    "suspect": "Alba Vergés",
+    "title": "exconsellera de Salut de la Generalitat",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso vacunación covid a policías y guardias civiles",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia de Barcelona",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-02",
+    "summary": "Investigada (nov-2023) por prevaricación por el retraso en vacunar contra la covid a policías nacionales y guardias civiles en 2021. La Audiencia de Barcelona la absolvió (5-oct-2026), junto a Argimon, Comella, Ramentol y Rodríguez.",
+    "sourceUrls": [
+      "https://es.ara.cat/politica/verges-argimon-absueltos-causa-vacunacion-covid-19-policias-guardias-civiles_1_5870272.html",
+      "https://www.deia.eus/politica/2023/11/09/imputada-consejera-catalana-salud-supuesto-7489952.amp.html",
+      "https://www.redaccionmedica.com/autonomias/cataluna/imputados-cinco-ex-altos-cargos-de-salut-por-no-vacunar-a-policias-5116"
+    ]
+  },
+  {
+    "id": 336,
+    "suspect": "Josep Maria Argimon",
+    "title": "exsecretario de Salud Pública de la Generalitat",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso vacunación covid a policías y guardias civiles",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia de Barcelona",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-02",
+    "summary": "Investigado (2023) por prevaricación por el retraso en vacunar contra la covid a policías nacionales y guardias civiles en 2021. Absuelto por la Audiencia de Barcelona (5-oct-2026).",
+    "sourceUrls": [
+      "https://es.ara.cat/politica/verges-argimon-absueltos-causa-vacunacion-covid-19-policias-guardias-civiles_1_5870272.html",
+      "https://www.redaccionmedica.com/autonomias/cataluna/imputados-cinco-ex-altos-cargos-de-salut-por-no-vacunar-a-policias-5116",
+      "https://www.eldebate.com/espana/cataluna/20260713/fiscalia-retira-acusacion-contra-antigua-cupula-salud-retraso-vacunacion-policias-cataluna_438985_amp.html"
+    ]
+  },
+  {
+    "id": 337,
+    "suspect": "Adrià Comella",
+    "title": "exdirector del Servei Català de la Salut",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso vacunación covid a policías y guardias civiles",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Audiencia de Barcelona",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-02",
+    "summary": "Investigado (2023) por prevaricación por el retraso en vacunar contra la covid a policías nacionales y guardias civiles en 2021, siendo director del CatSalut. Absuelto por la Audiencia de Barcelona (5-oct-2026).",
+    "sourceUrls": [
+      "https://es.ara.cat/politica/verges-argimon-absueltos-causa-vacunacion-covid-19-policias-guardias-civiles_1_5870272.html",
+      "https://www.redaccionmedica.com/autonomias/cataluna/imputados-cinco-ex-altos-cargos-de-salut-por-no-vacunar-a-policias-5116",
+      "https://www.eldebate.com/espana/cataluna/20260713/fiscalia-retira-acusacion-contra-antigua-cupula-salud-retraso-vacunacion-policias-cataluna_438985_amp.html"
+    ]
+  },
+  {
+    "id": 338,
+    "suspect": "Julio Carlos Escó Sampériz",
+    "title": "ex-viceconsejero de Obras Públicas del Gobierno de Aragón y ex-consejero delegado de PLAZA",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Codesport",
+        "status": "absuelto",
+        "charges": [
+          "malversación"
+        ]
+      },
+      {
+        "name": "Caso Plaza",
+        "status": "absuelto",
+        "charges": [
+          "malversación",
+          "apropiación indebida",
+          "prevaricación",
+          "tráfico de influencias",
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Zaragoza",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "10-feb-2016: la Audiencia de Zaragoza le condena a 4 años por malversación en el caso Codesport (naves de PLAZA); jul-2017: el Supremo le absuelve por falta de dolo. 10-may-2019: absuelto en el juicio principal del caso Plaza.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Aragon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Zaragoza-condena-a-cuatro-anos-de-prision-a-tres-de-los-acusados-en-el-caso-Codesport",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1167819",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Audiencia-de-Zaragoza-absuelve-a-siete-de-los-veinticinco-acusados-en-el--caso-Plaza-",
+      "https://www.eldiario.es/aragon/justicia-iglesias-esco-floria-plaza_1_1561505.amp.html",
+      "https://www.eldiario.es/politica/carcel-esco-exviceconsejero-aragon-malversacion_1_4192801.amp.html"
+    ]
+  },
+  {
+    "id": 339,
+    "suspect": "Agapito Iglesias García",
+    "title": "empresario, administrador de Multi Inversiones 2005 y ex-propietario del Real Zaragoza",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Codesport",
+        "status": "absuelto",
+        "charges": [
+          "malversación"
+        ]
+      },
+      {
+        "name": "Caso Plaza",
+        "status": "absuelto",
+        "charges": [
+          "cohecho",
+          "falsedad documental"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Zaragoza",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "10-feb-2016: condenado a 4 años por malversación en el caso Codesport (sobrecoste de 119 naves en PLAZA); jul-2017: el Supremo le absuelve. 10-may-2019: absuelto de cohecho y falsedad en el juicio principal del caso Plaza.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Aragon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Zaragoza-condena-a-cuatro-anos-de-prision-a-tres-de-los-acusados-en-el-caso-Codesport",
+      "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1167819",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Audiencia-de-Zaragoza-absuelve-a-siete-de-los-veinticinco-acusados-en-el--caso-Plaza-",
+      "https://www.eldiario.es/aragon/justicia-iglesias-esco-floria-plaza_1_1561505.amp.html"
+    ]
+  },
+  {
+    "id": 340,
+    "suspect": "Miguel Ángel Floría",
+    "title": "empresario, administrador de Grupo Floria Empresarial",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Plaza",
+        "status": "absuelto",
+        "charges": [
+          "malversación",
+          "apropiación indebida",
+          "prevaricación",
+          "tráfico de influencias",
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Zaragoza",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Uno de los 25 acusados del juicio principal del caso Plaza (juicio oral abierto en mar-2016). 10-may-2019: la Audiencia de Zaragoza le absuelve de malversación, apropiación indebida, tráfico de influencias, prevaricación y cohecho.",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Audiencia-de-Zaragoza-absuelve-a-siete-de-los-veinticinco-acusados-en-el--caso-Plaza-",
+      "https://www.eldiario.es/aragon/justicia-iglesias-esco-floria-plaza_1_1561505.amp.html",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Aragon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-del--caso-Plaza--dicta-la-apertura-del-juicio-oral-contra-25-acusados-por-10-delitos-economicos"
+    ]
+  },
+  {
+    "id": 341,
+    "suspect": "Gabriel Urralburu",
+    "title": "ex-presidente del Gobierno de Navarra (1984–1991) y ex-secretario general del PSN",
+    "categories": [
+      "gobierno",
+      "partido"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Urralburu",
+        "status": "condenado",
+        "charges": [
+          "cohecho",
+          "fraude a la Hacienda Pública"
+        ],
+        "convictions": [
+          "cohecho"
+        ],
+        "sentence": {
+          "date": "2001-03-28",
+          "prisonMonths": 48,
+          "firm": true
+        }
+      },
+      {
+        "name": "Caso Otano",
+        "status": "absuelto",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 1998,
+    "lastUpdated": "2026-12-02",
+    "summary": "Comisiones por obra pública navarra (1987-1991). 7-sep-1998: la Audiencia de Navarra le condena. 28-mar-2001: el Supremo (STS 20/2001) mantiene el cohecho continuado, deja la pena en 4 años y le absuelve de los delitos fiscales. 4-nov-2004: absuelto por prescripción en el caso Otano.",
+    "sourceUrls": [
+      "https://vlex.es/vid/continuado-cohecho-presuncion-inocencia-fa-18350026",
+      "https://www.elsaltodiario.com/navarra/psn-es-fuente-del-orden-corrupcion-corazon-del-corralito-progre",
+      "https://www.noticiasdenavarra.com/politica/2025/06/12/tramas-navarras-urralburu-cerdan-9754699.html",
+      "https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/diario-sesiones-Plen6051.pdf",
+      "https://cdn.vientosur.info/archivos_spip/article_PDF/article_a8788.pdf",
+      "https://en.wikipedia.org/wiki/Gabriel_Urralburu",
+      "https://idpbarcelona.net/docs/public/iccaa/1994/navarra_1994.pdf"
+    ]
+  },
+  {
+    "id": 342,
+    "suspect": "Javier Otano",
+    "title": "ex-presidente del Gobierno de Navarra (1995–1996)",
+    "categories": [
+      "gobierno"
+    ],
+    "party": "psoe",
+    "causes": [
+      {
+        "name": "Caso Otano",
+        "status": "absuelto",
+        "charges": [
+          "cohecho"
+        ]
+      }
+    ],
+    "court": "Juzgado de Pamplona",
+    "startYear": 2004,
+    "lastUpdated": "2026-12-02",
+    "summary": "Dimitió en 1996 al conocerse una cuenta en Suiza que dijo haber firmado en 1991 a petición de Urralburu. 4-nov-2004: un juzgado de Pamplona absuelve a los acusados (Otano, Urralburu, Aragón y otros) del cohecho por prescripción.",
+    "sourceUrls": [
+      "https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/diario-sesiones-Plen6051.pdf",
+      "https://cdn.vientosur.info/archivos_spip/article_PDF/article_a8788.pdf",
+      "https://www.idpbarcelona.net/docs/public/iccaa/1995/navarra_1995.pdf"
+    ]
+  },
+  {
+    "id": 343,
+    "suspect": "Manu Ayerdi",
+    "title": "ex-vicepresidente y consejero de Desarrollo Económico del Gobierno de Navarra",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Davalor",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Navarra",
+    "startYear": 2023,
+    "lastUpdated": "2026-12-02",
+    "summary": "Investigado por los seis préstamos de Sodena a Davalor Salud (2015–2017). 5-may-2023: citado como investigado por el Juzgado de Instrucción nº 2 de Pamplona. La causa se archivó y en 2025 la Audiencia de Navarra ratificó el archivo.",
+    "sourceUrls": [
+      "https://orain.eus/es/politica/2023/05/05/la-jueza-del-caso-davalor-cita-a-declarar-como-investigados-a-manu-ayerdi-y-cinco-personas-mas-en-septiembre/",
+      "https://www.ondavasca.com/archivan-la-causa-contra-el-exconsejero-del-gobierno-de-navarra-manu-ayerdi-tras-no-ver-indicios-de-delito/",
+      "https://orain.eus/es/politica/2021/01/21/el-supremo-abre-diligencias-ayerdi-presunta-prevaricacion-malversacion/"
+    ]
+  },
+  {
+    "id": 344,
+    "suspect": "Xabier Sánchez Robles",
+    "title": "ex-director de Juventud del Gobierno Vasco",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso De Miguel",
+        "status": "condenado",
+        "charges": [
+          "malversación",
+          "tráfico de influencias",
+          "falsedad documental",
+          "prevaricación"
+        ],
+        "convictions": [
+          "malversación",
+          "tráfico de influencias",
+          "falsedad documental",
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2023-01-10",
+          "prisonMonths": 85,
+          "firm": true
+        }
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "lastUpdated": "2026-12-02",
+    "summary": "Contratos de la Dirección de Juventud del Gobierno Vasco adjudicados a la trama De Miguel. 17-dic-2019: la Audiencia de Álava le condena a 7 años y 1 mes por malversación y tráfico de influencias. 10-ene-2023: el Supremo mantiene su pena. Ingresó en prisión en may-2023.",
+    "sourceUrls": [
+      "https://orain.eus/es/politica/2019/12/17/fallo-juicio-caso-de-miguel-penas-absoluciones-impuestas-acusados/",
+      "https://orain.eus/es/politica/2023/01/10/sentencia-del-caso-de-miguel-ts-confirma-principales-penas-por-corrupcion-impuestas/",
+      "https://www.noticiasdenavarra.com/politica/2023/01/10/supremo-confirma-principales-penas-caso-6339669.html",
+      "https://orain.eus/es/politica/2015/03/10/caso-de-miguel--el-juez-imputa-26-personas/"
+    ]
+  },
+  {
+    "id": 345,
+    "suspect": "José Carlos Margüello",
+    "title": "ex-responsable de Calidad del Hospital de Cruces (Osakidetza) y socio de empresas adjudicatarias",
+    "categories": [
+      "institucional",
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Margüello",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2018-09-10",
+          "disqualificationMonths": 108,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Bizkaia",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Contratos de listas de espera de Sanidad/Osakidetza (2006) para empresas ligadas a él. Juicio oral abierto el 24-ene-2017. Sep-2018: la Audiencia de Bizkaia le condena a 9 años de inhabilitación por prevaricación y le absuelve de malversación. Firmeza no confirmada.",
+    "sourceUrls": [
+      "https://www.elindependiente.com/politica/2018/09/10/condenados-prevariacion-ex-altos-cargos-sanidad-pnv/amp/",
+      "https://orain.eus/es/politica/2017/01/24/caso-marguello-el-juzgado-decide-apertura-juicio-oral/",
+      "https://orain.eus/es/politica/2016/12/13/piden-11-anos-carcel-acusados-caso-marguello/"
+    ]
+  },
+  {
+    "id": 346,
+    "suspect": "María Nieves Fernández",
+    "title": "socia de Margüello en empresas contratadas por Sanidad",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Margüello",
+        "status": "condenado",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ],
+        "convictions": [
+          "prevaricación"
+        ],
+        "sentence": {
+          "date": "2018-09-10",
+          "disqualificationMonths": 84,
+          "firm": false
+        }
+      }
+    ],
+    "court": "Audiencia Provincial de Bizkaia",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Socia de José Carlos Margüello. Sep-2018: la Audiencia de Bizkaia la condena a 7 años de inhabilitación por prevaricación en los contratos de listas de espera de Sanidad y la absuelve de malversación. Firmeza no confirmada.",
+    "sourceUrls": [
+      "https://www.elindependiente.com/politica/2018/09/10/condenados-prevariacion-ex-altos-cargos-sanidad-pnv/amp/",
+      "https://orain.eus/es/politica/2017/01/24/caso-marguello-el-juzgado-decide-apertura-juicio-oral/"
+    ]
+  },
+  {
+    "id": 347,
+    "suspect": "Rafael Cerdán",
+    "title": "ex-alto cargo del Departamento de Sanidad del Gobierno Vasco",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Margüello",
+        "status": "absuelto",
+        "charges": [
+          "prevaricación",
+          "malversación"
+        ]
+      }
+    ],
+    "court": "Audiencia Provincial de Bizkaia",
+    "startYear": 2016,
+    "lastUpdated": "2026-12-02",
+    "summary": "Acusado en el caso Margüello (contratos de listas de espera de Sanidad, 2006); la Fiscalía pedía 6 años y 5 meses. Sep-2018: la Audiencia de Bizkaia le absuelve al considerar que se limitó a firmar los documentos que le enviaban.",
+    "sourceUrls": [
+      "https://www.elindependiente.com/politica/2018/09/10/condenados-prevariacion-ex-altos-cargos-sanidad-pnv/amp/",
+      "https://orain.eus/es/politica/2016/12/13/piden-11-anos-carcel-acusados-caso-marguello/"
+    ]
+  },
+  {
+    "id": 348,
+    "suspect": "Amaia Barredo",
+    "title": "consejera de Alimentación, Desarrollo Rural, Agricultura y Pesca del Gobierno Vasco; ex-viceconsejera de medio ambiente",
+    "categories": [
+      "gobierno"
+    ],
+    "causes": [
+      {
+        "name": "Caso Barredo",
+        "status": "sobreseido",
+        "charges": [
+          "prevaricación"
+        ]
+      }
+    ],
+    "court": "Tribunal Superior de Justicia del País Vasco",
+    "startYear": 2024,
+    "lastUpdated": "2026-12-02",
+    "summary": "Investigada en 2024 por prevaricación por la declaración de impacto ambiental de una planta de valorización en Bergara (8-abr-2022) que firmó como viceconsejera. Jul-2024: el juzgado de Vitoria remite la causa al TSJPV, que la archiva el 10-feb-2025.",
+    "sourceUrls": [
+      "https://theobjective.com/espana/tribunales/2025-02-10/archivo-causa-consejera-vasca-prevaricacion/",
+      "https://www.eldiario.es/euskadi/amaia-barredo-diputada-foral-pnv-alava-tranquila-investigacion-penal-prevaricacion_1_10390518.amp.html",
+      "https://orain.eus/eu/politika/2024/07/04/amaia-barredo-prebarikazioagatik-ikertzen-ari-den-epaitegiak-eaeko-auzitegi-nagusiaren-esku-utzi-du-ikerketa/"
     ]
   }
 ]
