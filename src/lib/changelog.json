@@ -1,5 +1,1419 @@
 [
   {
+    "date": "2026-12-02",
+    "prs": [],
+    "summary": "Lote 4 del repaso de los años 2000: Cataluña, Aragón, Navarra y País Vasco (gobiernos y parlamentos autonómicos, empresas y organismos públicos regionales; causas municipales, provinciales o forales solo si un acusado tenía escaño o cargo autonómico o estatal durante los hechos). Se añaden 43 sospechosos y a Oriol Pujol se le suma el Caso Pujol (absuelto). Por partido: PSC 3, UPN 3, UDC 2, CDC 2, PSOE 2, sin partido 31. Nuevos valores de partido: CDC, UDC, PSC y UPN, porque cada persona figura con el partido al que pertenecía en la fecha de los hechos. Ningún tribunal imputó financiación ilegal de partidos en estas causas: Pallerols y Palau son hechos anteriores a 2015. Quedan fuera por ser solo municipales o forales Pretoria, Altafulla, Esparreguera, La Muela, Jamón de Teruel, Bidegi y Zubieta; quedan pendientes de verificar Clotilde, Innova, Sant Pau, Adigsa y Volhov, entre otras. Buscadas sin resultado: causas judiciales de altos cargos de ICV, CHA, PAR, PP, EA, EH Bildu y PSE en estas comunidades. Las cajas de ahorros entran cuando el acusado es cargo público, dirigente de partido o consejero nombrado por un gobierno o parlamento: por eso entran Miguel Sanz y Álvaro Miranda (dietas de Caja Navarra). Las causas municipales entran cuando el ayuntamiento es capital de provincia: por eso entra Enrique Maya, alcalde de Pamplona. Oriol Pujol y Daniel Osàcar pasan de Junts a CDC, y Laura Borràs queda sin partido. Con la nueva regla se han revisado las cajas de ahorros que quedaron fuera en lotes anteriores y las pistas pendientes (Caja Madrid, Bankia, CatalunyaCaixa, Caixa Penedès, CAM, Bancaja, Novacaixagalicia, CCM, CajaSur, Caja Segovia y otras): entran Modesto Crespo y Luis Esteban Marcos (dietas de la CAM, consejeros del grupo de la Generalitat elegidos por las Cortes Valencianas), Antonio Gil-Terrón (dietas de la CAM) y Juan Ramón Avilés (dietas de Tenedora de Inversiones, absuelto), designados por los ayuntamientos de Valencia y Murcia; Rubén Cruz Orive, Fernando Serrano Antón y Alberto Recarte (Tarjetas black, designados por la Asamblea o el Ayuntamiento de Madrid), y Javier Aríztegui (Caso Bankia, sobreseído como el resto de la cúpula del Banco de España). Los asientos de ayuntamientos que no son capital de provincia y los de diputaciones siguen fuera. Las demás quedan fuera por condenas de administración desleal o falsedad contable, que no están en el catálogo, o porque los acusados eran personal de la caja o consejeros por impositores o sindicatos. Al aplicar la regla a los registros que ya estaban se retiran Juan José Azcona (consejero por CCOO) y José María de la Riva (por impositores), y Miguel Blesa pasa a institucional.",
+    "changes": [
+      {
+        "kind": "nuevo",
+        "ids": [
+          309
+        ],
+        "description": "Lluís Gavaldà (Caso Pallerols, condenado): Desvío a UDC de subvenciones de formación del Departament de Treball (1994-1999). Ene-2013: acuerdo con la Fiscalía que evita el juicio; 1 año y 6 meses por malversación continuada y falsedad documental. Abr-2013: la Audiencia suspende el ingreso en prisión mientras se tramita el indulto.",
+        "sourceUrls": [
+          "https://www.publico.es/espana/perdio-millones-euros-caso-pallerols.html",
+          "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-audiencia-suspende-la-entrada-en-prision-de-pallerols-2013-04-29/",
+          "https://naciodigital.cat/politica/demanen-55-anys-de-preso-a-pallerols-i-membres-dunio-per-financament-irregular-.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          310
+        ],
+        "description": "Vicenç Gavaldà (Caso Pallerols, condenado): Desvío a UDC de subvenciones de formación del Departament de Treball (1994-1999). Ene-2013: acuerdo con la Fiscalía; 7 meses por fraude de subvenciones y falsedad documental (solo esta figura consta en el catálogo). UDC pagó 388.000 € para cerrar la causa.",
+        "sourceUrls": [
+          "https://www.publico.es/espana/perdio-millones-euros-caso-pallerols.html",
+          "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-audiencia-suspende-la-entrada-en-prision-de-pallerols-2013-04-29/",
+          "https://naciodigital.cat/politica/demanen-55-anys-de-preso-a-pallerols-i-membres-dunio-per-financament-irregular-.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          311
+        ],
+        "description": "Fidel Pallerols (Caso Pallerols, condenado): Sus empresas recibieron subvenciones de formación del Departament de Treball que se desviaron a UDC (1994-1999). Ene-2013: acuerdo con la Fiscalía; 7 meses, como Vicenç Gavaldà (fraude de subvenciones y falsedad documental). Aparte, el Supremo le confirmó en 2015 18 meses por delito fiscal.",
+        "sourceUrls": [
+          "https://www.publico.es/espana/perdio-millones-euros-caso-pallerols.html",
+          "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-audiencia-suspende-la-entrada-en-prision-de-pallerols-2013-04-29/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          312
+        ],
+        "description": "Josep Maria Servitje (Caso Treball, condenado): 30-mar-2009: la Audiencia de Barcelona le condena a 4 años y medio de prisión y 6 de inhabilitación absoluta por prevaricación y malversación en 1994 (estudios adjudicados por Treball). 17-feb-2012: indulto parcial; la prisión se conmuta por un año de multa y se mantiene la inhabilitación.",
+        "sourceUrls": [
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1057524",
+          "https://boe.es/boe/dias/2012/03/13/pdfs/BOE-A-2012-3574.pdf"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          313
+        ],
+        "description": "Víctor Manuel Lorenzo Acuña (Caso Treball, condenado): 2009: la Audiencia de Barcelona le condena a 2 años y 3 meses de prisión y 4 de inhabilitación por prevaricación y malversación (estudios de Treball en 1994). 17-feb-2012: indulto parcial que conmuta la prisión por un año de multa.",
+        "sourceUrls": [
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1057524",
+          "https://boe.es/boe/dias/2012/03/13/pdfs/BOE-A-2012-3574.pdf"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          314
+        ],
+        "description": "Fèlix Millet (Caso Palau de la Música, condenado): 29-dic-2017: la Audiencia de Barcelona le condena a 9 años y 8 meses por malversación y apropiación indebida continuadas, tráfico de influencias, blanqueo y delito fiscal, y 4,12 M€ de multa; por el Palau pasaron las comisiones de Ferrovial a CDC. 30-abr-2020: el Supremo confirma la condena.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
+          "https://www.eldiario.es/catalunya/politica/supremo-confirma-convergencia-comisiones-palau_1_1261438.amp.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          315
+        ],
+        "description": "Jordi Montull (Caso Palau de la Música, condenado): 29-dic-2017: la Audiencia de Barcelona le condena a 7 años y 6 meses por malversación, tráfico de influencias, blanqueo y delito fiscal en el saqueo del Palau, y 3 M€ de multa. 30-abr-2020: el Supremo confirma la condena.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
+          "https://www.eldiario.es/catalunya/politica/supremo-confirma-convergencia-comisiones-palau_1_1261438.amp.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          316
+        ],
+        "description": "Gemma Montull (Caso Palau de la Música, condenado): 29-dic-2017: la Audiencia de Barcelona le condena a 4 años, 6 meses y 22 días por malversación y apropiación indebida continuadas, tráfico de influencias y blanqueo; absuelta del delito fiscal. 30-abr-2020: el Supremo rebaja la pena a 4 años.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          317
+        ],
+        "description": "Pedro Buenaventura (Caso Palau de la Música, absuelto): Juzgado en la pieza principal del Palau por las comisiones de Ferrovial a CDC a cambio de obra pública. 8-mar-2017: la jueza rechaza la prescripción al inicio del juicio. 29-dic-2017: absuelto por prescripción de los hechos.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "https://www.elindependiente.com/politica/2017/03/08/la-juez-rechaza-la-prescripcion-los-delitos-osacar-los-directivos-ferrovial/amp/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          318
+        ],
+        "description": "Juan Elízaga (Caso Palau de la Música, absuelto): Juzgado en la pieza principal del Palau por las comisiones de Ferrovial a CDC a cambio de obra pública. 8-mar-2017: la jueza rechaza la prescripción al inicio del juicio. 29-dic-2017: absuelto por prescripción de los hechos.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "https://www.elindependiente.com/politica/2017/03/08/la-juez-rechaza-la-prescripcion-los-delitos-osacar-los-directivos-ferrovial/amp/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          319
+        ],
+        "description": "Andreu Viloca (Caso 3%, procesado): 21-oct-2015: detenido como tesorero de CDC y enviado a prisión provisional por el juez de El Vendrell en la trama del 3%. 8-nov-2022: el juez Pedraz abre juicio oral contra él, CDC, el PDeCAT y otros extesoreros. Juicio señalado del 8-feb al 4-mar-2027.",
+        "sourceUrls": [
+          "https://theobjective.com/espana/2022-11-08/abren-juicio-oral-al-pdecat-cdc-y-tres-de-sus-extesoreros-por-el-caso-del-3/",
+          "https://www.libertaddigital.com/espana/2015-10-21/la-guardia-civil-detiene-a-andreu-viloca-tesorero-de-cdc-1276559617/",
+          "https://beteve.cat/politica/detingut-el-tresorer-de-cdc-andreu-viloca/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          320
+        ],
+        "description": "Joan Lluís Quer (Caso 3%, procesado): Pieza Infraestructuras del Caso 3% (adjudicaciones de GISA). 8-nov-2022: el juez Pedraz abre juicio oral; la Fiscalía pide 5 años. 18-nov-2026: empieza el juicio en la Audiencia Nacional con 17 acusados.",
+        "sourceUrls": [
+          "https://theobjective.com/espana/2022-11-08/abren-juicio-oral-al-pdecat-cdc-y-tres-de-sus-extesoreros-por-el-caso-del-3/",
+          "https://www.democrata.es/tribunales/arranca-en-la-audiencia-nacional-el-juicio-por-la-pieza-infraestructuras-del-caso-3-en-cataluna/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          321
+        ],
+        "description": "Josep Antoni Rossell (Caso 3%, procesado): Pieza Infraestructuras del Caso 3% (adjudicaciones de GISA). 8-nov-2022: el juez Pedraz abre juicio oral; la Fiscalía pide 10 años. 18-nov-2026: empieza el juicio en la Audiencia Nacional con 17 acusados.",
+        "sourceUrls": [
+          "https://theobjective.com/espana/2022-11-08/abren-juicio-oral-al-pdecat-cdc-y-tres-de-sus-extesoreros-por-el-caso-del-3/",
+          "https://www.democrata.es/tribunales/arranca-en-la-audiencia-nacional-el-juicio-por-la-pieza-infraestructuras-del-caso-3-en-cataluna/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          322
+        ],
+        "description": "Ricard Puignou (Caso ITV, condenado): Amaño de concesiones de ITV de la Generalitat (2011-2012). 29-sep-2017: enviado a juicio con jurado. 24-jul-2018: conformidad ante la Audiencia de Barcelona; 5 meses de prisión por cohecho y tráfico de influencias, sustituibles por 60.000 € de multa.",
+        "sourceUrls": [
+          "https://www.eldiario.es/politica/oriol-pujol-acepta-condena-itv_1_2009715.html",
+          "https://www.diarimes.com/es/actualidad/cataluna/170929/la-jueza-envia-oriol-pujol-un-juicio-con-jurado-popular-por-trama-las-itv_36179.html",
+          "https://www.diarimes.com/es/actualidad/180502/oriol-pujol-mujer-tendran-que-juicio-por-caso-las-itv_25861.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          323
+        ],
+        "description": "Sergi Pastor (Caso ITV, condenado): Amaño de concesiones de ITV de la Generalitat (2011-2012). 29-sep-2017: enviado a juicio con jurado. 24-jul-2018: conformidad ante la Audiencia de Barcelona; 5 meses de prisión por cohecho y tráfico de influencias, sustituibles por 60.000 € de multa.",
+        "sourceUrls": [
+          "https://www.eldiario.es/politica/oriol-pujol-acepta-condena-itv_1_2009715.html",
+          "https://www.diarimes.com/es/actualidad/cataluna/170929/la-jueza-envia-oriol-pujol-un-juicio-con-jurado-popular-por-trama-las-itv_36179.html",
+          "https://www.diarimes.com/es/actualidad/180502/oriol-pujol-mujer-tendran-que-juicio-por-caso-las-itv_25861.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          324
+        ],
+        "description": "Marta Pujol Ferrusola (Caso Pujol, absuelto): Jul-2020: procesado/a con sus padres y hermanos por la fortuna oculta en Andorra; la Fiscalía pedía 8 años. 30-nov-2026: la Audiencia Nacional absuelve a los hermanos Pujol Ferrusola, salvo Jordi y Josep, de blanqueo y asociación ilícita. Recurrible.",
+        "sourceUrls": [
+          "https://www.eldebate.com/espana/20261130/audiencia-nacional-condena-16-anos-carcel-jordi-pujol-2-anos-8-meses-josep-absuelve-resto-hermanos_486880.html",
+          "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/",
+          "https://www.eldebate.com/espana/cataluna/20260514/juicio-fortuna-oculta-clan-pujol-queda-visto-sentencia_417715.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          325
+        ],
+        "description": "Mireia Pujol Ferrusola (Caso Pujol, absuelto): Jul-2020: procesado/a con sus padres y hermanos por la fortuna oculta en Andorra; la Fiscalía pedía 8 años. 30-nov-2026: la Audiencia Nacional absuelve a los hermanos Pujol Ferrusola, salvo Jordi y Josep, de blanqueo y asociación ilícita. Recurrible.",
+        "sourceUrls": [
+          "https://www.eldebate.com/espana/20261130/audiencia-nacional-condena-16-anos-carcel-jordi-pujol-2-anos-8-meses-josep-absuelve-resto-hermanos_486880.html",
+          "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/",
+          "https://www.eldebate.com/espana/cataluna/20260514/juicio-fortuna-oculta-clan-pujol-queda-visto-sentencia_417715.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          326
+        ],
+        "description": "Oleguer Pujol Ferrusola (Caso Pujol, absuelto): Jul-2020: procesado/a con sus padres y hermanos por la fortuna oculta en Andorra; la Fiscalía pedía 8 años. 30-nov-2026: la Audiencia Nacional absuelve a los hermanos Pujol Ferrusola, salvo Jordi y Josep, de blanqueo y asociación ilícita. Recurrible.",
+        "sourceUrls": [
+          "https://www.eldebate.com/espana/20261130/audiencia-nacional-condena-16-anos-carcel-jordi-pujol-2-anos-8-meses-josep-absuelve-resto-hermanos_486880.html",
+          "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/",
+          "https://www.eldebate.com/espana/cataluna/20260514/juicio-fortuna-oculta-clan-pujol-queda-visto-sentencia_417715.html",
+          "https://www.legaltoday.com/rincon-de-reuters/la-audiencia-imputa-a-11-personas-relacionados-con-jordi-pujol-ferrusola-2014-10-23/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          327
+        ],
+        "description": "Pere Pujol Ferrusola (Caso Pujol, absuelto): Jul-2020: procesado/a con sus padres y hermanos por la fortuna oculta en Andorra; la Fiscalía pedía 8 años. 30-nov-2026: la Audiencia Nacional absuelve a los hermanos Pujol Ferrusola, salvo Jordi y Josep, de blanqueo y asociación ilícita. Recurrible.",
+        "sourceUrls": [
+          "https://www.eldebate.com/espana/20261130/audiencia-nacional-condena-16-anos-carcel-jordi-pujol-2-anos-8-meses-josep-absuelve-resto-hermanos_486880.html",
+          "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/",
+          "https://www.eldebate.com/espana/cataluna/20260514/juicio-fortuna-oculta-clan-pujol-queda-visto-sentencia_417715.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          328
+        ],
+        "description": "Mercè Gironès (Caso Pujol, condenado): 30-nov-2026: la Audiencia Nacional le condena a 3 años y 6 meses: 2 años por falsedad continuada en documento mercantil y 1a6m por frustración de la ejecución; absuelta de blanqueo, asociación ilícita y de los delitos fiscales de su exmarido. Recurrible en casación.",
+        "sourceUrls": [
+          "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/",
+          "https://www.eldebate.com/espana/cataluna/20260514/juicio-fortuna-oculta-clan-pujol-queda-visto-sentencia_417715.html",
+          "https://www.vozpopuli.com/espana/caso-pujol-fraude-hacienda-merce-girones_0_1312368951.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          329
+        ],
+        "description": "Marta Ferrusola (Caso Pujol, sobreseido): Jul-2020: procesada por el juez De la Mata con Jordi Pujol y sus hijos por la fortuna oculta en Andorra. May-2021: la Audiencia Nacional archiva la causa para ella por demencia. Fallecida el 8-jul-2024.",
+        "sourceUrls": [
+          "https://theobjective.com/espana/2021-01-25/marta-ferrusola-pide-ser-exculpada-del-caso-pujol-por-demencia-sobrevenida/",
+          "https://naciodigital.cat/politica/laudiencia-nacional-arxiva-la-causa-contra-ferrusola-perque-pateix-demencia.html",
+          "https://www.que.es/2021/05/07/juez-marta-ferrusola-patrimonio-pujol/",
+          "https://theobjective.com/espana/cataluna/2024-07-08/muere-marta-ferrusola-esposa-jordi-pujol/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          330
+        ],
+        "description": "Francesc Homs (Caso Acción Exterior, investigado): Gastos de Presidencia de 2011-2012 como secretario general, entre ellos 7.400 € a la Fundació CatDem. 16-feb-2022: la Audiencia de Barcelona ordena investigarle. Jun-2024: ordena abrir juicio oral. 19-jul-2024: la jueza le aplica la amnistía y archiva. Amnistía marcada; el estado no cambia.",
+        "sourceUrls": [
+          "https://www.diaridetarragona.com/internacional/186193/amnistiados-homs-y-florensa-del-delito-de-malversacion-jb20477860.html",
+          "https://naciodigital.cat/politica/laudiencia-de-barcelona-ordena-investigar-francesc-homs-per-laccio-exterior-de-la-generalitat.html",
+          "https://es.ara.cat/politica/audiencia-barcelona-pide-abrir-juicio-francesc-homs-subvenciones-consejero_1_5053696.html",
+          "https://es.ara.cat/politica/juez-desmarca-supremo-amnistia-malversacion-francesc-homs_1_5094216.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          331
+        ],
+        "description": "Daniel Fernández González (Caso Mercurio, condenado): Pieza Montcada del caso Mercurio: influyó en mayo de 2012, siendo diputado en el Congreso, en un nombramiento en el Ayuntamiento de Montcada. Investigado (nov-2012); condenado por el TSJC; el Supremo confirmó 1 año y 4 meses y 60.000 € de multa (22-feb-2016).",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-las-condenas-a-exdirigentes-del-PSC-por-trafico-de-influencias-en-un-nombramiento",
+          "https://naciodigital.cat/latorredelpalau/politica/dani-fernandez-encartat-en-la-trama-de-corrupcio-a-sabadell-.html",
+          "https://naciodigital.cat/sabadell/el-cas-mercuri-compleix-4-anys-amb-nomes-una-sentencia-ferma_242634_102.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          332
+        ],
+        "description": "Manuel Bustos Garrido (Caso Mercurio, condenado): Pieza Montcada del caso Mercurio (hechos de mayo de 2012): condenado por el TSJC por tráfico de influencias en un nombramiento en Montcada; el Supremo confirmó 1 año y 4 meses de prisión y 60.000 € de multa (22-feb-2016).",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-las-condenas-a-exdirigentes-del-PSC-por-trafico-de-influencias-en-un-nombramiento",
+          "https://naciodigital.cat/sabadell/el-cas-mercuri-compleix-4-anys-amb-nomes-una-sentencia-ferma_242634_102.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          333
+        ],
+        "description": "Francisco Bustos Garrido (Caso Mercurio, condenado): Hermano de Manuel Bustos. Pieza Montcada del caso Mercurio (mayo de 2012): condenado por el TSJC por tráfico de influencias; el Supremo confirmó la condena, 1 año y 4 meses de prisión y 60.000 € de multa (22-feb-2016).",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-las-condenas-a-exdirigentes-del-PSC-por-trafico-de-influencias-en-un-nombramiento",
+          "https://naciodigital.cat/sabadell/el-cas-mercuri-compleix-4-anys-amb-nomes-una-sentencia-ferma_242634_102.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          334
+        ],
+        "description": "María Elena Pérez García (Caso Mercurio, condenado): Pieza Montcada del caso Mercurio: como alcaldesa nombró en mayo de 2012 a la persona propuesta. Condenada por el TSJC por prevaricación; el Supremo confirmó 7 años de inhabilitación para cargo electivo local (22-feb-2016).",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-las-condenas-a-exdirigentes-del-PSC-por-trafico-de-influencias-en-un-nombramiento",
+          "https://naciodigital.cat/sabadell/el-cas-mercuri-compleix-4-anys-amb-nomes-una-sentencia-ferma_242634_102.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          335
+        ],
+        "description": "Alba Vergés (Caso vacunación covid a policías y guardias civiles, absuelto): Investigada (nov-2023) por prevaricación por el retraso en vacunar contra la covid a policías nacionales y guardias civiles en 2021. La Audiencia de Barcelona la absolvió (5-oct-2026), junto a Argimon, Comella, Ramentol y Rodríguez.",
+        "sourceUrls": [
+          "https://es.ara.cat/politica/verges-argimon-absueltos-causa-vacunacion-covid-19-policias-guardias-civiles_1_5870272.html",
+          "https://www.deia.eus/politica/2023/11/09/imputada-consejera-catalana-salud-supuesto-7489952.amp.html",
+          "https://www.redaccionmedica.com/autonomias/cataluna/imputados-cinco-ex-altos-cargos-de-salut-por-no-vacunar-a-policias-5116"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          336
+        ],
+        "description": "Josep Maria Argimon (Caso vacunación covid a policías y guardias civiles, absuelto): Investigado (2023) por prevaricación por el retraso en vacunar contra la covid a policías nacionales y guardias civiles en 2021. Absuelto por la Audiencia de Barcelona (5-oct-2026).",
+        "sourceUrls": [
+          "https://es.ara.cat/politica/verges-argimon-absueltos-causa-vacunacion-covid-19-policias-guardias-civiles_1_5870272.html",
+          "https://www.redaccionmedica.com/autonomias/cataluna/imputados-cinco-ex-altos-cargos-de-salut-por-no-vacunar-a-policias-5116",
+          "https://www.eldebate.com/espana/cataluna/20260713/fiscalia-retira-acusacion-contra-antigua-cupula-salud-retraso-vacunacion-policias-cataluna_438985_amp.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          337
+        ],
+        "description": "Adrià Comella (Caso vacunación covid a policías y guardias civiles, absuelto): Investigado (2023) por prevaricación por el retraso en vacunar contra la covid a policías nacionales y guardias civiles en 2021, siendo director del CatSalut. Absuelto por la Audiencia de Barcelona (5-oct-2026).",
+        "sourceUrls": [
+          "https://es.ara.cat/politica/verges-argimon-absueltos-causa-vacunacion-covid-19-policias-guardias-civiles_1_5870272.html",
+          "https://www.redaccionmedica.com/autonomias/cataluna/imputados-cinco-ex-altos-cargos-de-salut-por-no-vacunar-a-policias-5116",
+          "https://www.eldebate.com/espana/cataluna/20260713/fiscalia-retira-acusacion-contra-antigua-cupula-salud-retraso-vacunacion-policias-cataluna_438985_amp.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          338
+        ],
+        "description": "Julio Carlos Escó Sampériz (Caso Codesport, absuelto): 10-feb-2016: la Audiencia de Zaragoza le condena a 4 años por malversación en el caso Codesport (naves de PLAZA); jul-2017: el Supremo le absuelve por falta de dolo. 10-may-2019: absuelto en el juicio principal del caso Plaza.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Aragon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Zaragoza-condena-a-cuatro-anos-de-prision-a-tres-de-los-acusados-en-el-caso-Codesport",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1167819",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Audiencia-de-Zaragoza-absuelve-a-siete-de-los-veinticinco-acusados-en-el--caso-Plaza-",
+          "https://www.eldiario.es/aragon/justicia-iglesias-esco-floria-plaza_1_1561505.amp.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          339
+        ],
+        "description": "Agapito Iglesias García (Caso Codesport, absuelto): 10-feb-2016: condenado a 4 años por malversación en el caso Codesport (sobrecoste de 119 naves en PLAZA); jul-2017: el Supremo le absuelve. 10-may-2019: absuelto de cohecho y falsedad en el juicio principal del caso Plaza.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Aragon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Zaragoza-condena-a-cuatro-anos-de-prision-a-tres-de-los-acusados-en-el-caso-Codesport",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1167819",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Audiencia-de-Zaragoza-absuelve-a-siete-de-los-veinticinco-acusados-en-el--caso-Plaza-",
+          "https://www.eldiario.es/aragon/justicia-iglesias-esco-floria-plaza_1_1561505.amp.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          340
+        ],
+        "description": "Miguel Ángel Floría (Caso Plaza, absuelto): Uno de los 25 acusados del juicio principal del caso Plaza (juicio oral abierto en mar-2016). 10-may-2019: la Audiencia de Zaragoza le absuelve de malversación, apropiación indebida, tráfico de influencias, prevaricación y cohecho.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Audiencia-de-Zaragoza-absuelve-a-siete-de-los-veinticinco-acusados-en-el--caso-Plaza-",
+          "https://www.eldiario.es/aragon/justicia-iglesias-esco-floria-plaza_1_1561505.amp.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Aragon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-del--caso-Plaza--dicta-la-apertura-del-juicio-oral-contra-25-acusados-por-10-delitos-economicos"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          341
+        ],
+        "description": "Gabriel Urralburu (Caso Urralburu, condenado): Comisiones por obra pública navarra (1987-1991). 7-sep-1998: la Audiencia de Navarra le condena. 28-mar-2001: el Supremo (STS 20/2001) mantiene el cohecho continuado, deja la pena en 4 años y le absuelve de los delitos fiscales. 4-nov-2004: absuelto por prescripción en el caso Otano.",
+        "sourceUrls": [
+          "https://vlex.es/vid/continuado-cohecho-presuncion-inocencia-fa-18350026",
+          "https://www.elsaltodiario.com/navarra/psn-es-fuente-del-orden-corrupcion-corazon-del-corralito-progre",
+          "https://www.noticiasdenavarra.com/politica/2025/06/12/tramas-navarras-urralburu-cerdan-9754699.html",
+          "https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/diario-sesiones-Plen6051.pdf"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          342
+        ],
+        "description": "Javier Otano (Caso Otano, absuelto): Dimitió en 1996 al conocerse una cuenta en Suiza que dijo haber firmado en 1991 a petición de Urralburu. 4-nov-2004: un juzgado de Pamplona absuelve a los acusados (Otano, Urralburu, Aragón y otros) del cohecho por prescripción.",
+        "sourceUrls": [
+          "https://parlamentodenavarra.es/sites/default/files/diarios-sesiones/diario-sesiones-Plen6051.pdf",
+          "https://cdn.vientosur.info/archivos_spip/article_PDF/article_a8788.pdf",
+          "https://www.idpbarcelona.net/docs/public/iccaa/1995/navarra_1995.pdf"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          343
+        ],
+        "description": "Manu Ayerdi (Caso Davalor, sobreseido): Investigado por los seis préstamos de Sodena a Davalor Salud (2015–2017). 5-may-2023: citado como investigado por el Juzgado de Instrucción nº 2 de Pamplona. La causa se archivó y en 2025 la Audiencia de Navarra ratificó el archivo.",
+        "sourceUrls": [
+          "https://orain.eus/es/politica/2023/05/05/la-jueza-del-caso-davalor-cita-a-declarar-como-investigados-a-manu-ayerdi-y-cinco-personas-mas-en-septiembre/",
+          "https://www.ondavasca.com/archivan-la-causa-contra-el-exconsejero-del-gobierno-de-navarra-manu-ayerdi-tras-no-ver-indicios-de-delito/",
+          "https://orain.eus/es/politica/2021/01/21/el-supremo-abre-diligencias-ayerdi-presunta-prevaricacion-malversacion/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          344
+        ],
+        "description": "Xabier Sánchez Robles (Caso De Miguel, condenado): Contratos de la Dirección de Juventud del Gobierno Vasco adjudicados a la trama De Miguel. 17-dic-2019: la Audiencia de Álava le condena a 7 años y 1 mes por malversación y tráfico de influencias. 10-ene-2023: el Supremo mantiene su pena. Ingresó en prisión en may-2023.",
+        "sourceUrls": [
+          "https://orain.eus/es/politica/2019/12/17/fallo-juicio-caso-de-miguel-penas-absoluciones-impuestas-acusados/",
+          "https://orain.eus/es/politica/2023/01/10/sentencia-del-caso-de-miguel-ts-confirma-principales-penas-por-corrupcion-impuestas/",
+          "https://www.noticiasdenavarra.com/politica/2023/01/10/supremo-confirma-principales-penas-caso-6339669.html",
+          "https://orain.eus/es/politica/2015/03/10/caso-de-miguel--el-juez-imputa-26-personas/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          345
+        ],
+        "description": "José Carlos Margüello (Caso Margüello, condenado): Contratos de listas de espera de Sanidad/Osakidetza (2006) para empresas ligadas a él. Juicio oral abierto el 24-ene-2017. Sep-2018: la Audiencia de Bizkaia le condena a 9 años de inhabilitación por prevaricación y le absuelve de malversación. Firmeza no confirmada.",
+        "sourceUrls": [
+          "https://www.elindependiente.com/politica/2018/09/10/condenados-prevariacion-ex-altos-cargos-sanidad-pnv/amp/",
+          "https://orain.eus/es/politica/2017/01/24/caso-marguello-el-juzgado-decide-apertura-juicio-oral/",
+          "https://orain.eus/es/politica/2016/12/13/piden-11-anos-carcel-acusados-caso-marguello/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          346
+        ],
+        "description": "María Nieves Fernández (Caso Margüello, condenado): Socia de José Carlos Margüello. Sep-2018: la Audiencia de Bizkaia la condena a 7 años de inhabilitación por prevaricación en los contratos de listas de espera de Sanidad y la absuelve de malversación. Firmeza no confirmada.",
+        "sourceUrls": [
+          "https://www.elindependiente.com/politica/2018/09/10/condenados-prevariacion-ex-altos-cargos-sanidad-pnv/amp/",
+          "https://orain.eus/es/politica/2017/01/24/caso-marguello-el-juzgado-decide-apertura-juicio-oral/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          347
+        ],
+        "description": "Rafael Cerdán (Caso Margüello, absuelto): Acusado en el caso Margüello (contratos de listas de espera de Sanidad, 2006); la Fiscalía pedía 6 años y 5 meses. Sep-2018: la Audiencia de Bizkaia le absuelve al considerar que se limitó a firmar los documentos que le enviaban.",
+        "sourceUrls": [
+          "https://www.elindependiente.com/politica/2018/09/10/condenados-prevariacion-ex-altos-cargos-sanidad-pnv/amp/",
+          "https://orain.eus/es/politica/2016/12/13/piden-11-anos-carcel-acusados-caso-marguello/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          348
+        ],
+        "description": "Amaia Barredo (Caso Barredo, sobreseido): Investigada en 2024 por prevaricación por la declaración de impacto ambiental de una planta de valorización en Bergara (8-abr-2022) que firmó como viceconsejera. Jul-2024: el juzgado de Vitoria remite la causa al TSJPV, que la archiva el 10-feb-2025.",
+        "sourceUrls": [
+          "https://theobjective.com/espana/tribunales/2025-02-10/archivo-causa-consejera-vasca-prevaricacion/",
+          "https://www.eldiario.es/euskadi/amaia-barredo-diputada-foral-pnv-alava-tranquila-investigacion-penal-prevaricacion_1_10390518.amp.html",
+          "https://orain.eus/eu/politika/2024/07/04/amaia-barredo-prebarikazioagatik-ikertzen-ari-den-epaitegiak-eaeko-auzitegi-nagusiaren-esku-utzi-du-ikerketa/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          349
+        ],
+        "description": "Miguel Sanz (Caso dietas de Caja Navarra, sobreseido): Abr-2013: imputado por cohecho por las dietas dobles y triples de la Comisión Permanente de Caja Navarra, que cobraba como miembro del Gobierno foral; anuncia que devolverá unos 39.000 €. 3-oct-2013: sobreseimiento libre y archivo de la causa.",
+        "sourceUrls": [
+          "https://www.ultimahora.es/noticias/nacional/2013/04/02/95735/jueza-cita-como-imputados-expresidente-sanz-alcalde-pamplona.html",
+          "https://www.legaltoday.com/rincon-de-reuters/el-ex-presidente-navarro-sanz-imputado-por-las-dietas-en-caja-navarra-2013-04-02/",
+          "https://www.eldiario.es/economia/sanz-reuniones-triples-caja-navarra_1_5638738.html",
+          "https://orain.eus/es/politica/2013/04/03/dietas-can--causaran-baja-upn-imputados-decia-barcina/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          350
+        ],
+        "description": "Álvaro Miranda (Caso dietas de Caja Navarra, sobreseido): Abr-2013: imputado por cohecho por las dietas de la Comisión Permanente de Caja Navarra, cobradas como consejero del Gobierno foral. 3-oct-2013: sobreseimiento libre y archivo de la causa.",
+        "sourceUrls": [
+          "https://www.ultimahora.es/noticias/nacional/2013/04/02/95735/jueza-cita-como-imputados-expresidente-sanz-alcalde-pamplona.html",
+          "https://www.eldiario.es/economia/sanz-reuniones-triples-caja-navarra_1_5638738.html",
+          "https://orain.eus/es/politica/2013/04/03/dietas-can--causaran-baja-upn-imputados-decia-barcina/",
+          "https://orain.eus/es/politica/2013/10/03/caso-caja-navarra--la-juez-benito-archiva-toda-causa/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          351
+        ],
+        "description": "Enrique Maya (Caso dietas de Caja Navarra, sobreseido): Abr-2013: imputado por cohecho por las dietas de la Comisión Permanente de Caja Navarra, cobradas como alcalde de Pamplona; las devuelve. 3-oct-2013: sobreseimiento libre y archivo de la causa.",
+        "sourceUrls": [
+          "https://www.ultimahora.es/noticias/nacional/2013/04/02/95735/jueza-cita-como-imputados-expresidente-sanz-alcalde-pamplona.html",
+          "https://www.eldiario.es/economia/sanz-reuniones-triples-caja-navarra_1_5638738.html",
+          "https://orain.eus/es/politica/2013/04/03/dietas-can--causaran-baja-upn-imputados-decia-barcina/",
+          "https://orain.eus/es/politica/2013/10/03/caso-caja-navarra--la-juez-benito-archiva-toda-causa/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          101
+        ],
+        "description": "Oriol Pujol Ferrusola: se añade la causa Caso Pujol (absuelto); partido: de Junts a CDC, el partido del que era secretario general en la época de los hechos (Junts se fundó en 2020). 24-jul-2018: conformidad por el amaño de concesiones de ITV en 2011-2012; admite 443.660 € en comisiones. 17-ene-2019: ingresa en prisión. Caso Pujol: 30-nov-2026, la Audiencia Nacional le absuelve, como a sus hermanos salvo Jordi y Josep, de blanqueo y asociación ilícita.",
+        "sourceUrls": [
+          "https://www.eldebate.com/espana/20261130/audiencia-nacional-condena-16-anos-carcel-jordi-pujol-2-anos-8-meses-josep-absuelve-resto-hermanos_486880.html",
+          "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          102
+        ],
+        "description": "Laura Borràs: se quita el partido: era directora designada del ILC sin militancia documentada en 2013-2017; entró en Junts en 2020. 30-mar-2023: condenada por fraccionar contratos de la Institució de les Lletres Catalanes para favorecer a un amigo; 4a6m de prisión, 13 años de inhabilitación y 36.000 € de multa. 28-jul-2026: indulto parcial del Gobierno, que rebaja la prisión a 2 años; 4-sep-2026 el TSJC la da por conmutada.",
+        "sourceUrls": [
+          "https://www.eldiario.es/catalunya/supremo-mantiene-laura-borras-escano-parlament-despues-condena-corrupcion_1_10645105.html",
+          "https://es.euronews.com/my-europe/2026/07/28/el-gobierno-concede-un-indulto-parcial-a-laura-borras-expresidenta-de-junts"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          103
+        ],
+        "description": "Daniel Osàcar: partido: de Junts a CDC, del que era tesorero en la época de los hechos del Palau (Junts se fundó en 2020). 15-ene-2018: la Audiencia de Barcelona le condena a 4a5m por blanquear las comisiones que CDC cobró a través del Palau (6,6 millones entre sobres, facturas falsas y convenios ficticios). 30-abr-2020: el Supremo confirma la condena de CDC a devolver 6,6 millones.",
+        "sourceUrls": [
+          "https://www.eldiario.es/catalunya/politica/tribunal-felix-millet-sentencia-palau_1_2924720.html",
+          "https://www.eldiario.es/politica/supremo-confirma-cdc-millones-palau_1_6011005.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          352
+        ],
+        "description": "Modesto Crespo (Caso dietas de la CAM, condenado): Presidente de la CAM desde jun-2009 por el grupo de la Generalitat, cuyos consejeros elegían las Cortes Valencianas. Cobró 600.000 € de Tinser Cartera (2009-2011); confesó y la Audiencia de Alicante le condenó a 9 meses por apropiación indebida (20-nov-2018). Firme: Supremo, 8-abr-2021.",
+        "sourceUrls": [
+          "https://officialpress.es/condenado-a-dos-anos-y-medio-de-prision-al-exdirector-de-la-cam-y-a-9-meses-el-expresidente-por-el-cobro-de-dietas/amp/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-a-directivos-de-la-Caja-de-Ahorros-del-Mediterraneo-por-apropiacion-indebida--aunque-modifica-las-penas",
+          "https://www.publico.es/politica/expresidente-cam-declara-culpable-cobro-irregular-600-000-euros.html",
+          "https://ddd.uab.cat/pub/infanu/47889/iaCAMa2009ispa.pdf"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          353
+        ],
+        "description": "Luis Esteban Marcos (Caso dietas de la CAM, condenado): Vocal del consejo de la CAM y de su Comisión de Retribuciones por el grupo de la Generalitat, elegido por las Cortes Valencianas. Dietas de Tinser Cartera: 1 año y 6 meses por apropiación indebida (Audiencia de Alicante, 20-nov-2018); el Supremo la rebajó a 1 año y multa (8-abr-2021, firme).",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-a-directivos-de-la-Caja-de-Ahorros-del-Mediterraneo-por-apropiacion-indebida--aunque-modifica-las-penas",
+          "https://valenciaplaza.com/valenciaplaza/Eljuezsientaenelbanquilloa21exdirigentesdelaCAMporlasdietasdeModestoCrespo",
+          "https://ddd.uab.cat/pub/infanu/47889/iaCAMa2009ispa.pdf",
+          "https://officialpress.es/condenado-a-dos-anos-y-medio-de-prision-al-exdirector-de-la-cam-y-a-9-meses-el-expresidente-por-el-cobro-de-dietas/amp/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          354
+        ],
+        "description": "Rubén Cruz Orive (Caso Tarjetas black, condenado): Consejero general de Caja Madrid elegido por la Asamblea de Madrid (grupo IU, 15-jul-1999) y después designado por el Ayuntamiento de Madrid (2007-2010). Tarjetas black: gastó 233.763 € (2003-2011); 2 años y 6 meses por apropiación indebida (AN, 23-feb-2017); firme (Supremo, 3-oct-2018).",
+        "sourceUrls": [
+          "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+          "https://www.asambleamadrid.es/static/doc/publicaciones/BOAM_5_00001.pdf",
+          "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+          "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          355
+        ],
+        "description": "Javier Aríztegui (Caso Bankia, sobreseido): Salida a bolsa de Bankia: imputado con la cúpula del Banco de España (feb-2017), fue suspendido temporalmente de sus funciones en el BCE. El juez Andreu acordó el sobreseimiento (11-may-2017) y la Sala de lo Penal de la AN lo ratificó (15-sep-2017).",
+        "sourceUrls": [
+          "https://www.elindependiente.com/economia/2017/02/21/restoy-en-el-punto-de-mira-del-banco-de-basilea-por-su-imputacion-en-bankia/amp/",
+          "https://www.eldiario.es/economia/audiencia-nacional-bankia-espana-cnmv_1_3195632.amp.html",
+          "https://es.ara.cat/misc/bankia-al-banco-espana-cnmv_1_1355471.html",
+          "https://www.bolsamania.com/noticias/economia/caso-bankia-ariztegui-subgobernador-movia-hilos-banco-espana--3882649.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          356
+        ],
+        "description": "Antonio Gil-Terrón Puchades (Caso dietas de la CAM, condenado): Consejero general de la CAM designado por el Ayuntamiento de Valencia; vicepresidente y presidente de la Comisión de Retribuciones. Dietas de Tinser Cartera: 1 año y 6 meses por apropiación indebida (Audiencia de Alicante, 20-nov-2018); el Supremo la rebajó a 1 año y multa (8-abr-2021, firme).",
+        "sourceUrls": [
+          "https://www.cnmv.es/webservices/verdocumento/ver?e=iEHEn5yCrgY3tc6tYz5Df+VgAKlEPHtHjAMVrNLkv8QDAeVNxCRAwLPil3Xzyzk3",
+          "https://ddd.uab.cat/pub/infanu/47889/iaCAMa2009ispa.pdf",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-a-directivos-de-la-Caja-de-Ahorros-del-Mediterraneo-por-apropiacion-indebida--aunque-modifica-las-penas",
+          "https://officialpress.es/condenado-a-dos-anos-y-medio-de-prision-al-exdirector-de-la-cam-y-a-9-meses-el-expresidente-por-el-cobro-de-dietas/amp/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          357
+        ],
+        "description": "Juan Ramón Avilés Olmos (Caso dietas de Tenedora de Inversiones (CAM), absuelto): Consejero general de la CAM designado por el Ayuntamiento de Murcia y presidente de su Comisión de Control. Juzgado en la AN (feb-2014) por las dietas de Tenedora de Inversiones con López Abad; absuelto de apropiación indebida y administración desleal en la repetición del juicio (dic-2015).",
+        "sourceUrls": [
+          "https://www.cnmv.es/webservices/verdocumento/ver?e=iEHEn5yCrgY3tc6tYz5Df+VgAKlEPHtHjAMVrNLkv8QDAeVNxCRAwLPil3Xzyzk3",
+          "https://valenciaplaza.com/valenciaplaza/la-audiencia-nacional-vuelve-a-absolver-a-lopez-abad-y-a-aviles-por-las-dietas-de-la-cam",
+          "https://www.vozpopuli.com/espana/cam-lopez_abad-juicios_0_671932821.html",
+          "https://alicanteplaza.es/alicanteplaza/el-supremo-confirma-la-absolucion-de-los-exdirectivos-de-cam-por-las-dietas"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          358
+        ],
+        "description": "Fernando Serrano Antón (Caso Tarjetas black, condenado): Consejero general de Caja Madrid designado por el Ayuntamiento de Madrid; presidió la Comisión de Control desde 2009. Tarjetas black: gastó 78.592 € (2003-2010); 8 meses y multa por apropiación indebida, con atenuante de reparación (Supremo, 3-oct-2018, firme).",
+        "sourceUrls": [
+          "https://www.cnmv.es/WebServices/VerDocumento/Ver?e=gMQK30b+%2FyZ4BjWtp2zqWOu4JhaCeOKNHh92FG+KBrIDAeVNxCRAwLPil3Xzyzk3",
+          "https://www.cnmv.es/WebServices/VerDocumento/Ver?e=iEHEn5yCrgY3tc6tYz5Dfwm1US83Nhfct5waLY3aimwDAeVNxCRAwLPil3Xzyzk3",
+          "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+          "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          359
+        ],
+        "description": "Alberto Recarte García-Andrade (Caso Tarjetas black, condenado): Economista, consejero general de Caja Madrid designado por el Ayuntamiento de Madrid. Tarjetas black: gastó 139.878 € (2003-2010); 10 meses y multa por apropiación indebida (Supremo, 3-oct-2018, firme).",
+        "sourceUrls": [
+          "https://www.cnmv.es/WebServices/VerDocumento/Ver?e=gMQK30b+%2FyZ4BjWtp2zqWOu4JhaCeOKNHh92FG+KBrIDAeVNxCRAwLPil3Xzyzk3",
+          "https://www.cnmv.es/WebServices/VerDocumento/Ver?e=iEHEn5yCrgY3tc6tYz5Dfwm1US83Nhfct5waLY3aimwDAeVNxCRAwLPil3Xzyzk3",
+          "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+          "https://www.elindependiente.com/economia/2018/10/03/quien-es-quien-en-el-caso-de-las-tarjetas-black/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          213
+        ],
+        "description": "José Luis Olivas: se anota su fallecimiento (2025). Ex-presidente de la Generalitat Valenciana; fallecido en 2025. Erial: acusado de cohecho, absuelto por la Audiencia de Valencia (15-oct-2024). Bankia (salida a bolsa): absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
+        "sourceUrls": [
+          "https://www.vozpopuli.com/espana/comunidad-valenciana/muere-jose-luis-olivas-expresidente-de-la-generalitat-valenciana-a-los-73-anos.html"
+        ]
+      },
+      {
+        "kind": "eliminado",
+        "ids": [],
+        "description": "Juan José Azcona (Caso Tarjetas black): se retira. Era consejero de Caja Madrid a propuesta de CCOO, sin cargo público ni de partido ni designación de un gobierno o parlamento; con la regla de cajas queda fuera, igual que Baquero, Bedia y el resto de consejeros sindicales.",
+        "rationale": "Decisión del propietario (2-dic-2026) al aplicar la regla de cajas a los registros existentes."
+      },
+      {
+        "kind": "eliminado",
+        "ids": [],
+        "description": "José María de la Riva Ámez (Caso Tarjetas black): se retira. Era vocal de Caja Madrid por el sector de impositores; sus cargos (concejal del PSOE en Madrid hasta 1999, Comité Federal hasta 2001) son anteriores a los hechos (2003-2012), y la militancia sin cargo no basta. Mismo criterio que el resto de consejeros por impositores.",
+        "rationale": "Decisión del propietario (2-dic-2026) al aplicar la regla de cajas a los registros existentes."
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          202
+        ],
+        "description": "Miguel Blesa: pasa de 'entorno' a 'institucional': la Asamblea de Madrid lo designó consejero general de Caja Madrid (BOAM, 22-jul-1999). Se anota su fallecimiento (2017) en el título.",
+        "sourceUrls": [
+          "https://www.asambleamadrid.es/static/doc/publicaciones/BOAM_5_00001.pdf"
+        ]
+      }
+    ],
+    "notAdded": [
+      {
+        "who": "UDC (persona jurídica)",
+        "cause": "Caso Pallerols",
+        "reason": "Partido como persona jurídica (pagó 388.000 € para evitar el juicio): no es un sospechoso persona."
+      },
+      {
+        "who": "Fidel Pallerols (pieza fiscal, TS 2015)",
+        "cause": "Caso Pallerols",
+        "reason": "Condena de 18 meses por dos delitos fiscales confirmada por el Supremo en 2015: pieza tributaria propia, no la causa de las subvenciones; se cita en el resumen, no se añade como causa."
+      },
+      {
+        "who": "CDC / PDeCAT (persona jurídica)",
+        "cause": "Caso 3%",
+        "reason": "Partido como persona jurídica: no es un sospechoso persona (mismo criterio que el lote nacional)."
+      },
+      {
+        "who": "Josep Pujol Ferrusola",
+        "cause": "Caso Pujol",
+        "reason": "Pendiente de verificar: condenado el 30-nov-2026 por delito fiscal, pero la pena sigue en conflicto (eldebate: 2 años y 8 meses; infobae, fetched: 2 años por el ejercicio 2010 y multa de 253.770 €). Mismo criterio que el notAdded del 1-dic-2026."
+      },
+      {
+        "who": "Luis Delso",
+        "cause": "Caso Pujol",
+        "reason": "Pendiente de verificar: la prensa cifra 1 año y 9 meses; no confirmado por segunda fuente ni página fetched. Se mantiene el notAdded del 1-dic-2026."
+      },
+      {
+        "who": "Empresarios acusados en el juicio de la familia Pujol (unos 8, sin identificar)",
+        "cause": "Caso Pujol",
+        "reason": "Pendiente de verificar: infobae (fetched) dice que quedan absueltos de blanqueo y varios de falsedad, sin nombres ni papel. Privados juzgados en la pieza principal: se añadirían como absueltos una vez identificados."
+      },
+      {
+        "who": "Josep Tous",
+        "cause": "Caso ITV",
+        "reason": "Pendiente de verificar: la pena consta (eldiario 24-jul-2018, fetched: 5 meses sustituibles por 22.500 €), pero no los delitos de condena por persona; consultar la calificación (elnacional.cat PDF) antes de añadir. Exnúmero dos de la Diputación de Barcelona y excargo de CDC, sin fechas."
+      },
+      {
+        "who": "Sergi Alsina",
+        "cause": "Caso ITV",
+        "reason": "Pendiente de verificar: 2 años por conformidad (eldiario, elindependiente), pero sin delitos de condena por persona."
+      },
+      {
+        "who": "Anna Vidal",
+        "cause": "Caso ITV",
+        "reason": "Pendiente de verificar: prisión sustituible por 83.210 € (eldiario, fetched); 15 meses solo en un snippet (Menorca.info); delitos de condena por persona no constan."
+      },
+      {
+        "who": "Josep Fontdevila, Jordi Huguet, Jordi Sala",
+        "cause": "Caso Adigsa",
+        "reason": "Pendiente de verificar: procesados y a juicio en may-2017 (Público, fetched), con un pacto propuesto de 1a9m por malversación, prevaricación y falsedad; no se encontró la sentencia ni si el pacto se cerró. Guardarlos como procesados probablemente sería erróneo. Delitos de Huguet y Sala sin verificar."
+      },
+      {
+        "who": "Ferran Falcó",
+        "cause": "Caso Adigsa",
+        "reason": "Pendiente de verificar: el TSJC archivó para él en 2013 (Público 2017, fetched) pero no constan los delitos imputados; sin al menos un delito de CRIMES no se puede guardar. Sin militancia documentada a la fecha de los hechos."
+      },
+      {
+        "who": "José María Penin, Angel Egido, Jordi Honrubia, José Antonio Salguero",
+        "cause": "Caso Adigsa",
+        "reason": "Pendiente de verificar: privados con petición fiscal en 2017; desenlace sin verificar (Salguero: 2 años según snippet de Nació Digital)."
+      },
+      {
+        "who": "Joan Cogul",
+        "cause": "Caso Consorci de Turisme de Catalunya",
+        "reason": "Pendiente de verificar: una sola fuente (Hosteltur, 2001) sobre la personación del Estado; ni delitos ni desenlace posterior."
+      },
+      {
+        "who": "Senén Florensa",
+        "cause": "Caso Acción Exterior",
+        "reason": "Pendiente de verificar: amnistiado con Homs en jul-2024 (Diari de Tarragona, eldiario) pero cargo en los hechos no verificado."
+      },
+      {
+        "who": "Otros 15 acusados de la pieza Infraestructuras (GISA)",
+        "cause": "Caso 3%",
+        "reason": "Pendiente de verificar: 17 acusados según Demócrata; solo Quer y Rossell identificados."
+      },
+      {
+        "who": "Rosa Garicano",
+        "cause": "Caso Palau de la Música",
+        "reason": "Pendiente de verificar: imputada según discovery; no aparece en las fuentes fetched."
+      },
+      {
+        "who": "Isidre Masalles",
+        "cause": "Caso ITV",
+        "reason": "Pendiente de verificar: sin ninguna fuente."
+      },
+      {
+        "who": "Bartomeu Muñoz",
+        "cause": "Caso Pretoria",
+        "reason": "Causa municipal (Santa Coloma, hechos 2002-2009); sin escaño ni cargo autonómico/estatal durante los hechos."
+      },
+      {
+        "who": "Macià Alavedra",
+        "cause": "Caso Pretoria",
+        "reason": "Exconseller hasta 1997; no consta escaño ni cargo en 2002-2009. Cargo anterior no cuenta (concurrencia)."
+      },
+      {
+        "who": "Lluís Prenafeta",
+        "cause": "Caso Pretoria",
+        "reason": "Cargo en la Generalitat en los años 80; sin cargo en los hechos. Causa municipal."
+      },
+      {
+        "who": "Luis Andrés García Sáez",
+        "cause": "Caso Pretoria",
+        "reason": "Diputado 1980-1988, anterior a los hechos; causa municipal sin concurrencia."
+      },
+      {
+        "who": "Manuel Dobarco",
+        "cause": "Caso Pretoria",
+        "reason": "Concejal; causa municipal sin concurrencia."
+      },
+      {
+        "who": "otros 6 condenados (privados/testaferros)",
+        "cause": "Caso Pretoria",
+        "reason": "Causa fuera de alcance (municipal, sin concurrencia)."
+      },
+      {
+        "who": "Fèlix Alonso",
+        "cause": "Caso Altafulla",
+        "reason": "Hechos como alcalde (2013-2019); escaño en el Congreso desde 2023, posterior."
+      },
+      {
+        "who": "Joan Ignasi Elena",
+        "cause": "Caso Altafulla",
+        "reason": "Sin cargo 2014-2021; conseller desde 2021, posterior a los hechos (2017-2019)."
+      },
+      {
+        "who": "Joan Herrera",
+        "cause": "Caso Altafulla",
+        "reason": "Escaño en el Parlament hasta jul-2015, anterior a los contratos de Sinergia (2017-2019)."
+      },
+      {
+        "who": "Salvador Milà",
+        "cause": "Caso Altafulla",
+        "reason": "Abogado privado; causa municipal sin concurrencia."
+      },
+      {
+        "who": "Eduard Rivas",
+        "cause": "Caso Esparreguera / FIL",
+        "reason": "Hechos como alcalde (2022-2024); jefe de gabinete de Illa desde ago-2024, cargo posterior."
+      },
+      {
+        "who": "Lluís Puig",
+        "cause": "Caso Sijena",
+        "reason": "Solo desobediencia; fuera de CRIMES. Absuelto 12-mar-2025. Sigue en el dataset (id 100) por Caso procés."
+      },
+      {
+        "who": "Santi Vila",
+        "cause": "Caso Sijena",
+        "reason": "Desobediencia y usurpación de atribuciones; fuera de CRIMES."
+      },
+      {
+        "who": "David Madí",
+        "cause": "Caso Volhov",
+        "reason": "Actor privado; línea archivada, nunca juzgado en pieza principal."
+      },
+      {
+        "who": "Xavier Vendrell",
+        "cause": "Caso Volhov (Villa Bugatti)",
+        "reason": "Pieza archivada (dic-2024); sin cargo público en los hechos."
+      },
+      {
+        "who": "Joan Perarnau",
+        "cause": "Caso Clotilde",
+        "reason": "Periférico; estado no verificado."
+      },
+      {
+        "who": "Xavier Crespo",
+        "cause": "Caso Clotilde",
+        "reason": "Pendiente de verificar: condena TSJC (9,5 años inhabilitación, 450.000 €) solo en un PDF de ACN mal decodificado, fecha (oct/nov-2015) incierta; fechas de su escaño en el Parlament frente a los hechos (2006-2011) sin verificar; recurso al TS desconocido."
+      },
+      {
+        "who": "Josep Valls",
+        "cause": "Caso Clotilde",
+        "reason": "Pendiente de verificar: misma fuente única; causa entra solo si se confirma la concurrencia de Crespo."
+      },
+      {
+        "who": "Andrei Petrov",
+        "cause": "Caso Clotilde",
+        "reason": "Pendiente de verificar: misma fuente única; depende de la concurrencia de Crespo."
+      },
+      {
+        "who": "Gerard Figueras",
+        "cause": "Caso Consell Esportiu de L'Hospitalet",
+        "reason": "Pendiente de verificar: investigado (detenido nov-2020) por malversación, prevaricación y tráfico de influencias; estado actual desconocido. Ara (12-jul-2022) solo cita como acusados restantes a Alcázar y Plaza."
+      },
+      {
+        "who": "Núria Marín",
+        "cause": "Caso Consell Esportiu de L'Hospitalet",
+        "reason": "Pendiente de verificar: Archivo provisional verificado (Juzgado nº 2 L'Hospitalet, 12-jul-2022; Ara y 3Cat); PSC (vicepresidenta). Se retiene hasta confirmar el estado de Figueras, que es quien vincula la causa a la Generalitat."
+      },
+      {
+        "who": "Maite Fandos",
+        "cause": "Caso Consell Esportiu de L'Hospitalet / Voloh",
+        "reason": "Pendiente de verificar: detención (nov-2020) solo en el archivo de descubrimiento; sin cargos ni estado. Concejala municipal."
+      },
+      {
+        "who": "Josep Prat",
+        "cause": "Caso Innova",
+        "reason": "Pendiente de verificar: Ver ownerDecisions: Innova es municipal; la concurrencia depende de las fechas de su presidencia del ICS."
+      },
+      {
+        "who": "Lluís Miquel Pérez",
+        "cause": "Caso Innova",
+        "reason": "Pendiente de verificar: Depende de la decisión sobre Innova."
+      },
+      {
+        "who": "Carles Manté",
+        "cause": "Caso Innova",
+        "reason": "Pendiente de verificar: Dejó el CatSalut el 27-dic-2006, antes de sus contratos (2007); entra solo como privado si la causa entra."
+      },
+      {
+        "who": "Jorge Batesteza",
+        "cause": "Caso Innova",
+        "reason": "Pendiente de verificar: Cesó en el CatSalut el 31-may-2007, antes de sus contratos; entra solo como privado si la causa entra."
+      },
+      {
+        "who": "Natalia Torrell, Ester Ventura, José Vicente Gómez, Sergi Luqui",
+        "cause": "Caso Innova",
+        "reason": "Pendiente de verificar: Directivos de Innova y representante de la UTE; dependen de la decisión sobre Innova."
+      },
+      {
+        "who": "José Ignacio Cuervo",
+        "cause": "Caso Sant Pau",
+        "reason": "Pendiente de verificar: condena (10 meses vs 1 año) sin fecha ni tribunal; naturaleza del ente (fundación con la Generalitat en el patronato) sin evidencia citada."
+      },
+      {
+        "who": "Jordi Varela",
+        "cause": "Caso Sant Pau",
+        "reason": "Pendiente de verificar: multa 10.800 € sin delito ni fecha."
+      },
+      {
+        "who": "Josep Prat",
+        "cause": "Caso Sant Pau",
+        "reason": "Pendiente de verificar: imputación de 2013 sin cita."
+      },
+      {
+        "who": "Mercè Cruells, Josep Antoni Grau, Ricard Gutiérrez, Felipe Carbajo, Jordi Bachs, Joaquim Esperalba",
+        "cause": "Caso Sant Pau",
+        "reason": "Pendiente de verificar: sobreseimiento de oct-2013 solo en resumen de búsqueda."
+      },
+      {
+        "who": "Josep Lluís Alay",
+        "cause": "Caso Volhov",
+        "reason": "Pendiente de verificar: investigado (Ara 5-dic-2024) pero sin cargos concretos; no consta el limbo de malversación ni el estado tras el sobreseimiento de la línea rusa."
+      },
+      {
+        "who": "Francesc de Dalmases",
+        "cause": "Caso Volhov",
+        "reason": "Pendiente de verificar: sin fase judicial ni cargos verificados."
+      },
+      {
+        "who": "Marc Ramentol",
+        "cause": "Caso vacunación covid a policías y guardias civiles",
+        "reason": "Pendiente de verificar: Absuelto (Ara 5-oct-2026) pero cargo en Salut no establecido."
+      },
+      {
+        "who": "Xavier Rodríguez Guasch",
+        "cause": "Caso vacunación covid a policías y guardias civiles",
+        "reason": "Pendiente de verificar: Acusación retirada y absuelto (Ara); cargo no establecido."
+      },
+      {
+        "who": "María Victoria Pinilla",
+        "cause": "Caso La Muela (Operación Molinos)",
+        "reason": "Alcaldesa: causa municipal; sin cargo regional o nacional en los hechos."
+      },
+      {
+        "who": "Carmelo Aured",
+        "cause": "Caso La Muela (Operación Molinos)",
+        "reason": "Exalcalde, municipal; estado procesal no hallado."
+      },
+      {
+        "who": "Antonio Arrufat Gascón",
+        "cause": "Caso Jamón de Teruel",
+        "reason": "Imputado como presidente de la Diputación de Teruel (plenos 2010–2011); delegado del Gobierno de Aragón solo después de los hechos; además, sobreseimiento parcial por la Audiencia de Teruel."
+      },
+      {
+        "who": "Francisco Abril Galve",
+        "cause": "Caso Jamón de Teruel",
+        "reason": "Diputado provincial; sin cargo regional; sobreseimiento parcial."
+      },
+      {
+        "who": "3 cargos del CRDO y técnicos de la DPT",
+        "cause": "Caso Jamón de Teruel",
+        "reason": "Diputación/consejo regulador sin cargo regional; periféricos."
+      },
+      {
+        "who": "dos vendedores",
+        "cause": "Causa mascarillas Gobierno de Aragón (2020)",
+        "reason": "Ningún cargo público investigado; actores privados no juzgados."
+      },
+      {
+        "who": "Carlos Vidaurre Oraven",
+        "cause": "Caso Sendaviva",
+        "reason": "Privado solo investigado, sin cargo público investigado confirmado (Arasti y Alzórriz: querellas)."
+      },
+      {
+        "who": "Antxon Alonso",
+        "cause": "Caso Belate",
+        "reason": "Sin estado judicial en esta causa ni cargo navarro investigado."
+      },
+      {
+        "who": "Santiago Cervera",
+        "cause": "Caso Santiago Cervera",
+        "reason": "Amenazas/chantaje a la CAN: delito fuera de CRIMES; absuelto 2015."
+      },
+      {
+        "who": "Enrique Goñi",
+        "cause": "Caso dietas de Caja Navarra",
+        "reason": "Director de la caja, sin cargo público ni nombramiento de un gobierno o parlamento."
+      },
+      {
+        "who": "Fernando Izaguirre García",
+        "cause": "Caso DYA Bizkaia",
+        "reason": "DYA es asociación privada; cargo en el Gobierno Vasco posterior a los hechos; apropiación indebida privada."
+      },
+      {
+        "who": "Juan Diego Gallardo",
+        "cause": "Caso DYA Bizkaia",
+        "reason": "Privado en causa no pública."
+      },
+      {
+        "who": "seis promotores",
+        "cause": "Caso Hiriko",
+        "reason": "Sin cargo público imputado; delitos no confirmados."
+      },
+      {
+        "who": "Zugasti, Azurmendi, García, Armenteros, Vacas",
+        "cause": "Caso Bidegi",
+        "reason": "Querella sobre sociedad foral; sin cargo regional; sin imputación confirmada."
+      },
+      {
+        "who": "José Ignacio Asensio",
+        "cause": "Caso Zubieta (GHK)",
+        "reason": "Diputado foral y consorcio foral sin el Gobierno Vasco; sin cargo regional en los hechos."
+      },
+      {
+        "who": "Nagore Peñalva Bengoa",
+        "cause": "Caso Zubieta (GHK)",
+        "reason": "Directora técnica de consorcio foral; concurrencia no se cumple."
+      },
+      {
+        "who": "Jon Uriarte",
+        "cause": "Caso Lanbide (RGI)",
+        "reason": "Querella; no imputado."
+      },
+      {
+        "who": "Aitor Zulueta",
+        "cause": "Caso Vascontainer",
+        "reason": "Empresa privada; investigación no confirmada; cargo GV posterior."
+      },
+      {
+        "who": "Joan Villadelprat, Mark Payne, Julián Sánchez",
+        "cause": "Caso Epsilon",
+        "reason": "Insolvencia/administración desleal: fuera de CRIMES; privados."
+      },
+      {
+        "who": "funcionario foral (sin nombre)",
+        "cause": "Caso venta de datos tributarios (Hacienda foral de Bizkaia)",
+        "reason": "Funcionario foral; sin cargo regional; nombre no confirmado."
+      },
+      {
+        "who": "José Ricardo García Becerril",
+        "cause": "Caso Plaza / Caso Codesport",
+        "reason": "Pendiente de verificar: condenado por conformidad en Caso Plaza (10-may-2019) pero pena no publicada (solo Izquierda Diario: 2 años y 1 día). Absuelto en Codesport por el Supremo (2017). Añadir cuando se obtenga la pena (anexo I de la sentencia)."
+      },
+      {
+        "who": "restantes condenados por conformidad (≈15)",
+        "cause": "Caso Plaza",
+        "reason": "Pendiente de verificar: no nombrados en la nota de prensa."
+      },
+      {
+        "who": "García Becerril, Escó, vendedor",
+        "cause": "Caso Kartódromo de Zaragoza",
+        "reason": "Pendiente de verificar: auto de juicio oral solo por resumen, sin fecha ni resultado."
+      },
+      {
+        "who": "Silvio Dellepiane P. R.; Enrique M. B.",
+        "cause": "Caso SARGA",
+        "reason": "Pendiente de verificar: identidad solo por iniciales. Titularidad de SARGA no comprobada (irrelevante mientras siga retenido)."
+      },
+      {
+        "who": "Rodolfo Aínsa Escartín",
+        "cause": "Caso La Muela (Operación Molinos)",
+        "reason": "Pendiente de verificar: imputación 2009 solo por paráfrasis; escaño en el Senado (2004–2008) solo por Wikipedia, periodo de los hechos no fijado; resultado procesal no hallado. Falleció en 2021."
+      },
+      {
+        "who": "Roberto y Eduardo Pérez Águeda, María de la Concepción Ortiz Fuerte, Marcos López Domingo",
+        "cause": "Caso Forestalia / Caso Leire Díez",
+        "reason": "Pendiente de verificar: imputados por Pedraz (29-jun-2026) en una sola fuente, sin delitos. Samper ya es id 178."
+      },
+      {
+        "who": "Pilar Irigoien (ex-directora de Sodena) y otros 4 investigados",
+        "cause": "Caso Davalor",
+        "reason": "Pendiente de verificar: no perfilados; directiva de empresa pública regional, entraría con el mismo estado (archivo)."
+      },
+      {
+        "who": "Gurutz Larrañaga",
+        "cause": "Caso De Miguel",
+        "reason": "Pendiente de verificar: absuelto en 2019 (orain), pero delitos imputados no obtenidos."
+      },
+      {
+        "who": "Iñaki San Juan",
+        "cause": "Caso De Miguel",
+        "reason": "Pendiente de verificar: condenado a 5a3m (2019), Supremo 2023 parcial; delitos no obtenidos. Exconcejal de Leioa: entraría como actor privado de la pieza principal, no como cargo."
+      },
+      {
+        "who": "Julián Sánchez Alegría",
+        "cause": "Caso De Miguel",
+        "reason": "Pendiente de verificar: expresidente de Parques Tecnológicos (empresa pública vasca); absuelto según un resumen de búsqueda; no perfilado."
+      },
+      {
+        "who": "otros ~20 acusados (Montes, Echaburu, Arriola, etc.)",
+        "cause": "Caso De Miguel",
+        "reason": "Pendiente de verificar: no perfilados; cargos y penas desconocidos."
+      },
+      {
+        "who": "Elorriaga (José Ramón / Rafael)",
+        "cause": "Caso Margüello",
+        "reason": "Pendiente de verificar: nombre de pila en conflicto entre fuentes; condena de 9 años de inhabilitación por prevaricación verificada para 'Rafael Elorriaga, ex director de Sanidad en Vizcaya' (El Independiente)."
+      },
+      {
+        "who": "exjefe de Cirugía Plástica del Hospital Donostia y opositora",
+        "cause": "Caso OPE Osakidetza",
+        "reason": "Pendiente de verificar: nombres no obtenidos; absolución nov-2026 solo por titular. Revelación de secretos de un empleado público sí está en CRIMES."
+      },
+      {
+        "who": "Xabier Galdós, Carlos Luengo, Idoia de la Vega",
+        "cause": "Caso Zaldibar",
+        "reason": "Pendiente de verificar: técnicos del Gobierno Vasco investigados (2022) en una fuente; estado posterior a 2023 desconocido; prevaricación ambiental contaría como prevaricación."
+      },
+      {
+        "who": "Antonio Aragón",
+        "cause": "Caso Urralburu",
+        "reason": "Pendiente de verificar: la pena que fijó el Supremo (28-mar-2001) difiere entre fuentes (3 años y 8 meses o 4 años) y no consta en el texto leído de la STS."
+      },
+      {
+        "who": "Yolanda Barcina",
+        "cause": "Caso dietas de Caja Navarra",
+        "reason": "Ningún tribunal abrió causa contra ella: el Supremo rechazó investigarla y archivó el 24-jul-2013."
+      },
+      {
+        "who": "Martín Sevilla Jiménez",
+        "cause": "Caso dietas de la CAM",
+        "reason": "Condenado; consejero por impositores, sin cargo público ni designación de gobierno o parlamento."
+      },
+      {
+        "who": "Roberto López Abad",
+        "cause": "Caso dietas de la CAM",
+        "reason": "Director general (personal de la caja), sin cargo público."
+      },
+      {
+        "who": "Juan Gómez Castañeda; Francisco José Moure Bourio; Santiago Javier Sánchez Carlos",
+        "cause": "Caso Tarjetas black",
+        "reason": "Solo 'propuestos' por IU, PP o PSOE sin institución designante documentada; ninguno con cargo público o de partido en los hechos (Sánchez Carlos: vocal vecino de distrito y nº 111 de la lista del PSOE en 2003, no electo)."
+      },
+      {
+        "who": "Usuarios de tarjetas designados por sindicatos, patronal, entidades o PP sin cargo (18): Baquero, Bedia, Benito, Rey de Viñas, Moreno Flores, Martín Pascual, Abejón, Torres Posada, Martínez Castro, Arturo Fernández, López Madrid, Díaz Ferrán, Fernández Yruegas, Blasco Bosqued, Cafranga, Navasqüés, Iranzo",
+        "cause": "Caso Tarjetas black",
+        "reason": "Usuarios periféricos sin cargo público, de partido ni designación de gobierno o parlamento (precedente Tarjetas black)."
+      },
+      {
+        "who": "Directivos de Caja Madrid/Bankia (11): Morado, Ferraz, Amat, Pérez Claver, De la Torre, Astorqui, Contreras, Martínez Martínez, Vela, Gabarda, Martínez Vilches",
+        "cause": "Caso Tarjetas black",
+        "reason": "Personal de la caja, sin cargo."
+      },
+      {
+        "who": "Antonio Tirado Jiménez; Remigio Pellicer Segarra",
+        "cause": "Caso Bankia",
+        "reason": "Absueltos; solo 'a propuesta del PP' / 'del PSPV' en Bancaja, sin institución designante ni cargo en los hechos (Tirado fue alcalde hasta 1987)."
+      },
+      {
+        "who": "Resto de acusados sin cargo (14): Soria, Ibáñez, Mora, Bedia, Baquero, De la Riva (id 230, sector impositores), Suárez del Toro, Ros, Ferrando, Villanueva, Durá, Celma, Arturo Fernández, López Madrid",
+        "cause": "Caso Bankia",
+        "reason": "Absueltos; personal, independientes, auditor, o designados por impositores, sindicatos o patronal, sin cargo en 2010-2012. De la Riva ya consta por Tarjetas black; no se le añade Bankia."
+      },
+      {
+        "who": "Adolf Todó y 39 consejeros no identificados",
+        "cause": "Caso sueldos de CatalunyaCaixa",
+        "reason": "Todó, director general (personal); los 39 sin nombre ni grupo designante. Todos absueltos (12-feb-2019) de administración desleal, fuera del catálogo."
+      },
+      {
+        "who": "Ricard Pagès; Manuel Troyano; Joan Caellas; Santiago José Abella; Jaume Jorba",
+        "cause": "Caso pensiones de Caixa Penedès",
+        "reason": "Personal de la caja; condena por administración desleal, fuera del catálogo."
+      },
+      {
+        "who": "Julio Fernández Gayoso; José Luis Pego; Gregorio Gorriarán; Óscar Rodríguez Estrada; Ricardo Pradas",
+        "cause": "Caso indemnizaciones de Novacaixagalicia",
+        "reason": "Gayoso, consejero por impositores; el resto, personal o asesor. Ninguno con cargo ni designación de gobierno o parlamento: la causa no califica."
+      },
+      {
+        "who": "Fernández Gayoso, Pego, Gorriarán, González Mera y promotores",
+        "cause": "Caixanova — Rivas-Vaciamadrid y Promalar",
+        "reason": "Absueltos; personal y particulares; administración desleal fuera del catálogo."
+      },
+      {
+        "who": "Juan Pedro Hernández Moltó; Ildefonso Ortega",
+        "cause": "Caja Castilla-La Mancha — cuentas 2008",
+        "reason": "Condena solo por falsedad contable (art. 290), fuera del catálogo; Moltó sin cargo ni puesto en el PSOE en 2008-2009."
+      },
+      {
+        "who": "Roberto López Abad",
+        "cause": "CAM — Tenedora de Inversiones",
+        "reason": "Personal; absuelto."
+      },
+      {
+        "who": "Modesto Crespo; María Dolores Amorós; Teófilo Sogorb y otros directivos",
+        "cause": "CAM — falsedad de cuentas 2010-2011",
+        "reason": "Falsedad contable (arts. 290 y 282 bis), fuera del catálogo; Crespo absuelto; el resto, personal."
+      },
+      {
+        "who": "Roberto López Abad; Daniel Gil; Juan Ferri; Salvador Baldó",
+        "cause": "CAM — Caribe/Valfensal",
+        "reason": "Personal y empresarios; ningún cargo público en la causa."
+      },
+      {
+        "who": "José Luis Olivas (id 213); Domingo Parra y otros 10",
+        "cause": "Banco de Valencia — cuentas 2009-2010",
+        "reason": "Absueltos (14-ene-2025) de falsedad en cuentas (art. 290), fuera del catálogo."
+      },
+      {
+        "who": "Consejeros presentes el 17-jul-2012",
+        "cause": "Caja Segovia — préstamo BFA (2012)",
+        "reason": "Solo delito societario, fuera del catálogo."
+      },
+      {
+        "who": "Caja España (Martínez Maillo y consejo), Caja Duero/España preferentes, Sa Nostra, CAI, Unicaja/Medel, Caixa Laietana, Banca Cívica, CajaSur",
+        "cause": "Otras cajas (barrido)",
+        "reason": "Sin causa penal con cargo de calificación: solo administración desleal prescrita (Caja España), personal o directivos, querellas archivadas o sanciones administrativas (CajaSur)."
+      },
+      {
+        "who": "Agustín González González",
+        "cause": "Caso Bankia",
+        "reason": "Absuelto; su cargo y su asiento venían de El Barco de Ávila y de la Diputación de Ávila: ni capital de provincia ni gobierno regional."
+      },
+      {
+        "who": "Jorge Rábago Juan-Aracil",
+        "cause": "Caso Tarjetas black",
+        "reason": "Pendiente de verificar: elegido por la Asamblea de Madrid en jun-2004, pero sus hechos son de 2010-2011 y no consta que esa designación siguiera vigente; su puesto en el PP solo en El Salto y sin fecha."
+      },
+      {
+        "who": "Alejandro Couceiro; Mercedes Rojo; Antonio Cámara Eguinoa",
+        "cause": "Caso Tarjetas black",
+        "reason": "Pendiente de verificar: posibles cargos públicos (dirección de Economía de la Comunidad de Madrid, asesora de Aguirre, secretario de Aznar) sin fechas que los sitúen en 2003-2012; fuentes contradictorias sobre Couceiro."
+      },
+      {
+        "who": "15 absueltos inferidos (incl. Armando Sala, Natalia Caballé, Jesús Navarro Alberola, del grupo de la Generalitat)",
+        "cause": "Caso dietas de la CAM",
+        "reason": "Pendiente de verificar: la lista de absueltos solo se deduce del recuento; ninguna sentencia los nombra salvo Sala y Navarro. Si se confirma, los tres del grupo de la Generalitat califican como absueltos."
+      },
+      {
+        "who": "José Rafael García-Fuster; José Manuel Serra Peris",
+        "cause": "Caso Bankia",
+        "reason": "Pendiente de verificar: consejeros de BFA designados por Bancaja sin grupo designante conocido; sus cargos públicos son anteriores a los hechos."
+      },
+      {
+        "who": "Narcís Serra",
+        "cause": "Caso sueldos de CatalunyaCaixa",
+        "reason": "Pendiente de verificar: presidente no ejecutivo 2005-2010; no consta quién le designó ni cargo o puesto en el PSC en 2010. Absuelto (12-feb-2019), acusado de administración desleal (fuera del catálogo); apropiación indebida solo alegada."
+      },
+      {
+        "who": "Atilano Soto Rábanos; Manuel Agudíez; Javier Santamaría; Juan José Sanz Vitorio; Elena García Gil",
+        "cause": "Caso prejubilaciones de Caja Segovia",
+        "reason": "Pendiente de verificar: los seis juzgados y absueltos (2019) solo por iniciales; no consta si Sanz Vitorio era procurador en 2010 ni si fue juzgado; designación de los consejeros desconocida."
+      },
+      {
+        "who": "José Luis Olivas (id 213)",
+        "cause": "Bancaja — Grand Coral (México)",
+        "reason": "Pendiente de verificar: procesado por apropiación indebida (2018), pero sin cargo ni designación de gobierno o parlamento acreditada como presidente de Bancaja; desenlace del juicio desconocido; falleció en 2025."
+      },
+      {
+        "who": "Mauro Varela; Salvador Fernández Moreda; Pilar Cibrán; Alfonso Zulueta",
+        "cause": "Caso indemnizaciones de Novacaixagalicia",
+        "reason": "Pendiente de verificar: sobreseídos (13-feb-2014); el dossier no documenta su cargo ni su designación en 2010."
+      },
+      {
+        "who": "José Forner Verdú",
+        "cause": "Caso dietas de la CAM",
+        "reason": "Pendiente de verificar: condenado (1 año, firme), consejero por el grupo Corporaciones Municipales; no consta qué ayuntamiento lo designó (solo cuentan las capitales de provincia)."
+      },
+      {
+        "who": "Aniceto Benito",
+        "cause": "Caso dietas de la CAM",
+        "reason": "Pendiente de verificar: designado por el Ayuntamiento de Alicante (CNMV 2007), pero su absolución solo se deduce del recuento."
+      },
+      {
+        "who": "Juan José Azcona; José María de la Riva Ámez",
+        "cause": "Caso Tarjetas black",
+        "reason": "Retirados: consejeros por CCOO y por impositores, sin cargo ni puesto de partido durante los hechos."
+      }
+    ],
+    "unverifiable": [
+      "Bancaja — Grand Coral (México)",
+      "Caso Adigsa",
+      "Caso Clotilde",
+      "Caso Consell Esportiu de L'Hospitalet",
+      "Caso Consell Esportiu de L'Hospitalet / Voloh",
+      "Caso Consorci de Turisme de Catalunya",
+      "Caso Innova",
+      "Caso Kartódromo de Zaragoza",
+      "Caso La Muela (Operación Molinos)",
+      "Caso OPE Osakidetza",
+      "Caso SARGA",
+      "Caso Sant Pau",
+      "Caso Volhov",
+      "Caso Zaldibar",
+      "Caso indemnizaciones de Novacaixagalicia",
+      "Caso prejubilaciones de Caja Segovia",
+      "Caso sueldos de CatalunyaCaixa"
+    ],
+    "watchlist": [
+      {
+        "text": "Caso 3%: Pieza Infraestructuras en juicio desde 18-nov-2026 (Quer, Rossell); pieza CDC del 8-feb al 4-mar-2027 (Gordó, Viloca).",
+        "ids": [
+          104,
+          319,
+          320,
+          321
+        ]
+      },
+      {
+        "text": "Caso Pujol: Casación ante el Supremo; fijar la pena de Josep y Delso con la sentencia o una nota del CGPJ; startYear de Gironès (2026) a corregir si se halla su imputación. (sin registro: Marta/Mireia/Oleguer/Pere Pujol Ferrusola, Josep Pujol Ferrusola)",
+        "ids": [
+          101,
+          106,
+          328
+        ]
+      },
+      {
+        "text": "Caso ITV: Delitos de condena por persona (calificación o sentencia de conformidad de 2018). (sin registro: Josep Tous, Sergi Alsina, Anna Vidal)",
+        "ids": []
+      },
+      {
+        "text": "Caso Adigsa: Sentencia de la sección 22ª de la Audiencia de Barcelona (2017) y delitos del archivo de Falcó. (sin registro: Fontdevila, Huguet, Sala, Falcó)",
+        "ids": []
+      },
+      {
+        "text": "Caso Innova: Sentencia de la Audiencia de Tarragona (juicio desde 11-may-2026; conformidad de Prat por falsedad, malversación y prevaricación). (sin registro: Josep Prat, Lluís Miquel Pérez, Carles Manté, Jorge Batesteza)",
+        "ids": []
+      },
+      {
+        "text": "Caso Consell Esportiu de L'Hospitalet: Estado de Figueras (archivo o juicio); si consta, añadir a ambos. (sin registro: Gerard Figueras, Núria Marín)",
+        "ids": []
+      },
+      {
+        "text": "Caso vacunación covid a policías y guardias civiles: Posible recurso de Jupol/Jucil contra la absolución del 5-oct-2026.",
+        "ids": [
+          335,
+          336,
+          337
+        ]
+      },
+      {
+        "text": "Caso Volhov: Cargos concretos y estado; entra solo por el limbo de malversación o venal. (sin registro: Josep Lluís Alay, Francesc de Dalmases)",
+        "ids": []
+      },
+      {
+        "text": "Caso Mercurio: Supuesta imputación en Mercurio (pista sin verificar). (sin registro: Pere Navarro)",
+        "ids": []
+      },
+      {
+        "text": "Caso Esparreguera / FIL: Fuera por concurrencia; revisar si aparece un contrato adjudicado por él tras ago-2024 como cargo de la Generalitat. (sin registro: Eduard Rivas)",
+        "ids": []
+      },
+      {
+        "text": "Caso Margüello: Confirmar firmeza o recurso (TS) de la sentencia de sep-2018; resolver el nombre de Elorriaga.",
+        "ids": [
+          345,
+          346,
+          347
+        ]
+      },
+      {
+        "text": "Caso Plaza: Pena por conformidad (anexo I de la sentencia de 10-may-2019). (sin registro: José Ricardo García Becerril)",
+        "ids": []
+      },
+      {
+        "text": "Caso Sendaviva: Si el juzgado nº 5 de Pamplona o el TSJN imputa a un cargo del Gobierno de Navarra, la causa entra. (sin registro: Carlos Vidaurre Oraven, José Luis Arasti, Ramón Alzórriz)",
+        "ids": []
+      },
+      {
+        "text": "Caso Belate: Informe UCO para la pieza Koldo; entra si se imputa a un cargo navarro.",
+        "ids": [
+          6,
+          29
+        ]
+      },
+      {
+        "text": "Caso Forestalia: Aceptación de la inhibición por la AN; posible imputación del director del INAGA o de Boné. (sin registro: Jesús Lobera, Alfredo Boné)",
+        "ids": [
+          19,
+          178
+        ]
+      },
+      {
+        "text": "Caso dietas de la CAM: Fecha de imputación (startYear 2018 = juicio oral); lista nominal de los 15 absueltos en la sentencia de la Audiencia de Alicante. (sin registro: Armando Sala, Natalia Caballé, Jesús Navarro Alberola)",
+        "ids": [
+          352,
+          353
+        ]
+      },
+      {
+        "text": "Caso Tarjetas black: Listas de consejeros generales que la Asamblea de Madrid eligió en 2003, 2007 y 2011 (BOAM VII y VIII legislaturas) o informes anuales de Caja Madrid. (sin registro: Jorge Rábago)",
+        "ids": [
+          354
+        ]
+      },
+      {
+        "text": "Caso Bankia: Si Gómez Moreno, Rojo y Blasco estaban entre los 34 absueltos; qué grupo de Bancaja designó a García-Fuster. (sin registro: Mercedes Rojo, Luis Blasco, José Rafael García-Fuster)",
+        "ids": [
+          236
+        ]
+      },
+      {
+        "text": "Caso prejubilaciones de Caja Segovia: Nombres de los 6 juzgados (ECLI:ES:APSG:2019:68) y si Sanz Vitorio era procurador en las Cortes de Castilla y León en dic-2010. (sin registro: Juan José Sanz Vitorio, Atilano Soto)",
+        "ids": []
+      },
+      {
+        "text": "Bancaja — Grand Coral (México): Sentencia del juicio de la AN; muerte de Olivas en 2025.",
+        "ids": [
+          213
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "prs": [],
     "summary": "Revisión semanal: se investigaron las 27 causas activas con una pasada de descubrimiento desde el 20-nov-2026; no se hizo el repaso mensual de las causas resueltas (el último fue el 10-nov). Cambios: sentencia del Caso Pujol (30-nov), amnistía aplicada en el Caso procés (23-nov) y nueva causa de Correos contra Leire Díez y Juan Manuel Serrano (16-nov). El buscador devolvió poco posterior a mediados de noviembre, por lo que las causas sin novedad se leen como no verificadas. Total: 184 registros. Revisión de partido: de los 102 registros sin partido se asignó el PSOE a 6 por militancia, cargo orgánico o candidatura documentada en una fuente que cubre el periodo de los hechos; 96 siguen sin partido, sobre todo empresarios, funcionarios, policías, cargos nombrados y familiares sin militancia acreditada, vínculos descritos solo como «cercano» o «afín», una única fuente partidista, o afiliación posterior a los hechos (Francisco Martínez, Toni Comín). Recuperación nacional desde 2000 (lote 1 de 5): se revisaron por periodo de gobierno las causas del Gobierno, las Cortes, las empresas y organismos estatales, los reguladores, Caja Madrid/Bankia y la financiación nacional de todos los partidos. Se añaden 60 registros en 14 causas (PSOE 14, PP 8, IU 1, sin partido 37) y se actualizan 3. Sin causa abierta por un juez sobre la financiación nacional de Vox, Sumar, IU, Cs, ERC, PNV, Junts ni Podemos (fuera de Neurona y Niñera); la pieza de pagos en metálico del PSOE no tiene imputados. Se añade «financiación ilegal de partidos» (art. 304 bis CP) a los delitos: solo un juez la imputa a una persona en una causa nacional (Alvise Pérez); en Neurona se imputó solo a Podemos como persona jurídica y los hechos de la caja B del PP son anteriores a 2015. Recuperación desde 2000, lote 2 de 5 (Andalucía, Extremadura, Región de Murcia y Castilla-La Mancha): se revisaron por periodo de gobierno los gobiernos y parlamentos autonómicos, sus empresas, agencias y fundaciones, y las diputaciones cuando la causa alcanza a un cargo autonómico o nacional. Se añaden 22 registros (PSOE 1, PP 2, sin partido 19) y se actualizan 9, con nuevas causas para cargos ya presentes (Umax, cursos de formación, Aznalcóllar, Topillo). Las causas de hechos solo municipales quedan fuera, con el mismo criterio que en el caso Casero (Pedro Antonio Sánchez en Auditorio, Guardería y Pasarelas; María Victoria Domínguez; Jesús García Castillo). Ningún juez imputó financiación ilegal de partidos en estas cuatro comunidades. Sin causa abierta por un juez que alcance a cargos autonómicos de Cs, Vox, Podemos, IU o el PA. Los acusados fallecidos se incluyen con el último estado judicial y la mención «fallecido» (Francisco Javier Guerrero, Ángel Ojeda). Auditoría de partido con el mismo criterio para todos: se retira el partido a cuatro cargos designados sin prueba de militancia (Márquez, Aguado, Medina, PSOE; Cerdá, PP), se mantiene a Villén (PSOE, ejecutiva del PSOE-A) y se asigna a Bascuñana (PP, militante desde 1985). Total: 266 registros. Lote 3 del repaso de los años 2000 (Comunitat Valenciana, Illes Balears y Canarias): se revisaron por causa los dossieres, una auditoría de neutralidad y tres pases de huecos. Se añaden 40 sospechosos nuevos: 8 del PP (Costa, Serra, Ibáñez, Blasco, Crespo, Rus, José María Rodríguez y Montelongo), 3 de UM (Nadal, Munar y Flaquer), 1 de Compromís (Oltra, coportavoz y cabeza de lista en 2015) y 28 sin partido documentado (entre ellos Manchado y Santos del caso Multimedia, Buils de Voltor y Fernández Herrera de Mediador). Se actualizan 3 fichas existentes, todas del PP: Matas (Palma Arena, Nóos, Over y Turisme Jove; startYear 2012), Camps (Valmor, sobreseído) y Olivas (Erial, absuelto; se documenta su militancia en el PP). Quedan fuera Zerolo (escaño posterior a los hechos), Terra Mítica, Brugal, Fabra, Alquería y Azud; los cargos de Gürtel-Fitur, Cotino y los de Puertos siguen retenidos a falta de delitos por acusado. Por decisión del propietario, cuenta el cargo autonómico simultáneo a los hechos (antes de 2007, por la Ley 8/2000, los miembros del Consell de Mallorca eran diputados del Parlament): se añaden Munar y Flaquer (UM), Vicens y Sanahuja (sin partido) por Can Domenge y Maquillaje, a Nadal se le suman ambas causas, y entra Montelongo (PP, Patronato de Turismo de Fuerteventura); Zerolo sigue fuera porque su escaño es posterior a los hechos.",
@@ -237,7 +1651,6 @@
           212,
           228,
           229,
-          230,
           231,
           232,
           233,
@@ -246,7 +1659,6 @@
           236,
           237,
           238,
-          239,
           240
         ],
         "description": "Caso Tarjetas black: se añaden 24 registros — Miguel Blesa, Ildefonso Sánchez Barcoj, José Antonio Moral Santín (IU), Ramón Espinar Gallego (PSOE), Estanislao Rodríguez-Ponga, Rafael Spottorno, Virgilio Zapatero (PSOE), José Manuel Fernández Norniella, Ricardo Romero de Tejada (PP), Jesús Pedroche, Beltrán Gutiérrez Moliner (PP), José Acosta Cubero (PSOE), María Enedina Álvarez Gayol (PSOE), José María de la Riva Ámez (PSOE), Antonio Romero Lázaro (PSOE), Miguel Corsini Freese, Javier de Miguel Sánchez, Pablo Abejas Juárez, José María Arteta Vico (PSOE), Jorge Gómez Moreno (PSOE), Ángel Gómez del Pulgar (PSOE), Francisco José Pérez Fernández (PSOE), Juan José Azcona, Cándido Cerón Escudero.",
