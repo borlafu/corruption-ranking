@@ -2,7 +2,7 @@
   {
     "date": "2026-12-02",
     "prs": [],
-    "summary": "Lote 4 del repaso de los años 2000: Cataluña, Aragón, Navarra y País Vasco (gobiernos y parlamentos autonómicos, empresas y organismos públicos regionales; causas municipales, provinciales o forales solo si un acusado tenía escaño o cargo autonómico o estatal durante los hechos). Se añaden 42 sospechosos y a Oriol Pujol se le suma el Caso Pujol (absuelto). Por partido: PSC 3, UDC 2, CDC 2, PSOE 2, UPN 2, sin partido 31. Nuevos valores de partido: CDC, UDC, PSC y UPN, porque cada persona figura con el partido al que pertenecía en la fecha de los hechos. Ningún tribunal imputó financiación ilegal de partidos en estas causas: Pallerols y Palau son hechos anteriores a 2015. Quedan fuera por ser solo municipales o forales Pretoria, Altafulla, Esparreguera, La Muela, Jamón de Teruel, Bidegi y Zubieta; quedan pendientes de verificar Clotilde, Innova, Sant Pau, Adigsa y Volhov, entre otras. Buscadas sin resultado: causas judiciales de altos cargos de ICV, CHA, PAR, PP, EA, EH Bildu y PSE en estas comunidades. Las cajas de ahorros entran cuando el acusado es cargo público, dirigente de partido o consejero nombrado por un gobierno o parlamento: por eso entran Miguel Sanz y Álvaro Miranda (dietas de Caja Navarra). Oriol Pujol y Daniel Osàcar pasan de Junts a CDC, y Laura Borràs queda sin partido.",
+    "summary": "Lote 4 del repaso de los años 2000: Cataluña, Aragón, Navarra y País Vasco (gobiernos y parlamentos autonómicos, empresas y organismos públicos regionales; causas municipales, provinciales o forales solo si un acusado tenía escaño o cargo autonómico o estatal durante los hechos). Se añaden 42 sospechosos y a Oriol Pujol se le suma el Caso Pujol (absuelto). Por partido: PSC 3, UDC 2, CDC 2, PSOE 2, UPN 2, sin partido 31. Nuevos valores de partido: CDC, UDC, PSC y UPN, porque cada persona figura con el partido al que pertenecía en la fecha de los hechos. Ningún tribunal imputó financiación ilegal de partidos en estas causas: Pallerols y Palau son hechos anteriores a 2015. Quedan fuera por ser solo municipales o forales Pretoria, Altafulla, Esparreguera, La Muela, Jamón de Teruel, Bidegi y Zubieta; quedan pendientes de verificar Clotilde, Innova, Sant Pau, Adigsa y Volhov, entre otras. Buscadas sin resultado: causas judiciales de altos cargos de ICV, CHA, PAR, PP, EA, EH Bildu y PSE en estas comunidades. Las cajas de ahorros entran cuando el acusado es cargo público, dirigente de partido o consejero nombrado por un gobierno o parlamento: por eso entran Miguel Sanz y Álvaro Miranda (dietas de Caja Navarra). Oriol Pujol y Daniel Osàcar pasan de Junts a CDC, y Laura Borràs queda sin partido. Con la nueva regla se han revisado las cajas de ahorros que quedaron fuera en lotes anteriores y las pistas pendientes (Caja Madrid, Bankia, CatalunyaCaixa, Caixa Penedès, CAM, Bancaja, Novacaixagalicia, CCM, CajaSur, Caja Segovia y otras): entran Modesto Crespo y Luis Esteban Marcos (dietas de la CAM, consejeros del grupo de la Generalitat elegidos por las Cortes Valencianas), Rubén Cruz Orive (Tarjetas black, elegido por la Asamblea de Madrid) y Javier Aríztegui (Caso Bankia, sobreseído como el resto de la cúpula del Banco de España). Las demás quedan fuera por condenas de administración desleal o falsedad contable, que no están en el catálogo, o porque los acusados eran personal de la caja o consejeros por impositores, sindicatos o el tramo municipal.",
     "changes": [
       {
         "kind": "nuevo",
@@ -536,6 +536,68 @@
           "https://www.eldiario.es/catalunya/politica/tribunal-felix-millet-sentencia-palau_1_2924720.html",
           "https://www.eldiario.es/politica/supremo-confirma-cdc-millones-palau_1_6011005.html"
         ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          351
+        ],
+        "description": "Modesto Crespo (Caso dietas de la CAM, condenado): Presidente de la CAM desde jun-2009 por el grupo de la Generalitat, cuyos consejeros elegían las Cortes Valencianas. Cobró 600.000 € de Tinser Cartera (2009-2011); confesó y la Audiencia de Alicante le condenó a 9 meses por apropiación indebida (20-nov-2018). Firme: Supremo, 8-abr-2021.",
+        "sourceUrls": [
+          "https://officialpress.es/condenado-a-dos-anos-y-medio-de-prision-al-exdirector-de-la-cam-y-a-9-meses-el-expresidente-por-el-cobro-de-dietas/amp/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-a-directivos-de-la-Caja-de-Ahorros-del-Mediterraneo-por-apropiacion-indebida--aunque-modifica-las-penas",
+          "https://www.publico.es/politica/expresidente-cam-declara-culpable-cobro-irregular-600-000-euros.html",
+          "https://ddd.uab.cat/pub/infanu/47889/iaCAMa2009ispa.pdf"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          352
+        ],
+        "description": "Luis Esteban Marcos (Caso dietas de la CAM, condenado): Vocal del consejo de la CAM y de su Comisión de Retribuciones por el grupo de la Generalitat, elegido por las Cortes Valencianas. Dietas de Tinser Cartera: 1 año y 6 meses por apropiación indebida (Audiencia de Alicante, 20-nov-2018); el Supremo la rebajó a 1 año y multa (8-abr-2021, firme).",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-a-directivos-de-la-Caja-de-Ahorros-del-Mediterraneo-por-apropiacion-indebida--aunque-modifica-las-penas",
+          "https://valenciaplaza.com/valenciaplaza/Eljuezsientaenelbanquilloa21exdirigentesdelaCAMporlasdietasdeModestoCrespo",
+          "https://ddd.uab.cat/pub/infanu/47889/iaCAMa2009ispa.pdf",
+          "https://officialpress.es/condenado-a-dos-anos-y-medio-de-prision-al-exdirector-de-la-cam-y-a-9-meses-el-expresidente-por-el-cobro-de-dietas/amp/"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          353
+        ],
+        "description": "Rubén Cruz Orive (Caso Tarjetas black, condenado): Consejero general de Caja Madrid elegido por la Asamblea de Madrid por el grupo de IU (15-jul-1999); miembro de la Comisión de Control. Tarjetas black: gastó 233.763 € (2003-2011); 2 años y 6 meses por apropiación indebida (AN, 23-feb-2017); el Supremo rechazó su recurso (3-oct-2018, firme).",
+        "sourceUrls": [
+          "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+          "https://www.asambleamadrid.es/static/doc/publicaciones/BOAM_5_00001.pdf",
+          "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+          "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          354
+        ],
+        "description": "Javier Aríztegui (Caso Bankia, sobreseido): Salida a bolsa de Bankia: imputado con la cúpula del Banco de España (feb-2017), fue suspendido temporalmente de sus funciones en el BCE. El juez Andreu acordó el sobreseimiento (11-may-2017) y la Sala de lo Penal de la AN lo ratificó (15-sep-2017).",
+        "sourceUrls": [
+          "https://www.elindependiente.com/economia/2017/02/21/restoy-en-el-punto-de-mira-del-banco-de-basilea-por-su-imputacion-en-bankia/amp/",
+          "https://www.eldiario.es/economia/audiencia-nacional-bankia-espana-cnmv_1_3195632.amp.html",
+          "https://es.ara.cat/misc/bankia-al-banco-espana-cnmv_1_1355471.html",
+          "https://www.bolsamania.com/noticias/economia/caso-bankia-ariztegui-subgobernador-movia-hilos-banco-espana--3882649.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          213
+        ],
+        "description": "José Luis Olivas: se anota su fallecimiento (2025). Ex-presidente de la Generalitat Valenciana; fallecido en 2025. Erial: acusado de cohecho, absuelto por la Audiencia de Valencia (15-oct-2024). Bankia (salida a bolsa): absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
+        "sourceUrls": [
+          "https://www.vozpopuli.com/espana/comunidad-valenciana/muere-jose-luis-olivas-expresidente-de-la-generalitat-valenciana-a-los-73-anos.html"
+        ]
       }
     ],
     "notAdded": [
@@ -983,9 +1045,156 @@
         "who": "Yolanda Barcina",
         "cause": "Caso dietas de Caja Navarra",
         "reason": "Ningún tribunal abrió causa contra ella: el Supremo rechazó investigarla y archivó el 24-jul-2013."
+      },
+      {
+        "who": "Antonio Gil-Terrón Puchades; José Forner Verdú",
+        "cause": "Caso dietas de la CAM",
+        "reason": "Condenados, pero consejeros del grupo Corporaciones Municipales (tramo municipal): fuera por coherencia con el alcance; ver ownerDecisions."
+      },
+      {
+        "who": "Martín Sevilla Jiménez",
+        "cause": "Caso dietas de la CAM",
+        "reason": "Condenado; consejero por impositores, sin cargo público ni designación de gobierno o parlamento."
+      },
+      {
+        "who": "Roberto López Abad",
+        "cause": "Caso dietas de la CAM",
+        "reason": "Director general (personal de la caja), sin cargo público."
+      },
+      {
+        "who": "Juan Gómez Castañeda; Fernando Serrano Antón; Francisco José Moure Bourio; Santiago Javier Sánchez Carlos",
+        "cause": "Caso Tarjetas black",
+        "reason": "Solo 'propuestos' por IU, PP o PSOE sin institución designante documentada; ninguno con cargo público o de partido en los hechos (Sánchez Carlos: vocal vecino de distrito y nº 111 de la lista del PSOE en 2003, no electo; Serrano: vínculo municipal)."
+      },
+      {
+        "who": "Usuarios de tarjetas designados por sindicatos, patronal, entidades o PP sin cargo (19): Baquero, Bedia, Benito, Rey de Viñas, Moreno Flores, Martín Pascual, Abejón, Torres Posada, Martínez Castro, Arturo Fernández, López Madrid, Díaz Ferrán, Recarte, Fernández Yruegas, Blasco Bosqued, Cafranga, Navasqüés, Iranzo",
+        "cause": "Caso Tarjetas black",
+        "reason": "Usuarios periféricos sin cargo público, de partido ni designación de gobierno o parlamento (precedente Tarjetas black)."
+      },
+      {
+        "who": "Directivos de Caja Madrid/Bankia (11): Morado, Ferraz, Amat, Pérez Claver, De la Torre, Astorqui, Contreras, Martínez Martínez, Vela, Gabarda, Martínez Vilches",
+        "cause": "Caso Tarjetas black",
+        "reason": "Personal de la caja, sin cargo."
+      },
+      {
+        "who": "Antonio Tirado Jiménez; Remigio Pellicer Segarra",
+        "cause": "Caso Bankia",
+        "reason": "Absueltos; solo 'a propuesta del PP' / 'del PSPV' en Bancaja, sin institución designante ni cargo en los hechos (Tirado fue alcalde hasta 1987)."
+      },
+      {
+        "who": "Agustín González González",
+        "cause": "Caso Bankia",
+        "reason": "Absuelto; alcalde de El Barco de Ávila y presidente de la Diputación de Ávila (tramo municipal/provincial); ver ownerDecisions."
+      },
+      {
+        "who": "Resto de acusados sin cargo (14): Soria, Ibáñez, Mora, Bedia, Baquero, De la Riva (id 230, sector impositores), Suárez del Toro, Ros, Ferrando, Villanueva, Durá, Celma, Arturo Fernández, López Madrid",
+        "cause": "Caso Bankia",
+        "reason": "Absueltos; personal, independientes, auditor, o designados por impositores, sindicatos o patronal, sin cargo en 2010-2012. De la Riva ya consta por Tarjetas black; no se le añade Bankia."
+      },
+      {
+        "who": "Adolf Todó y 39 consejeros no identificados",
+        "cause": "Caso sueldos de CatalunyaCaixa",
+        "reason": "Todó, director general (personal); los 39 sin nombre ni grupo designante. Todos absueltos (12-feb-2019) de administración desleal, fuera del catálogo."
+      },
+      {
+        "who": "Ricard Pagès; Manuel Troyano; Joan Caellas; Santiago José Abella; Jaume Jorba",
+        "cause": "Caso pensiones de Caixa Penedès",
+        "reason": "Personal de la caja; condena por administración desleal, fuera del catálogo."
+      },
+      {
+        "who": "Julio Fernández Gayoso; José Luis Pego; Gregorio Gorriarán; Óscar Rodríguez Estrada; Ricardo Pradas",
+        "cause": "Caso indemnizaciones de Novacaixagalicia",
+        "reason": "Gayoso, consejero por impositores; el resto, personal o asesor. Ninguno con cargo ni designación de gobierno o parlamento: la causa no califica."
+      },
+      {
+        "who": "Fernández Gayoso, Pego, Gorriarán, González Mera y promotores",
+        "cause": "Caixanova — Rivas-Vaciamadrid y Promalar",
+        "reason": "Absueltos; personal y particulares; administración desleal fuera del catálogo."
+      },
+      {
+        "who": "Juan Pedro Hernández Moltó; Ildefonso Ortega",
+        "cause": "Caja Castilla-La Mancha — cuentas 2008",
+        "reason": "Condena solo por falsedad contable (art. 290), fuera del catálogo; Moltó sin cargo ni puesto en el PSOE en 2008-2009."
+      },
+      {
+        "who": "Roberto López Abad",
+        "cause": "CAM — Tenedora de Inversiones",
+        "reason": "Personal; absuelto."
+      },
+      {
+        "who": "Modesto Crespo; María Dolores Amorós; Teófilo Sogorb y otros directivos",
+        "cause": "CAM — falsedad de cuentas 2010-2011",
+        "reason": "Falsedad contable (arts. 290 y 282 bis), fuera del catálogo; Crespo absuelto; el resto, personal."
+      },
+      {
+        "who": "Roberto López Abad; Daniel Gil; Juan Ferri; Salvador Baldó",
+        "cause": "CAM — Caribe/Valfensal",
+        "reason": "Personal y empresarios; ningún cargo público en la causa."
+      },
+      {
+        "who": "José Luis Olivas (id 213); Domingo Parra y otros 10",
+        "cause": "Banco de Valencia — cuentas 2009-2010",
+        "reason": "Absueltos (14-ene-2025) de falsedad en cuentas (art. 290), fuera del catálogo."
+      },
+      {
+        "who": "Consejeros presentes el 17-jul-2012",
+        "cause": "Caja Segovia — préstamo BFA (2012)",
+        "reason": "Solo delito societario, fuera del catálogo."
+      },
+      {
+        "who": "Caja España (Martínez Maillo y consejo), Caja Duero/España preferentes, Sa Nostra, CAI, Unicaja/Medel, Caixa Laietana, Banca Cívica, CajaSur",
+        "cause": "Otras cajas (barrido)",
+        "reason": "Sin causa penal con cargo de calificación: solo administración desleal prescrita (Caja España), personal o directivos, querellas archivadas o sanciones administrativas (CajaSur)."
+      },
+      {
+        "who": "Jorge Rábago Juan-Aracil",
+        "cause": "Caso Tarjetas black",
+        "reason": "Pendiente de verificar: elegido por la Asamblea de Madrid en jun-2004, pero sus hechos son de 2010-2011 y no consta que esa designación siguiera vigente; su puesto en el PP solo en El Salto y sin fecha."
+      },
+      {
+        "who": "Alejandro Couceiro; Mercedes Rojo; Antonio Cámara Eguinoa",
+        "cause": "Caso Tarjetas black",
+        "reason": "Pendiente de verificar: posibles cargos públicos (dirección de Economía de la Comunidad de Madrid, asesora de Aguirre, secretario de Aznar) sin fechas que los sitúen en 2003-2012; fuentes contradictorias sobre Couceiro."
+      },
+      {
+        "who": "15 absueltos inferidos (incl. Armando Sala, Natalia Caballé, Jesús Navarro Alberola, del grupo de la Generalitat)",
+        "cause": "Caso dietas de la CAM",
+        "reason": "Pendiente de verificar: la lista de absueltos solo se deduce del recuento; ninguna sentencia los nombra salvo Sala y Navarro. Si se confirma, los tres del grupo de la Generalitat califican como absueltos."
+      },
+      {
+        "who": "José Rafael García-Fuster; José Manuel Serra Peris",
+        "cause": "Caso Bankia",
+        "reason": "Pendiente de verificar: consejeros de BFA designados por Bancaja sin grupo designante conocido; sus cargos públicos son anteriores a los hechos."
+      },
+      {
+        "who": "Narcís Serra",
+        "cause": "Caso sueldos de CatalunyaCaixa",
+        "reason": "Pendiente de verificar: presidente no ejecutivo 2005-2010; no consta quién le designó ni cargo o puesto en el PSC en 2010. Absuelto (12-feb-2019), acusado de administración desleal (fuera del catálogo); apropiación indebida solo alegada."
+      },
+      {
+        "who": "Atilano Soto Rábanos; Manuel Agudíez; Javier Santamaría; Juan José Sanz Vitorio; Elena García Gil",
+        "cause": "Caso prejubilaciones de Caja Segovia",
+        "reason": "Pendiente de verificar: los seis juzgados y absueltos (2019) solo por iniciales; no consta si Sanz Vitorio era procurador en 2010 ni si fue juzgado; designación de los consejeros desconocida."
+      },
+      {
+        "who": "Juan Ramón Avilés",
+        "cause": "CAM — Tenedora de Inversiones",
+        "reason": "Pendiente de verificar: presidente de la Comisión de Control, absuelto; no consta quién le designó."
+      },
+      {
+        "who": "José Luis Olivas (id 213)",
+        "cause": "Bancaja — Grand Coral (México)",
+        "reason": "Pendiente de verificar: procesado por apropiación indebida (2018), pero sin cargo ni designación de gobierno o parlamento acreditada como presidente de Bancaja; desenlace del juicio desconocido; falleció en 2025."
+      },
+      {
+        "who": "Mauro Varela; Salvador Fernández Moreda; Pilar Cibrán; Alfonso Zulueta",
+        "cause": "Caso indemnizaciones de Novacaixagalicia",
+        "reason": "Pendiente de verificar: sobreseídos (13-feb-2014); el dossier no documenta su cargo ni su designación en 2010."
       }
     ],
     "unverifiable": [
+      "Bancaja — Grand Coral (México)",
+      "CAM — Tenedora de Inversiones",
       "Caso Adigsa",
       "Caso Clotilde",
       "Caso Consell Esportiu de L'Hospitalet",
@@ -998,7 +1207,10 @@
       "Caso SARGA",
       "Caso Sant Pau",
       "Caso Volhov",
-      "Caso Zaldibar"
+      "Caso Zaldibar",
+      "Caso indemnizaciones de Novacaixagalicia",
+      "Caso prejubilaciones de Caja Segovia",
+      "Caso sueldos de CatalunyaCaixa"
     ],
     "watchlist": [
       {
@@ -1082,6 +1294,35 @@
         "ids": [
           19,
           178
+        ]
+      },
+      {
+        "text": "Caso dietas de la CAM: Fecha de imputación (startYear 2018 = juicio oral); lista nominal de los 15 absueltos en la sentencia de la Audiencia de Alicante. (sin registro: Armando Sala, Natalia Caballé, Jesús Navarro Alberola)",
+        "ids": [
+          351,
+          352
+        ]
+      },
+      {
+        "text": "Caso Tarjetas black: Listas de consejeros generales que la Asamblea de Madrid eligió en 2003, 2007 y 2011 (BOAM VII y VIII legislaturas) o informes anuales de Caja Madrid. (sin registro: Jorge Rábago)",
+        "ids": [
+          353
+        ]
+      },
+      {
+        "text": "Caso Bankia: Si Gómez Moreno, Rojo y Blasco estaban entre los 34 absueltos; qué grupo de Bancaja designó a García-Fuster. (sin registro: Mercedes Rojo, Luis Blasco, José Rafael García-Fuster)",
+        "ids": [
+          236
+        ]
+      },
+      {
+        "text": "Caso prejubilaciones de Caja Segovia: Nombres de los 6 juzgados (ECLI:ES:APSG:2019:68) y si Sanz Vitorio era procurador en las Cortes de Castilla y León en dic-2010. (sin registro: Juan José Sanz Vitorio, Atilano Soto)",
+        "ids": []
+      },
+      {
+        "text": "Bancaja — Grand Coral (México): Sentencia del juicio de la AN; muerte de Olivas en 2025.",
+        "ids": [
+          213
         ]
       }
     ]

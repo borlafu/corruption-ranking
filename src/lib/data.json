@@ -7249,7 +7249,7 @@
   {
     "id": 213,
     "suspect": "José Luis Olivas",
-    "title": "ex-presidente de la Generalitat Valenciana y ex-vicepresidente de Bankia",
+    "title": "ex-presidente de la Generalitat Valenciana y ex-vicepresidente de Bankia (fallecido en 2025)",
     "categories": [
       "gobierno"
     ],
@@ -7272,8 +7272,8 @@
     ],
     "court": "Tribunal Supremo",
     "startYear": 2012,
-    "lastUpdated": "2026-12-01",
-    "summary": "Ex-presidente de la Generalitat Valenciana. Erial: acusado de cohecho, absuelto por la Audiencia de Valencia (15-oct-2024). Bankia (salida a bolsa): absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
+    "lastUpdated": "2026-12-02",
+    "summary": "Ex-presidente de la Generalitat Valenciana; fallecido en 2025. Erial: acusado de cohecho, absuelto por la Audiencia de Valencia (15-oct-2024). Bankia (salida a bolsa): absuelto por la AN (29-sep-2020); el Supremo confirmó las 34 absoluciones (28-oct-2022).",
     "sourceUrls": [
       "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-34-acusados-en-el-juicio-por-la-salida-a-Bolsa-de-Bankia",
@@ -7282,7 +7282,8 @@
       "https://www.libertaddigital.com/libremercado/2012-05-22/olivas-tres-decadas-de-politico-banquero-1276459262/",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valencia-condena-a-10-anos-y-5-meses-de-prision-al-expresidente-de-la-Generalitat-Eduardo-Zaplana-por-el--caso-Erial-",
       "https://www.vozpopuli.com/espana/comunidad-valenciana/fiscal-zaplana-17-anos-prision.html",
-      "https://www.biografiasyvidas.com/biografia/o/olivas.htm"
+      "https://www.biografiasyvidas.com/biografia/o/olivas.htm",
+      "https://www.vozpopuli.com/espana/comunidad-valenciana/muere-jose-luis-olivas-expresidente-de-la-generalitat-valenciana-a-los-73-anos.html"
     ],
     "party": "pp"
   },
@@ -12037,6 +12038,144 @@
       "https://www.eldiario.es/economia/sanz-reuniones-triples-caja-navarra_1_5638738.html",
       "https://orain.eus/es/politica/2013/04/03/dietas-can--causaran-baja-upn-imputados-decia-barcina/",
       "https://orain.eus/es/politica/2013/10/03/caso-caja-navarra--la-juez-benito-archiva-toda-causa/"
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": 351,
+    "suspect": "Modesto Crespo",
+    "title": "ex-presidente de la CAM, consejero del grupo de la Generalitat elegido por las Cortes Valencianas",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso dietas de la CAM",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2021-04-08",
+          "prisonMonths": 9,
+          "fineEur": 9000,
+          "firm": true
+        },
+        "amount": 600000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2018,
+    "summary": "Presidente de la CAM desde jun-2009 por el grupo de la Generalitat, cuyos consejeros elegían las Cortes Valencianas. Cobró 600.000 € de Tinser Cartera (2009-2011); confesó y la Audiencia de Alicante le condenó a 9 meses por apropiación indebida (20-nov-2018). Firme: Supremo, 8-abr-2021.",
+    "sourceUrls": [
+      "https://officialpress.es/condenado-a-dos-anos-y-medio-de-prision-al-exdirector-de-la-cam-y-a-9-meses-el-expresidente-por-el-cobro-de-dietas/amp/",
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-a-directivos-de-la-Caja-de-Ahorros-del-Mediterraneo-por-apropiacion-indebida--aunque-modifica-las-penas",
+      "https://www.publico.es/politica/expresidente-cam-declara-culpable-cobro-irregular-600-000-euros.html",
+      "https://ddd.uab.cat/pub/infanu/47889/iaCAMa2009ispa.pdf",
+      "https://www.vozpopuli.com/espana/comienza-exconsejeros-cam-expresidente-crespo_0_1135386660.html"
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": 352,
+    "suspect": "Luis Esteban Marcos",
+    "title": "ex-consejero de la CAM por el grupo de la Generalitat elegido por las Cortes Valencianas",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso dietas de la CAM",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2021-04-08",
+          "prisonMonths": 12,
+          "fineEur": 13500,
+          "firm": true
+        },
+        "amount": 600000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2018,
+    "summary": "Vocal del consejo de la CAM y de su Comisión de Retribuciones por el grupo de la Generalitat, elegido por las Cortes Valencianas. Dietas de Tinser Cartera: 1 año y 6 meses por apropiación indebida (Audiencia de Alicante, 20-nov-2018); el Supremo la rebajó a 1 año y multa (8-abr-2021, firme).",
+    "sourceUrls": [
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-a-directivos-de-la-Caja-de-Ahorros-del-Mediterraneo-por-apropiacion-indebida--aunque-modifica-las-penas",
+      "https://valenciaplaza.com/valenciaplaza/Eljuezsientaenelbanquilloa21exdirigentesdelaCAMporlasdietasdeModestoCrespo",
+      "https://ddd.uab.cat/pub/infanu/47889/iaCAMa2009ispa.pdf",
+      "https://officialpress.es/condenado-a-dos-anos-y-medio-de-prision-al-exdirector-de-la-cam-y-a-9-meses-el-expresidente-por-el-cobro-de-dietas/amp/"
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": 353,
+    "suspect": "Rubén Cruz Orive",
+    "title": "ex-miembro de la Comisión de Control de Caja Madrid designado por la Asamblea de Madrid",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Tarjetas black",
+        "status": "condenado",
+        "charges": [
+          "apropiación indebida"
+        ],
+        "convictions": [
+          "apropiación indebida"
+        ],
+        "sentence": {
+          "date": "2018-10-03",
+          "prisonMonths": 30,
+          "firm": true
+        },
+        "amount": 12000000
+      }
+    ],
+    "court": "Tribunal Supremo",
+    "startYear": 2015,
+    "summary": "Consejero general de Caja Madrid elegido por la Asamblea de Madrid por el grupo de IU (15-jul-1999); miembro de la Comisión de Control. Tarjetas black: gastó 233.763 € (2003-2011); 2 años y 6 meses por apropiación indebida (AN, 23-feb-2017); el Supremo rechazó su recurso (3-oct-2018, firme).",
+    "sourceUrls": [
+      "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+      "https://www.asambleamadrid.es/static/doc/publicaciones/BOAM_5_00001.pdf",
+      "https://www.elsaltodiario.com/hemeroteca-diagonal/los-86-nombres-de-las-tarjetas-20-anos-de-operaciones-black",
+      "https://www.publico.es/economia/caras-y-numeros-protagonistas-del.html"
+    ],
+    "lastUpdated": "2026-12-02"
+  },
+  {
+    "id": 354,
+    "suspect": "Javier Aríztegui",
+    "title": "ex-Subgobernador del Banco de España",
+    "categories": [
+      "institucional"
+    ],
+    "causes": [
+      {
+        "name": "Caso Bankia",
+        "status": "sobreseido",
+        "charges": [
+          "estafa"
+        ]
+      }
+    ],
+    "court": "Audiencia Nacional",
+    "startYear": 2017,
+    "summary": "Salida a bolsa de Bankia: imputado con la cúpula del Banco de España (feb-2017), fue suspendido temporalmente de sus funciones en el BCE. El juez Andreu acordó el sobreseimiento (11-may-2017) y la Sala de lo Penal de la AN lo ratificó (15-sep-2017).",
+    "sourceUrls": [
+      "https://www.elindependiente.com/economia/2017/02/21/restoy-en-el-punto-de-mira-del-banco-de-basilea-por-su-imputacion-en-bankia/amp/",
+      "https://www.eldiario.es/economia/audiencia-nacional-bankia-espana-cnmv_1_3195632.amp.html",
+      "https://es.ara.cat/misc/bankia-al-banco-espana-cnmv_1_1355471.html",
+      "https://www.bolsamania.com/noticias/economia/caso-bankia-ariztegui-subgobernador-movia-hilos-banco-espana--3882649.html"
     ],
     "lastUpdated": "2026-12-02"
   }
