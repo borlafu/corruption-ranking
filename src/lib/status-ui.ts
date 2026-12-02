@@ -38,6 +38,9 @@ export const partyLabel: Record<Party, string> = {
   udc: "UDC",
   psc: "PSC",
   upn: "UPN",
+  cc: "CC",
+  cpm: "CpM",
+  bcomu: "BComú",
 };
 
 const UTC_DATE: Intl.DateTimeFormatOptions = { timeZone: "UTC", day: "numeric", month: "short", year: "numeric" };
