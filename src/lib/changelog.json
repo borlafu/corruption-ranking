@@ -1,5 +1,142 @@
 [
   {
+    "date": "2026-12-09",
+    "prs": [],
+    "summary": "Revisión semanal: se investigaron las 66 causas activas (sin repaso mensual de las resueltas) y una pasada de descubrimiento del 2 al 9-dic-2026. El buscador devolvió poco posterior al 2-dic y casi nada de los medios preferidos, así que las causas sin novedad se leen como no verificadas, no como confirmadas. Un único cambio: la condena de Cardona (Caso Scala) consta como firme, porque el Supremo la confirmó el 29-may-2014. No se encontró ninguna causa nueva que cumpla el requisito de apertura judicial. Total: 484 registros.",
+    "changes": [
+      {
+        "kind": "actualizado",
+        "ids": [
+          293
+        ],
+        "description": "Caso Scala: la condena de Josep Juan Cardona (16 años de prisión y multa de 2,26 M€) pasa a firme. El Supremo la confirmó en su totalidad el 29-may-2014; el registro ya citaba esa confirmación pero marcaba la sentencia como no firme.",
+        "rationale": "Corrección de una incoherencia interna, confirmada por dos medios de la fecha de la sentencia del Supremo. El estado sigue siendo condenado.",
+        "sourceUrls": [
+          "https://www.menorca.info/balears/noticias/2014/05/29/1473214/supremo-confirma-anos-carcel-para-cardona-1.html",
+          "https://www.periodicodeibiza.es/pitiusas/ibiza/2014/05/29/125265/supremo-confirma-anos-carcel-para-cardona.html"
+        ]
+      }
+    ],
+    "notAdded": [
+      {
+        "who": "Josep Pujol Ferrusola, Luis Delso",
+        "cause": "Caso Pujol",
+        "reason": "Condenados el 30-nov-2026, pero las fuentes siguen discrepando en las penas (2 años o 2 años y 8 meses para Josep) y no se vio el detalle de los delitos por persona."
+      },
+      {
+        "who": "Alcalde de La Vila Joiosa y tres concejalas (PP)",
+        "cause": "Fraccionamiento de contratos",
+        "reason": "Municipio que no es capital de provincia y sin cargo autonómico o estatal; fuera del alcance."
+      },
+      {
+        "who": "José María García Urbano, alcalde de Estepona (PP)",
+        "cause": "Estepona",
+        "reason": "Juicio oral abierto el 11-nov-2026 por prevaricación y malversación, pero municipio que no es capital de provincia; fuera del alcance."
+      },
+      {
+        "who": "Gonzalo Pérez Jácome, alcalde de Ourense",
+        "cause": "Caso Balenciaga",
+        "reason": "Investigado el 7-dic-2026 por prevaricación por omisión (ruido); no es corrupción en el sentido del proyecto y es municipal."
+      },
+      {
+        "who": "Leticia de la Hoz, presidenta de la SEPI y directivo de Tubos Reunidos",
+        "cause": "Caso Leire Díez",
+        "reason": "Se citan como investigados en la pieza de Pedraz (jun-2026), pero solo constan en medios secundarios y sin delitos por persona; se retienen hasta verlo en una fuente fiable."
+      }
+    ],
+    "unverifiable": [
+      "Caso Cooperación",
+      "Caso Over Marketing",
+      "Caso Taula",
+      "Caso Avales",
+      "Caso Lezo",
+      "Caso cursos de formación",
+      "Caso Correos",
+      "Caso PGOU de Valladolid",
+      "Caso Topillo",
+      "Caso Santiago-Rusadir",
+      "Caso zonas regables",
+      "Caso Patronato de Turismo de Fuerteventura",
+      "Caso Valka",
+      "Caso Can Domenge",
+      "Caso Forestalia",
+      "Operación Fuentona",
+      "Caso Acción Exterior",
+      "Caso Desaladora de Escombreras",
+      "Caso Plan E de Alicante",
+      "Caso Defex",
+      "Caso Invercaria",
+      "Caso Perla Negra",
+      "Caso Voltor",
+      "Caso Eólico",
+      "Caso Mascarillas Canarias",
+      "Caso Margüello",
+      "Caso Palma Arena",
+      "Caso Umbra",
+      "Caso Alvise Pérez"
+    ],
+    "watchlist": [
+      {
+        "text": "Caso asesor de Cádiz: El Español habla de procesamiento de Kichi el 25-feb-2026; el registro recoge el cierre de la instrucción y el procedimiento abreviado. Si el auto de apertura de juicio oral o el de procesamiento se confirma en fuente fiable, pasarían a procesado.",
+        "ids": [
+          400,
+          401,
+          402,
+          403,
+          404
+        ]
+      },
+      {
+        "text": "Caso procés (1-O): el TSJC debe decidir si aplica la amnistía tras la inadmisión de la cuestión prejudicial por el TJUE (c. 3-dic-2026); marcaría a Jové y Salvadó.",
+        "ids": [
+          107,
+          108
+        ]
+      },
+      {
+        "text": "Caso Fitonovo: una fuente secundaria (30-may-2026) habla de confirmación del Supremo; si se confirma, la condena de Amores pasaría a firme.",
+        "ids": [
+          392
+        ]
+      },
+      {
+        "text": "Caso Pujol: recursos de casación ante el Supremo contra la sentencia del 30-nov-2026.",
+        "ids": [
+          106,
+          328
+        ]
+      },
+      {
+        "text": "Caso Kitchen: sentencia de la Audiencia Nacional pendiente (visto para sentencia el 28-jul-2026); movería a los seis procesados.",
+        "ids": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "text": "Caso 3%: juicio en la Audiencia Nacional previsto del 8-feb al 4-mar-2027.",
+        "ids": [
+          104,
+          319,
+          320,
+          321
+        ]
+      },
+      {
+        "text": "Caso Leire Díez: la Fiscalía Anticorrupción pide que declaren Cerdán, Leire Díez y Pérez Dolset antes de decidir sobre Sánchez; el Supremo rechazó la querella de Vox contra Sánchez y Bolaños (3-4-dic).",
+        "ids": []
+      },
+      {
+        "text": "Koldo/Adif: operación de la UCO del 5-nov-2026 (Corvillo, De la Torre); sin imputación formal conocida.",
+        "ids": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "prs": [],
     "summary": "Recuperación de las causas desde 2000, realizada el 1 y el 2-dic-2026. El alcance pasa a cubrir toda causa abierta por un juez que siguiera abierta o se resolviera desde el 1-ene-2000, con las mismas reglas para todos los partidos. Se revisó en cinco lotes territoriales: 1) nacional (Gobierno, Cortes, empresas y organismos estatales, reguladores, Caja Madrid/Bankia y financiación de los partidos); 2) Andalucía, Extremadura, Murcia y Castilla-La Mancha; 3) Comunitat Valenciana, Illes Balears y Canarias; 4) Cataluña, Aragón, Navarra y País Vasco; 5) Madrid, Castilla y León, Galicia, Asturias, Cantabria y La Rioja. Al final se hizo una búsqueda específica de cada partido con cargos autonómicos o estatales y pocos registros. Resultado: de 184 a 484 registros y de 45 a 142 causas, con 300 registros nuevos (PP 48, PSOE 29, PSC 6, CpM 6, UM 3, UPN 3, CDC 2, UDC 2, IU 2, Podemos 2, CC 2, ERC 1, Compromís 1, BComú 1, Foro 1, DO 1, sin partido 190) y 23 actualizados. Las absoluciones y los archivos se conservan: hoy constan 223 condenas, 52 procesamientos, 111 investigaciones, 87 absoluciones y 68 sobreseimientos por causa. Reglas aplicadas: solo causas abiertas por un juez (cuenta una querella admitida a trámite contra personas concretas; no, una denuncia o querella sin admitir). Entran el nivel autonómico y estatal y, además, las capitales de provincia, Ceuta y Melilla; otros ayuntamientos, diputaciones, consells y cabildos solo si un acusado tenía escaño o cargo autonómico o estatal durante los hechos. Las cajas de ahorros entran si el acusado era cargo público, dirigente de partido o consejero nombrado por un gobierno o parlamento; las empresas públicas, si el gobierno autonómico tiene la mayoría. La corrupción incluye el abuso del cargo aunque no haya lucro. Se registran los cargos públicos, los dirigentes de partido y los actores privados principales. El partido solo se asigna con militancia, cargo orgánico o candidatura documentados durante los hechos (para cargos electos, desde el lote 4, también una mención de prensa fechada en ese periodo); cada persona figura con el partido al que pertenecía entonces, por lo que Oriol Pujol y Daniel Osàcar pasan de Junts a CDC y Laura Borràs queda sin partido. La revisión de los 102 registros previos sin partido asignó el PSOE a 6, y la auditoría retiró el partido a 4 cargos nombrados sin militancia acreditada (3 del PSOE y 1 del PP). Nuevos delitos: financiación ilegal de partidos (solo si un tribunal la imputó y por hechos desde el 1-jul-2015; solo afecta a Alvise Pérez) y fraude a la administración. Nuevos partidos: CDC, UDC, PSC, UM, UPN, CC, Compromís, BComú, CpM, Foro y DO. Unas 60 personas quedan retenidas porque solo se publican los delitos de la pieza y no los de cada acusado (sobre todo piezas de Gürtel y Púnica, y Marea, Musel e Inassa); se añadirán cuando se conozcan. Tres registros publicados el 1-dic se retiraron al aplicar las reglas definitivas: Juan José Azcona y José María de la Riva (Tarjetas black, consejeros sin designación política) y Guillermo Ortega (Gürtel, sin escaño ni cargo de partido documentado durante los hechos). Partidos buscados sin causa que cumpla los requisitos: Cs, UPyD, Sumar, Más Madrid, PAR, CHA, BNG, UPL y Teruel Existe.",
