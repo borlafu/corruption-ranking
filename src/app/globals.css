@@ -71,6 +71,9 @@
   --party-bcomu: hsl(318 30% 64%);
   --party-fac: hsl(216 30% 48%);
   --party-do: hsl(36 30% 52%);
+  --party-icv: hsl(120 28% 56%);
+  --party-bng: hsl(194 36% 58%);
+  --party-salf: hsl(270 20% 56%);
   /* Not a party: stays neutral. */
   --party-sin: hsl(0 0% 70%);
 }

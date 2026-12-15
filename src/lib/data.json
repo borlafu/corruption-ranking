@@ -8346,14 +8346,16 @@
     ],
     "court": "Tribunal Supremo",
     "startYear": 2025,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Investigado en el Supremo (diligencias 11-abr-2025) por recibir 100.000 € en efectivo del empresario Álvaro Romillo para la campaña europea de 2024. Suplicatorio por financiación ilegal (art. 304 bis CP) y delito electoral (14-oct-2025); el PE levantó su inmunidad (19-may-2026).",
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-abre-dos-causas-penales-al-eurodiputado-Alvise-Perez",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Notas-de-prensa/El-instructor-del-Tribunal-Supremo-solicita-el-suplicatorio-de--Alvise--Perez-al-Parlamento-Europeo-en-la-causa-por-delito-electoral-y-financiacion-ilegal-de-su-partido",
       "https://www.eldiario.es/politica/supremo-cita-alvise-declarar-financiacion-ilegal-proximo-11-julio_1_12410917.html",
-      "https://www.eldiario.es/politica/eurocamara-retira-inmunidad-alvise-supremo-juzgue-financiacion-ilegal_1_13230890.html"
-    ]
+      "https://www.eldiario.es/politica/eurocamara-retira-inmunidad-alvise-supremo-juzgue-financiacion-ilegal_1_13230890.html",
+      "https://www.boe.es/boe/dias/2024/07/02/pdfs/BOE-A-2024-13412.pdf"
+    ],
+    "party": "salf"
   },
   {
     "id": 247,
@@ -10036,14 +10038,16 @@
     ],
     "court": "Tribunal Supremo",
     "startYear": 2011,
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-15",
     "summary": "Scala: conseller del último Govern de Matas (2003-2007); la Fiscalía le acusó (2011) de dirigir una trama en el consorcio CDEIB del Govern. La Audiencia de Palma le condenó (29-jul-2013) a 16 años de prisión y multa de 2,26 M€; el Supremo lo confirmó (29-may-2014).",
     "sourceUrls": [
       "https://www.periodicodeibiza.es/pitiusas/ibiza/2013/07/29/104991/cardona-condenado-anos-carcel.html",
       "https://www.periodicodeibiza.es/pitiusas/ibiza/2011/05/23/41269/la-fiscalia-pide-21-anos-de-prision-para-cardona-por-el-caso-scala.html",
       "https://www.periodicodeibiza.es/pitiusas/ibiza/2014/05/29/125265/supremo-confirma-anos-carcel-para-cardona.html",
-      "https://www.menorca.info/balears/noticias/2014/05/29/1473214/supremo-confirma-anos-carcel-para-cardona-1.html"
-    ]
+      "https://www.menorca.info/balears/noticias/2014/05/29/1473214/supremo-confirma-anos-carcel-para-cardona-1.html",
+      "https://www.periodicodeibiza.es/pitiusas/ibiza/2005/05/18/601523/juan-cardona-algunos-partidos-anteponen-intereses-electorales-futuro-isla.html"
+    ],
+    "party": "pp"
   },
   {
     "id": 294,
@@ -10454,13 +10458,15 @@
     ],
     "court": "Audiencia Provincial de Illes Balears",
     "startYear": 2013,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Can Domenge (venta de suelo del Consell de Mallorca, 2006): la Audiencia de Palma le condenó (23-jul-2013) a 8 meses por prevaricación y, en la pieza de cohecho, el jurado (21-oct-2016) a 1 año y medio y multa de 2 millones. No firme.",
     "sourceUrls": [
       "https://ultimahora.es/noticias/local/2013/07/23/104539/munar-condenada-seis-anos-carcel-por-caso-can-domenge.html",
       "https://diariodeavisos.elespanol.com/2016/10/la-audiencia-condena-tres-anos-carcel-munar-soborno-can-domenge/",
-      "https://majorcadailybulletin.com/news/local/2013/12/24/23106/coalition-government-saved-the-last-minute-vicens-resigns.html"
-    ]
+      "https://majorcadailybulletin.com/news/local/2013/12/24/23106/coalition-government-saved-the-last-minute-vicens-resigns.html",
+      "https://www.periodicodeibiza.es/pitiusas/ibiza/2008/10/28/406573/tsjb-asume-causa-supuesta-corrupcion-contra-bartomeu-vicens.html"
+    ],
+    "party": "um"
   },
   {
     "id": 306,
@@ -11772,14 +11778,16 @@
     ],
     "court": "Tribunal Supremo",
     "startYear": 2015,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Contratos de la Dirección de Juventud del Gobierno Vasco adjudicados a la trama De Miguel. 17-dic-2019: la Audiencia de Álava le condena a 7 años y 1 mes por malversación y tráfico de influencias. 10-ene-2023: el Supremo mantiene su pena. Ingresó en prisión en may-2023.",
     "sourceUrls": [
       "https://orain.eus/es/politica/2019/12/17/fallo-juicio-caso-de-miguel-penas-absoluciones-impuestas-acusados/",
       "https://orain.eus/es/politica/2023/01/10/sentencia-del-caso-de-miguel-ts-confirma-principales-penas-por-corrupcion-impuestas/",
       "https://www.noticiasdenavarra.com/politica/2023/01/10/supremo-confirma-principales-penas-caso-6339669.html",
-      "https://orain.eus/es/politica/2015/03/10/caso-de-miguel--el-juez-imputa-26-personas/"
-    ]
+      "https://orain.eus/es/politica/2015/03/10/caso-de-miguel--el-juez-imputa-26-personas/",
+      "https://www.eldiario.es/euskadi/excepcion-sanchez-robles-unico-condenado-pnv-caso-miguel-no-evitar-carcel_1_10182592.html"
+    ],
+    "party": "pnv"
   },
   {
     "id": 345,
@@ -12929,13 +12937,15 @@
     ],
     "court": "Audiencia Provincial de Castellón",
     "startYear": 2021,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Caso de los sobres: envío de propaganda del Bloc-Compromís en sobres franqueados por el Ayuntamiento de Castelló (europeas 2014). 14-ene-2022: el jurado de la Audiencia de Castellón le absuelve; la Fiscalía no acusaba.",
     "sourceUrls": [
       "https://valenciaplaza.com/nomdedeuybrancalabsueltosenelcasodelossobres",
       "https://valenciaplaza.com/valenciaplaza/eljuezdelcasodelossobrescriticaalaacusacionestabaabocadaalfracasoporfaltadepruebas",
-      "https://valenciaplaza.com/valenciaplaza/enricnomdedeuserajuzgadoapartirdel12deeneroporelcasodelossobres"
-    ]
+      "https://valenciaplaza.com/valenciaplaza/enricnomdedeuserajuzgadoapartirdel12deeneroporelcasodelossobres",
+      "https://castello.compromis.net/files/2013/11/Declaració-RTVV-061113.pdf"
+    ],
+    "party": "compromis"
   },
   {
     "id": 380,
@@ -12955,13 +12965,15 @@
     ],
     "court": "Audiencia Provincial de Castellón",
     "startYear": 2021,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Caso de los sobres: envío de propaganda del Bloc-Compromís en sobres franqueados por el Ayuntamiento de Castelló (europeas 2014). 14-ene-2022: el jurado de la Audiencia de Castellón le absuelve; la Fiscalía no acusaba.",
     "sourceUrls": [
       "https://valenciaplaza.com/nomdedeuybrancalabsueltosenelcasodelossobres",
       "https://valenciaplaza.com/valenciaplaza/eljuezdelcasodelossobrescriticaalaacusacionestabaabocadaalfracasoporfaltadepruebas",
-      "https://valenciaplaza.com/valenciaplaza/enricnomdedeuserajuzgadoapartirdel12deeneroporelcasodelossobres"
-    ]
+      "https://valenciaplaza.com/valenciaplaza/enricnomdedeuserajuzgadoapartirdel12deeneroporelcasodelossobres",
+      "https://castello.compromis.net/files/2014/06/Moció-Consell-Local-de-Seguretat-160514.pdf"
+    ],
+    "party": "compromis"
   },
   {
     "id": 381,
@@ -13601,12 +13613,14 @@
     ],
     "court": "Juzgado de Instrucción 2 de Cádiz",
     "startYear": 2026,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Contratación de un asesor del grupo municipal Por Cádiz Sí Se Puede con acceso a información reservada (2018-2019). 25-feb-2026: el Juzgado de Instrucción 2 de Cádiz sigue la causa por procedimiento abreviado por prevaricación y revelación de secretos.",
     "sourceUrls": [
       "https://theobjective.com/espana/tribunales/2026-02-25/procesan-exalcalde-cadiz-kichi-asesor-ayuntamiento/",
-      "https://www.elespanol.com/espana/andalucia/20260907/kichi-enfrenta-anos-inhabilitacion-caso-asesor-fantasma-contratado-ayuntamiento-cadiz/1003744375333_0.html"
-    ]
+      "https://www.elespanol.com/espana/andalucia/20260907/kichi-enfrenta-anos-inhabilitacion-caso-asesor-fantasma-contratado-ayuntamiento-cadiz/1003744375333_0.html",
+      "https://rebelion.org/?p=355370"
+    ],
+    "party": "podemos"
   },
   {
     "id": 402,
@@ -14562,11 +14576,13 @@
     ],
     "court": "Audiencia Provincial de Madrid",
     "startYear": 2022,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "18-may-2022: la Audiencia de Madrid absuelve de prevaricación y malversación a los exconcejales Sánchez Mato y Mayer y a la exgerente de Madrid Destino por los pagos del Open de Tenis; impone las costas al grupo municipal del PP por temeridad y mala fe.",
     "sourceUrls": [
-      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Madrid/Noticias-Judiciales-TSJ-Madrid/La-Audiencia-Provincial-absuelve-a-dos-exconcejales-del-Ayuntamiento-de-Madrid-por-el--caso-Open-de-Tenis-de-Madrid-"
-    ]
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Madrid/Noticias-Judiciales-TSJ-Madrid/La-Audiencia-Provincial-absuelve-a-dos-exconcejales-del-Ayuntamiento-de-Madrid-por-el--caso-Open-de-Tenis-de-Madrid-",
+      "https://www.vozpopuli.com/espana/carlos-sanchez-mato-iu-manuela-carmena-ayuntamiento-madrid-ahora_0_1091592173.html"
+    ],
+    "party": "iu"
   },
   {
     "id": 434,
@@ -14763,12 +14779,14 @@
     ],
     "court": "Juzgado de Instrucción nº 2 de Ourense",
     "startYear": 2014,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Investigado en la Operación Pokémon por el contrato de limpieza del pabellón deportivo de Ourense (2012). 6-mar-2023: sobreseimiento provisional y archivo de la pieza.",
     "sourceUrls": [
       "https://www.eldiario.es/galicia/archivada-pieza-pokemon-candidato-psoe-alcaldia-ourense_1_10111044.html",
-      "https://www.vozpopuli.com/espana/operacion_pokemon-ferrol-galicia-corrupcion_0_709429073.html"
-    ]
+      "https://www.vozpopuli.com/espana/operacion_pokemon-ferrol-galicia-corrupcion_0_709429073.html",
+      "https://laadministracionaldia.inap.es/noticia.asp?id=1105499"
+    ],
+    "party": "bng"
   },
   {
     "id": 441,
@@ -14803,13 +14821,15 @@
     ],
     "court": "Audiencia Provincial de Cádiz, Sección VI (Ceuta)",
     "startYear": 2018,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Nov-2018: procedimiento abreviado como cabecilla de la trama de amaño de la lista de 317 VPO de Loma Colmenar. 11-dic-2024: condenado a 5 años de prisión por cohecho continuado y prevaricación en grado de tentativa; recurre. La Fiscalía también recurre en casación.",
     "sourceUrls": [
       "https://elfarodeceuta.es/sentencia-gana-folios-proces-sacude-politica-vivienda-caso-emvicesa",
       "https://okdiario.com/andalucia/cinco-anos-carcel-ex-viceconsejero-ceuta-lista-amanada-antes-del-sorteo-317-vpo-13969922",
-      "https://elfarodeceuta.es/juez-ceuta-caso-emvicesa-viviendas-proteccion/amp/"
-    ]
+      "https://elfarodeceuta.es/juez-ceuta-caso-emvicesa-viviendas-proteccion/amp/",
+      "https://elfarodeceuta.es/una-lista-de-continuidad-y-renovacion/"
+    ],
+    "party": "pp"
   },
   {
     "id": 442,
@@ -14830,12 +14850,14 @@
     ],
     "court": "Audiencia Provincial de Cádiz, Sección VI (Ceuta)",
     "startYear": 2018,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Acusada en el caso Emvicesa como miembro de la Comisión Local de la Vivienda por el amaño de la lista de 317 VPO. 11-dic-2024: absuelta de prevaricación y falsedad; la sentencia constata que no intervino en la lista.",
     "sourceUrls": [
       "https://elfarodeceuta.es/sentencia-gana-folios-proces-sacude-politica-vivienda-caso-emvicesa",
-      "https://okdiario.com/andalucia/cinco-anos-carcel-ex-viceconsejero-ceuta-lista-amanada-antes-del-sorteo-317-vpo-13969922"
-    ]
+      "https://okdiario.com/andalucia/cinco-anos-carcel-ex-viceconsejero-ceuta-lista-amanada-antes-del-sorteo-317-vpo-13969922",
+      "https://elfarodeceuta.es/premi-mirchandani-hakim-abdeselam-y-susana-roman-seran-el-8-9-y-10-del-pp/"
+    ],
+    "party": "pp"
   },
   {
     "id": 443,
@@ -15114,12 +15136,14 @@
     ],
     "court": "Audiencia Provincial de Asturias",
     "startYear": 2014,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "2014: el Juzgado de lo Penal nº 1 de Oviedo lo condena a 1 año de prisión por revelación de secretos y lo absuelve de injurias y calumnias. 27-feb-2015: la Audiencia Provincial confirma la condena y rebaja la indemnización a 4.000 €.",
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-a-un-ano-de-prision-un-concejal-del-ayuntamiento-de-Oviedo-por-revelacion-de-secretos",
-      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Un-ano-de-prision-para-el-primer-teniente-de-alcalde-del-ayuntamiento-de-Oviedo-por-un-delito-de-revelacion-de-secretos-"
-    ]
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Un-ano-de-prision-para-el-primer-teniente-de-alcalde-del-ayuntamiento-de-Oviedo-por-un-delito-de-revelacion-de-secretos-",
+      "https://www.rtpa.es/noticias-asturias:Jaime-Reinares,-condenado-a-un-a%C3%B1o-de-prision-y-9.600-euros-de-multa_111404916924.html"
+    ],
+    "party": "pp"
   },
   {
     "id": 453,
@@ -15485,12 +15509,14 @@
     ],
     "court": "Audiencia Provincial de Barcelona",
     "startYear": 2023,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Mar-2023: el Juzgado de Instrucción nº 26 de Barcelona admite la querella de Josep Antoni Acebillo contra Colau y Sanz por las obras de los ejes verdes del Eixample; investigadas por malversación. Dic-2023: la Audiencia de Barcelona acuerda el archivo provisional.",
     "sourceUrls": [
       "https://www.publico.es/politica/jueza-admite-querella-colau-proyectar-ejes-verdes-eixample-barcelona.html",
-      "https://www.publico.es/politica/archivan-causa-ada-colau-abierta-meses-elecciones.html"
-    ]
+      "https://www.publico.es/politica/archivan-causa-ada-colau-abierta-meses-elecciones.html",
+      "https://apidocs.barcelona.cat/retribucions_pro/REG_AJB_Janet%20Sanz%20i%20Cid_CVCS.PDF"
+    ],
+    "party": "icv"
   },
   {
     "id": 466,
@@ -15799,12 +15825,14 @@
     ],
     "court": "Audiencia Provincial de Lugo",
     "startYear": 2015,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Jul-2015: imputado como exalcalde de Lugo en la causa de la operación urbanística de O Garañón (prevaricación y tráfico de influencias). 3-feb-2021: la Audiencia de Lugo decreta el sobreseimiento provisional y archivo para todos los investigados.",
     "sourceUrls": [
       "https://www.moncloa.com/2021/02/03/archivada-causa-o-garanon-599824/",
-      "https://www.eldiario.es/galicia/citan-imputado-psdeg-operacion-urbanistica_1_2587558.html"
-    ]
+      "https://www.eldiario.es/galicia/citan-imputado-psdeg-operacion-urbanistica_1_2587558.html",
+      "https://www.eldiario.es/galicia/franco-deja-alcalde-lugo-pp_1_2689018.html"
+    ],
+    "party": "psoe"
   },
   {
     "id": 476,
@@ -15903,14 +15931,16 @@
     ],
     "court": "Audiencia Nacional",
     "startYear": 2017,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Pieza Inassa del caso Lezo (compra de la colombiana Inassa por el Canal de Isabel II en 2001), como miembro del consejo de administración del Canal: imputado (27-dic-2017) y procesado; el juez de la AN propuso juzgar a 22 personas por malversación agravada (30-may-2019). Juicio pendiente.",
     "sourceUrls": [
       "https://www.asuntoslegales.com.co/actualidad/espana-archiva-investigacion-por-compra-de-inassa-2867870",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-propone-juzgar-a-22-personas-por-la-compra-de-la-sociedad-colombiana-Inassa-",
       "https://www.publico.es/politica/juez-imputa-cupula-gallardon-canal-primer-pelotazo-2001.html",
-      "https://www.iagua.es/noticias/ep/juez-imputa-cupula-gallardon-canal-presunta-compra-irregular-inassa"
-    ]
+      "https://www.iagua.es/noticias/ep/juez-imputa-cupula-gallardon-canal-presunta-compra-irregular-inassa",
+      "https://www.asambleamadrid.es/static/doc/publicaciones/BOAM_5_00001.pdf"
+    ],
+    "party": "pp"
   },
   {
     "id": 480,
@@ -15995,13 +16025,15 @@
     ],
     "court": "Audiencia Nacional (Sala de Apelación)",
     "startYear": 2020,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Campus de la Justicia (24 contratos, 40 M€): la AN propuso juzgarle (12-nov-2020) y le condenó a 7 años por prevaricación y malversación continuadas (10-sep-2024); la Sala de Apelación confirmó la pena y rebajó la responsabilidad civil de 40 a 10 M€ (12-mar-2025).",
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Sala-de-Apelacion-de-la-Audiencia-Nacional-confirma-siete-anos-de-carcel-para-el-exvicepresidente-de-la-CAM-por-prevaricacion-y-malversacion-en-la-construccion-del-Campus-de-la-Justicia",
       "https://www.economistjurist.es/actualidad-juridica/siete-anos-carcel-para-el-exconsejero-justicia-de-la-cam-alfredo-prada-por-malversacion-y-prevaricacion-en-el-campus-de-la-justicia",
-      "https://www.elindependiente.com/espana/2020/11/12/el-ex-consejero-de-madrid-alfredo-prada-al-banquillo-por-la-ciudad-de-la-justicia/amp/"
-    ]
+      "https://www.elindependiente.com/espana/2020/11/12/el-ex-consejero-de-madrid-alfredo-prada-al-banquillo-por-la-ciudad-de-la-justicia/amp/",
+      "https://www.eldiario.es/la-rioja/esperanza-aguirre-prescinde-de-los-consejeros-mas-proximos-a-rajoy_1_11016204.html"
+    ],
+    "party": "pp"
   },
   {
     "id": 483,
