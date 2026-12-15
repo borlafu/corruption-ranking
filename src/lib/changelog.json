@@ -2,7 +2,7 @@
   {
     "date": "2026-12-15",
     "prs": [],
-    "summary": "Revisión semanal: se investigaron las 65 causas activas (sin repaso mensual de las resueltas) y una pasada de descubrimiento del 9 al 15-dic-2026. El buscador devolvió poco posterior al 2-dic, así que las causas sin novedad se leen como no verificadas, no como confirmadas. Un cambio de estado: el TSJC aplica la amnistía a Jové y Salvadó (Caso organización del 1-O) y archiva la causa el 10-dic. Además se actualiza el resumen de Caso Inipro (visto para sentencia el 11-dic). No se encontró ninguna causa nueva que cumpla el requisito de apertura judicial. Total: 484 registros.",
+    "summary": "Revisión semanal: se investigaron las 65 causas activas (sin repaso mensual de las resueltas) y una pasada de descubrimiento del 9 al 15-dic-2026. El buscador devolvió poco posterior al 2-dic, así que las causas sin novedad se leen como no verificadas, no como confirmadas. Un cambio de estado: el TSJC aplica la amnistía a Jové y Salvadó (Caso organización del 1-O) y archiva la causa el 10-dic. Además se actualiza el resumen de Caso Inipro (visto para sentencia el 11-dic). No se encontró ninguna causa nueva que cumpla el requisito de apertura judicial. Además, revisión de partido de los 196 cargos sin partido con el nuevo criterio (Wikipedia solo como pista hacia la fuente que cita): se asigna partido a 10 (PP 5, Compromís 2, IU 1, Podemos 1, PNV 1); 74 quedan sin partido por su cargo (funcionarios, policías, gestores) y el resto, sin prueba suficiente. Total: 484 registros.",
     "changes": [
       {
         "kind": "actualizado",
@@ -36,6 +36,116 @@
           "https://www.diaridetarragona.com/tarragona/278021/caso-inipro-visto-sentencia.html",
           "https://www.diarimes.com/es/tarragona/261204/fiscalia-acusacion-popular-rebajan-peticion-penas-acusados-caso-inipro_245881.html"
         ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          433
+        ],
+        "description": "Partido: Carlos Sánchez Mato pasa a constar como IU.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 5). «el concejal cristiano y militante de IU» (Vozpópuli, 19-dic-2017), publicado siendo concejal de Hacienda (2015-2019), dentro del periodo de los hechos.",
+        "sourceUrls": [
+          "https://www.vozpopuli.com/espana/carlos-sanchez-mato-iu-manuela-carmena-ayuntamiento-madrid-ahora_0_1091592173.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          293
+        ],
+        "description": "Partido: Josep Juan Cardona pasa a constar como PP.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 3). «El presidente de los populares pitiusos, Josep Juan Cardona» (Periódico de Ibiza, 18-may-2005): presidía el PP de Ibiza y Formentera mientras era conseller (2003-2007).",
+        "sourceUrls": [
+          "https://www.periodicodeibiza.es/pitiusas/ibiza/2005/05/18/601523/juan-cardona-algunos-partidos-anteponen-intereses-electorales-futuro-isla.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          379
+        ],
+        "description": "Partido: Enric Nomdedéu pasa a constar como Compromís.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 3). «Enric Nomdedéu Biosca, com a portaveu del Grup Municipal BLOC-Compromís» (6-nov-2013): portavoz del grupo durante los hechos; Compromís cuenta como partido por la regla de Oltra.",
+        "sourceUrls": [
+          "https://castello.compromis.net/files/2013/11/Declaració-RTVV-061113.pdf"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          380
+        ],
+        "description": "Partido: Ali Brancal pasa a constar como Compromís.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 3). «Ali Brancal Mas, com a portaveu adjunta del Grup Municipal BLOC-Compromís» (16-may-2014): cargo en el grupo durante los hechos; Compromís cuenta como partido por la regla de Oltra.",
+        "sourceUrls": [
+          "https://castello.compromis.net/files/2014/06/Moció-Consell-Local-de-Seguretat-160514.pdf"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          401
+        ],
+        "description": "Partido: David Navarro pasa a constar como Podemos.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 4). «miembro de Podemos y Por Cádiz Sí Se Puede» (Rebelión, 25-oct-2016): afirmación expresa de militancia anterior a los hechos (2018-2019), siendo concejal.",
+        "sourceUrls": [
+          "https://rebelion.org/?p=355370"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          344
+        ],
+        "description": "Partido: Xabier Sánchez Robles pasa a constar como PNV.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 4). El PNV inicia su expulsión definitiva tras la condena firme en el caso De Miguel (elDiario.es, 7-may-2023): expulsión por esta misma causa.",
+        "sourceUrls": [
+          "https://www.eldiario.es/euskadi/excepcion-sanchez-robles-unico-condenado-pnv-caso-miguel-no-evitar-carcel_1_10182592.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          441
+        ],
+        "description": "Partido: Antonio López pasa a constar como PP.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 1). La lista del PP a la Asamblea de Ceuta de 2011 lo incluye en el puesto 19 (El Faro de Ceuta, 31-mar-2011); fue diputado de 2013 a 2015, legislatura que se solapa con los hechos.",
+        "sourceUrls": [
+          "https://elfarodeceuta.es/una-lista-de-continuidad-y-renovacion/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          442
+        ],
+        "description": "Partido: Susana Román pasa a constar como PP.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 1). Número 10 de la lista del PP a la Asamblea de Ceuta de 2011 (El Faro de Ceuta, 30-mar-2011); la legislatura 2011-2015 se solapa con su etapa de consejera.",
+        "sourceUrls": [
+          "https://elfarodeceuta.es/premi-mirchandani-hakim-abdeselam-y-susana-roman-seran-el-8-9-y-10-del-pp/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          479
+        ],
+        "description": "Partido: Pedro Calvo pasa a constar como PP.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 2). «CALVO POCH, PEDRO LUIS (PP)» y portavoz del Grupo Parlamentario Popular (BOAM, 22-jul-1999): V legislatura (1999-2003), que cubre la compra de Inassa en 2001.",
+        "sourceUrls": [
+          "https://www.asambleamadrid.es/static/doc/publicaciones/BOAM_5_00001.pdf"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          482
+        ],
+        "description": "Partido: Alfredo Prada pasa a constar como PP.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 3). «entró en la Ejecutiva Nacional como vocal a propuesta de Mariano Rajoy» (elDiario.es, 26-jun-2008): cargo de partido durante los hechos (2005-2011).",
+        "sourceUrls": [
+          "https://www.eldiario.es/la-rioja/esperanza-aguirre-prescinde-de-los-consejeros-mas-proximos-a-rajoy_1_11016204.html"
+        ]
       }
     ],
     "notAdded": [
@@ -48,6 +158,56 @@
         "who": "Julián Martín (exalcalde de Villarino de los Aires) y el secretario-interventor",
         "cause": "Villarino de los Aires",
         "reason": "Municipal en una localidad que no es capital de provincia; fuera de alcance."
+      },
+      {
+        "who": "Celso Perdomo (298)",
+        "cause": "Revisión de partido",
+        "reason": "PP solo como etiqueta de prensa de 2006 y militancia citada en 2018; cargo designado, sin lista ni cargo de partido documentados."
+      },
+      {
+        "who": "Francesc Buils (302), Bartomeu Vicens (305)",
+        "cause": "Revisión de partido",
+        "reason": "UM solo en fuentes posteriores a los hechos (2008, 2010); no se halló lista ni etiqueta del periodo."
+      },
+      {
+        "who": "Jaime Reinares (452), Xosé López Orozco (475)",
+        "cause": "Revisión de partido",
+        "reason": "Etiquetas de partido (PP, PSOE) publicadas después de los hechos, aunque seguían en el cargo; la regla exige prueba fechada en el periodo de los hechos."
+      },
+      {
+        "who": "Ramon García-Bragado (413)",
+        "cause": "Revisión de partido",
+        "reason": "Solo un titular de 2011 sobre las listas del PSC, posterior a los hechos; no se halló la lista de 2007."
+      },
+      {
+        "who": "Jesús Pedroche (211), Javier de Miguel (233)",
+        "cause": "Revisión de partido",
+        "reason": "Pedroche: mandato del Grupo Popular en la Asamblea terminado en 2003, sin solape con las tarjetas. De Miguel: consejero a propuesta del PP, que es nombramiento, no militancia."
+      },
+      {
+        "who": "José Manuel Fernández Santiago (473)",
+        "cause": "Revisión de partido",
+        "reason": "Su acta de procurador del PP empieza en jun-2003, después de la adjudicación de 2002; la lista de 1999 no pudo leerse."
+      },
+      {
+        "who": "Fernando Berberena (383)",
+        "cause": "Revisión de partido",
+        "reason": "La etiqueta del PP de 2006 solo está en una copia sin https; falta la fuente original."
+      },
+      {
+        "who": "Janet Sanz (465)",
+        "cause": "Revisión de partido",
+        "reason": "Militante de ICV, elegida en la lista de Barcelona en Comú; ICV no está en el enum y está pendiente decidir el trato de la coalición."
+      },
+      {
+        "who": "Xosé Fernando Varela Parada (440)",
+        "cause": "Revisión de partido",
+        "reason": "BNG, que no está en el enum; la fuente de 2012 lo llama exconcejal."
+      },
+      {
+        "who": "Luis Pérez Fernández, Alvise (246)",
+        "cause": "Revisión de partido",
+        "reason": "Proclamado en 2024 por la agrupación de electores Se Acabó La Fiesta, que no es un partido; pendiente de decisión del propietario."
       }
     ],
     "unverifiable": [
