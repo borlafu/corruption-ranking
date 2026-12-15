@@ -3673,7 +3673,7 @@
     "causes": [
       {
         "name": "Caso organización del 1-O",
-        "status": "procesado",
+        "status": "sobreseido",
         "charges": [
           "malversación"
         ]
@@ -3681,14 +3681,16 @@
     ],
     "court": "Tribunal Superior de Justicia de Cataluña",
     "startYear": 2019,
-    "lastUpdated": "2026-10-13",
-    "summary": "Procesado por la malversación en los preparativos del 1-O; 21-nov-2022 se abre juicio oral. 30-jul-2024: el TSJC frena la amnistía y eleva la malversación al TC y a Europa. 4-sep-2026: pese a las sentencias del TJUE de julio, el TSJC deniega la amnistía y mantiene sus prejudiciales.",
+    "lastUpdated": "2026-12-15",
+    "summary": "Procesado por la malversación en los preparativos del 1-O; 21-nov-2022 se abre juicio oral. 30-jul-2024: el TSJC frena la amnistía y eleva la malversación al TC y a Europa. 10-dic-2026: tras la inadmisión de su cuestión por el TJUE, el TSJC aplica la amnistía y archiva la causa.",
     "sourceUrls": [
       "https://www.eldiario.es/catalunya/tsjc-deja-paso-juicio-jove-salvado-organizacion-1_1_7870148.html",
       "https://www.eldiario.es/politica/erc-dice-1-democracia-rechaza-suspender-jove-salvado-seran-juzgados-malversacion_1_9730474.html",
       "https://www.eldiario.es/agencias/justicia-frena-amnistia-jove-salvado-elevar-malversacion-tc-europa_1_11560528.html",
       "https://www.infobae.com/espana/agencias/2026/09/04/el-tsjc-deniega-la-amnistia-a-los-excargos-catalanes-salvado-y-jove-y-mantiene-las-cuestiones-prejudiciales-al-tjue/",
-      "https://www.elnacional.cat/es/politica/tsjc-frena-amnistia-jove-salvado-pesar-aval-tjue_1690471_102.html"
+      "https://www.elnacional.cat/es/politica/tsjc-frena-amnistia-jove-salvado-pesar-aval-tjue_1690471_102.html",
+      "https://en.ara.cat/politics/the-tsjc-amnesties-jove-and-salvado-after-the-endorsement-of-the-cjeu_1_5938594.html",
+      "https://www.democrata.es/tribunales/el-tsjc-cierra-la-causa-del-1-o-contra-jove-y-salvado-tras-aplicarles-la-amnistia/"
     ]
   },
   {
@@ -3702,7 +3704,7 @@
     "causes": [
       {
         "name": "Caso organización del 1-O",
-        "status": "procesado",
+        "status": "sobreseido",
         "charges": [
           "malversación"
         ]
@@ -3710,14 +3712,16 @@
     ],
     "court": "Tribunal Superior de Justicia de Cataluña",
     "startYear": 2019,
-    "lastUpdated": "2026-10-13",
-    "summary": "Procesado por la malversación en los preparativos del 1-O; 21-nov-2022 se abre juicio oral. 30-jul-2024: el TSJC frena la amnistía y eleva la cuestión al TC y a Europa. 4-sep-2026: pese a las sentencias del TJUE de julio, el TSJC deniega la amnistía y mantiene sus prejudiciales.",
+    "lastUpdated": "2026-12-15",
+    "summary": "Procesado por la malversación en los preparativos del 1-O; 21-nov-2022 se abre juicio oral. 30-jul-2024: el TSJC frena la amnistía y eleva la cuestión al TC y a Europa. 10-dic-2026: tras la inadmisión de su cuestión por el TJUE, el TSJC aplica la amnistía y archiva la causa.",
     "sourceUrls": [
       "https://www.eldiario.es/politica/jove-salvado-depositan-tsjc-millones_1_6054233.html",
       "https://www.eldiario.es/politica/erc-dice-1-democracia-rechaza-suspender-jove-salvado-seran-juzgados-malversacion_1_9730474.html",
       "https://www.eldiario.es/agencias/justicia-frena-amnistia-jove-salvado-elevar-malversacion-tc-europa_1_11560528.html",
       "https://www.infobae.com/espana/agencias/2026/09/04/el-tsjc-deniega-la-amnistia-a-los-excargos-catalanes-salvado-y-jove-y-mantiene-las-cuestiones-prejudiciales-al-tjue/",
-      "https://www.elnacional.cat/es/politica/tsjc-frena-amnistia-jove-salvado-pesar-aval-tjue_1690471_102.html"
+      "https://www.elnacional.cat/es/politica/tsjc-frena-amnistia-jove-salvado-pesar-aval-tjue_1690471_102.html",
+      "https://en.ara.cat/politics/the-tsjc-amnesties-jove-and-salvado-after-the-endorsement-of-the-cjeu_1_5938594.html",
+      "https://www.democrata.es/tribunales/el-tsjc-cierra-la-causa-del-1-o-contra-jove-y-salvado-tras-aplicarles-la-amnistia/"
     ]
   },
   {
@@ -14045,13 +14049,14 @@
     ],
     "court": "Audiencia Provincial de Tarragona",
     "startYear": 2020,
-    "lastUpdated": "2026-12-02",
-    "summary": "May-2020: enviado a juicio por el caso Inipro, desvío de fondos del IMSST a una empresa que hacía campaña para él (2011-2012); el PSC suspende su militancia. 18-sep-2026: arranca el juicio; la Fiscalía pide 5 años y 8 meses.",
+    "lastUpdated": "2026-12-15",
+    "summary": "May-2020: enviado a juicio por el caso Inipro, desvío de fondos del IMSST a una empresa que hacía campaña para él (2011-2012); el PSC suspende su militancia. 18-sep-2026: arranca el juicio; la Fiscalía pide 2 años y 9 meses tras rebajar su petición. 11-dic-2026: visto para sentencia.",
     "sourceUrls": [
       "https://es.ara.cat/tarragona/punto-macrojuicio-ballesteros-psc-sombra-corrupcion-ayuntamiento-tarragona_1_5853237.html",
       "https://es.ara.cat/tarragona/acusados-caso-inipro-alegan-desconocimiento-manipulacion-pruebas_1_5916063.html",
       "https://www.diaridetarragona.com/tarragona/el-exalcalde-de-tarragona-josep-flix-ballesteros-ira-a-juicio-por-el-caso-inipro-20200527-0034-FHDT202005270034",
-      "https://www.diaridetarragona.com/tarragona/163712/el-psc-suspende-temporalmente-de-militancia-a-ballesteros-siguiendo-los-estatutos-20200528-0022-nhdt202005280022.html"
+      "https://www.diaridetarragona.com/tarragona/163712/el-psc-suspende-temporalmente-de-militancia-a-ballesteros-siguiendo-los-estatutos-20200528-0022-nhdt202005280022.html",
+      "https://www.diaridetarragona.com/tarragona/278021/caso-inipro-visto-sentencia.html"
     ]
   },
   {
@@ -14075,12 +14080,13 @@
     ],
     "court": "Audiencia Provincial de Tarragona",
     "startYear": 2020,
-    "lastUpdated": "2026-12-02",
-    "summary": "Acusada en el caso Inipro como teniente de alcalde y responsable de Comunicación; el PSC suspendió su militancia en may-2020. 18-sep-2026: arranca el juicio; la Fiscalía pide 5 años y 5 meses.",
+    "lastUpdated": "2026-12-15",
+    "summary": "Acusada en el caso Inipro como teniente de alcalde y responsable de Comunicación; el PSC suspendió su militancia en may-2020. 18-sep-2026: arranca el juicio; la Fiscalía pide 2 años y 4 meses tras rebajar su petición. 11-dic-2026: visto para sentencia.",
     "sourceUrls": [
       "https://es.ara.cat/tarragona/punto-macrojuicio-ballesteros-psc-sombra-corrupcion-ayuntamiento-tarragona_1_5853237.html",
       "https://es.ara.cat/tarragona/acusados-caso-inipro-alegan-desconocimiento-manipulacion-pruebas_1_5916063.html",
-      "https://www.diaridetarragona.com/tarragona/163712/el-psc-suspende-temporalmente-de-militancia-a-ballesteros-siguiendo-los-estatutos-20200528-0022-nhdt202005280022.html"
+      "https://www.diaridetarragona.com/tarragona/163712/el-psc-suspende-temporalmente-de-militancia-a-ballesteros-siguiendo-los-estatutos-20200528-0022-nhdt202005280022.html",
+      "https://www.diaridetarragona.com/tarragona/278021/caso-inipro-visto-sentencia.html"
     ]
   },
   {
@@ -14103,11 +14109,12 @@
     ],
     "court": "Audiencia Provincial de Tarragona",
     "startYear": 2020,
-    "lastUpdated": "2026-12-02",
-    "summary": "Acusado en el caso Inipro como jefe de gabinete del alcalde Ballesteros. 18-sep-2026: arranca el juicio; la Fiscalía pide 5 años y 10 meses. 19-nov-2026: alega que los correos que le implican están manipulados.",
+    "lastUpdated": "2026-12-15",
+    "summary": "Acusado en el caso Inipro como jefe de gabinete del alcalde Ballesteros. 18-sep-2026: arranca el juicio; la Fiscalía pide 3 años tras rebajar su petición. 19-nov-2026: alega que los correos que le implican están manipulados. 11-dic-2026: visto para sentencia.",
     "sourceUrls": [
       "https://es.ara.cat/tarragona/punto-macrojuicio-ballesteros-psc-sombra-corrupcion-ayuntamiento-tarragona_1_5853237.html",
-      "https://es.ara.cat/tarragona/acusados-caso-inipro-alegan-desconocimiento-manipulacion-pruebas_1_5916063.html"
+      "https://es.ara.cat/tarragona/acusados-caso-inipro-alegan-desconocimiento-manipulacion-pruebas_1_5916063.html",
+      "https://www.diaridetarragona.com/tarragona/278021/caso-inipro-visto-sentencia.html"
     ]
   },
   {
@@ -14130,11 +14137,12 @@
     ],
     "court": "Audiencia Provincial de Tarragona",
     "startYear": 2020,
-    "lastUpdated": "2026-12-02",
-    "summary": "Acusado en el caso Inipro como director gerente del IMSST, que contrató a Inipro. Juicio desde el 18-sep-2026; la Fiscalía pide 5 años y 10 meses. 19-nov-2026: alega desconocimiento.",
+    "lastUpdated": "2026-12-15",
+    "summary": "Acusado en el caso Inipro como director gerente del IMSST, que contrató a Inipro. Juicio desde el 18-sep-2026; la Fiscalía pide 3 años tras rebajar su petición. 19-nov-2026: alega desconocimiento. 11-dic-2026: visto para sentencia.",
     "sourceUrls": [
       "https://es.ara.cat/tarragona/punto-macrojuicio-ballesteros-psc-sombra-corrupcion-ayuntamiento-tarragona_1_5853237.html",
-      "https://es.ara.cat/tarragona/acusados-caso-inipro-alegan-desconocimiento-manipulacion-pruebas_1_5916063.html"
+      "https://es.ara.cat/tarragona/acusados-caso-inipro-alegan-desconocimiento-manipulacion-pruebas_1_5916063.html",
+      "https://www.diaridetarragona.com/tarragona/278021/caso-inipro-visto-sentencia.html"
     ]
   },
   {
