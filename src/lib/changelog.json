@@ -2,7 +2,7 @@
   {
     "date": "2026-12-15",
     "prs": [],
-    "summary": "Revisión semanal: se investigaron las 65 causas activas (sin repaso mensual de las resueltas) y una pasada de descubrimiento del 9 al 15-dic-2026. El buscador devolvió poco posterior al 2-dic, así que las causas sin novedad se leen como no verificadas, no como confirmadas. Un cambio de estado: el TSJC aplica la amnistía a Jové y Salvadó (Caso organización del 1-O) y archiva la causa el 10-dic. Además se actualiza el resumen de Caso Inipro (visto para sentencia el 11-dic). No se encontró ninguna causa nueva que cumpla el requisito de apertura judicial. Además, revisión de partido de los 196 cargos sin partido con el nuevo criterio (Wikipedia solo como pista hacia la fuente que cita): se asigna partido a 10 (PP 5, Compromís 2, IU 1, Podemos 1, PNV 1); 74 quedan sin partido por su cargo (funcionarios, policías, gestores) y el resto, sin prueba suficiente. Total: 484 registros.",
+    "summary": "Revisión semanal: se investigaron las 65 causas activas (sin repaso mensual de las resueltas) y una pasada de descubrimiento del 9 al 15-dic-2026. El buscador devolvió poco posterior al 2-dic, así que las causas sin novedad se leen como no verificadas, no como confirmadas. Un cambio de estado: el TSJC aplica la amnistía a Jové y Salvadó (Caso organización del 1-O) y archiva la causa el 10-dic. Además se actualiza el resumen de Caso Inipro (visto para sentencia el 11-dic). No se encontró ninguna causa nueva que cumpla el requisito de apertura judicial. Además, revisión de partido de los 196 cargos sin partido con el nuevo criterio (Wikipedia solo como pista hacia la fuente que cita): se asigna partido a 13 (PP 5, Compromís 2, IU 1, Podemos 1, PNV 1, ICV 1, BNG 1, SALF 1; los tres últimos, valores nuevos); 74 quedan sin partido por su cargo (funcionarios, policías, gestores) y el resto, sin prueba suficiente. Total: 484 registros.",
     "changes": [
       {
         "kind": "actualizado",
@@ -146,6 +146,39 @@
         "sourceUrls": [
           "https://www.eldiario.es/la-rioja/esperanza-aguirre-prescinde-de-los-consejeros-mas-proximos-a-rajoy_1_11016204.html"
         ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          246
+        ],
+        "description": "Partido: Luis Pérez Fernández pasa a constar como SALF.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 1). «18. Luis Pérez Fernández (Agrupación de electores «SE ACABÓ LA FIESTA»)» (BOE, 2-jul-2024): proclamación de electos de las europeas de 2024, la campaña de los hechos. SALF era entonces agrupación de electores; se registra como valor propio por decisión del propietario (15-dic-2026).",
+        "sourceUrls": [
+          "https://www.boe.es/boe/dias/2024/07/02/pdfs/BOE-A-2024-13412.pdf"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          440
+        ],
+        "description": "Partido: Xosé Fernando Varela Parada pasa a constar como BNG.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 5). «el exconcejal del BNG en Ourense Fernando Varela» (18-oct-2012): etiqueta publicada en 2012, el año de los hechos, sobre la concejalía que ocupaba durante ellos.",
+        "sourceUrls": [
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1105499"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          465
+        ],
+        "description": "Partido: Janet Sanz pasa a constar como ICV.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 4). CV oficial del Ayuntamiento (actualizado el 16-jun-2023): «En el 2004 se afilió a Joves d’Esquerra Verda y a Iniciativa per Catalunya Verds». Militancia anterior a los hechos; se registra su partido (ICV), no la candidatura (Barcelona en Comú).",
+        "sourceUrls": [
+          "https://apidocs.barcelona.cat/retribucions_pro/REG_AJB_Janet%20Sanz%20i%20Cid_CVCS.PDF"
+        ]
       }
     ],
     "notAdded": [
@@ -193,21 +226,6 @@
         "who": "Fernando Berberena (383)",
         "cause": "Revisión de partido",
         "reason": "La etiqueta del PP de 2006 solo está en una copia sin https; falta la fuente original."
-      },
-      {
-        "who": "Janet Sanz (465)",
-        "cause": "Revisión de partido",
-        "reason": "Militante de ICV, elegida en la lista de Barcelona en Comú; ICV no está en el enum y está pendiente decidir el trato de la coalición."
-      },
-      {
-        "who": "Xosé Fernando Varela Parada (440)",
-        "cause": "Revisión de partido",
-        "reason": "BNG, que no está en el enum; la fuente de 2012 lo llama exconcejal."
-      },
-      {
-        "who": "Luis Pérez Fernández, Alvise (246)",
-        "cause": "Revisión de partido",
-        "reason": "Proclamado en 2024 por la agrupación de electores Se Acabó La Fiesta, que no es un partido; pendiente de decisión del propietario."
       }
     ],
     "unverifiable": [

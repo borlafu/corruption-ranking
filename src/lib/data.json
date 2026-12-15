@@ -8346,14 +8346,16 @@
     ],
     "court": "Tribunal Supremo",
     "startYear": 2025,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Investigado en el Supremo (diligencias 11-abr-2025) por recibir 100.000 € en efectivo del empresario Álvaro Romillo para la campaña europea de 2024. Suplicatorio por financiación ilegal (art. 304 bis CP) y delito electoral (14-oct-2025); el PE levantó su inmunidad (19-may-2026).",
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-abre-dos-causas-penales-al-eurodiputado-Alvise-Perez",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Notas-de-prensa/El-instructor-del-Tribunal-Supremo-solicita-el-suplicatorio-de--Alvise--Perez-al-Parlamento-Europeo-en-la-causa-por-delito-electoral-y-financiacion-ilegal-de-su-partido",
       "https://www.eldiario.es/politica/supremo-cita-alvise-declarar-financiacion-ilegal-proximo-11-julio_1_12410917.html",
-      "https://www.eldiario.es/politica/eurocamara-retira-inmunidad-alvise-supremo-juzgue-financiacion-ilegal_1_13230890.html"
-    ]
+      "https://www.eldiario.es/politica/eurocamara-retira-inmunidad-alvise-supremo-juzgue-financiacion-ilegal_1_13230890.html",
+      "https://www.boe.es/boe/dias/2024/07/02/pdfs/BOE-A-2024-13412.pdf"
+    ],
+    "party": "salf"
   },
   {
     "id": 247,
@@ -14775,12 +14777,14 @@
     ],
     "court": "Juzgado de Instrucción nº 2 de Ourense",
     "startYear": 2014,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Investigado en la Operación Pokémon por el contrato de limpieza del pabellón deportivo de Ourense (2012). 6-mar-2023: sobreseimiento provisional y archivo de la pieza.",
     "sourceUrls": [
       "https://www.eldiario.es/galicia/archivada-pieza-pokemon-candidato-psoe-alcaldia-ourense_1_10111044.html",
-      "https://www.vozpopuli.com/espana/operacion_pokemon-ferrol-galicia-corrupcion_0_709429073.html"
-    ]
+      "https://www.vozpopuli.com/espana/operacion_pokemon-ferrol-galicia-corrupcion_0_709429073.html",
+      "https://laadministracionaldia.inap.es/noticia.asp?id=1105499"
+    ],
+    "party": "bng"
   },
   {
     "id": 441,
@@ -15501,12 +15505,14 @@
     ],
     "court": "Audiencia Provincial de Barcelona",
     "startYear": 2023,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Mar-2023: el Juzgado de Instrucción nº 26 de Barcelona admite la querella de Josep Antoni Acebillo contra Colau y Sanz por las obras de los ejes verdes del Eixample; investigadas por malversación. Dic-2023: la Audiencia de Barcelona acuerda el archivo provisional.",
     "sourceUrls": [
       "https://www.publico.es/politica/jueza-admite-querella-colau-proyectar-ejes-verdes-eixample-barcelona.html",
-      "https://www.publico.es/politica/archivan-causa-ada-colau-abierta-meses-elecciones.html"
-    ]
+      "https://www.publico.es/politica/archivan-causa-ada-colau-abierta-meses-elecciones.html",
+      "https://apidocs.barcelona.cat/retribucions_pro/REG_AJB_Janet%20Sanz%20i%20Cid_CVCS.PDF"
+    ],
+    "party": "icv"
   },
   {
     "id": 466,
