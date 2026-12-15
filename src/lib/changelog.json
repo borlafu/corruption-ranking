@@ -1,5 +1,191 @@
 [
   {
+    "date": "2026-12-15",
+    "prs": [],
+    "summary": "Revisión semanal: se investigaron las 65 causas activas (sin repaso mensual de las resueltas) y una pasada de descubrimiento del 9 al 15-dic-2026. El buscador devolvió poco posterior al 2-dic, así que las causas sin novedad se leen como no verificadas, no como confirmadas. Un cambio de estado: el TSJC aplica la amnistía a Jové y Salvadó (Caso organización del 1-O) y archiva la causa el 10-dic. Además se actualiza el resumen de Caso Inipro (visto para sentencia el 11-dic). No se encontró ninguna causa nueva que cumpla el requisito de apertura judicial. Total: 484 registros.",
+    "changes": [
+      {
+        "kind": "actualizado",
+        "ids": [
+          107,
+          108
+        ],
+        "description": "Caso organización del 1-O: el TSJC aplica la Ley de amnistía a Josep Maria Jové y Lluís Salvadó y decreta el sobreseimiento definitivo por desobediencia, prevaricación y malversación (10-dic-2026), tras la inadmisión de su cuestión prejudicial por el TJUE. Pasan de procesado a sobreseído; no consta si el auto admite recurso.",
+        "rationale": "Resultado confirmado en una crónica leída íntegramente (Ara, 10-dic-2026) y recogido por un segundo medio en los resultados de búsqueda. La causa se conserva con su estado real.",
+        "sourceUrls": [
+          "https://en.ara.cat/politics/the-tsjc-amnesties-jove-and-salvado-after-the-endorsement-of-the-cjeu_1_5938594.html",
+          "https://www.democrata.es/tribunales/el-tsjc-cierra-la-causa-del-1-o-contra-jove-y-salvado-tras-aplicarles-la-amnistia/"
+        ],
+        "statusChange": {
+          "cause": "Caso organización del 1-O",
+          "from": "procesado",
+          "to": "sobreseido"
+        }
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          415,
+          416,
+          417,
+          418
+        ],
+        "description": "Caso Inipro: el juicio en la Audiencia de Tarragona queda visto para sentencia el 11-dic-2026. Las acusaciones rebajaron sus peticiones por dilaciones indebidas: Ballesteros 2 años y 9 meses, Floria 2 años y 4 meses, Cuadrado y Muñoz Olivares 3 años. Solo cambia el resumen; el estado sigue siendo procesado.",
+        "rationale": "Datos de dos medios locales de Tarragona fechados el 4 y el 11-dic-2026.",
+        "sourceUrls": [
+          "https://www.diaridetarragona.com/tarragona/278021/caso-inipro-visto-sentencia.html",
+          "https://www.diarimes.com/es/tarragona/261204/fiscalia-acusacion-popular-rebajan-peticion-penas-acusados-caso-inipro_245881.html"
+        ]
+      }
+    ],
+    "notAdded": [
+      {
+        "who": "Cristian Corvillo, Andrea de la Torre y otros detenidos en la pieza secreta Koldo/Adif",
+        "cause": "Koldo/Adif (UCO, 5-nov-2026)",
+        "reason": "Los seis fueron liberados a la espera de citación; no consta auto que los impute formalmente."
+      },
+      {
+        "who": "Julián Martín (exalcalde de Villarino de los Aires) y el secretario-interventor",
+        "cause": "Villarino de los Aires",
+        "reason": "Municipal en una localidad que no es capital de provincia; fuera de alcance."
+      }
+    ],
+    "unverifiable": [
+      "Caso Leire Díez",
+      "Caso Plus Ultra",
+      "Caso ERE",
+      "Caso Tarjetas black",
+      "Caso Desaladora de Escombreras",
+      "Caso Palma Arena",
+      "Caso Over Marketing",
+      "Caso Can Domenge",
+      "Caso Voltor",
+      "Caso Patronato de Turismo de Fuerteventura",
+      "Caso Margüello",
+      "Caso Plan E de Alicante",
+      "Caso Cooperación",
+      "Caso Mascarillas Canarias",
+      "Caso Faffe",
+      "Caso Avales",
+      "Caso cursos de formación",
+      "Caso Umbra",
+      "Caso zonas regables",
+      "Caso contratos fraccionados del SAS en Cádiz",
+      "Caso Eólico",
+      "Caso PGOU de Valladolid"
+    ],
+    "watchlist": [
+      {
+        "text": "Caso Leire Díez: Pedraz separó el 9-dic la pieza del PSOE de la de SEPI; Pérez Dolset declara el 13-ene-2027, Leire Díez el 18-ene y Cerdán el 20-ene (una fuente da el 13-ene para Cerdán). Después decidirá si eleva al Supremo una exposición razonada sobre Sánchez.",
+        "ids": []
+      },
+      {
+        "text": "Caso Correos: declaración de Leire Díez y Serrano como investigados prevista el 9-dic; resultado no localizado.",
+        "ids": [
+          8,
+          33
+        ]
+      },
+      {
+        "text": "Caso Plus Ultra: Anticorrupción recurrió el 14-dic la negativa del juez Calama a investigar a Zapatero por malversación en relación con las joyas.",
+        "ids": [
+          13,
+          38,
+          39,
+          40,
+          41
+        ]
+      },
+      {
+        "text": "Koldo/Adif: operación de la UCO del 5-nov-2026 (Corvillo, De la Torre); sin imputación formal conocida.",
+        "ids": []
+      },
+      {
+        "text": "Caso Montoro: la Audiencia de Tarragona deliberó el 14-dic sobre la competencia (Tarragona o Madrid); auto pendiente.",
+        "ids": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62
+        ]
+      },
+      {
+        "text": "Caso Hidrocarburos: el plazo de instrucción vence hacia el 21-dic-2026; cabe prórroga o cierre.",
+        "ids": [
+          12
+        ]
+      },
+      {
+        "text": "Caso Inipro: sentencia de la Audiencia de Tarragona pendiente.",
+        "ids": [
+          415,
+          416,
+          417,
+          418
+        ]
+      },
+      {
+        "text": "Caso Kitchen: sentencia de la Audiencia Nacional pendiente (visto para sentencia el 28-jul-2026); movería a los seis procesados.",
+        "ids": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "text": "Caso 3%: juicio en la Audiencia Nacional previsto del 8-feb al 4-mar-2027.",
+        "ids": [
+          104,
+          319,
+          320,
+          321
+        ]
+      },
+      {
+        "text": "Caso Pujol: recursos de casación ante el Supremo contra la sentencia del 30-nov-2026.",
+        "ids": [
+          106,
+          328
+        ]
+      },
+      {
+        "text": "Caso asesor de Cádiz: la Fiscalía acusó a Kichi (7-sep-2026); pasaría a procesado si se confirma el auto de apertura de juicio oral.",
+        "ids": [
+          400,
+          401,
+          402,
+          403,
+          404
+        ]
+      },
+      {
+        "text": "Caso Umbra (pieza Teatro Circo): una fuente sin fecha habla de procesamiento; pasarían a procesado si se confirma el auto de apertura de juicio oral.",
+        "ids": [
+          383,
+          384,
+          385
+        ]
+      },
+      {
+        "text": "Operación Fuentona: el secreto del sumario se prorrogó hasta el 22-dic-2026.",
+        "ids": [
+          437
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "prs": [],
     "summary": "Revisión semanal: se investigaron las 66 causas activas (sin repaso mensual de las resueltas) y una pasada de descubrimiento del 2 al 9-dic-2026. El buscador devolvió poco posterior al 2-dic y casi nada de los medios preferidos, así que las causas sin novedad se leen como no verificadas, no como confirmadas. Un único cambio: la condena de Cardona (Caso Scala) consta como firme, porque el Supremo la confirmó el 29-may-2014. No se encontró ninguna causa nueva que cumpla el requisito de apertura judicial. Total: 484 registros.",
