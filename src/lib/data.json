@@ -10458,13 +10458,15 @@
     ],
     "court": "Audiencia Provincial de Illes Balears",
     "startYear": 2013,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Can Domenge (venta de suelo del Consell de Mallorca, 2006): la Audiencia de Palma le condenó (23-jul-2013) a 8 meses por prevaricación y, en la pieza de cohecho, el jurado (21-oct-2016) a 1 año y medio y multa de 2 millones. No firme.",
     "sourceUrls": [
       "https://ultimahora.es/noticias/local/2013/07/23/104539/munar-condenada-seis-anos-carcel-por-caso-can-domenge.html",
       "https://diariodeavisos.elespanol.com/2016/10/la-audiencia-condena-tres-anos-carcel-munar-soborno-can-domenge/",
-      "https://majorcadailybulletin.com/news/local/2013/12/24/23106/coalition-government-saved-the-last-minute-vicens-resigns.html"
-    ]
+      "https://majorcadailybulletin.com/news/local/2013/12/24/23106/coalition-government-saved-the-last-minute-vicens-resigns.html",
+      "https://www.periodicodeibiza.es/pitiusas/ibiza/2008/10/28/406573/tsjb-asume-causa-supuesta-corrupcion-contra-bartomeu-vicens.html"
+    ],
+    "party": "um"
   },
   {
     "id": 306,
@@ -15134,12 +15136,14 @@
     ],
     "court": "Audiencia Provincial de Asturias",
     "startYear": 2014,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "2014: el Juzgado de lo Penal nº 1 de Oviedo lo condena a 1 año de prisión por revelación de secretos y lo absuelve de injurias y calumnias. 27-feb-2015: la Audiencia Provincial confirma la condena y rebaja la indemnización a 4.000 €.",
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-a-un-ano-de-prision-un-concejal-del-ayuntamiento-de-Oviedo-por-revelacion-de-secretos",
-      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Un-ano-de-prision-para-el-primer-teniente-de-alcalde-del-ayuntamiento-de-Oviedo-por-un-delito-de-revelacion-de-secretos-"
-    ]
+      "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Un-ano-de-prision-para-el-primer-teniente-de-alcalde-del-ayuntamiento-de-Oviedo-por-un-delito-de-revelacion-de-secretos-",
+      "https://www.rtpa.es/noticias-asturias:Jaime-Reinares,-condenado-a-un-a%C3%B1o-de-prision-y-9.600-euros-de-multa_111404916924.html"
+    ],
+    "party": "pp"
   },
   {
     "id": 453,
@@ -15821,12 +15825,14 @@
     ],
     "court": "Audiencia Provincial de Lugo",
     "startYear": 2015,
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-15",
     "summary": "Jul-2015: imputado como exalcalde de Lugo en la causa de la operación urbanística de O Garañón (prevaricación y tráfico de influencias). 3-feb-2021: la Audiencia de Lugo decreta el sobreseimiento provisional y archivo para todos los investigados.",
     "sourceUrls": [
       "https://www.moncloa.com/2021/02/03/archivada-causa-o-garanon-599824/",
-      "https://www.eldiario.es/galicia/citan-imputado-psdeg-operacion-urbanistica_1_2587558.html"
-    ]
+      "https://www.eldiario.es/galicia/citan-imputado-psdeg-operacion-urbanistica_1_2587558.html",
+      "https://www.eldiario.es/galicia/franco-deja-alcalde-lugo-pp_1_2689018.html"
+    ],
+    "party": "psoe"
   },
   {
     "id": 476,

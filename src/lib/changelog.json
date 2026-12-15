@@ -2,7 +2,7 @@
   {
     "date": "2026-12-15",
     "prs": [],
-    "summary": "Revisión semanal: se investigaron las 65 causas activas (sin repaso mensual de las resueltas) y una pasada de descubrimiento del 9 al 15-dic-2026. El buscador devolvió poco posterior al 2-dic, así que las causas sin novedad se leen como no verificadas, no como confirmadas. Un cambio de estado: el TSJC aplica la amnistía a Jové y Salvadó (Caso organización del 1-O) y archiva la causa el 10-dic. Además se actualiza el resumen de Caso Inipro (visto para sentencia el 11-dic). No se encontró ninguna causa nueva que cumpla el requisito de apertura judicial. Además, revisión de partido de los 196 cargos sin partido con el nuevo criterio (Wikipedia solo como pista hacia la fuente que cita): se asigna partido a 13 (PP 5, Compromís 2, IU 1, Podemos 1, PNV 1, ICV 1, BNG 1, SALF 1; los tres últimos, valores nuevos); 74 quedan sin partido por su cargo (funcionarios, policías, gestores) y el resto, sin prueba suficiente. Total: 484 registros.",
+    "summary": "Revisión semanal: se investigaron las 65 causas activas (sin repaso mensual de las resueltas) y una pasada de descubrimiento del 9 al 15-dic-2026. El buscador devolvió poco posterior al 2-dic, así que las causas sin novedad se leen como no verificadas, no como confirmadas. Un cambio de estado: el TSJC aplica la amnistía a Jové y Salvadó (Caso organización del 1-O) y archiva la causa el 10-dic. Además se actualiza el resumen de Caso Inipro (visto para sentencia el 11-dic). No se encontró ninguna causa nueva que cumpla el requisito de apertura judicial. Además, revisión de partido de los 196 cargos sin partido con el nuevo criterio (Wikipedia solo como pista hacia la fuente que cita): se asigna partido a 16 (PP 6, Compromís 2, IU 1, Podemos 1, PNV 1, PSOE 1, UM 1, ICV 1, BNG 1, SALF 1; ICV, BNG y SALF son valores nuevos); 74 quedan sin partido por su cargo (funcionarios, policías, gestores) y el resto, sin prueba suficiente. Total: 484 registros.",
     "changes": [
       {
         "kind": "actualizado",
@@ -179,6 +179,39 @@
         "sourceUrls": [
           "https://apidocs.barcelona.cat/retribucions_pro/REG_AJB_Janet%20Sanz%20i%20Cid_CVCS.PDF"
         ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          452
+        ],
+        "description": "Partido: Jaime Reinares pasa a constar como PP.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 5, etiqueta en el cargo, decisión del propietario del mismo día). «El primer teniente de alcalde de Oviedo, Jaime Reinares (PP), ha sido condenado» (RTPA, 9-jul-2014): etiqueta posterior a los hechos (2011), publicada mientras seguía en el mismo cargo electo.",
+        "sourceUrls": [
+          "https://www.rtpa.es/noticias-asturias:Jaime-Reinares,-condenado-a-un-a%C3%B1o-de-prision-y-9.600-euros-de-multa_111404916924.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          475
+        ],
+        "description": "Partido: Xosé López Orozco pasa a constar como PSOE.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 5, etiqueta en el cargo, decisión del propietario del mismo día). «el socialista Xosé López Orozco» (elDiario.es, 5-may-2015): publicada mientras seguía siendo alcalde de Lugo (1999-jun-2015), cargo que ocupaba durante los hechos.",
+        "sourceUrls": [
+          "https://www.eldiario.es/galicia/franco-deja-alcalde-lugo-pp_1_2689018.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          305
+        ],
+        "description": "Partido: Bartomeu Vicens pasa a constar como UM.",
+        "rationale": "Revisión de afiliación con el criterio del 15-dic-2026 (criterio 5, etiqueta en el cargo, decisión del propietario del mismo día). «el diputado de UM» y la suspensión de su militancia por la ejecutiva de Unió Mallorquina (Periódico de Ibiza, 28-oct-2008): seguía en el Parlament, escaño que como conseller del Consell de Mallorca ya ocupaba durante los hechos (2006) y renovó en 2007 sin interrupción.",
+        "sourceUrls": [
+          "https://www.periodicodeibiza.es/pitiusas/ibiza/2008/10/28/406573/tsjb-asume-causa-supuesta-corrupcion-contra-bartomeu-vicens.html"
+        ]
       }
     ],
     "notAdded": [
@@ -198,14 +231,9 @@
         "reason": "PP solo como etiqueta de prensa de 2006 y militancia citada en 2018; cargo designado, sin lista ni cargo de partido documentados."
       },
       {
-        "who": "Francesc Buils (302), Bartomeu Vicens (305)",
+        "who": "Francesc Buils (302)",
         "cause": "Revisión de partido",
-        "reason": "UM solo en fuentes posteriores a los hechos (2008, 2010); no se halló lista ni etiqueta del periodo."
-      },
-      {
-        "who": "Jaime Reinares (452), Xosé López Orozco (475)",
-        "cause": "Revisión de partido",
-        "reason": "Etiquetas de partido (PP, PSOE) publicadas después de los hechos, aunque seguían en el cargo; la regla exige prueba fechada en el periodo de los hechos."
+        "reason": "UM solo en una fuente de 2010; conseller designado, sin cargo electo, así que la etiqueta en el cargo no aplica."
       },
       {
         "who": "Ramon García-Bragado (413)",
