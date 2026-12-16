@@ -6,6 +6,7 @@ import {
   PARTIES,
   STATUSES,
   SentenceSchema,
+  servable,
   type CaseStatus,
   type Cause,
   type ChangelogEntry,
@@ -71,7 +72,12 @@ export const EffectSchema = z.strictObject({
   /** Crimes this act charges the person with. A cause's charges are the union over its acts. */
   charges: z.array(z.enum(CRIMES)).min(1).optional(),
   convictions: z.array(z.enum(CRIMES)).min(1).optional(),
-  penalty: SentenceSchema.omit({ date: true, firm: true }).optional(),
+  penalty: SentenceSchema.omit({ date: true, firm: true, parts: true, toServe: true }).strict().optional(),
+  /**
+   * The most prison a court set for this person across the cause's sentences (acumulación). The latest stands.
+   * ponytail: it also covers a sentence added after it; a court that excludes one needs a cap per piece.
+   */
+  prisonCapMonths: z.number().int().positive().optional(),
   /**
    * Only on a sentencia or recurso. false or absent beside a penalty = appeal pending; a later
    * recurso may state it alone. A firmeza act implies true.
@@ -87,6 +93,11 @@ export const ActSchema = z
     date: PartialDate.optional(),
     /** Court id from courts.json. */
     court: z.string().min(1).optional(),
+    /**
+     * Part of the cause tried apart from the rest ("pieza 4", "cohecho"). Rulings of one piece
+     * replace each other; the convictions and sentences of different pieces add up. Absent = the main line.
+     */
+    piece: z.string().min(1).optional(),
     /** What backs this act. `quote` is a short verbatim passage of the source that states it. */
     sources: z.array(z.strictObject({ url: httpsUrl, quote: z.string().min(1).max(QUOTE_MAX).optional() })).default([]),
     /** false = carried over from the old per-person records and not yet re-checked against a source. */
@@ -176,17 +187,24 @@ export function graphIssues(g: Graph): string[] {
     if (c.id !== slug(c.name)) issues.push(`cause id "${c.id}" must be "${slug(c.name)}", the slug of its name`);
     named.set(c.id, new Set(c.acts.flatMap((a) => a.effects.map((e) => e.person))));
     let newest = "";
-    const standing = new Map<number, { status?: CaseStatus; sentenced: boolean }>();
+    // Per person and piece: a piece is its own proceeding, so one may open after another has ended.
+    const standing = new Map<string, { status?: CaseStatus; sentenced: boolean }>();
     for (const a of c.acts) {
       for (const e of a.effects) {
-        const was = standing.get(e.person) ?? { sentenced: false };
+        const line = `${e.person}|${a.piece ?? ""}`;
+        const was = standing.get(line) ?? { sentenced: false };
         const who = `cause "${c.id}": ${a.type} of person ${e.person}`;
         if (a.type === "imputacion" && was.status && was.status !== "investigado")
           issues.push(`${who}, who is already ${was.status}; a cause reopened against them is a reapertura`);
-        if (!was.status && !e.status && !IMPLIED_STATUS[a.type]) issues.push(`${who} before any act gives them a status`);
+        const elsewhere = [...standing].filter(([key]) => key !== line && key.startsWith(`${e.person}|`)).map(([, other]) => other);
+        if (!was.status && !e.status && !IMPLIED_STATUS[a.type] && elsewhere.every((other) => !other.status))
+          issues.push(`${who} before any act gives them a status`);
         if ((a.type === "firmeza" || (e.firm !== undefined && !e.penalty)) && !was.sentenced) issues.push(`${who}, who has no sentence to make firm`);
         const status = e.status ?? IMPLIED_STATUS[a.type] ?? was.status;
-        standing.set(e.person, { status, sentenced: status === "condenado" && (was.sentenced || Boolean(e.penalty)) });
+        // An act with no piece cannot end a conviction given in one: the fold would leave it standing.
+        if (!a.piece && (status === "absuelto" || status === "sobreseido") && elsewhere.some((other) => other.status === "condenado"))
+          issues.push(`${who} names no piece, and they stand convicted in one; name the piece it ends`);
+        standing.set(line, { status, sentenced: status === "condenado" && (was.sentenced || Boolean(e.penalty)) });
       }
       if (a.court) usedCourts.add(a.court);
       if (a.court && !courtIds.has(a.court)) issues.push(`cause "${c.id}": unknown court "${a.court}"`);
@@ -197,6 +215,11 @@ export function graphIssues(g: Graph): string[] {
       const shared = Math.min(a.date.length, newest.length);
       if (a.date.slice(0, shared) < newest.slice(0, shared)) issues.push(`cause "${c.id}": acts must be oldest first (${a.type} ${a.date} after ${newest})`);
       newest = a.date;
+    }
+    // A sum silently skips a piece with nothing to add, so each convicting piece states its penalty.
+    for (const [line, { status, sentenced }] of standing) {
+      const [person, piece] = line.split("|");
+      if (piece && status === "condenado" && !sentenced) issues.push(`cause "${c.id}": piece "${piece}" convicts person ${person} with no penalty`);
     }
   }
   g.courts.filter((c) => !usedCourts.has(c.id)).forEach((c) => issues.push(`court "${c.id}" is not used by any act`));
@@ -217,32 +240,60 @@ export function graphIssues(g: Graph): string[] {
 
 type Link = { cause: Cause; startYear: number; court?: string; sourceUrls: string[] };
 
+type PieceStanding = { status?: CaseStatus; convictions?: Crime[]; sentence?: Sentence };
+
+/** The sentences of pieces tried apart as one: penalties summed, dated by the newest, firm when all are. */
+function totalSentence(sentences: Sentence[]): Sentence | undefined {
+  if (sentences.length < 2) return sentences[0];
+  const sum = (pick: (s: Sentence) => number | undefined) => sentences.reduce((total, s) => total + (pick(s) ?? 0), 0);
+  const [prisonMonths, disqualificationMonths, fineEur] = [sum((s) => s.prisonMonths), sum((s) => s.disqualificationMonths), sum((s) => s.fineEur)];
+  const imprisoned = sentences.filter((s) => s.prisonMonths);
+  return {
+    // An undated sentence keeps the sum undated, so the site's schema still rejects it.
+    date: sentences.some((s) => !s.date) ? "" : sentences.map((s) => s.date).sort().at(-1)!,
+    ...(prisonMonths > 0 && { prisonMonths }),
+    ...(disqualificationMonths > 0 && { disqualificationMonths }),
+    ...(fineEur > 0 && { fineEur }),
+    ...(imprisoned.length > 0 && imprisoned.every((s) => s.suspended) && { suspended: true }),
+    firm: sentences.every((s) => s.firm),
+    parts: sentences.length,
+  };
+}
+
 /**
- * One person's standing in one cause: its acts folded in order, each overriding what it restates.
- * ponytail: one line of acts per person per cause. Pieces of a macro-cause tried apart would
- * overwrite each other here; give a piece its own cause when its rulings must show side by side.
+ * One person's standing in one cause: its acts folded in order, each overriding what it restates
+ * within its piece. A conviction in any piece makes the person condenado in the cause, with the
+ * convictions and sentences of every such piece added up.
+ * ponytail: with no conviction standing, the status is the latest act's, whatever its piece; a
+ * piece still open behind a later acquittal in another would need a status per piece.
  */
 function linkOf(cause: CauseFile, person: number, courtName: Map<string, string>): Link {
   let status: CaseStatus | undefined;
-  let convictions: Crime[] | undefined;
-  let sentence: Sentence | undefined;
+  const pieces = new Map<string, PieceStanding>();
   let court: string | undefined;
   let firstDate: string | undefined;
   const charges: Crime[] = [];
   const clemency: Clemency[] = [];
   const sourceUrls: string[] = [];
+  let prisonCapMonths: number | undefined;
 
   for (const act of cause.acts) {
     const effect = act.effects.find((e) => e.person === person);
     if (!effect) continue;
     status = effect.status ?? IMPLIED_STATUS[act.type] ?? status;
+    const was = pieces.get(act.piece ?? "") ?? {};
+    const pieceStatus = effect.status ?? IMPLIED_STATUS[act.type] ?? was.status;
     // Nothing of a conviction outlives a status that is not one: a later re-conviction restates it.
-    if (status !== "condenado") [convictions, sentence] = [undefined, undefined];
-    charges.push(...(effect.charges ?? []));
-    convictions = effect.convictions ?? convictions;
+    const kept = pieceStatus === "condenado" ? was : {};
     const firm = act.type === "firmeza" ? true : effect.firm;
-    if (effect.penalty) sentence = { date: act.date ?? "", ...effect.penalty, firm: firm ?? false };
-    else if (sentence && firm !== undefined) sentence = { ...sentence, firm };
+    const sentence = effect.penalty
+      ? { date: act.date ?? "", ...effect.penalty, firm: firm ?? false }
+      : kept.sentence && firm !== undefined
+        ? { ...kept.sentence, firm }
+        : kept.sentence;
+    pieces.set(act.piece ?? "", { status: pieceStatus, convictions: effect.convictions ?? kept.convictions, sentence });
+    charges.push(...(effect.charges ?? []));
+    prisonCapMonths = effect.prisonCapMonths ?? prisonCapMonths;
     court = (act.court && courtName.get(act.court)) ?? court;
     firstDate ??= act.date;
     sourceUrls.push(...act.sources.map((s) => s.url));
@@ -250,15 +301,21 @@ function linkOf(cause: CauseFile, person: number, courtName: Map<string, string>
       clemency.push({ kind: CLEMENCY_KIND[act.type], date: act.date ?? "", ...(effect.scope && { scope: effect.scope }) });
   }
 
-  const convicted = status === "condenado";
+  const convictedIn = [...pieces.values()].filter((p) => p.status === "condenado");
+  const convicted = convictedIn.length > 0;
+  const convictions = unique(convictedIn.flatMap((p) => p.convictions ?? []));
+  const sentences = convictedIn.flatMap((p) => (p.sentence ? [p.sentence] : []));
+  const total = totalSentence(sentences);
+  // A single uncapped sentence says itself what is left to serve; the site derives it (`toServe`).
+  const sentence = total && (total.parts || prisonCapMonths !== undefined) ? { ...total, toServe: servable(sentences, prisonCapMonths) } : total;
   return {
     cause: {
       name: cause.name,
       // An act always names its people, so a listed cause has a status; the schema rejects the cast otherwise.
-      status: status as CaseStatus,
+      status: (convicted ? "condenado" : status) as CaseStatus,
       charges: unique(charges),
-      ...(convicted && convictions && { convictions }),
-      ...(convicted && sentence && { sentence }),
+      ...(convictions.length > 0 && { convictions }),
+      ...(sentence && { sentence }),
       ...(cause.amount !== undefined && { amount: cause.amount }),
       ...(clemency.length > 0 && { clemency }),
     },

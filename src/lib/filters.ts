@@ -15,9 +15,11 @@ export type Filters = {
   delito?: Crime[];
   caso?: string;
   q?: string;
+  /** A view option, not a filter: the Pena column shows and sorts by what is left to serve. */
+  pena?: "cumplir";
 };
 
-const KEYS = ["cat", "partido", "estado", "anio", "delito", "caso", "q"] as const satisfies readonly (keyof Filters)[];
+const KEYS = ["cat", "partido", "estado", "anio", "delito", "caso", "q", "pena"] as const satisfies readonly (keyof Filters)[];
 
 /** URL-safe key for a cause name: "Caso Ábalos/Koldo" -> "caso-abalos-koldo". */
 export const slug = (text: string): string => normalize(text).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -55,6 +57,7 @@ export function parseFilters(search: string): Filters {
     ...(delito.length > 0 && { delito }),
     ...(caso && /^[a-z0-9-]+$/.test(caso) && { caso }),
     ...(q && { q }),
+    ...(p.get("pena") === "cumplir" && { pena: "cumplir" as const }),
   };
 }
 
@@ -70,7 +73,7 @@ export function toSearch(f: Filters): string {
   return s ? `?${s}` : "";
 }
 
-export const hasFilters = (f: Filters): boolean => KEYS.some((k) => isSet(f[k]));
+export const hasFilters = (f: Filters): boolean => KEYS.some((k) => k !== "pena" && isSet(f[k]));
 
 /** Adds the values missing from `current` and removes the ones already there. */
 const toggled = <T,>(current: readonly T[], values: readonly T[]): T[] =>

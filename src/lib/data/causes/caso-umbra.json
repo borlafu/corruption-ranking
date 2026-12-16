@@ -44,8 +44,60 @@
     },
     {
       "type": "sentencia",
+      "date": "2018-06-08",
+      "court": "juzgado-de-lo-penal-n-5-de-murcia",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-confirma-la-absolucion-del-exalcalde-de-Murcia-en-el-caso-Nueva-Condomina",
+          "quote": "la sentencia dictada por el Juzgado de lo Penal número 5 de Murcia, de fecha 8 de junio de 2018"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 382,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2020-07",
+      "court": "juzgado-de-instruccion-n-8-de-murcia",
+      "sources": [
+        {
+          "url": "https://murciaplaza.com/murciaplaza/la-antigua-cupula-de-urbanismo-del-ayuntamiento-de-murcia-recibe-la-acusacion-de-fiscal-de-caso-umbra",
+          "quote": "para ser informada de la apertura de juicio oral contra ella y recoger el escrito de acusación del fiscal"
+        },
+        {
+          "url": "https://murciaplaza.com/murciaplaza/el-juicio-de-la-pieza-casino-del-caso-umbra-tardara-tres-anos-en-comenzar",
+          "quote": "será juzgada a partir de diciembre de 2027, según el calendario fijado por la Audiencia Provincial"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 383
+        },
+        {
+          "person": 384
+        },
+        {
+          "person": 385
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2021-04-23",
       "court": "audiencia-provincial-de-murcia",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-confirma-la-absolucion-del-exalcalde-de-Murcia-en-el-caso-Nueva-Condomina",
+          "quote": "La Audiencia confirma la absolución del exalcalde de Murcia en el caso Nueva Condomina"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 382,

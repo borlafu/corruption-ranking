@@ -2,7 +2,8 @@ import { Scale, Euro, Gavel } from "lucide-react";
 import { badgeVariants } from "@/components/ui/badge";
 import { FilterLink, SuspectLink } from "@/components/nav";
 import { SourceList } from "@/components/source-list";
-import { formatPenalty, type ListedSuspect, type Suspect, type SuspectDetail } from "@/lib/schema";
+import { PenaltyInfo } from "@/components/info-popover";
+import { formatPenalty, formatToServe, type ListedSuspect, type Suspect, type SuspectDetail } from "@/lib/schema";
 import { slug } from "@/lib/filters";
 import { KIND_LABEL, clemencyClassName, clemencyLabel, entryId, formatDate, formatEur, statusConfig } from "@/lib/status-ui";
 
@@ -72,10 +73,18 @@ export function CaseDetailRow({ caseData: c, related: relatedCases }: Props) {
                   })}
                 </div>
                 {cause.sentence && (
-                  <p className="flex items-center gap-1.5 text-xs text-muted-foreground">
-                    <Gavel className="h-3.5 w-3.5 shrink-0" aria-hidden />
-                    {formatPenalty(cause.sentence)} · {formatDate(cause.sentence.date)}
-                  </p>
+                  <div className="flex gap-1.5 text-xs text-muted-foreground">
+                    <Gavel className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden />
+                    <div>
+                      <p>
+                        Pena impuesta: {formatPenalty(cause.sentence)} · {formatDate(cause.sentence.date)}
+                      </p>
+                      <p>
+                        A cumplir: {formatToServe(cause)}
+                        <PenaltyInfo />
+                      </p>
+                    </div>
+                  </div>
                 )}
               </li>
             ))}

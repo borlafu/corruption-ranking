@@ -33,16 +33,47 @@
       "type": "sentencia",
       "date": "2023-09-21",
       "court": "audiencia-provincial-de-sevilla",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-a-seis-anos-de-carcel-al-exdirector-de-la-Faffe-por-la-utilizacion-de-tarjetas-bancarias-de-la-fundacion-en-prostibulos",
+          "quote": "le impone seis años de cárcel, multa de 7.200 euros e inhabilitación especial para el ejercicio de cargo o empleo público durante seis años"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-a-seis-anos-de-carcel-al-exdirector-de-la-Faffe-por-la-utilizacion-de-tarjetas-bancarias-de-la-fundacion-en-prostibulos",
+          "quote": "también ha condenado a cinco años y tres meses menos un día de prisión a la ex directora económica-financiera de la Faffe Ana V.R."
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 129,
+          "status": "condenado",
+          "charges": [
+            "falsedad documental"
+          ],
+          "convictions": [
+            "malversación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 72,
+            "disqualificationMonths": 72,
+            "fineEur": 7200
+          },
+          "firm": false
+        },
         {
           "person": 130,
           "status": "condenado",
+          "charges": [
+            "falsedad documental"
+          ],
           "convictions": [
-            "malversación"
+            "malversación",
+            "falsedad documental"
           ],
           "penalty": {
-            "prisonMonths": 54
+            "prisonMonths": 62
           },
           "firm": false
         }
@@ -50,9 +81,20 @@
     },
     {
       "type": "sentencia",
-      "date": "2025-04-30",
+      "date": "2025-04-29",
       "court": "audiencia-provincial-de-sevilla",
-      "verified": false,
+      "piece": "enchufe",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-a-tres-anos-y-seis-meses-de-carcel-al-exdirector-de-la-Faffe-por-la-contratacion--ilegal--y--absolutamente-irregular--de-un-exalcalde-",
+          "quote": "la sentencia de la Sección Tercera de la Audiencia Provincial de Sevilla, fechada el día 29 de abril de 2025"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-a-tres-anos-y-seis-meses-de-carcel-al-exdirector-de-la-Faffe-por-la-contratacion--ilegal--y--absolutamente-irregular--de-un-exalcalde-",
+          "quote": "condena al exprimer edil a dos años y tres meses de cárcel y cuatro años de inhabilitación absoluta como cooperador necesario de un delito de malversación"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 129,
@@ -77,6 +119,50 @@
           "penalty": {
             "prisonMonths": 27,
             "disqualificationMonths": 48
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2026-04-22",
+      "court": "tribunal-superior-de-justicia-de-andalucia",
+      "sources": [
+        {
+          "url": "https://www.lavozdelsur.es/actualidad/politica/tsja-director-faffe-32000-euros-dinero-prostibulos-falseo-documentos_356535_102.html",
+          "quote": "el TSJA rebaja las penas quedando fijadas, en la sentencia de 22 de abril de 2026, en cinco años y tres meses de prisión para Fernando Villén"
+        },
+        {
+          "url": "https://www.lavozdelsur.es/actualidad/politica/tsja-director-faffe-32000-euros-dinero-prostibulos-falseo-documentos_356535_102.html",
+          "quote": "Para A. V. la pena queda en cuatro años, seis meses y dos días de prisión"
+        },
+        {
+          "url": "https://okdiario.com/andalucia/rebajan-condena-retrasos-proceso-director-faffe-que-gasto-32-566-prostibulos-16671089",
+          "quote": "el retraso sobrevenido nada tiene que ver con la complejidad de la causa ni con la actuación procesal de los acusados"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 129,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 63,
+            "disqualificationMonths": 63
+          },
+          "firm": false
+        },
+        {
+          "person": 130,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 54,
+            "disqualificationMonths": 42
           },
           "firm": false
         }

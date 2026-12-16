@@ -196,26 +196,17 @@
       "type": "sentencia",
       "date": "2017-02-23",
       "court": "audiencia-nacional",
-      "verified": false,
-      "effects": [
+      "sources": [
         {
-          "person": 202,
-          "status": "condenado",
-          "convictions": [
-            "apropiación indebida"
-          ],
-          "penalty": {
-            "prisonMonths": 72
-          },
-          "firm": false
+          "url": "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+          "quote": "QUE DEBEMOS CONDENAR Y CONDENAMOS al acusado Miguel Blesa de la Parra como autor criminalmente responsable por un delito continuado de apropiación indebida"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-",
+          "quote": "ha condenado por delito continuado de apropiación indebida a los 65 acusados que utilizaron las tarjetas de Caja Madrid y Bankia"
         }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2018-10-03",
-      "court": "juzgado-de-instruccion-n-2-de-tarragona",
-      "verified": false,
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 63,
@@ -224,19 +215,11 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 7,
-            "fineEur": 2400
+            "prisonMonths": 8,
+            "fineEur": 3000
           },
-          "firm": true
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2018-10-03",
-      "court": "audiencia-provincial-de-madrid",
-      "verified": false,
-      "effects": [
+          "firm": false
+        },
         {
           "person": 78,
           "status": "condenado",
@@ -244,18 +227,23 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 54
+            "prisonMonths": 54,
+            "fineEur": 6000
           },
-          "firm": true
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2018-10-03",
-      "court": "tribunal-supremo",
-      "verified": false,
-      "effects": [
+          "firm": false
+        },
+        {
+          "person": 202,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 72,
+            "fineEur": 7200
+          },
+          "firm": false
+        },
         {
           "person": 203,
           "status": "condenado",
@@ -263,9 +251,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 11
+            "prisonMonths": 30,
+            "fineEur": 6000
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 204,
@@ -274,9 +263,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 48
+            "prisonMonths": 48,
+            "fineEur": 5400
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 205,
@@ -285,9 +275,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 11
+            "prisonMonths": 12,
+            "fineEur": 3600
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 206,
@@ -296,9 +287,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 38
+            "prisonMonths": 38,
+            "fineEur": 4800
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 207,
@@ -307,9 +299,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 24
+            "prisonMonths": 24,
+            "fineEur": 4200
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 208,
@@ -318,9 +311,9 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 4
+            "prisonMonths": 8
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 209,
@@ -329,9 +322,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 11
+            "prisonMonths": 12,
+            "fineEur": 3600
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 210,
@@ -340,9 +334,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 11
+            "prisonMonths": 12,
+            "fineEur": 3600
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 211,
@@ -351,9 +346,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 10
+            "prisonMonths": 12,
+            "fineEur": 3600
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 212,
@@ -362,9 +358,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 8
+            "prisonMonths": 8,
+            "fineEur": 3000
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 228,
@@ -375,7 +372,7 @@
           "penalty": {
             "prisonMonths": 12
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 229,
@@ -386,7 +383,7 @@
           "penalty": {
             "prisonMonths": 24
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 231,
@@ -395,9 +392,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 38
+            "prisonMonths": 38,
+            "fineEur": 4800
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 232,
@@ -408,7 +406,7 @@
           "penalty": {
             "prisonMonths": 4
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 233,
@@ -417,9 +415,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 30
+            "prisonMonths": 30,
+            "fineEur": 4200
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 234,
@@ -428,9 +427,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 11
+            "prisonMonths": 24,
+            "fineEur": 4200
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 235,
@@ -439,9 +439,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 10
+            "prisonMonths": 18,
+            "fineEur": 4800
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 236,
@@ -450,9 +451,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 38
+            "prisonMonths": 38,
+            "fineEur": 4800
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 237,
@@ -461,9 +463,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 30
+            "prisonMonths": 30,
+            "fineEur": 4200
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 238,
@@ -472,9 +475,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 30
+            "prisonMonths": 30,
+            "fineEur": 4200
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 240,
@@ -483,9 +487,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 8
+            "prisonMonths": 20,
+            "fineEur": 4200
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 245,
@@ -496,7 +501,7 @@
           "penalty": {
             "prisonMonths": 18
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 354,
@@ -505,9 +510,10 @@
             "apropiación indebida"
           ],
           "penalty": {
-            "prisonMonths": 30
+            "prisonMonths": 30,
+            "fineEur": 4200
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 358,
@@ -515,6 +521,236 @@
           "convictions": [
             "apropiación indebida"
           ],
+          "penalty": {
+            "prisonMonths": 14,
+            "fineEur": 2400
+          },
+          "firm": false
+        },
+        {
+          "person": 359,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 12,
+            "fineEur": 3600
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2017-11-21",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-declara-desierto-el-recurso-de-Miguel-Blesa-contra-la-sentencia-que-le-condeno-por--tarjetas-black-",
+          "quote": "sin perjuicio de declarar extinguida la responsabilidad criminal por fallecimiento del reo"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-declara-desierto-el-recurso-de-Miguel-Blesa-contra-la-sentencia-que-le-condeno-por--tarjetas-black-",
+          "quote": "supone la firmeza de la sentencia de instancia"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 202,
+          "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2018-10-03",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+          "quote": "Desestimar los recursos de casación interpuestos por las representaciones procesales de D. Rodrigo Rato Figaredo, D. José Antonio Moral Santín"
+        },
+        {
+          "url": "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+          "quote": "Condenamos a los acusados José Manuel Fernández Norniella, Ricardo Romero de Tejada y Picatoste, Ramón Espinar Gallego"
+        },
+        {
+          "url": "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+          "quote": "Condenamos a los acusados D. Virgilio Zapatero Gómez y D. Gabriel María Moreno Flores"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 63,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 7,
+            "fineEur": 2400
+          },
+          "firm": true
+        },
+        {
+          "person": 78,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 203,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 11,
+            "fineEur": 3580
+          },
+          "firm": true
+        },
+        {
+          "person": 204,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 205,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 11,
+            "fineEur": 3580
+          },
+          "firm": true
+        },
+        {
+          "person": 206,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 207,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 208,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 4
+          },
+          "firm": true
+        },
+        {
+          "person": 209,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 11,
+            "fineEur": 3580
+          },
+          "firm": true
+        },
+        {
+          "person": 210,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 11,
+            "fineEur": 3580
+          },
+          "firm": true
+        },
+        {
+          "person": 211,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 10,
+            "fineEur": 3000
+          },
+          "firm": true
+        },
+        {
+          "person": 212,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 228,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 229,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 231,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 232,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 233,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 234,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 11,
+            "fineEur": 3580
+          },
+          "firm": true
+        },
+        {
+          "person": 235,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 10,
+            "fineEur": 3000
+          },
+          "firm": true
+        },
+        {
+          "person": 236,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 237,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 238,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 240,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 8,
+            "fineEur": 2400
+          },
+          "firm": true
+        },
+        {
+          "person": 245,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 354,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 358,
+          "status": "condenado",
           "penalty": {
             "prisonMonths": 8,
             "fineEur": 2400
@@ -524,13 +760,29 @@
         {
           "person": 359,
           "status": "condenado",
-          "convictions": [
-            "apropiación indebida"
-          ],
           "penalty": {
             "prisonMonths": 10,
             "fineEur": 3000
           },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2019-04",
+      "court": "tribunal-constitucional",
+      "sources": [
+        {
+          "url": "https://www.publico.es/economia/constitucional-inadmite-recurso-rato-condena-tarjetas-black.html",
+          "quote": "la manifiesta inexistencia de violación de un derecho fundamental tutelable en amparo"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 78,
+          "status": "condenado",
           "firm": true
         }
       ]

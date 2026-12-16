@@ -60,7 +60,17 @@
       "type": "sentencia",
       "date": "2023-01-09",
       "court": "audiencia-nacional",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-2-y-9-meses-de-carcel-a-10-de-los-17-acusados-por-las-adjudicaciones-a-Fitonovo-en-Sevilla-y-Algeciras-",
+          "quote": "imponen en la pieza separada relativa al Ayuntamiento de Sevilla las penas de 9 meses de prisión a Francisco A.C., Manuel G.L., Domingo E.C. y Francisco Luis H."
+        },
+        {
+          "url": "https://theobjective.com/espana/tribunales/2023-01-10/psoe-iu-fitonovo-sevilla/",
+          "quote": "No se puede condenar al PSOE como partícipe a título lucrativo."
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 391,
@@ -109,14 +119,7 @@
             "fineEur": 360
           },
           "firm": true
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "court": "audiencia-nacional",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 395,
           "status": "absuelto"
@@ -124,6 +127,44 @@
         {
           "person": 396,
           "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2026-05-06",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://derecholocal.es/?p=17566",
+          "quote": "Por ello, el TS declara no haber lugar a los recursos de casación."
+        },
+        {
+          "url": "https://www.eldebate.com/espana/andalucia/sevilla/20260530/psoe-suelta-lastre-judicial-mientras-crecen-sospechas-financiacion-ilegal-ferraz_423068_amp.html",
+          "quote": "el Tribunal Supremo ha rechazado todos los recursos y ha dado por cerrada la causa"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 391,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 392,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 393,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 394,
+          "status": "condenado",
+          "firm": true
         }
       ]
     }

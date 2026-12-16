@@ -6,17 +6,17 @@ import { Button } from "@/components/ui/button";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { badgeVariants } from "@/components/ui/badge";
 import { ArrowDown, ArrowUp, ArrowUpDown, ChevronDown, ChevronUp } from "lucide-react";
-import { formatPenalty, relatedTo, type RowView } from "@/lib/schema";
+import { formatPenalty, formatToServe, relatedTo, toServe, type RowView } from "@/lib/schema";
 import { slug } from "@/lib/filters";
 import { categoryConfig, clemencySuffix, partyLabel, statusConfig } from "@/lib/status-ui";
 import { CaseDetailRow } from "@/components/case-detail-row";
 import { useDetail } from "@/lib/detail";
 import { suspectPath } from "@/lib/suspects";
-import { FilterLink, SuspectLink } from "@/components/nav";
-import { YearInfo } from "@/components/info-popover";
+import { FilterLink, SuspectLink, useNav } from "@/components/nav";
+import { PenaltyInfo, YearInfo } from "@/components/info-popover";
 import { SourceList } from "@/components/source-list";
 
-type SortKey = keyof Pick<RowView, "suspect" | "accusations" | "sentences" | "startYear" | "penaltyMonths">;
+type SortKey = keyof Pick<RowView, "suspect" | "accusations" | "sentences" | "startYear" | "penaltyMonths" | "toServeMonths">;
 type SortDirection = "asc" | "desc";
 
 const COLUMN_COUNT = 10;
@@ -74,6 +74,9 @@ type Props = {
 export function LeaderboardTable({ cases, allCases, openId, onToggle, rowLimit }: Props) {
   const [sortKey, setSortKey] = useState<SortKey>("sentences");
   const [sortDirection, setSortDirection] = useState<SortDirection>("desc");
+  const nav = useNav();
+  /** The Pena column shows and sorts by what is left to serve instead of what was imposed. */
+  const toServeShown = nav.filters.pena === "cumplir";
 
   const handleSort = (key: SortKey) => {
     if (sortKey === key) {
@@ -86,10 +89,11 @@ export function LeaderboardTable({ cases, allCases, openId, onToggle, rowLimit }
 
   const sortedCases = useMemo(() => {
     const sign = sortDirection === "desc" ? -1 : 1;
+    const key = sortKey === "penaltyMonths" && toServeShown ? "toServeMonths" : sortKey;
     return [...cases].sort(
-      (a, b) => sign * compareBy(sortKey, a, b) || a.suspect.localeCompare(b.suspect, "es")
+      (a, b) => sign * compareBy(key, a, b) || a.suspect.localeCompare(b.suspect, "es")
     );
-  }, [cases, sortKey, sortDirection]);
+  }, [cases, sortKey, sortDirection, toServeShown]);
 
   // Row click is a mouse shortcut; links and buttons inside the row keep their own behavior.
   const onRowClick = (e: MouseEvent, id: number) => {
@@ -139,6 +143,21 @@ export function LeaderboardTable({ cases, allCases, openId, onToggle, rowLimit }
               sortKey="penaltyMonths"
               active={sortKey === "penaltyMonths"}
               className="hidden lg:table-cell"
+              info={
+                <>
+                  <Button
+                    variant={toServeShown ? "secondary" : "ghost"}
+                    size="sm"
+                    className="h-6 px-2 text-xs"
+                    aria-pressed={toServeShown}
+                    title={toServeShown ? "Mostrar la pena impuesta" : "Mostrar la pena a cumplir"}
+                    onClick={() => nav.applyFilters({ pena: toServeShown ? undefined : "cumplir" })}
+                  >
+                    a cumplir
+                  </Button>
+                  <PenaltyInfo />
+                </>
+              }
               {...sortProps}
             />
             <TableHead className="text-center">Fuentes</TableHead>
@@ -230,10 +249,13 @@ export function LeaderboardTable({ cases, allCases, openId, onToggle, rowLimit }
                     <TableCell className="text-right font-mono text-lg font-bold">{c.accusations}</TableCell>
                     <TableCell className="text-right font-mono text-lg font-bold text-primary">{c.sentences}</TableCell>
                     <TableCell
-                      className={`hidden lg:table-cell text-xs ${c.sentence?.prisonMonths ? "text-status-condenado" : "text-muted-foreground"}`}
+                      className={`hidden lg:table-cell text-xs ${(toServeShown ? toServe(c) : c.sentence)?.prisonMonths ? "text-status-condenado" : "text-muted-foreground"}`}
                     >
-                      {c.sentence ? formatPenalty(c.sentence) : "—"}
-                      {c.clemency?.map((cl) => ` · ${clemencySuffix(cl)}`).join("")}
+                      {!c.sentence
+                        ? "—"
+                        : toServeShown
+                          ? formatToServe(c)
+                          : formatPenalty(c.sentence) + (c.clemency ?? []).map((cl) => ` · ${clemencySuffix(cl)}`).join("")}
                     </TableCell>
                     <TableCell className="text-center">
                       <Popover>

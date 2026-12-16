@@ -33,6 +33,9 @@ const noSubscribe = () => () => {};
 /** False in the static HTML and during hydration, true afterwards. */
 const useHydrated = () => useSyncExternalStore(noSubscribe, () => true, () => false);
 
+/** No filters, the view option kept: clearing the filters does not change which penalty is shown. */
+const cleared = (f: Filters): Filters => (f.pena ? { pena: f.pena } : {});
+
 const urlFor = (f: Filters, openId: number | null) =>
   `${toSearch(f) || "?"}${openId ? `${HASH_PREFIX}${openId}` : ""}`;
 
@@ -112,7 +115,7 @@ export function CaseLeaderboardPage({ rows, lastUpdated, lastReviewed }: Props) 
         // Clear filters only if they hide the target suspect.
         const visible = filteredCases.some((c) => c.id === id);
         pendingFocus.current = id;
-        commit(visible ? filters : {}, id, "push");
+        commit(visible ? filters : cleared(filters), id, "push");
       },
     }),
     [filters, filteredCases, commit, pathById]
@@ -123,7 +126,7 @@ export function CaseLeaderboardPage({ rows, lastUpdated, lastReviewed }: Props) 
       <main className="container mx-auto px-4 py-8 md:py-12">
         <header className="mb-8 text-center">
           <h1 className="font-headline text-6xl lg:text-8xl font-bold uppercase tracking-wider">
-            <a href="?" onClick={(e) => { e.preventDefault(); commit({}, null, "push"); }} className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm">
+            <a href="?" onClick={(e) => { e.preventDefault(); commit(cleared(filters), null, "push"); }} className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm">
               España <span className="text-primary">Corrupta</span>
             </a>
           </h1>
@@ -148,7 +151,7 @@ export function CaseLeaderboardPage({ rows, lastUpdated, lastReviewed }: Props) 
           caseName={cause?.name}
           onChange={nav.applyFilters}
           onSearch={(q) => commit(applyPatch(filters, { q }), null, "replace")}
-          onClear={() => commit({}, null, "push")}
+          onClear={() => commit(cleared(filters), null, "push")}
         />
 
         {cause && <CaseBanner cause={cause} />}

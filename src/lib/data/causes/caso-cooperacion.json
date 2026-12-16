@@ -4,8 +4,15 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2013",
-      "verified": false,
+      "date": "2012-10-18",
+      "court": "tribunal-superior-de-justicia-de-la-comunitat-valenciana",
+      "sources": [
+        {
+          "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1105496",
+          "quote": "quien este jueves ha declarado en calidad de imputado en el conocido como 'caso Cooperación'"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 273,
@@ -19,19 +26,101 @@
       ]
     },
     {
-      "type": "imputacion",
-      "date": "2020",
-      "verified": false,
+      "type": "sentencia",
+      "date": "2014-05-28",
+      "court": "tribunal-superior-de-justicia-de-la-comunitat-valenciana",
+      "piece": "pieza 1",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Pressroom/News-archive/La-Sala-Civil-y-Penal-del-TSJCV-condena-a-prision-a-nueve-acusados-de-fraude-millonario-en-ayudas-a-la-cooperacion-internacional",
+          "quote": "La Sala condena también a Blasco a 20 años de inhabilitación."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Pressroom/News-archive/La-Sala-Civil-y-Penal-del-TSJCV-condena-a-prision-a-nueve-acusados-de-fraude-millonario-en-ayudas-a-la-cooperacion-internacional",
+          "quote": "Augusto César Tauroni es condenado a 8 años cárcel y 20 inhabilitación como cooperador del delito de fraude subvenciones, falsificación y malversación"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
+          "person": 273,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "tráfico de influencias",
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 96,
+            "disqualificationMonths": 240
+          },
+          "firm": false
+        },
+        {
           "person": 274,
+          "status": "condenado",
           "charges": [
             "malversación",
             "prevaricación",
             "falsedad documental",
             "cohecho",
             "blanqueo de capitales"
-          ]
+          ],
+          "convictions": [
+            "malversación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 96,
+            "disqualificationMonths": 240
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2015-06-10",
+      "court": "tribunal-supremo",
+      "piece": "pieza 1",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-condena-a-seis-anos-y-medio-al-exconseller--de-la-Comunidad-Valenciana-Rafael-Blasco",
+          "quote": "ha condenado a seis años y seis meses de prisión al exconseller de la Generalitat de Valencia Rafael Blasco"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-condena-a-seis-anos-y-medio-al-exconseller--de-la-Comunidad-Valenciana-Rafael-Blasco",
+          "quote": "Al intermediario de las operaciones, Augusto César Tauroni se le condena a seis años de prisión"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-resuelve-los-recursos-contra-la-sentencia-de-la-Audiencia-de-Valencia-en-las-piezas-del--caso-Blasco-",
+          "quote": "a los 6 años y 6 meses de prisión y 20 años de inhabilitación"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 273,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 78,
+            "disqualificationMonths": 240
+          },
+          "firm": true
+        },
+        {
+          "person": 274,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 72
+          },
+          "firm": true
         }
       ]
     },
@@ -39,8 +128,27 @@
       "type": "sentencia",
       "date": "2020-04-24",
       "court": "audiencia-provincial-de-valencia",
-      "verified": false,
+      "piece": "piezas 2 y 3",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/la-audiencia-impone-un-ano-de-carcel-a-blasco-y-otros-dos-a-tauroni-por-malversar-ayudas-a-ongs",
+          "quote": "le ha rebajado la condena al año de prisión por un delito continuado de malversación, otro de prevaricación y falsedad"
+        },
+        {
+          "url": "https://valenciaplaza.com/la-audiencia-impone-un-ano-de-carcel-a-blasco-y-otros-dos-a-tauroni-por-malversar-ayudas-a-ongs",
+          "quote": "la sentencia fija dos años de cárcel para Tauroni por malversación de caudales públicos"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 273,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 12
+          },
+          "firm": false
+        },
         {
           "person": 274,
           "status": "condenado",
@@ -61,23 +169,104 @@
     },
     {
       "type": "sentencia",
-      "date": "2024-02-20",
+      "date": "2021-12-20",
       "court": "audiencia-provincial-de-valencia",
-      "verified": false,
+      "piece": "pieza 5",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/valenciaplaza/blascocondenadoaochoaosdeinhabilitacionporelamaodeloscontratosdeinformatica",
+          "quote": "como responsable de un delito continuado de prevaricación en concurso medial con un delito continuado de fraude a la Administración en el marco de la quinta pieza del caso Cooperación"
+        },
+        {
+          "url": "https://valenciaplaza.com/valenciaplaza/blascocondenadoaochoaosdeinhabilitacionporelamaodeloscontratosdeinformatica",
+          "quote": "condenado igualmente, tras la confesión, a 2 años, 1 mes y 15 días de inhabilitación especial"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 273,
           "status": "condenado",
-          "convictions": [
-            "malversación",
-            "prevaricación",
-            "falsedad documental",
-            "tráfico de influencias"
+          "charges": [
+            "fraude a la administración"
           ],
+          "convictions": [
+            "prevaricación",
+            "fraude a la administración"
+          ],
+          "penalty": {
+            "disqualificationMonths": 102
+          },
+          "firm": false
+        },
+        {
+          "person": 274,
+          "status": "condenado",
+          "penalty": {
+            "disqualificationMonths": 25
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2022-12-20",
+      "court": "tribunal-supremo",
+      "piece": "piezas 2 y 3",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-resuelve-los-recursos-contra-la-sentencia-de-la-Audiencia-de-Valencia-en-las-piezas-del--caso-Blasco-",
+          "quote": "obliga a calcular de nuevo las penas tanto de Rafael B.C. como del empresario Augusto César T.M."
+        },
+        {
+          "url": "https://valenciaplaza.com/valenciaplaza/el-tribunal-supremo-confirma-la-condena-al-exconseller-blasco-por-el-caso-cooperacion",
+          "quote": "El Tribunal Supremo ha confirmado la condena impuesta al exconseller del PP Rafael Blasco"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-resuelve-los-recursos-contra-la-sentencia-de-la-Audiencia-de-Valencia-en-las-piezas-del--caso-Blasco-",
+          "quote": "el Supremo recuerda que la pena máxima a Rafael B.C. será de 8 años de prisión"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 273,
+          "status": "condenado",
+          "firm": true,
+          "prisonCapMonths": 96
+        },
+        {
+          "person": 274,
+          "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2024-02-20",
+      "court": "audiencia-provincial-de-valencia",
+      "piece": "piezas 2 y 3",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/audiencia-amplia-6-meses-condena-rafael-blasco-tras-revision-supremo",
+          "quote": "ha fijado en 1 año y 6 meses la sentencia impuesta al exconseller Rafael Blasco por las piezas 2 y 3 del caso Cooperación"
+        },
+        {
+          "url": "https://valenciaplaza.com/audiencia-amplia-6-meses-condena-rafael-blasco-tras-revision-supremo",
+          "quote": "lo procedente no es anular dicha sentencia sino fijarla definitivamente"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 273,
+          "status": "condenado",
           "penalty": {
             "prisonMonths": 18
           },
-          "firm": false
+          "firm": true
         }
       ]
     }

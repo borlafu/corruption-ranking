@@ -75,15 +75,50 @@
       ]
     },
     {
+      "type": "sobreseimiento",
+      "date": "2020-07-31",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.iustel.com/diario_del_derecho_municipal/noticia.asp?ref_iustel=1204018",
+          "quote": "desestimando el recurso presentado por la Fiscalía a la resolución dictada el 31 de julio de 2020 que archivaba la causa contra Pedro Antonio Sánchez"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 260
+        }
+      ]
+    },
+    {
       "type": "sentencia",
       "date": "2025-09-08",
       "court": "audiencia-nacional",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html",
+          "quote": "Cada uno de ellos ha recibido penas que suman cuatro años de prisión por los delitos de fraude y cohecho."
+        },
+        {
+          "url": "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html",
+          "quote": "han recibido, además, siete años de inhabilitación para ejercer un empleo o cargo público por prevaricación administrativa"
+        },
+        {
+          "url": "https://www.eldebate.com/espana/20250909/audiencia-nacional-impone-hasta-cuatro-anos-carcel-trama-murciana-caso-punica_332666.html",
+          "quote": "el tribunal ha absuelto a De Pedro, los hermanos Conesa, Gargallo y Bueno del delito de prevaricación administrativa que pesaba contra ellos"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 81,
           "status": "condenado",
+          "charges": [
+            "fraude a la administración"
+          ],
           "convictions": [
+            "fraude a la administración",
             "cohecho",
             "prevaricación"
           ],
@@ -96,7 +131,11 @@
         {
           "person": 256,
           "status": "condenado",
+          "charges": [
+            "fraude a la administración"
+          ],
           "convictions": [
+            "fraude a la administración",
             "cohecho",
             "prevaricación"
           ],
@@ -109,7 +148,11 @@
         {
           "person": 257,
           "status": "condenado",
+          "charges": [
+            "fraude a la administración"
+          ],
           "convictions": [
+            "fraude a la administración",
             "cohecho",
             "prevaricación"
           ],
@@ -122,26 +165,49 @@
         {
           "person": 258,
           "status": "condenado",
-          "convictions": [
-            "cohecho",
-            "prevaricación"
+          "charges": [
+            "fraude a la administración"
           ],
-          "penalty": {
-            "prisonMonths": 48,
-            "disqualificationMonths": 84
-          },
-          "firm": false
-        },
-        {
-          "person": 259,
-          "status": "condenado",
           "convictions": [
+            "fraude a la administración",
             "cohecho"
           ],
           "penalty": {
             "prisonMonths": 48
           },
           "firm": false
+        },
+        {
+          "person": 259,
+          "status": "condenado",
+          "charges": [
+            "fraude a la administración"
+          ],
+          "convictions": [
+            "fraude a la administración",
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 48
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2026-05-22",
+      "court": "juzgado-central-de-instruccion-n-6",
+      "sources": [
+        {
+          "url": "https://www.infobae.com/espana/2026/06/01/procesados-12-anos-despues-41-ex-politicos-funcionarios-y-empresarios-por-amanar-contratos-en-viviendas-y-metro-una-de-las-tramas-de-corrupcion-del-gobierno-de-esperanza-aguirre/",
+          "quote": "El pasado 22 de mayo, el Juzgado Central de Instrucción Número 6 dictó auto de apertura de juicio oral contra una de las piezas del caso Púnica"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 74
         }
       ]
     },
@@ -163,16 +229,6 @@
             "disqualificationMonths": 102
           },
           "firm": false
-        }
-      ]
-    },
-    {
-      "type": "sobreseimiento",
-      "court": "audiencia-nacional",
-      "verified": false,
-      "effects": [
-        {
-          "person": 260
         }
       ]
     }

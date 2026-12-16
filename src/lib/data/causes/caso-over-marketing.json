@@ -4,8 +4,19 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2012",
-      "verified": false,
+      "date": "2012-11-05",
+      "court": "juzgado-de-instruccion-n-3-de-palma",
+      "sources": [
+        {
+          "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2012/11/06/84923/matas-rodriguez-areal-imputados-caso-over.html",
+          "quote": "ha imputado en la causa al expresident del Govern Jaume Matas"
+        },
+        {
+          "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2012/11/06/84923/matas-rodriguez-areal-imputados-caso-over.html",
+          "quote": "según señala el auto dictado ayer por el titular del Juzgado de Instrucción 3 de Palma"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 82,
@@ -27,21 +38,43 @@
     {
       "type": "sentencia",
       "date": "2019-06-14",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "court": "audiencia-provincial-de-illes-balears",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-el-expresidente-del-Govern-balear-por-el--caso-Over-",
+          "quote": "por el delito de malversación de caudales públicos a la pena de 1 año y 6 meses de prisión y 3 años de inhabilitación"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-el-expresidente-del-Govern-balear-por-el--caso-Over-",
+          "quote": "a la pena de 3 años y 6 meses de prisión e inhabilitación durante 9 años"
+        },
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2019/06/14/1087847/jose-maria-rodriguez-condenado-tres-anos-medio-carcel-por-caso-over.html",
+          "quote": "por un delito de prevaricación en concurso con malversación y falsedad cometido en el caso Over"
+        },
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2022/07/11/1756311/jose-maria-rodriguez-supremo-confirma-condena-tres-anos-medio-carcel.html",
+          "quote": "Tanto este como Matas pactaron penas menores en el juicio en el que fue condenado Rodríguez"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 82,
           "status": "condenado",
+          "charges": [
+            "fraude a la administración"
+          ],
           "convictions": [
             "prevaricación",
+            "fraude a la administración",
             "malversación"
           ],
           "penalty": {
-            "prisonMonths": 30,
-            "disqualificationMonths": 51
+            "disqualificationMonths": 135,
+            "fineEur": 18000
           },
-          "firm": false
+          "firm": true
         },
         {
           "person": 291,
@@ -56,6 +89,29 @@
             "disqualificationMonths": 108
           },
           "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2022-07",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2022/07/11/1756311/jose-maria-rodriguez-supremo-confirma-condena-tres-anos-medio-carcel.html",
+          "quote": "El Alto Tribunal ha confirmado de forma íntegra la condena a tres años y medio de cárcel"
+        },
+        {
+          "url": "https://www.eldiario.es/illes-balears/politica/jose-maria-rodriguez-recoge-orden-entrada-prision-condena-caso-over_1_9610812.html",
+          "quote": "después de que el Tribunal Supremo desestimara su recurso contra la sentencia y confirmara la condena"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 291,
+          "status": "condenado",
+          "firm": true
         }
       ]
     }

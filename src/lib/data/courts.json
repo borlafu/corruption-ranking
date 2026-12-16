@@ -108,8 +108,16 @@
     "name": "Juzgado Central de Instrucción nº 5"
   },
   {
+    "id": "juzgado-central-de-instruccion-n-6",
+    "name": "Juzgado Central de Instrucción nº 6"
+  },
+  {
     "id": "juzgado-de-instruccion-de-santa-cruz-de-tenerife",
     "name": "Juzgado de Instrucción de Santa Cruz de Tenerife"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-10-de-palma",
+    "name": "Juzgado de Instrucción nº 10 de Palma"
   },
   {
     "id": "juzgado-de-instruccion-n-12-de-palma",
@@ -136,6 +144,10 @@
     "name": "Juzgado de Instrucción nº 19 de Valencia"
   },
   {
+    "id": "juzgado-de-instruccion-n-2-de-alicante",
+    "name": "Juzgado de Instrucción nº 2 de Alicante"
+  },
+  {
     "id": "juzgado-de-instruccion-n-2-de-cadiz",
     "name": "Juzgado de Instrucción nº 2 de Cádiz"
   },
@@ -154,6 +166,10 @@
   {
     "id": "juzgado-de-instruccion-n-21-de-barcelona",
     "name": "Juzgado de Instrucción nº 21 de Barcelona"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-3-de-bilbao",
+    "name": "Juzgado de Instrucción nº 3 de Bilbao"
   },
   {
     "id": "juzgado-de-instruccion-n-3-de-cadiz",
@@ -192,12 +208,20 @@
     "name": "Juzgado de lo Penal nº 13 de Sevilla"
   },
   {
+    "id": "juzgado-de-lo-penal-n-5-de-murcia",
+    "name": "Juzgado de lo Penal nº 5 de Murcia"
+  },
+  {
     "id": "juzgado-de-pamplona",
     "name": "Juzgado de Pamplona"
   },
   {
     "id": "juzgado-de-primera-instancia-e-instruccion-n-3-de-toledo",
     "name": "Juzgado de Primera Instancia e Instrucción nº 3 de Toledo"
+  },
+  {
+    "id": "tribunal-constitucional",
+    "name": "Tribunal Constitucional"
   },
   {
     "id": "tribunal-de-instancia-de-las-palmas-de-gran-canaria-seccion-de-instruccion-n-2",
@@ -230,6 +254,14 @@
   {
     "id": "tribunal-superior-de-justicia-de-cataluna",
     "name": "Tribunal Superior de Justicia de Cataluña"
+  },
+  {
+    "id": "tribunal-superior-de-justicia-de-la-comunitat-valenciana",
+    "name": "Tribunal Superior de Justicia de la Comunitat Valenciana"
+  },
+  {
+    "id": "tribunal-superior-de-justicia-de-las-illes-balears",
+    "name": "Tribunal Superior de Justicia de las Illes Balears"
   },
   {
     "id": "tribunal-superior-de-justicia-de-madrid",

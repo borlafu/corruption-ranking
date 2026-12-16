@@ -49,6 +49,7 @@ Open <http://localhost:9002>.
 | `npm test` | Unit tests, `src/lib/*.test.ts` |
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run audit-data` | Print consistency warnings on the records, grouped by cause; never fails |
+| `npm run verify-quotes` | Fetch the sources of verified acts and check each quote is on its page; needs network |
 | `npm run validate-data` | Validate the data graph in `src/lib/data/`, the records compiled from it and `changelog.json` against the Zod schemas and cross-file rules |
 
 ## Project structure

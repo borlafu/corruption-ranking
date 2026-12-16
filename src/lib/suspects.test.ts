@@ -52,6 +52,7 @@ test("maps a single-facet filter to its own page, anything else to none", () => 
   assert.equal(pagePath({ caso: "caso-ere" }), "/caso/caso-ere");
   assert.equal(pagePath({ partido: ["psoe"] }), "/partido/psoe");
   assert.equal(pagePath({ partido: ["psoe", "pp"] }), undefined);
+  assert.equal(pagePath({ caso: "caso-ere", pena: "cumplir" }), undefined);
   assert.equal(pagePath({ caso: "caso-ere", partido: ["pp"] }), undefined);
   assert.equal(pagePath({ delito: ["cohecho"] }), undefined);
 });

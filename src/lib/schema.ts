@@ -49,16 +49,27 @@ export const STATUS_SEVERITY: readonly CaseStatus[] = ["condenado", "procesado",
 
 const SUMMARY_MAX = 300;
 
-export const SentenceSchema = z.object({
-  /** Date of the fallo. */
-  date: z.iso.date(),
+const PENALTY = {
   prisonMonths: z.number().int().positive().optional(),
   disqualificationMonths: z.number().int().positive().optional(),
   fineEur: z.number().positive().optional(),
+};
+
+export const SentenceSchema = z.object({
+  /** Date of the fallo. */
+  date: z.iso.date(),
+  ...PENALTY,
   /** Prison term suspended (e.g. for cooperation). */
   suspended: z.boolean().optional(),
-  /** false = appeal or re-sentencing pending. */
+  /** false = appeal or re-sentencing pending. On a sum, false when any of its sentences is not firm. */
   firm: z.boolean(),
+  /** Set when this adds up the sentences of pieces tried apart: how many. `date` is then the newest. */
+  parts: z.number().int().min(2).optional(),
+  /**
+   * What of a sum or a capped sentence is left to serve (see `servable`); `capped` when the court's
+   * maximum cut the prison. Absent on a single uncapped sentence: `toServe` derives it there.
+   */
+  toServe: z.object({ ...PENALTY, capped: z.literal(true).optional() }).optional(),
 });
 
 export const CauseSchema = z
@@ -227,6 +238,7 @@ export type Party = (typeof PARTIES)[number];
 export type CaseStatus = (typeof STATUSES)[number];
 export type Crime = (typeof CRIMES)[number];
 export type Sentence = z.infer<typeof SentenceSchema>;
+export type ToServe = NonNullable<Sentence["toServe"]>;
 export type Clemency = NonNullable<Cause["clemency"]>[number];
 export type Cause = z.infer<typeof CauseSchema>;
 export type Suspect = z.infer<typeof SuspectSchema>;
@@ -243,6 +255,8 @@ export type CauseDerived = {
   sentences: number;
   /** Sort key: max prison months, else max disqualification months, else 0. */
   penaltyMonths: number;
+  /** The same key on what is left to serve (`toServe`). */
+  toServeMonths: number;
   /** Sentence of the condenado cause, if any. */
   sentence?: Sentence;
   /** Clemency on that same cause, oldest first, shown beside its penalty. */
@@ -288,6 +302,8 @@ export function deriveFromCauses(causes: Cause[]): CauseDerived {
   const crimes = unique(causes.flatMap((c) => c.charges));
   const sentences = causes.map((c) => c.sentence).filter((x): x is Sentence => Boolean(x));
   const max = (pick: (x: Sentence) => number | undefined) => Math.max(0, ...sentences.map((x) => pick(x) ?? 0));
+  const left = causes.map(toServe);
+  const maxLeft = (pick: (x: ToServe) => number | undefined) => Math.max(0, ...left.map((x) => pick(x) ?? 0));
   return {
     status: worstStatus(causes),
     caseName: causes.map((c) => c.name).join(" / "),
@@ -295,6 +311,7 @@ export function deriveFromCauses(causes: Cause[]): CauseDerived {
     accusations: crimes.length,
     sentences: unique(causes.flatMap((c) => c.convictions ?? [])).length,
     penaltyMonths: max((x) => x.prisonMonths) || max((x) => x.disqualificationMonths),
+    toServeMonths: maxLeft((x) => x.prisonMonths) || maxLeft((x) => x.disqualificationMonths),
     sentence: sentences[0],
     clemency: causes.find((c) => c.sentence && c.sentence === sentences[0])?.clemency,
   };
@@ -338,11 +355,66 @@ function formatMonths(months: number): string {
   return [y && `${y}a`, m && `${m}m`].filter(Boolean).join(" ");
 }
 
+const amounts = (p: ToServe, suspended = false): string =>
+  [
+    p.prisonMonths && `${formatMonths(p.prisonMonths)} prisión${suspended ? " (suspendida)" : ""}`,
+    p.disqualificationMonths && `${formatMonths(p.disqualificationMonths)} inhabilitación`,
+    p.fineEur && `multa ${new Intl.NumberFormat("es-ES").format(p.fineEur)} €`,
+  ]
+    .filter((part): part is string => Boolean(part))
+    .join(" · ");
+
+/** The penalty imposed: on a sum, every sentence added up, firm or not. */
 export function formatPenalty(s: Sentence): string {
-  const parts = [
-    s.prisonMonths && `${formatMonths(s.prisonMonths)} prisión${s.suspended ? " (suspendida)" : ""}`,
-    s.disqualificationMonths && `${formatMonths(s.disqualificationMonths)} inhabilitación`,
-    s.fineEur && `multa ${new Intl.NumberFormat("es-ES").format(s.fineEur)} €`,
-  ].filter((p): p is string => Boolean(p));
-  return parts.join(" · ") + (s.firm ? "" : " (no firme)");
+  if (!s.parts) return amounts(s, s.suspended) + (s.firm ? "" : " (no firme)");
+  return `${amounts(s, s.suspended)} (suma de ${s.parts} sentencias${s.firm ? "" : ", no todas firmes"})`;
+}
+
+/**
+ * What firm sentences oblige to serve: suspended prison left out, the prison at most the maximum a
+ * court set for them together. Not time spent inside (prison benefits are not on record) and not
+ * what is left today (an old sentence may be served).
+ */
+export function servable(sentences: Sentence[], prisonCapMonths?: number): ToServe {
+  const firm = sentences.filter((s) => s.firm);
+  const sum = (pick: (s: Sentence) => number | undefined) => firm.reduce((total, s) => total + (pick(s) ?? 0), 0);
+  const prison = sum((s) => (s.suspended ? 0 : s.prisonMonths));
+  const capped = prisonCapMonths !== undefined && prison > prisonCapMonths;
+  const [prisonMonths, disqualificationMonths, fineEur] = [capped ? prisonCapMonths : prison, sum((s) => s.disqualificationMonths), sum((s) => s.fineEur)];
+  return {
+    ...(prisonMonths > 0 && { prisonMonths }),
+    ...(disqualificationMonths > 0 && { disqualificationMonths }),
+    ...(fineEur > 0 && { fineEur }),
+    ...(capped && { capped }),
+  };
+}
+
+type Sentenced = Pick<Cause, "sentence" | "clemency">;
+
+/**
+ * Why clemency leaves no figure to serve, if it does.
+ * ponytail: a partial indulto says only that part was remitted, so the rest reads "sin determinar";
+ * a figure there needs the remitted part stored on the indulto act. Clemency is per cause, so one
+ * given for a single piece of a sum would read as covering all of it; no cause has both today.
+ */
+function remitted({ clemency = [] }: Sentenced): string | undefined {
+  if (clemency.some((c) => c.kind === "amnistía")) return "nada (amnistía)";
+  if (clemency.some((c) => c.scope === "total")) return "nada (indulto total)";
+  return clemency.length > 0 ? "sin determinar (indulto parcial)" : undefined;
+}
+
+/** What is left to serve of a cause's sentence, as far as the record says; empty when nothing or unknown. */
+export function toServe(cause: Sentenced): ToServe {
+  if (!cause.sentence || remitted(cause)) return {};
+  return cause.sentence.toServe ?? servable([cause.sentence]);
+}
+
+/** `toServe` in words, for a cause with a sentence. */
+export function formatToServe(cause: Sentenced): string {
+  const left = toServe(cause);
+  const text = amounts(left);
+  const firm = cause.sentence?.firm;
+  // ponytail: a sum whose only firm parts are suspended prison also reads "nada firme".
+  if (!text) return remitted(cause) ?? (firm ? "nada (prisión suspendida)" : "nada firme");
+  return text + (left.capped ? " (máximo fijado por el tribunal)" : "") + (firm ? "" : " (solo las sentencias firmes)");
 }

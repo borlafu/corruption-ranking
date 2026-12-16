@@ -31,10 +31,43 @@
       ]
     },
     {
+      "type": "procesamiento",
+      "date": "2017-01",
+      "court": "juzgado-de-instruccion-n-3-de-bilbao",
+      "sources": [
+        {
+          "url": "https://orain.eus/es/politica/2017/01/24/caso-marguello-el-juzgado-decide-apertura-juicio-oral/",
+          "quote": "Ordenan la apertura del juicio oral en el 'caso Margüello'"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 345
+        },
+        {
+          "person": 346
+        },
+        {
+          "person": 347
+        }
+      ]
+    },
+    {
       "type": "sentencia",
       "date": "2018-09-10",
       "court": "audiencia-provincial-de-bizkaia",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.elindependiente.com/politica/2018/09/10/condenados-prevariacion-ex-altos-cargos-sanidad-pnv/amp/",
+          "quote": "condena a 7 años de inhabilitación por un delito de prevaricación a María Nieves Fernández y a nueve años al doctor Margüello"
+        },
+        {
+          "url": "https://www.elindependiente.com/politica/2018/09/10/condenados-prevariacion-ex-altos-cargos-sanidad-pnv/amp/",
+          "quote": "Respecto al cuarto acusado, Rafael Cerdán, lo absuelve"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 345,
@@ -57,17 +90,44 @@
             "disqualificationMonths": 84
           },
           "firm": false
+        },
+        {
+          "person": 347,
+          "status": "absuelto"
         }
       ]
     },
     {
-      "type": "sentencia",
-      "court": "audiencia-provincial-de-bizkaia",
-      "verified": false,
+      "type": "recurso",
+      "date": "2020-10-28",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.naiz.eus/eu/info/noticia/20201028/el-ts-rebaja-entre-1-y-4-anos-las-penas-de-inhabilitacion-a-los-tres-condenados-por-el-caso-marguello",
+          "quote": "de nueve a cinco años y tres meses la del ex jefe de Calidad del Hospital de Cruces, José Carlos Margüello, y de siete a tres años y medio la de la que fuera su socia, María Nieves Fernández"
+        },
+        {
+          "url": "https://www.deia.eus/politica/2020/10/28/supremo-reduce-condenas-caso-margueello-4672016.html",
+          "quote": "de siete a tres años y medio la de la que fuera su socia, María Nieves Fernández"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 347,
-          "status": "absuelto"
+          "person": 345,
+          "status": "condenado",
+          "penalty": {
+            "disqualificationMonths": 63
+          },
+          "firm": true
+        },
+        {
+          "person": 346,
+          "status": "condenado",
+          "penalty": {
+            "disqualificationMonths": 42
+          },
+          "firm": true
         }
       ]
     }
