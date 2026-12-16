@@ -2,7 +2,7 @@
   {
     "date": "2026-12-16",
     "prs": [],
-    "summary": "Revisión de hechos, lote 1: se contrastaron con fuentes 16 de las 73 causas que señala la auditoría de datos, las de avisos más graves (condenas sin firmeza desde hace años, resumen que contradice el estado). Sus actos dejan de ser los heredados del modelo anterior: cada uno lleva fecha, tribunal, fuente y cita textual comprobada. Un cambio de estado (tres procesados en Caso Umbra); 16 condenas pasan a constar como firmes; las causas con piezas juzgadas por separado muestran ahora la suma de sus condenas, no la última; se corrigen penas, delitos y tribunales en ERE, Púnica, Faffe, Over Marketing, Palma Arena, Voltor, Can Domenge y Cooperación. La auditoría baja de 151 a 124 registros señalados y de 73 a 67 causas; las restantes quedan para los lotes siguientes. Lote 2: otras 18 causas (procés, ILC, Pujol, ITV, David Sánchez, Koldo, Mediador, Lezo, Máster, Fondos reservados, Faisán, De Miguel, Pallerols, Emarsa, Telecentros, Perla Negra, Avales y Multimedia). Dos cambios de estado: Puigdemont, Comín y Puig constan como procesados (lo fueron en 2018) y un procesado más en Caso Mediador. Se corrigen tribunales y fechas de sentencias en Máster, Faisán, Fondos reservados e ILC, y se añaden los máximos de cumplimiento de Koldo y De Miguel. La auditoría baja a 76 registros señalados en 54 causas. Total: 484 registros.",
+    "summary": "Revisión de hechos, lote 1: se contrastaron con fuentes 16 de las 73 causas que señala la auditoría de datos, las de avisos más graves (condenas sin firmeza desde hace años, resumen que contradice el estado). Sus actos dejan de ser los heredados del modelo anterior: cada uno lleva fecha, tribunal, fuente y cita textual comprobada. Un cambio de estado (tres procesados en Caso Umbra); 16 condenas pasan a constar como firmes; las causas con piezas juzgadas por separado muestran ahora la suma de sus condenas, no la última; se corrigen penas, delitos y tribunales en ERE, Púnica, Faffe, Over Marketing, Palma Arena, Voltor, Can Domenge y Cooperación. La auditoría baja de 151 a 124 registros señalados y de 73 a 67 causas; las restantes quedan para los lotes siguientes. Lote 2: otras 18 causas (procés, ILC, Pujol, ITV, David Sánchez, Koldo, Mediador, Lezo, Máster, Fondos reservados, Faisán, De Miguel, Pallerols, Emarsa, Telecentros, Perla Negra, Avales y Multimedia). Dos cambios de estado: Puigdemont, Comín y Puig constan como procesados (lo fueron en 2018) y un procesado más en Caso Mediador. Se corrigen tribunales y fechas de sentencias en Máster, Faisán, Fondos reservados e ILC, y se añaden los máximos de cumplimiento de Koldo y De Miguel. Lote 3: otras 20 causas (Gürtel, Papeles de Bárcenas, Kitchen, Dina, Palau de la Música, 3%, Taula, IVAM, Brugal, Nóos, Son Espases, Turisme Jove, Maquillaje, Scala, Bitel, Urralburu, Otano, Novo Carthago, Topillo y Desaladora de Escombreras). Dos cambios de estado: los seis acusados de Kitchen, condenados por la Audiencia Nacional el 15-dic-2026 (no firme), y dos procesados en Topillo. Gürtel pasa a contar todas sus piezas, con los máximos de cumplimiento de Bárcenas, Iglesias y Correa. La auditoría baja a 66 registros señalados en 46 causas. Total: 484 registros.",
     "changes": [
       {
         "kind": "actualizado",
@@ -782,6 +782,458 @@
         "sourceUrls": [
           "https://www.ultimahora.es/noticias/local/2024/10/15/2259365/caso-multimedia-condenas-menores-para-antiguos-altos-cargos-del-psib.html"
         ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "description": "Caso Kitchen: Fernández Díaz, Martínez, Pino, Gómez Gordo, Villarejo y Ríos pasan de procesado a condenado. La Audiencia Nacional los condenó el 15-dic-2026 por revelación de secretos, encubrimiento y malversación: 12 años y 3 meses al exministro y al exsecretario de Estado, 11 años y 11 meses a los tres comisarios y 9 años y 3 meses al chófer. No es firme. Se añaden la citación de Fernández Díaz como investigado (18-sep-2020) y el pase a procedimiento abreviado (29-jul-2021).",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/El-juez-Garcia-Castellon-cita-como-investigado-al-exministro-del-Interior-Jorge-Fernandez-Diaz",
+          "https://www.deia.eus/politica/2021/07/29/juez-procesa-fernandez-diaz-kitchen-1945745.amp.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-Nacional-condena-a-12-anos-de-carcel-al-exministro-de-Interior-y-al-exsecretario-de-Seguridad-acusados-en-la--operacion-Kitchen--",
+          "https://www.elliberal.cat/2026/12/15/sentencia-operacion-kitchen-condena-fernandez-diaz-villarejo/",
+          "https://www.eldiario.es/politica/sentencia-judicial-operacion-kitchen_1_13738676.html"
+        ],
+        "statusChange": {
+          "cause": "Caso Kitchen",
+          "from": "procesado",
+          "to": "condenado"
+        }
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          49
+        ],
+        "description": "Caso Dina: sentencia de la Audiencia Nacional (5-may-2026) verificada con la nota del CGPJ; misma pena. Sigue sin constar como firme.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-3-anos-y-medio-de-carcel-al-acusado-de-revelar-el-contenido-del-movil-de-la-asesora-de-Pablo-Iglesias",
+          "https://www.eldiario.es/politica/audiencia-nacional-condena-villarejo-tres-anos-medio-carcel-filtrar-datos-movil-dina-bousselham-periodistas_1_13196935.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          103,
+          314,
+          315,
+          316,
+          317,
+          318
+        ],
+        "description": "Caso Palau de la Música: se añade la sentencia de la Audiencia de Barcelona (29-dic-2017), que faltaba, y la del Supremo (30-abr-2020) consta como recurso. La condena de Osàcar constaba como sentencia del Supremo de 15-ene-2018 a 4 años y 5 meses: es de la Audiencia, y el Supremo la dejó en 3 años y 6 meses al absolverle de tráfico de influencias. Se añaden las multas de Osàcar y Gemma Montull, la falsedad documental y el importe de la causa (23 M€).",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cataluna/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          104,
+          319,
+          320,
+          321
+        ],
+        "description": "Caso 3%: sin sentencia. El juicio oral de Quer y Rossell se abrió el 11-ene-2023, no el 8-nov-2022, fecha del de Viloca y Gordó. Rossell constaba como imputado en 2022: ya era investigado en El Vendrell en abr-2017. Se añade la investigación de Gordó por el TSJC (2-jun-2017) y se retiran del resumen las peticiones de pena y el inicio de juicio que no se han podido confirmar.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.diarimes.com/es/penedes/170421/josep-antoni-rosell-comparece-nuevo-los-juzgados-del-vendrell-por-caso-del_29387.html",
+          "https://www.eldiario.es/politica/tsjc-investigara-exconseller-germa-gordo_1_3366899.html",
+          "https://www.eldiario.es/politica/juez-pedraz-abre-juicio-pdecat-cdc-3-exgerentes-caso-3_1_9692484.html",
+          "https://www.vilaweb.cat/noticies/laudiencia-espanyola-obre-judici-contra-els-disset-encausat-per-les-adjudicacions-irregulars-de-gisa/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          341
+        ],
+        "description": "Caso Urralburu: se añade la sentencia de la Audiencia de Navarra (7-sep-1998, 11 años), que faltaba; la del Supremo (28-mar-2001, 4 años) consta como recurso.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.eldiario.es/navarra/25-anos-condena-socialista-urralburu-primer-presidente-autonomico-encarcelado-cobro-comisiones_1_10494636.html",
+          "https://www.naiz.eus/en/hemeroteca/gara/editions/2024-03-28/hemeroteca_articles/gabriel-urralburu-ingresa-en-la-carcel-por-corrupto"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          341,
+          342
+        ],
+        "description": "Caso Otano: el cierre de 2004 fue de la Audiencia de Navarra, que dio por prescrito el cohecho; constaba como absolución del Supremo (Urralburu) y de un juzgado de Pamplona (Otano). Se corrige el tribunal; el acto sigue sin verificar.",
+        "rationale": "Dos medios coinciden en el tribunal y en la prescripción; ninguno precisa la fecha ni la forma de la resolución, así que el acto no se da por verificado.",
+        "sourceUrls": [
+          "https://orain.eus/es/politica/2013/04/12/miguel-sanz-juez--cuarto-presidente-navarro-imputado/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          80,
+          261
+        ],
+        "description": "Caso Novo Carthago: apertura de juicio oral (15-mar-2019) y sentencia absolutoria de la Audiencia de Murcia (20-nov-2025, nota del CGPJ) verificadas.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juzgado-abre-juicio-oral-por-el-caso-Novo-Carthago",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Murcia-absuelve-a-todos-los-acusados-en-el-caso-Novo-Carthago-",
+          "https://www.eldiario.es/murcia/politica/audiencia-absuelve-acusados-caso-novo-carthago_1_12782915.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          80,
+          264
+        ],
+        "description": "Caso Topillo: Cerdá y Aldeguer pasan de investigado a procesado; el Juzgado de Instrucción nº 2 de Murcia dictó el pase a procedimiento abreviado por prevaricación ambiental el 29-nov-2021 (nota del CGPJ). Constaban ante la Audiencia Provincial.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Oficina-de-Comunicacion/Archivo-de-notas-prensa/-El-juez-apunta-a-tres-ex-altos-cargos-de-Agricultura-y-la-CHS-por-prevaricacion-ambiental-y-a-38-empresas-agricolas-por-vertidos-al-Mar-Menor-",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Oficina-de-Comunicacion/Archivo-de-notas-prensa/La-Audiencia-de-Murcia-divide-en-dos-la-pieza-principal-del-caso-Topillo-por-la-degradacion-del-Mar-Menor"
+        ],
+        "statusChange": {
+          "cause": "Caso Topillo",
+          "from": "investigado",
+          "to": "procesado"
+        }
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          79,
+          80
+        ],
+        "description": "Caso Desaladora de Escombreras: los pases a procedimiento abreviado son de los juzgados de instrucción nº 5 (Cerdá, 4-mar-2020) y nº 1 de Murcia (Valcárcel, oct-2022), no de la Audiencia Provincial.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/ca/Poder-Judicial/Sala-de-Premsa/Hemeroteca/La-juez-ordena-que-continue-el-procedimiento-contra-17-investigados-y-8-empresas-en-el-caso-La-Sal--Murcia-",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Murcia-valida-la-instruccion-de-los-dos-procedimientos-que-investigan-las-irregularidades-en-el-proyecto-de-la-desaladora-de-Escombreras"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          275
+        ],
+        "description": "Caso IVAM: Císcar constaba como imputada en 2021; lo estaba en ene-2016. Se añaden los dos procesamientos (2019 y 2020) y la absolución en la pieza de las obras de Rueda (17-dic-2021); la conformidad de ago-2021 consta como pieza aparte.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.eldiario.es/politica/generalitat-acusacion-imputacion-ciscar-ivam_1_4227736.amp.html",
+          "https://valenciaplaza.com/consuelo-ciscar-procesada-por-comprar-obras-falsas-de-gerardo-rueda",
+          "https://valenciaplaza.com/procesa-ciscar-ivam-hijo",
+          "https://valenciaplaza.com/consuelo-ciscar-reconoce-que-malverso-en-el-ivam-y-acepta-un-ano-y-medio-de-carcel",
+          "https://valenciaplaza.com/la-audiencia-de-valencia-absuelve-a-consuelo-ciscar-por-la-compra-de-las-obras-de-rueda",
+          "https://www.eldebate.com/espana/20211217/audiencia-valenciana-absuelve-tres-cargos-ivam-acusados-prevaricacion-mandato-camps.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          360,
+          361,
+          362
+        ],
+        "description": "Caso Brugal: la condena de Ortiz y Alperi es de la Audiencia de Alicante (7-jul-2021); el Supremo (6-may-2024) confirmó la de Ortiz y absolvió a Alperi, acto que constaba sin fecha. Se añade la absolución de Ortiz en la pieza del Plan Zonal (15-oct-2024), no firme.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-absuelve-por-prescripcion-al-exalcalde-de-Alicante-de-delito-de-cohecho-impropio-en-el-caso-de-la-revision-del-PGOU",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenados-al-pago-de-multas-por-cohecho-un-exalcalde-de-Alicante-y-un-empresario-en-la-causa-relativa-al-diseno-del-urbanismo-de-la-ciudad-",
+          "https://alicanteplaza.es/ts-ratifica-exculpaciones-pgou-alicante-amplia-alperi",
+          "https://www.eldebate.com/espana/comunidad-valenciana/20241015/absuelven-13-acusados-caso-brugal-adjudicacion-plan-residuos-vega-baja-alicante_236077_amp.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Alicante-absuelve-a-los-13-acusados-por-la-adjudicacion-del-Plan-Zonal-de-Residuos-de-la-Vega-Baja"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          279,
+          280,
+          281,
+          372,
+          374,
+          375,
+          376,
+          377,
+          453,
+          454,
+          455,
+          456,
+          457,
+          458,
+          459,
+          460
+        ],
+        "description": "Caso Taula: la sentencia de los 'zombis' (13-nov-2023) es de la Audiencia de Valencia, no del Supremo, que la confirmó el 18-nov-2026. A Benavent se le suman los 7 años y 10 meses de la pieza J (Supremo, 26-jun-2026): 12 años y 10 meses en dos sentencias firmes; absuelto en otras dos piezas. Rus, absuelto en la pieza del call center. El archivo de los exconcejales es de dic-2021 (constaba el 18-nov) y la extinción de la causa de Barberá, de dic-2016. A Santón se le absolvió también de cohecho y falsedad.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://valenciaplaza.com/valenciaplaza/la-guardia-civil-toma-declaracion-como-investigados-a-los-concejales-del-pp-en-valencia",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-investigara-a-la-senadora-Rita-Barbera-por-blanqueo-de-capitales",
+          "https://valenciaplaza.com/valenciaplaza/ElSupremoarchivalacausadeBarbertrasrecibirelcertificadodefuncin",
+          "https://officialpress.es/imelsa-juez-abre-una-nueva-pieza-rus-caturla-e-investiga-pago-comisiones-ilegales/",
+          "https://valenciaplaza.com/abren-juicio-zombies-taula",
+          "https://valenciaplaza.com/la-audiencia-de-valencia-archiva-la-causa-del-blanqueo-de-capitales-a-varios-exconcejales-del-pp",
+          "https://valenciaplaza.com/audiencia-limita-juicio-blanqueo",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Valencia-condena-a-penas-de-entre-siete-meses-y-nueve-anos-y-dos-meses-de-carcel-a-siete-acusados-en-la-pieza-J-del--caso-Imelsa--",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Valencia-absuelve-al-expresidente-de-la-Diputacion-Provincial-y-los-otros-seis-acusados-por-la-adjudicacion-de-un-servicio-de-atencion-telefonica-",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-cinco-anos-de-prision-al-expresidente-de-la-Diputacion-de-Valencia-Alfonso-Rus-en-el-caso-de-las-contrataciones-irregulares-de-personal-en-IMELSA-y-CIEGSA",
+          "https://valenciaplaza.com/alfonso-rus-condenado-cinco-anos-carcel-zombies-imelsa",
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/-La-Audiencia-de-Valencia-condena-a-cuatro-anos-y-medio-de-prision-al-exvicealcalde-de-Valencia-por-malversacion-y-cohecho",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Absueltos-los-cinco-acusados-de-la-pieza-E-del--caso-Taula--por-supuestas-irregularidades-en-contratos-de-la-Concejalia-de-Cultura-del-Ayuntamiento-de-Valencia",
+          "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/el-ts-confirma-la-pena-de-casi-8-anos-de-carcel-para-el-yonqui-del-dinero-por-thematica-primera-sentencia-de-imelsa"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          82,
+          285,
+          286,
+          287,
+          288,
+          289,
+          290,
+          372,
+          436
+        ],
+        "description": "Caso Nóos: se añaden las imputaciones (dic-2011 a nov-2014), la apertura de juicio oral (22-dic-2014) y la sentencia de la Audiencia de Baleares (17-feb-2017); la del Supremo (12-jun-2018) consta como recurso. Urdangarin, Torres, Ballester, Bernal y Alía constaban como imputados en 2016. La prisión de Ballester, Bernal y Alía se sustituyó por multa en la sentencia: deja de constar como prisión.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.publico.es/espana/juez-imputa-inaki-urdangarin.html",
+          "https://orain.eus/es/politica/2012/01/10/el-juez-imputa-matas-otras-diez-personas-caso-urdangarin/",
+          "https://www.periodicodeibiza.es/pitiusas/ibiza/2014/01/07/115577/juez-imputa-nuevo-infanta.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-de-Palma-mantiene-la-imputacion-de-la-Infanta-Cristina-por-cooperacion-en-delitos-fiscales",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-de-Palma-Jose-Castro-dicta-la-apertura-de-juicio-oral-por-el--caso-Noos-",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-",
+          "https://diariodeavisos.elespanol.com/2017/02/todas-las-condenas-del-caso-noos/",
+          "https://www.periodicodeibiza.es/noticias/baleares/2017/02/17/249268/rama-valenciana-exculpada.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Inaki-Urdangarin-a-5-anos-y-10-meses-de-prision-por-malversacion--prevaricacion--fraude--dos-delitos-fiscales-y-trafico-de-influencias-en-el--caso-Noos-",
+          "https://www.elindependiente.com/?p=323328"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          82
+        ],
+        "description": "Caso Son Espases: Matas fue citado como imputado en jul-2015 (constaba 2012). Se añaden la apertura de juicio oral (13-mar-2018) y la sentencia de la Audiencia (10-jul-2019); la del Supremo (2-nov-2021) consta como recurso. Se añade el fraude a la administración y la inhabilitación pasa a 10 años y 2 meses.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.publico.es/politica/castro-cita-imputados-jaume-matas.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-juez-abre-juicio-oral-contra-Jaume-Matas-por-el-caso-Son-Espases",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/Condenado-el-expresidente-balear-Jaume-Matas-por-el-caso--Son-Espases-",
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/High-Courts-of-Justice/HCJ-Balearic-Islands/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-la-condena-por-trafico-de-influencias-al-expresidente-del-Gobierno-balear-por-el-caso--Son-Espases-"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          82
+        ],
+        "description": "Caso Turisme Jove: la absolución de Matas es de la Audiencia de Baleares (10-abr-2019), no del Supremo.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-absuelve-al-expresidente-del-Govern-balear-Jaume-Matas-en-el-caso-Turisme-Jove",
+          "https://www.menorca.info/balears/noticias/2019/04/10/1592824/jaume-matas-absuelto-caso-turisme-jove.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          292,
+          304
+        ],
+        "description": "Caso Maquillaje: la sentencia de la Audiencia de Baleares es de 16-jul-2012 y la confirmó el Supremo el 26-sep-2013; constaban como una sola sentencia de 2013, con el tribunal cambiado. A Nadal se le añade el fraude a la administración.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.periodicodeibiza.es/pitiusas/ibiza/2010/03/11/5001/maria-antonia-munar-ante-el-juez-el-17-de-marzo.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Palma-condena-a-la-ex-presidenta-de-Unio-Mallorquina-a-cinco-anos-y-medio-de-carcel",
+          "https://www.poderjudicial.es/cgpj/gl/Poder-Xudicial/Novidades/TS-confirma-la-pena-de-5-anos-y-medio-para-Munar--ex-presidenta-del-Consell-de-Mallorca--por-malversacion--prevaricacion--fraude-y-falsedad"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          293
+        ],
+        "description": "Caso Scala: la condena a 16 años es de la Audiencia de Baleares (29-jul-2013), no del Supremo, que la confirmó el 29-may-2014. Cardona fue citado como imputado en oct-2008 (constaba 2011); se le añade el cohecho.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.periodicodeibiza.es/pitiusas/ibiza/2008/10/08/410099/jueza-trama-del-cdeib-citara-como-imputado-conseller-cardona.html",
+          "https://www.periodicodeibiza.es/pitiusas/ibiza/2013/07/29/104991/cardona-condenado-anos-carcel.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Sentencia--Caso-Scala---la-Audiencia-de-Palma-condena-por-corrupcion-politica-a-un-ex-conseller-y-altos-cargos-de-Baleares-que-malversaron-8-millones",
+          "https://www.periodicodeibiza.es/pitiusas/ibiza/2014/05/29/125265/supremo-confirma-anos-carcel-para-cardona.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          294
+        ],
+        "description": "Caso Bitel: Vidal declaró como imputado en abr-2008 (constaba 2012). A la malversación se añaden el fraude a la administración y el cohecho de la sentencia de 21-dic-2012, que el Supremo confirmó antes de su ingreso en prisión (14-mar-2014).",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.ultimahora.es/noticias/local/2008/04/22/438945/gerente-bitel-confiesa-queda-libre-una-fianza-200-000-euros.html",
+          "https://derechos.org/nizkor/espana/doc/pp6.html",
+          "https://www.noudiari.es/?p=61069"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          219,
+          220,
+          269
+        ],
+        "description": "Caso Gürtel, piezas: constaba solo la primera época. Se añaden como piezas Fitur, financiación del PPCV, AENA, Jerez, visita del Papa, Boadilla y Arganda: Correa suma ocho sentencias y Crespo siete. Álvaro Pérez suma tres condenas firmes (Fitur, PPCV y visita del Papa: 25 años y 9 meses); constaba una sola, de 6 años y 9 meses, atribuida al Supremo, ante el que no recurrió.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Noticias-Judiciales-TSJ-Comunidad-Valenciana/El-magistrado-presidente-del-Jurado-dicta-sentencia-absolutoria-para-Camps-y-Costa-en-la--causa-de-los-trajes-",
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1058216",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1100827",
+          "https://noticias.juridicas.com/actualidad/jurisprudencia/5130-el-ts-confirma-la-absolucion-de-camps-y-costa-en-la-'causa-de-los-trajes'-dentro-del-'caso-gurtel'-/",
+          "https://www.3cat.cat/3catinfo/el-suprem-confirma-labsoluci-de-camps-i-costa-i-tanca-el-seu-periple-judicial-en-el-cas-dels-vestits-de-la-trama-grtel/noticia/2092313/",
+          "https://valenciaplaza.com/sentencia-gurtel-fitur",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-todas-las-condenas-del--caso-Gurtel-Fitur---primer-juicio-a-la-trama",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-hasta-51-anos-de-prision-a-29-de-los-37-acusados-en-el--caso-Gurtel-",
+          "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-4-meses-y-6-anos-y-9-meses-a-dieciocho-de-los-acusados-por-la-trama-valenciana-del-caso-Gurtel",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-tres-anos-y-tres-meses-y-seis-anos-y-nueve-meses-a-cuatro-acusados-por-contratos-de-AENA-con-el-Grupo-Correa",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-confirma-la-sentencia-para-18-condenados-por-financiar-ilegalmente-campanas-electorales-del-PP-de-la-Comunidad-Valenciana-en-2007-y-2008",
+          "https://valenciaplaza.com/declaran-firme-la-sentencia-del-dopaje-electoral-del-pp-de-francisco-camps",
+          "https://www.elindependiente.com/politica/2019/11/20/correa-y-crespo-condenados-a-tres-anos-de-carcel-por-los-contratos-a-dedo-de-gurtel-en-jerez/amp/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+          "https://www.moncloa.com/2021/02/10/audiencia-nacional-12-anos-barcenas-612201/",
+          "https://www.que.es/2021/07/21/an-permiso-penitenciario-francisco-correa/",
+          "https://www.poderjudicial.es/cgpj/ca/Poder-Judicial/Novetats/Penas-de-hasta-15-anos-de-carcel-para-19-de-los-23-acusados-por-la-visita-del-Papa-a-Valencia-en-2006",
+          "https://valenciaplaza.com/listado-de-condenados-en-la-audiencia-nacional-por-los-contratos-de-gurtel-para-la-visita-del-papa",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-sentencia-de-la-Audiencia-Nacional-en-la-pieza--visita-del-Papa--del-caso-Gurtel--al-rechazar-el-recurso-de-siete-acusados",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-lineas-generales-de-la-sentencia-de-la-Audiencia-Nacional-relativa-a-la-pieza-del-caso-Gurtel-que-investigo-contratos-irregulares-de-AENA",
+          "https://www.deia.eus/politica/2021/09/02/confirman-pena-6-anos-carcel-1936804.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-pena-de-tres-anos-de-prision-a-los-dos-principales-acusados-por-la-adjudicacion-ilicita-de-tres-contratos-con-el-Ayuntamiento-de-Jerez-para-FITUR-2004",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Notas-de-prensa/La-Audiencia-Nacional-condena-a-23-personas-en-la-pieza-Gurtel-Boadilla",
+          "https://www.noticiasdenavarra.com/actualidad/2022/04/08/audiencia-nacional-condena-tercera-vez-2086159.amp.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-Francisco-Camps-en-el-juicio-de-Gurtel-por-los-contratos-de-la-Generalitat-a-la-empresa-del-Grupo-Correa",
+          "https://valenciaplaza.com/camps-absuelto-gurtel",
+          "https://www.eldiario.es/politica/audiencia-nacional-condena-ocho-anos-carcel-mayor-pelotazo-trama-gurtel_1_12281547.amp.html",
+          "https://theobjective.com/espana/tribunales/2025-05-07/audiencia-condena-veintena-acusados-gurtel/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          65,
+          219,
+          241
+        ],
+        "description": "Caso Gürtel, máximos de cumplimiento fijados por la Audiencia Nacional: 12 años para Bárcenas y 7 años y medio para Rosalía Iglesias (10-feb-2021) y 18 años para Correa (dic-2020).",
+        "rationale": "Los de Bárcenas e Iglesias, con varias fuentes; el de Correa, con una sola, que lo recoge de una resolución judicial posterior.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Noticias-Judiciales-TSJ-Comunidad-Valenciana/El-magistrado-presidente-del-Jurado-dicta-sentencia-absolutoria-para-Camps-y-Costa-en-la--causa-de-los-trajes-",
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1058216",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1100827",
+          "https://noticias.juridicas.com/actualidad/jurisprudencia/5130-el-ts-confirma-la-absolucion-de-camps-y-costa-en-la-'causa-de-los-trajes'-dentro-del-'caso-gurtel'-/",
+          "https://www.3cat.cat/3catinfo/el-suprem-confirma-labsoluci-de-camps-i-costa-i-tanca-el-seu-periple-judicial-en-el-cas-dels-vestits-de-la-trama-grtel/noticia/2092313/",
+          "https://valenciaplaza.com/sentencia-gurtel-fitur",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-todas-las-condenas-del--caso-Gurtel-Fitur---primer-juicio-a-la-trama",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-hasta-51-anos-de-prision-a-29-de-los-37-acusados-en-el--caso-Gurtel-",
+          "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-4-meses-y-6-anos-y-9-meses-a-dieciocho-de-los-acusados-por-la-trama-valenciana-del-caso-Gurtel",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-tres-anos-y-tres-meses-y-seis-anos-y-nueve-meses-a-cuatro-acusados-por-contratos-de-AENA-con-el-Grupo-Correa",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-confirma-la-sentencia-para-18-condenados-por-financiar-ilegalmente-campanas-electorales-del-PP-de-la-Comunidad-Valenciana-en-2007-y-2008",
+          "https://valenciaplaza.com/declaran-firme-la-sentencia-del-dopaje-electoral-del-pp-de-francisco-camps",
+          "https://www.elindependiente.com/politica/2019/11/20/correa-y-crespo-condenados-a-tres-anos-de-carcel-por-los-contratos-a-dedo-de-gurtel-en-jerez/amp/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+          "https://www.moncloa.com/2021/02/10/audiencia-nacional-12-anos-barcenas-612201/",
+          "https://www.que.es/2021/07/21/an-permiso-penitenciario-francisco-correa/",
+          "https://www.poderjudicial.es/cgpj/ca/Poder-Judicial/Novetats/Penas-de-hasta-15-anos-de-carcel-para-19-de-los-23-acusados-por-la-visita-del-Papa-a-Valencia-en-2006",
+          "https://valenciaplaza.com/listado-de-condenados-en-la-audiencia-nacional-por-los-contratos-de-gurtel-para-la-visita-del-papa",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-sentencia-de-la-Audiencia-Nacional-en-la-pieza--visita-del-Papa--del-caso-Gurtel--al-rechazar-el-recurso-de-siete-acusados",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-lineas-generales-de-la-sentencia-de-la-Audiencia-Nacional-relativa-a-la-pieza-del-caso-Gurtel-que-investigo-contratos-irregulares-de-AENA",
+          "https://www.deia.eus/politica/2021/09/02/confirman-pena-6-anos-carcel-1936804.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-pena-de-tres-anos-de-prision-a-los-dos-principales-acusados-por-la-adjudicacion-ilicita-de-tres-contratos-con-el-Ayuntamiento-de-Jerez-para-FITUR-2004",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Notas-de-prensa/La-Audiencia-Nacional-condena-a-23-personas-en-la-pieza-Gurtel-Boadilla",
+          "https://www.noticiasdenavarra.com/actualidad/2022/04/08/audiencia-nacional-condena-tercera-vez-2086159.amp.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-Francisco-Camps-en-el-juicio-de-Gurtel-por-los-contratos-de-la-Generalitat-a-la-empresa-del-Grupo-Correa",
+          "https://valenciaplaza.com/camps-absuelto-gurtel",
+          "https://www.eldiario.es/politica/audiencia-nacional-condena-ocho-anos-carcel-mayor-pelotazo-trama-gurtel_1_12281547.amp.html",
+          "https://theobjective.com/espana/tribunales/2025-05-07/audiencia-condena-veintena-acusados-gurtel/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          65,
+          66,
+          67,
+          68,
+          222,
+          223,
+          224,
+          241,
+          270,
+          271,
+          272,
+          473
+        ],
+        "description": "Caso Gürtel, resto: sentencia de la Audiencia Nacional de la primera época (nota del CGPJ de 24-may-2018) como acto previo al Supremo; absolución de Camps y Costa en la pieza de los trajes (TSJCV, 30-ene-2012; Supremo, 9-abr-2013); la sentencia del PPCV es del Juzgado Central de lo Penal (11-jun-2018), confirmada por la Audiencia Nacional (18-jun-2019); pieza AENA y pieza Fitur con su primera instancia, y auto del TSJCyL sobre Fernández Santiago (10-abr-2012).",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Noticias-Judiciales-TSJ-Comunidad-Valenciana/El-magistrado-presidente-del-Jurado-dicta-sentencia-absolutoria-para-Camps-y-Costa-en-la--causa-de-los-trajes-",
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1058216",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1100827",
+          "https://noticias.juridicas.com/actualidad/jurisprudencia/5130-el-ts-confirma-la-absolucion-de-camps-y-costa-en-la-'causa-de-los-trajes'-dentro-del-'caso-gurtel'-/",
+          "https://www.3cat.cat/3catinfo/el-suprem-confirma-labsoluci-de-camps-i-costa-i-tanca-el-seu-periple-judicial-en-el-cas-dels-vestits-de-la-trama-grtel/noticia/2092313/",
+          "https://valenciaplaza.com/sentencia-gurtel-fitur",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-todas-las-condenas-del--caso-Gurtel-Fitur---primer-juicio-a-la-trama",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-hasta-51-anos-de-prision-a-29-de-los-37-acusados-en-el--caso-Gurtel-",
+          "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-4-meses-y-6-anos-y-9-meses-a-dieciocho-de-los-acusados-por-la-trama-valenciana-del-caso-Gurtel",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-tres-anos-y-tres-meses-y-seis-anos-y-nueve-meses-a-cuatro-acusados-por-contratos-de-AENA-con-el-Grupo-Correa",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-confirma-la-sentencia-para-18-condenados-por-financiar-ilegalmente-campanas-electorales-del-PP-de-la-Comunidad-Valenciana-en-2007-y-2008",
+          "https://valenciaplaza.com/declaran-firme-la-sentencia-del-dopaje-electoral-del-pp-de-francisco-camps",
+          "https://www.elindependiente.com/politica/2019/11/20/correa-y-crespo-condenados-a-tres-anos-de-carcel-por-los-contratos-a-dedo-de-gurtel-en-jerez/amp/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+          "https://www.moncloa.com/2021/02/10/audiencia-nacional-12-anos-barcenas-612201/",
+          "https://www.que.es/2021/07/21/an-permiso-penitenciario-francisco-correa/",
+          "https://www.poderjudicial.es/cgpj/ca/Poder-Judicial/Novetats/Penas-de-hasta-15-anos-de-carcel-para-19-de-los-23-acusados-por-la-visita-del-Papa-a-Valencia-en-2006",
+          "https://valenciaplaza.com/listado-de-condenados-en-la-audiencia-nacional-por-los-contratos-de-gurtel-para-la-visita-del-papa",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-sentencia-de-la-Audiencia-Nacional-en-la-pieza--visita-del-Papa--del-caso-Gurtel--al-rechazar-el-recurso-de-siete-acusados",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-lineas-generales-de-la-sentencia-de-la-Audiencia-Nacional-relativa-a-la-pieza-del-caso-Gurtel-que-investigo-contratos-irregulares-de-AENA",
+          "https://www.deia.eus/politica/2021/09/02/confirman-pena-6-anos-carcel-1936804.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-pena-de-tres-anos-de-prision-a-los-dos-principales-acusados-por-la-adjudicacion-ilicita-de-tres-contratos-con-el-Ayuntamiento-de-Jerez-para-FITUR-2004",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Notas-de-prensa/La-Audiencia-Nacional-condena-a-23-personas-en-la-pieza-Gurtel-Boadilla",
+          "https://www.noticiasdenavarra.com/actualidad/2022/04/08/audiencia-nacional-condena-tercera-vez-2086159.amp.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-Francisco-Camps-en-el-juicio-de-Gurtel-por-los-contratos-de-la-Generalitat-a-la-empresa-del-Grupo-Correa",
+          "https://valenciaplaza.com/camps-absuelto-gurtel",
+          "https://www.eldiario.es/politica/audiencia-nacional-condena-ocho-anos-carcel-mayor-pelotazo-trama-gurtel_1_12281547.amp.html",
+          "https://theobjective.com/espana/tribunales/2025-05-07/audiencia-condena-veintena-acusados-gurtel/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          65
+        ],
+        "description": "Caso Papeles de Bárcenas: se añade la sentencia de la Audiencia Nacional (28-oct-2021, 2 años y multa de 1,2 M€), que faltaba; la del Supremo (15-nov-2024) consta como recurso, con su multa de 180.000 €.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Notas-de-prensa/La-Audiencia-Nacional-condena-al-extesorero-del-Partido-Popular-a-dos-anos-de-carcel-por-pagar-en-B-mas-de-1-millon-de-euros-por-las-obras-de-la-sede-de-Genova",
+          "https://www.eldiario.es/politica/audiencia-nacional-condena-luis-barcenas-pp-reforma-sede-genova-dinero-negro_1_8439000.amp.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-el-delito-de-defraudacion-tributaria-en-el-caso--Papeles-de-Barcenas--y-reduce-las-penas-al-apreciar-dilaciones-indebidas"
+        ]
       }
     ],
     "notAdded": [
@@ -799,6 +1251,21 @@
         "who": "Josep Pujol Ferrusola y Luis Delso",
         "cause": "Caso Pujol",
         "reason": "Condenados el 30-nov-2026 (2 años y 1 año y 9 meses), pero no figuran en la web: actores no principales de la causa."
+      },
+      {
+        "who": "Máximo Caturla, pieza I",
+        "cause": "Caso Taula",
+        "reason": "Condena por conformidad a 11 meses por alzamiento de bienes (jun-2025), delito fuera de la lista de la web."
+      },
+      {
+        "who": "Correa, Crespo y Álvaro Pérez, pieza de contratos de la Generalitat",
+        "cause": "Caso Gürtel",
+        "reason": "Condenados por conformidad en la sentencia de 27-may-2024, pero ninguna fuente da la pena de cada uno ('hasta dos años y tres meses')."
+      },
+      {
+        "who": "Multas del caso Kitchen",
+        "cause": "Caso Kitchen",
+        "reason": "Las fuentes no coinciden en el importe (cuota diaria de 100 € durante 21 o 18 meses, o el doble); no se recogen hasta tener la sentencia."
       }
     ],
     "unverifiable": [
@@ -817,7 +1284,26 @@
       "Caso Koldo (traslado de la pieza de obra pública a la Audiencia Nacional; amparos ante el Constitucional)",
       "Caso Lezo (sentencias de las piezas Inassa y campo de golf)",
       "Caso Pujol (casación; multas de Jordi Pujol Ferrusola)",
-      "Caso ITV (si la prisión de Puignou y Pastor se sustituyó por multa)"
+      "Caso ITV (si la prisión de Puignou y Pastor se sustituyó por multa)",
+      "Caso Kitchen (inhabilitación de Ríos; fecha de la primera imputación de Martínez, Pino, Gómez Gordo, Villarejo y Ríos)",
+      "Caso Gürtel (qué sentencias cubre el máximo de 18 años de Correa; máximo de Crespo; firmeza de Boadilla; delitos de cada condenado en la sentencia del Supremo; fechas de imputación; casación contra la absolución de Camps)",
+      "Caso Papeles de Bárcenas (fecha de la imputación en esta pieza)",
+      "Caso Dina (firmeza; imputación de 2018)",
+      "Caso Palau de la Música (fechas de imputación)",
+      "Caso 3% (imputación formal de Viloca y de Quer; peticiones de pena; inicio del juicio de Infraestructuras)",
+      "Caso Taula (casación de la pieza A; primera imputación de Rus y Benavent, que constan desde el primer acto verificado; firmeza de la absolución del call center)",
+      "Caso IVAM (firmeza de la absolución de la pieza Rueda)",
+      "Caso Brugal (imputaciones de Castedo y Ortiz; recurso contra la absolución del Plan Zonal)",
+      "Caso Nóos (inhabilitación y multas de Urdangarin y Torres tras el Supremo; importe de las multas que sustituyen la prisión de Ballester, Bernal y Alía)",
+      "Caso Turisme Jove (firmeza; imputación)",
+      "Caso Maquillaje (imputación de Nadal; inhabilitación y multas)",
+      "Caso Scala (importe exacto de la multa)",
+      "Caso Bitel (fecha de la sentencia del Supremo; importe defraudado; si hubo condena por prevaricación)",
+      "Caso Urralburu (fecha de la imputación; multa)",
+      "Caso Otano (fecha y forma de la resolución de 2004; año de la imputación de Otano)",
+      "Caso Novo Carthago (firmeza; imputaciones)",
+      "Caso Topillo (primera imputación de Cerdá)",
+      "Caso Desaladora de Escombreras (primeras imputaciones; fechas de juicio)"
     ],
     "watchlist": [
       {
@@ -913,6 +1399,49 @@
           142,
           143,
           144
+        ]
+      },
+      {
+        "text": "Caso Kitchen: apelación ante la Sala de Apelación de la Audiencia Nacional contra la sentencia de 15-dic-2026.",
+        "ids": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "text": "Caso 3%: juicio de la pieza de financiación de CDC (8-feb a 4-mar-2027) y sentencia de la pieza Infraestructuras.",
+        "ids": [
+          104,
+          319,
+          320,
+          321
+        ]
+      },
+      {
+        "text": "Caso Taula: casación de la pieza A ante el Supremo.",
+        "ids": [
+          372,
+          374,
+          375,
+          376
+        ]
+      },
+      {
+        "text": "Caso Gürtel: casación del PSPV contra la absolución de Camps.",
+        "ids": [
+          68
+        ]
+      },
+      {
+        "text": "Caso Desaladora de Escombreras y caso Topillo: señalamiento de los juicios.",
+        "ids": [
+          79,
+          80,
+          264
         ]
       }
     ]

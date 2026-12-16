@@ -116,8 +116,20 @@
     "name": "Juzgado Central de Instrucción nº 6"
   },
   {
+    "id": "juzgado-central-de-lo-penal",
+    "name": "Juzgado Central de lo Penal"
+  },
+  {
     "id": "juzgado-de-instruccion-de-santa-cruz-de-tenerife",
     "name": "Juzgado de Instrucción de Santa Cruz de Tenerife"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-1-de-el-vendrell",
+    "name": "Juzgado de Instrucción nº 1 de El Vendrell"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-1-de-murcia",
+    "name": "Juzgado de Instrucción nº 1 de Murcia"
   },
   {
     "id": "juzgado-de-instruccion-n-10-de-palma",
@@ -144,6 +156,10 @@
     "name": "Juzgado de Instrucción nº 18 de Barcelona"
   },
   {
+    "id": "juzgado-de-instruccion-n-18-de-valencia",
+    "name": "Juzgado de Instrucción nº 18 de Valencia"
+  },
+  {
     "id": "juzgado-de-instruccion-n-19-de-valencia",
     "name": "Juzgado de Instrucción nº 19 de Valencia"
   },
@@ -160,6 +176,10 @@
     "name": "Juzgado de Instrucción nº 2 de Melilla"
   },
   {
+    "id": "juzgado-de-instruccion-n-2-de-murcia",
+    "name": "Juzgado de Instrucción nº 2 de Murcia"
+  },
+  {
     "id": "juzgado-de-instruccion-n-2-de-ourense",
     "name": "Juzgado de Instrucción nº 2 de Ourense"
   },
@@ -170,6 +190,10 @@
   {
     "id": "juzgado-de-instruccion-n-21-de-barcelona",
     "name": "Juzgado de Instrucción nº 21 de Barcelona"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-21-de-valencia",
+    "name": "Juzgado de Instrucción nº 21 de Valencia"
   },
   {
     "id": "juzgado-de-instruccion-n-3-de-badajoz",
@@ -204,6 +228,10 @@
     "name": "Juzgado de Instrucción nº 42 de Madrid"
   },
   {
+    "id": "juzgado-de-instruccion-n-5-de-murcia",
+    "name": "Juzgado de Instrucción nº 5 de Murcia"
+  },
+  {
     "id": "juzgado-de-instruccion-n-51-de-madrid",
     "name": "Juzgado de Instrucción nº 51 de Madrid"
   },
@@ -230,10 +258,6 @@
   {
     "id": "juzgado-de-lo-penal-n-6-de-valencia",
     "name": "Juzgado de lo Penal nº 6 de Valencia"
-  },
-  {
-    "id": "juzgado-de-pamplona",
-    "name": "Juzgado de Pamplona"
   },
   {
     "id": "juzgado-de-primera-instancia-e-instruccion-n-3-de-toledo",

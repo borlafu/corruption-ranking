@@ -21,9 +21,58 @@
     },
     {
       "type": "sentencia",
+      "date": "2021-10-28",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Notas-de-prensa/La-Audiencia-Nacional-condena-al-extesorero-del-Partido-Popular-a-dos-anos-de-carcel-por-pagar-en-B-mas-de-1-millon-de-euros-por-las-obras-de-la-sede-de-Genova",
+          "quote": "La Audiencia Nacional ha condenado a dos años de cárcel al extesorero del PP Luis B. por abonar a la empresa Unifica una cantidad de 1.072.000 euros"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Notas-de-prensa/La-Audiencia-Nacional-condena-al-extesorero-del-Partido-Popular-a-dos-anos-de-carcel-por-pagar-en-B-mas-de-1-millon-de-euros-por-las-obras-de-la-sede-de-Genova",
+          "quote": "en documento mercantil cometido por particulares y le impone una multa de 1,2 millones de euros"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/audiencia-nacional-condena-luis-barcenas-pp-reforma-sede-genova-dinero-negro_1_8439000.amp.html",
+          "quote": "condena a Bárcenas como cooperador necesario de un delito continuado de falsedad contable en concurso con un delito contra la Hacienda Pública relativo al Impuesto de Sociedades de 2007"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 65,
+          "status": "condenado",
+          "convictions": [
+            "fraude a la Hacienda Pública",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 24,
+            "fineEur": 1200000
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
       "date": "2024-11-15",
       "court": "tribunal-supremo",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-el-delito-de-defraudacion-tributaria-en-el-caso--Papeles-de-Barcenas--y-reduce-las-penas-al-apreciar-dilaciones-indebidas",
+          "quote": "reducir las penas de prisión de 2 años y 9 meses a 9 meses (la de los dos responsables principales) y de 2 años a 8 meses (la de Luis B. como cooperador necesario)"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-el-delito-de-defraudacion-tributaria-en-el-caso--Papeles-de-Barcenas--y-reduce-las-penas-al-apreciar-dilaciones-indebidas",
+          "quote": "y en 180.000 euros para Luis B."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-el-delito-de-defraudacion-tributaria-en-el-caso--Papeles-de-Barcenas--y-reduce-las-penas-al-apreciar-dilaciones-indebidas",
+          "quote": "a la absolución por el delito de falsedad que acuerda el Tribunal Supremo por considerar que estamos ante falsedades ideológicas realizadas por particulares"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 65,
@@ -32,7 +81,8 @@
             "fraude a la Hacienda Pública"
           ],
           "penalty": {
-            "prisonMonths": 8
+            "prisonMonths": 8,
+            "fineEur": 180000
           },
           "firm": true
         }

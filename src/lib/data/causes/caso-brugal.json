@@ -40,10 +40,40 @@
     },
     {
       "type": "sentencia",
-      "date": "2024-05-06",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "date": "2021-07-07",
+      "court": "audiencia-provincial-de-alicante",
+      "piece": "pieza PGOU de Alicante",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-absuelve-por-prescripcion-al-exalcalde-de-Alicante-de-delito-de-cohecho-impropio-en-el-caso-de-la-revision-del-PGOU",
+          "quote": "de 7 de julio de 2021, en la causa relativa a una revisión del PGOU de la ciudad que culminó en 2010"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenados-al-pago-de-multas-por-cohecho-un-exalcalde-de-Alicante-y-un-empresario-en-la-causa-relativa-al-diseno-del-urbanismo-de-la-ciudad-",
+          "quote": "ha condenado al pago de multas de 6.000 y 18.000 euros, respectivamente, al exalcalde de la capital de esta provincia Luis D.A. y al empresario Enrique O. como autores de un delito de cohecho"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenados-al-pago-de-multas-por-cohecho-un-exalcalde-de-Alicante-y-un-empresario-en-la-causa-relativa-al-diseno-del-urbanismo-de-la-ciudad-",
+          "quote": "al igual que ha hecho con la también exalcaldesa Sonia C. y con los seis acusados restantes, por falta de pruebas o prescripción de las infracciones penales"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 360,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "fineEur": 6000
+          },
+          "firm": false
+        },
+        {
+          "person": 361,
+          "status": "absuelto"
+        },
         {
           "person": 362,
           "status": "condenado",
@@ -53,14 +83,26 @@
           "penalty": {
             "fineEur": 18000
           },
-          "firm": true
+          "firm": false
         }
       ]
     },
     {
-      "type": "sentencia",
+      "type": "recurso",
+      "date": "2024-05-06",
       "court": "tribunal-supremo",
-      "verified": false,
+      "piece": "pieza PGOU de Alicante",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-absuelve-por-prescripcion-al-exalcalde-de-Alicante-de-delito-de-cohecho-impropio-en-el-caso-de-la-revision-del-PGOU",
+          "quote": "El Supremo ratifica ahora la condena a Enrique O., al rechazar su recurso, y absuelve a Luis D.A., al estimar parcialmente su recurso"
+        },
+        {
+          "url": "https://alicanteplaza.es/ts-ratifica-exculpaciones-pgou-alicante-amplia-alperi",
+          "quote": "el Supremo desestima los recursos presentados tanto por el empresario Enrique Ortiz"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 360,
@@ -68,6 +110,34 @@
         },
         {
           "person": 361,
+          "status": "absuelto"
+        },
+        {
+          "person": 362,
+          "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2024-10-15",
+      "court": "audiencia-provincial-de-alicante",
+      "piece": "pieza Plan Zonal",
+      "sources": [
+        {
+          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20241015/absuelven-13-acusados-caso-brugal-adjudicacion-plan-residuos-vega-baja-alicante_236077_amp.html",
+          "quote": "el empresario Enrique Ortiz y técnicos de la corporación provincial, entre otros. La sentencia no es firme y contra ella cabe recurso de casación ante el Tribunal Supremo."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Alicante-absuelve-a-los-13-acusados-por-la-adjudicacion-del-Plan-Zonal-de-Residuos-de-la-Vega-Baja",
+          "quote": "ha absuelto a los 13 acusados en la pieza separada del denominado ‘Caso Brugal’"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 362,
           "status": "absuelto"
         }
       ]

@@ -19,8 +19,14 @@
     },
     {
       "type": "imputacion",
-      "date": "2012",
-      "verified": false,
+      "date": "2010-03-11",
+      "sources": [
+        {
+          "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2010/03/11/5001/maria-antonia-munar-ante-el-juez-el-17-de-marzo.html",
+          "quote": "ha citado hoy a la ex presidenta del Parlament, Maria Antònia Munar , para declarar en calidad de imputada"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 304,
@@ -35,30 +41,72 @@
     },
     {
       "type": "sentencia",
-      "date": "2013-09-26",
+      "date": "2012-07-16",
       "court": "audiencia-provincial-de-illes-balears",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Palma-condena-a-la-ex-presidenta-de-Unio-Mallorquina-a-cinco-anos-y-medio-de-carcel",
+          "quote": "condena a la ex presidenta de UM, el Consell y el Parlamento balear, Maria Antònia Munar, a cinco años y medios de cárcel por los delitos de negociaciones prohibidas, malversación, fraude, falsedad y"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Palma-condena-a-la-ex-presidenta-de-Unio-Mallorquina-a-cinco-anos-y-medio-de-carcel",
+          "quote": "La sentencia condena también al ex vicepresidente de UM, Miquel Nadal, a dos años, siete meses y quince días de prisión por los mismos delitos."
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 292,
+          "person": 304,
           "status": "condenado",
           "convictions": [
             "malversación",
-            "prevaricación",
-            "falsedad documental"
+            "fraude a la administración",
+            "falsedad documental",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 66
+          },
+          "firm": false
+        },
+        {
+          "person": 292,
+          "status": "condenado",
+          "charges": [
+            "fraude a la administración"
+          ],
+          "convictions": [
+            "malversación",
+            "fraude a la administración",
+            "falsedad documental",
+            "prevaricación"
           ],
           "penalty": {
             "prisonMonths": 31
           },
-          "firm": true
+          "firm": false
         }
       ]
     },
     {
-      "type": "sentencia",
+      "type": "recurso",
       "date": "2013-09-26",
       "court": "tribunal-supremo",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/gl/Poder-Xudicial/Novidades/TS-confirma-la-pena-de-5-anos-y-medio-para-Munar--ex-presidenta-del-Consell-de-Mallorca--por-malversacion--prevaricacion--fraude-y-falsedad",
+          "quote": "Se adjunta la sentencia 696/2013 fechada el 26 de septiembre de 2013 en el recurso de casación 1921/2012"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/gl/Poder-Xudicial/Novidades/TS-confirma-la-pena-de-5-anos-y-medio-para-Munar--ex-presidenta-del-Consell-de-Mallorca--por-malversacion--prevaricacion--fraude-y-falsedad",
+          "quote": "La Sala Segunda del Alto Tribunal ha confirmado la pena de 5 años y medio impuesta para la política, así como la condena de dos años y siete meses de prisión para Nadal"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/gl/Poder-Xudicial/Novidades/TS-confirma-la-pena-de-5-anos-y-medio-para-Munar--ex-presidenta-del-Consell-de-Mallorca--por-malversacion--prevaricacion--fraude-y-falsedad",
+          "quote": "El Alto Tribunal absuelve a Munar y Nadal del delito de negociaciones y actividades prohibidas a los funcionarios"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 304,
@@ -69,9 +117,17 @@
             "fraude a la administración",
             "falsedad documental"
           ],
-          "penalty": {
-            "prisonMonths": 66
-          },
+          "firm": true
+        },
+        {
+          "person": 292,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "fraude a la administración",
+            "falsedad documental"
+          ],
           "firm": true
         }
       ]

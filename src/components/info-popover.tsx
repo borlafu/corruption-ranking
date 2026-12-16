@@ -32,13 +32,16 @@ export function PenaltyInfo() {
       <p className="mt-2">
         <strong className="text-foreground">A cumplir:</strong> solo las sentencias firmes, sin la
         prisión suspendida, nada si hubo indulto total o amnistía, y como máximo el límite que fijó
-        el tribunal cuando consta.
+        el tribunal cuando consta. Si no consta ninguno, el máximo legal de 20 años de prisión
+        (art. 76 del Código Penal).
       </p>
       <p className="mt-2">
         No es el tiempo pasado en prisión ni lo que queda por cumplir hoy: una pena antigua puede
         estar ya cumplida, y los beneficios penitenciarios y el tercer grado no figuran en las
         fuentes. Si un tribunal fijó un límite que no consta aquí, la cifra a cumplir puede ser mayor
-        que la real.
+        que la real. El máximo legal es una estimación: solo un tribunal decide si las penas se
+        acumulan, y la ley fija además otro límite, el triple de la pena más grave, que aquí no se
+        calcula.
       </p>
     </InfoPopover>
   );

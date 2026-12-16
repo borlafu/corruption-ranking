@@ -325,7 +325,7 @@ test("a court's cap limits the prison left to serve, not the penalties imposed",
   const { sentence } = compile(g, changelog)[0].causes[0];
 
   assert.equal(sentence?.prisonMonths, 34);
-  assert.deepEqual(sentence?.toServe, { prisonMonths: 30, fineEur: 500, capped: true });
+  assert.deepEqual(sentence?.toServe, { prisonMonths: 30, fineEur: 500, capped: "tribunal" });
   assert.equal(DataSchema.safeParse(compile(g, changelog)).success, true);
 });
 
@@ -337,7 +337,7 @@ test("a cap also applies to a single sentence, and one above the prison changes 
   const capped = (prisonCapMonths: number) =>
     compile(withActs({ ...verified, type: "firmeza", date: "2021-02-01", effects: [{ person: 1, prisonCapMonths }] }), changelog)[0].causes[0].sentence?.toServe;
 
-  assert.deepEqual(capped(12), { prisonMonths: 12, fineEur: 500, capped: true });
+  assert.deepEqual(capped(12), { prisonMonths: 12, fineEur: 500, capped: "tribunal" });
   assert.deepEqual(capped(60), { prisonMonths: 24, fineEur: 500 });
 });
 

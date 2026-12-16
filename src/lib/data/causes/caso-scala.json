@@ -4,8 +4,14 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2011",
-      "verified": false,
+      "date": "2008-10-08",
+      "sources": [
+        {
+          "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2008/10/08/410099/jueza-trama-del-cdeib-citara-como-imputado-conseller-cardona.html",
+          "quote": "citará en calidad de imputado al ex conseller de Comerç, Indústria i Energia del Govern de Jaume Matas Josep Juan Cardona"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 293,
@@ -21,22 +27,59 @@
     {
       "type": "sentencia",
       "date": "2013-07-29",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "court": "audiencia-provincial-de-illes-balears",
+      "sources": [
+        {
+          "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2013/07/29/104991/cardona-condenado-anos-carcel.html",
+          "quote": "ha condenado a 16 años de prisión y a una multa de 2,2 millones de euros al exconseller balear del PP de Comercio, Industria y Energía Josep Juan Cardona"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Sentencia--Caso-Scala---la-Audiencia-de-Palma-condena-por-corrupcion-politica-a-un-ex-conseller-y-altos-cargos-de-Baleares-que-malversaron-8-millones",
+          "quote": "falsedad en documento mercantil, fraude a la administración y un delito continuado de cohecho"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 293,
           "status": "condenado",
+          "charges": [
+            "cohecho"
+          ],
           "convictions": [
             "malversación",
             "prevaricación",
             "falsedad documental",
-            "fraude a la administración"
+            "fraude a la administración",
+            "cohecho"
           ],
           "penalty": {
             "prisonMonths": 192,
             "fineEur": 2255537
           },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2014-05-29",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2014/05/29/125265/supremo-confirma-anos-carcel-para-cardona.html",
+          "quote": "El Tribunal Supremo ha ratificado íntegramente la condena de la Audiencia Provincial a 16 años de prisión y al pago de una multa de más de dos millones de euros."
+        },
+        {
+          "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2014/05/29/125265/supremo-confirma-anos-carcel-para-cardona.html",
+          "quote": "Al Tribunal Supremo acudió Cardona en solitario."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 293,
+          "status": "condenado",
           "firm": true
         }
       ]

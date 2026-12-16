@@ -66,10 +66,11 @@ export const SentenceSchema = z.object({
   /** Set when this adds up the sentences of pieces tried apart: how many. `date` is then the newest. */
   parts: z.number().int().min(2).optional(),
   /**
-   * What of a sum or a capped sentence is left to serve (see `servable`); `capped` when the court's
-   * maximum cut the prison. Absent on a single uncapped sentence: `toServe` derives it there.
+   * What of a sum or a capped sentence is left to serve (see `servable`); `capped` names the maximum
+   * that cut the prison, the court's or the legal one. Absent on a single sentence with no court
+   * cap: `toServe` derives it there.
    */
-  toServe: z.object({ ...PENALTY, capped: z.literal(true).optional() }).optional(),
+  toServe: z.object({ ...PENALTY, capped: z.enum(["tribunal", "legal"]).optional() }).optional(),
 });
 
 export const CauseSchema = z
@@ -371,16 +372,26 @@ export function formatPenalty(s: Sentence): string {
 }
 
 /**
+ * The general limit of art. 76.1 of the Código Penal on prison served for accumulated penalties.
+ * ponytail: its other limit (three times the gravest penalty) needs each crime's own penalty, and
+ * the 25, 30 and 40 year exceptions are for crimes punished with 20 years or more, which the
+ * crimes listed here are not. It also assumes the sentences can be accumulated, which a court
+ * decides; a cap on record (`prisonCapMonths`) replaces it.
+ */
+export const LEGAL_MAX_PRISON_MONTHS = 240;
+
+/**
  * What firm sentences oblige to serve: suspended prison left out, the prison at most the maximum a
- * court set for them together. Not time spent inside (prison benefits are not on record) and not
- * what is left today (an old sentence may be served).
+ * court set for them together or, with none on record, the legal one. Not time spent inside
+ * (prison benefits are not on record) and not what is left today (an old sentence may be served).
  */
 export function servable(sentences: Sentence[], prisonCapMonths?: number): ToServe {
   const firm = sentences.filter((s) => s.firm);
   const sum = (pick: (s: Sentence) => number | undefined) => firm.reduce((total, s) => total + (pick(s) ?? 0), 0);
   const prison = sum((s) => (s.suspended ? 0 : s.prisonMonths));
-  const capped = prisonCapMonths !== undefined && prison > prisonCapMonths;
-  const [prisonMonths, disqualificationMonths, fineEur] = [capped ? prisonCapMonths : prison, sum((s) => s.disqualificationMonths), sum((s) => s.fineEur)];
+  const cap = prisonCapMonths ?? LEGAL_MAX_PRISON_MONTHS;
+  const capped = prison > cap ? (prisonCapMonths === undefined ? "legal" : "tribunal") : undefined;
+  const [prisonMonths, disqualificationMonths, fineEur] = [Math.min(prison, cap), sum((s) => s.disqualificationMonths), sum((s) => s.fineEur)];
   return {
     ...(prisonMonths > 0 && { prisonMonths }),
     ...(disqualificationMonths > 0 && { disqualificationMonths }),
@@ -416,5 +427,6 @@ export function formatToServe(cause: Sentenced): string {
   const firm = cause.sentence?.firm;
   // ponytail: a sum whose only firm parts are suspended prison also reads "nada firme".
   if (!text) return remitted(cause) ?? (firm ? "nada (prisión suspendida)" : "nada firme");
-  return text + (left.capped ? " (máximo fijado por el tribunal)" : "") + (firm ? "" : " (solo las sentencias firmes)");
+  const cap = left.capped && (left.capped === "legal" ? " (máximo legal estimado)" : " (máximo fijado por el tribunal)");
+  return text + (cap || "") + (firm ? "" : " (solo las sentencias firmes)");
 }

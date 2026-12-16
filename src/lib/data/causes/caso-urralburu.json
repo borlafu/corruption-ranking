@@ -18,9 +18,49 @@
     },
     {
       "type": "sentencia",
+      "date": "1998-09-07",
+      "court": "audiencia-provincial-de-navarra",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/navarra/25-anos-condena-socialista-urralburu-primer-presidente-autonomico-encarcelado-cobro-comisiones_1_10494636.html",
+          "quote": "la Audiencia de Navarra condenó a Urralburu a 11 años de cárcel y una multa de 780 millones de pesetas"
+        },
+        {
+          "url": "https://www.eldiario.es/navarra/25-anos-condena-socialista-urralburu-primer-presidente-autonomico-encarcelado-cobro-comisiones_1_10494636.html",
+          "quote": "El 7 de septiembre de 1998, efeméride de la que este jueves se cumplen 25 años, la Audiencia de Navarra condenó"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 341,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 132
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
       "date": "2001-03-28",
       "court": "tribunal-supremo",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.naiz.eus/en/hemeroteca/gara/editions/2024-03-28/hemeroteca_articles/gabriel-urralburu-ingresa-en-la-carcel-por-corrupto",
+          "quote": "ingresó en prisión el 28 de marzo de 2001 para cumplir la condena de cuatro años por cohecho que le impuso el Tribunal Supremo"
+        },
+        {
+          "url": "https://www.eldiario.es/navarra/25-anos-condena-socialista-urralburu-primer-presidente-autonomico-encarcelado-cobro-comisiones_1_10494636.html",
+          "quote": "después de que el Tribunal Supremo le rebajase la pena al absolverle del delito contra la Hacienda Pública"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 341,

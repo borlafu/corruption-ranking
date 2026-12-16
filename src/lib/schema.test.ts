@@ -1,6 +1,6 @@
 import { strict as assert } from "node:assert";
 import { test } from "node:test";
-import { CauseSchema, deriveFromCauses, formatPenalty, formatToServe, toServe, type Cause } from "./schema";
+import { CauseSchema, deriveFromCauses, formatPenalty, formatToServe, servable, toServe, type Cause, type Sentence } from "./schema";
 
 const convicted = {
   name: "Caso procés",
@@ -51,8 +51,19 @@ test("clemency leaves nothing to serve, or an amount the record cannot tell", ()
 test("a sum or a capped sentence shows the figure compiled for it", () => {
   const summed = { prisonMonths: 34, parts: 2, toServe: { prisonMonths: 10 } };
   assert.equal(formatToServe(cause({ ...summed, firm: false })), "10m prisión (solo las sentencias firmes)");
-  assert.equal(formatToServe(cause({ ...summed, firm: true, toServe: { prisonMonths: 30, capped: true } })), "2a 6m prisión (máximo fijado por el tribunal)");
+  assert.equal(formatToServe(cause({ ...summed, firm: true, toServe: { prisonMonths: 30, capped: "tribunal" } })), "2a 6m prisión (máximo fijado por el tribunal)");
   assert.equal(formatToServe(cause({ ...summed, firm: false, toServe: {} })), "nada firme");
+});
+
+test("with no court cap on record, prison to serve stops at the legal maximum of 20 years", () => {
+  const firm = (prisonMonths: number) => ({ date: "2024-06-01", prisonMonths, firm: true }) as Sentence;
+
+  assert.deepEqual(servable([firm(200), firm(134)]), { prisonMonths: 240, capped: "legal" });
+  assert.deepEqual(servable([firm(240)]), { prisonMonths: 240 });
+  assert.deepEqual(servable([firm(400)], 300), { prisonMonths: 300, capped: "tribunal" });
+  assert.deepEqual(servable([firm(400)], 500), { prisonMonths: 400 });
+  assert.equal(formatToServe(cause({ prisonMonths: 334, firm: true })), "20a prisión (máximo legal estimado)");
+  assert.equal(deriveFromCauses([cause({ prisonMonths: 334, firm: true })]).toServeMonths, 240);
 });
 
 test("the sort key to serve is the prison left across causes, else the disqualification", () => {

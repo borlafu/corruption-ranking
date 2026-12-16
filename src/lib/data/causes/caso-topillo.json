@@ -5,7 +5,6 @@
     {
       "type": "imputacion",
       "date": "2013",
-      "court": "audiencia-provincial-de-murcia",
       "verified": false,
       "effects": [
         {
@@ -17,11 +16,24 @@
       ]
     },
     {
-      "type": "imputacion",
-      "date": "2021",
-      "court": "audiencia-provincial-de-murcia",
-      "verified": false,
+      "type": "procesamiento",
+      "date": "2021-11-29",
+      "court": "juzgado-de-instruccion-n-2-de-murcia",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Oficina-de-Comunicacion/Archivo-de-notas-prensa/-El-juez-apunta-a-tres-ex-altos-cargos-de-Agricultura-y-la-CHS-por-prevaricacion-ambiental-y-a-38-empresas-agricolas-por-vertidos-al-Mar-Menor-",
+          "quote": "la resolución expone indicios de un delito de prevaricación ambiental por omisión de las inspecciones obligatorias respecto al exconsejero de Agricultura, A.C.C.; el excomisario de Aguas, M.A.S."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Region-de-Murcia/Oficina-de-Comunicacion/Archivo-de-notas-prensa/La-Audiencia-de-Murcia-divide-en-dos-la-pieza-principal-del-caso-Topillo-por-la-degradacion-del-Mar-Menor",
+          "quote": "En aquel momento, la instrucción ya había concluido y se había dictado auto de transformación a procedimiento abreviado."
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 80
+        },
         {
           "person": 264,
           "charges": [

@@ -107,6 +107,88 @@
       ]
     },
     {
+      "type": "sentencia",
+      "date": "2012-01-30",
+      "court": "tribunal-superior-de-justicia-de-la-comunitat-valenciana",
+      "piece": "pieza trajes",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Noticias-Judiciales-TSJ-Comunidad-Valenciana/El-magistrado-presidente-del-Jurado-dicta-sentencia-absolutoria-para-Camps-y-Costa-en-la--causa-de-los-trajes-",
+          "quote": "ha dictado la sentencia absolutoria para el ex presidente de la Generalitat de la Comunidad Valenciana Francisco Camps y el ex secretario general del PP valenciano Juan Costa"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Noticias-Judiciales-TSJ-Comunidad-Valenciana/El-magistrado-presidente-del-Jurado-dicta-sentencia-absolutoria-para-Camps-y-Costa-en-la--causa-de-los-trajes-",
+          "quote": "Ambos fueron declarados no culpables por el jurado de los delitos de cohecho impropio que"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 68,
+          "status": "absuelto",
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 270,
+          "status": "absuelto",
+          "charges": [
+            "falsedad documental",
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "date": "2012-04-10",
+      "court": "tribunal-superior-de-justicia-de-castilla-y-leon",
+      "sources": [
+        {
+          "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1058216",
+          "quote": "ha acordado sobreseer la imputación por delito de prevaricación contra el expresidente de las Cortes y exconsejero de Fomento, José Manuel Fernández Santiago"
+        },
+        {
+          "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1100827",
+          "quote": "auto del TSJCyL, de fecha 10 de abril de 2012"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 473
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2013-04-09",
+      "court": "tribunal-supremo",
+      "piece": "pieza trajes",
+      "sources": [
+        {
+          "url": "https://noticias.juridicas.com/actualidad/jurisprudencia/5130-el-ts-confirma-la-absolucion-de-camps-y-costa-en-la-'causa-de-los-trajes'-dentro-del-'caso-gurtel'-/",
+          "quote": "por una mayoría de cuatro votos a uno, confirmar la absolución del expresidente de la Generalitat Valenciana Francisco Camps y del que fuera secretario general del PPCV"
+        },
+        {
+          "url": "https://www.3cat.cat/3catinfo/el-suprem-confirma-labsoluci-de-camps-i-costa-i-tanca-el-seu-periple-judicial-en-el-cas-dels-vestits-de-la-trama-grtel/noticia/2092313/",
+          "quote": "El Tribunal Suprem confirma l'absolució de l'expresident valencià Francisco Camps i l'exnúmero dos del PP Ricardo Costa"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 68,
+          "status": "absuelto"
+        },
+        {
+          "person": 270,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
       "type": "imputacion",
       "date": "2017",
       "verified": false,
@@ -122,16 +204,55 @@
       ]
     },
     {
+      "type": "sentencia",
+      "date": "2017-02-09",
+      "court": "tribunal-superior-de-justicia-de-la-comunitat-valenciana",
+      "piece": "pieza Fitur",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/sentencia-gurtel-fitur",
+          "quote": "ha sido condenada a 9 años de prisión --por los delitos de prevaricación, malversación y cohecho pasivo--"
+        },
+        {
+          "url": "https://valenciaplaza.com/sentencia-gurtel-fitur",
+          "quote": "la pena para Álvaro Pérez es de 12 años y tres meses por asociación ilícita, tráfico influencias, malversación, falsedad y cohecho"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 67,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación",
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 269,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "cohecho",
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 147
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
       "type": "imputacion",
       "date": "2018",
       "verified": false,
       "effects": [
-        {
-          "person": 270,
-          "charges": [
-            "falsedad documental"
-          ]
-        },
         {
           "person": 271,
           "charges": [
@@ -147,10 +268,29 @@
       ]
     },
     {
-      "type": "sentencia",
+      "type": "recurso",
       "date": "2018-05-08",
       "court": "tribunal-supremo",
-      "verified": false,
+      "piece": "pieza Fitur",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-todas-las-condenas-del--caso-Gurtel-Fitur---primer-juicio-a-la-trama",
+          "quote": "La Sala II del Tribunal Supremo ha confirmado íntegramente la sentencia del Tribunal Superior de Justicia de Valencia"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-todas-las-condenas-del--caso-Gurtel-Fitur---primer-juicio-a-la-trama",
+          "quote": "13 años y 3 meses de prisión para Pablo Crespo; 13 años para Francisco Correa; y 12 años y 3 meses para Álvaro Pérez"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-todas-las-condenas-del--caso-Gurtel-Fitur---primer-juicio-a-la-trama",
+          "quote": "La exconsejera Milagrosa Martínez cometió, según la sentencia, delitos de malversación de caudales públicos, cohecho pasivo, y prevaricación administrativa"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-todas-las-condenas-del--caso-Gurtel-Fitur---primer-juicio-a-la-trama",
+          "quote": "Francisco Correa, Álvaro Pérez y Pablo Crespo cometieron delitos de malversación de caudales públicos; cohecho activo; tráfico de influencias; y asociación ilícita"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 67,
@@ -160,8 +300,40 @@
             "cohecho",
             "prevaricación"
           ],
+          "firm": true
+        },
+        {
+          "person": 269,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 219,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "cohecho",
+            "tráfico de influencias"
+          ],
           "penalty": {
-            "prisonMonths": 108
+            "prisonMonths": 156
+          },
+          "firm": true
+        },
+        {
+          "person": 220,
+          "status": "condenado",
+          "charges": [
+            "tráfico de influencias"
+          ],
+          "convictions": [
+            "malversación",
+            "cohecho",
+            "tráfico de influencias",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 159
           },
           "firm": true
         }
@@ -169,10 +341,211 @@
     },
     {
       "type": "sentencia",
-      "date": "2018-06-11",
+      "date": "2018-05-24",
       "court": "audiencia-nacional",
-      "verified": false,
+      "piece": "Época I",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-hasta-51-anos-de-prision-a-29-de-los-37-acusados-en-el--caso-Gurtel-",
+          "quote": "El extesorero del PP Luis Bárcenas es condenado a 33 años y 4 meses de prisión y multas por más de 44 millones de euros"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-hasta-51-anos-de-prision-a-29-de-los-37-acusados-en-el--caso-Gurtel-",
+          "quote": "condenas más elevadas son las del exalcalde de Majadahonda Guillermo Ortega, penado con 38 años y 3 meses de cárcel; la del exconsejero madrileño Alberto López Viejo, con 31 años y 9 meses"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-hasta-51-anos-de-prision-a-29-de-los-37-acusados-en-el--caso-Gurtel-",
+          "quote": "La resolución impone la pena más alta, de 51 años y 11 meses de cárcel, al líder de la trama, Francisco Correa, mientras que a su considerado número dos, Pablo Crespo, le condena a 37 años y medio"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-hasta-51-anos-de-prision-a-29-de-los-37-acusados-en-el--caso-Gurtel-",
+          "quote": "A su mujer, Rosalía Iglesias, la Audiencia le impone una pena de 15 años y 1 mes"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-hasta-51-anos-de-prision-a-29-de-los-37-acusados-en-el--caso-Gurtel-",
+          "quote": "la del exalcalde de Pozuelo Jesús Sepúlveda, de 14 años y 4 meses"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-hasta-51-anos-de-prision-a-29-de-los-37-acusados-en-el--caso-Gurtel-",
+          "quote": "absuelve a los otros ocho procesados, entre ellos Álvaro Pérez"
+        },
+        {
+          "url": "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
+          "quote": "cohecho, prevaricación, falsedad de documento mercantil, malversación de fondos y tráfico de influencias"
+        },
+        {
+          "url": "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
+          "quote": "asociación ilícita, fraude a la Administración Pública, cohecho, falsedad de documento mercantil y malversación de caudales públicos"
+        },
+        {
+          "url": "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
+          "quote": "cohecho, blanqueo de capitales, falsedad continuada en documento mercantil, intento de estafa procesal y delito contra la Hacienda Pública"
+        },
+        {
+          "url": "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
+          "quote": "prevaricación continuada, fraude a las administraciones públicas, malversación de caudales públicos, cohecho, tráfico de influencias, falsedad en documento mercantil, asociación ilícita"
+        },
+        {
+          "url": "https://www.elindependiente.com/politica/2018/05/24/condenados-primera-etapa-trama-gurtel/amp/",
+          "quote": "blanqueo de capitales, falsedad en documento mercantil, cohecho, fraude a las administraciones públicas, prevaricación, tráfico de influencias y malversación"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 65,
+          "status": "condenado",
+          "charges": [
+            "cohecho",
+            "falsedad documental"
+          ],
+          "convictions": [
+            "cohecho",
+            "blanqueo de capitales",
+            "falsedad documental",
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 400
+          },
+          "firm": false
+        },
+        {
+          "person": 66,
+          "status": "condenado",
+          "charges": [
+            "fraude a la administración",
+            "tráfico de influencias",
+            "falsedad documental"
+          ],
+          "convictions": [
+            "prevaricación",
+            "fraude a la administración",
+            "malversación",
+            "cohecho",
+            "tráfico de influencias",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 381
+          },
+          "firm": false
+        },
+        {
+          "person": 219,
+          "status": "condenado",
+          "charges": [
+            "fraude a la administración"
+          ],
+          "convictions": [
+            "cohecho",
+            "prevaricación",
+            "falsedad documental",
+            "malversación",
+            "tráfico de influencias",
+            "fraude a la administración"
+          ],
+          "penalty": {
+            "prisonMonths": 623
+          },
+          "firm": false
+        },
+        {
+          "person": 220,
+          "status": "condenado",
+          "charges": [
+            "fraude a la administración"
+          ],
+          "convictions": [
+            "fraude a la administración",
+            "cohecho",
+            "falsedad documental",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 450
+          },
+          "firm": false
+        },
+        {
+          "person": 222,
+          "status": "condenado",
+          "charges": [
+            "fraude a la administración"
+          ],
+          "convictions": [
+            "blanqueo de capitales",
+            "falsedad documental",
+            "cohecho",
+            "fraude a la administración",
+            "prevaricación",
+            "tráfico de influencias",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 172
+          },
+          "firm": false
+        },
+        {
+          "person": 241,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 181
+          },
+          "firm": false
+        },
+        {
+          "person": 269,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2018-06-11",
+      "court": "juzgado-central-de-lo-penal",
+      "piece": "Valencia (financiación PPCV)",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-4-meses-y-6-anos-y-9-meses-a-dieciocho-de-los-acusados-por-la-trama-valenciana-del-caso-Gurtel",
+          "quote": "Francisco Correa ha sido condenado a 5 años y 3 meses de prisión, Pablo Crespo a 5 años, Álvaro Pérez a 6 años y 9 meses y al ex secretario general del PPCV Ricardo Costa a 4 años"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-4-meses-y-6-anos-y-9-meses-a-dieciocho-de-los-acusados-por-la-trama-valenciana-del-caso-Gurtel",
+          "quote": "la exgerente del PPCV Cristina Ibañez resulta condenada a 3 años y 4 meses; el exvicesecretario de la formación David Serra, a 3 años y 8 meses"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-4-meses-y-6-anos-y-9-meses-a-dieciocho-de-los-acusados-por-la-trama-valenciana-del-caso-Gurtel",
+          "quote": "se condena a los a acusados por delitos electorales, falsedad documental continuada y contra la Hacienda Pública"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 219,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 63
+          },
+          "firm": false
+        },
+        {
+          "person": 220,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 60
+          },
+          "firm": false
+        },
+        {
+          "person": 269,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 81
+          },
+          "firm": false
+        },
         {
           "person": 270,
           "status": "condenado",
@@ -182,7 +555,7 @@
           "penalty": {
             "prisonMonths": 48
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 271,
@@ -193,7 +566,7 @@
           "penalty": {
             "prisonMonths": 44
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 272,
@@ -204,37 +577,217 @@
           "penalty": {
             "prisonMonths": 40
           },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2019-05-27",
+      "court": "audiencia-nacional",
+      "piece": "AENA",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-tres-anos-y-tres-meses-y-seis-anos-y-nueve-meses-a-cuatro-acusados-por-contratos-de-AENA-con-el-Grupo-Correa",
+          "quote": "ha condenado a seis años y nueve meses de cárcel a F.C., a tres años y tres meses al contable del Grupo Correa"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-tres-anos-y-tres-meses-y-seis-anos-y-nueve-meses-a-cuatro-acusados-por-contratos-de-AENA-con-el-Grupo-Correa",
+          "quote": "y a cinco años de prisión al exdirector de Comunicación de AENA A.L.M."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-tres-anos-y-tres-meses-y-seis-anos-y-nueve-meses-a-cuatro-acusados-por-contratos-de-AENA-con-el-Grupo-Correa",
+          "quote": "condena a F.C. en esta pieza del caso Gürtel por delito continuado de prevaricación, fraude a las administraciones públicas, cohecho activo continuado y falsedad en documento mercantil"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 219,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "fraude a la administración",
+            "cohecho",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 81
+          },
+          "firm": false
+        },
+        {
+          "person": 223,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 60
+          },
+          "firm": false
+        },
+        {
+          "person": 224,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 60
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2019-06-18",
+      "court": "audiencia-nacional",
+      "piece": "Valencia (financiación PPCV)",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-confirma-la-sentencia-para-18-condenados-por-financiar-ilegalmente-campanas-electorales-del-PP-de-la-Comunidad-Valenciana-en-2007-y-2008",
+          "quote": "La Audiencia Nacional confirma la sentencia para 18 condenados por financiar ilegalmente campañas electorales del PP de la Comunidad Valenciana en 2007 y 2008"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-confirma-la-sentencia-para-18-condenados-por-financiar-ilegalmente-campanas-electorales-del-PP-de-la-Comunidad-Valenciana-en-2007-y-2008",
+          "quote": "la Audiencia condenó al exsecretario general del PPCV R.C. a 4 años de cárcel, y que al no recurrir ya es firme"
+        },
+        {
+          "url": "https://valenciaplaza.com/declaran-firme-la-sentencia-del-dopaje-electoral-del-pp-de-francisco-camps",
+          "quote": "las penas por delito electoral y falsedad documental se quedan como estaban en la primera sentencia donde el exsecretario general del PPCV, Ricardo Costa fue condenado a cuatro años de cárcel"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 219,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 220,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 269,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 270,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 271,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 272,
+          "status": "condenado",
           "firm": true
         }
       ]
     },
     {
       "type": "sentencia",
+      "date": "2019-11-20",
+      "court": "audiencia-nacional",
+      "piece": "Jerez",
+      "sources": [
+        {
+          "url": "https://www.elindependiente.com/politica/2019/11/20/correa-y-crespo-condenados-a-tres-anos-de-carcel-por-los-contratos-a-dedo-de-gurtel-en-jerez/amp/",
+          "quote": "Francisco Correa , y a su gerente Pablo Crespo a tres años de cárcel y siete años de inhabilitación como cooperadores de delitos continuados de falsedad"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 219,
+          "status": "condenado",
+          "convictions": [
+            "falsedad documental",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 36,
+            "disqualificationMonths": 84
+          },
+          "firm": false
+        },
+        {
+          "person": 220,
+          "status": "condenado",
+          "charges": [
+            "prevaricación"
+          ],
+          "convictions": [
+            "falsedad documental",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 36,
+            "disqualificationMonths": 84
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
       "date": "2020-10-14",
       "court": "tribunal-supremo",
-      "verified": false,
+      "piece": "Época I",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+          "quote": "Francisco Correa 51 años 51 años y 11 meses Guillermo Ortega 40 años y 3 meses 38 años y 3 meses Pablo Crespo 36 años y 8 meses 37 años y 6 meses Luis Bárcenas 29 años y 1 mes 33 años y 4 meses"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+          "quote": "Alberto López Viejo 27 años y 10 meses 31 años y 9 meses"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+          "quote": "Jesús Sepúlveda 14 años y 4 meses 14 años y 4 meses"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+          "quote": "Rosalía Iglesias 12 años y 11 meses 15 años y 1 mes"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+          "quote": "les absuelve de delito de estafa procesal intentado (con una pena de 9 meses de prisión)"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-penas-de-hasta-51-anos-de-prision-para-los-procesados-en-el--caso-Gurtel-",
+          "quote": "En cuanto a la condena de Luis Bárcenas, a título de autor, y de Rosalía Iglesias, como cooperadora necesaria, por un delito de apropiación indebida"
+        },
+        {
+          "url": "https://www.moncloa.com/2021/02/10/audiencia-nacional-12-anos-barcenas-612201/",
+          "quote": "ha fijado que la pena máxima a cumplir por el extesorero del PP Luis Bárcenas sea de 12 años de prisión , correspondiente al triple de la pena más alta impuesta"
+        },
+        {
+          "url": "https://www.moncloa.com/2021/02/10/audiencia-nacional-12-anos-barcenas-612201/",
+          "quote": "También ha fijado en siete años y medio la pena máxima a cumplir en el caso de su mujer, Rosalía Iglesias."
+        },
+        {
+          "url": "https://www.que.es/2021/07/21/an-permiso-penitenciario-francisco-correa/",
+          "quote": "el pasado mes de diciembre la Audiencia Nacional fijó en 18 años el límite máximo de cumplimiento"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 65,
           "status": "condenado",
-          "convictions": [
-            "blanqueo de capitales",
-            "fraude a la Hacienda Pública"
-          ],
           "penalty": {
             "prisonMonths": 349
           },
+          "prisonCapMonths": 144,
           "firm": true
         },
         {
           "person": 66,
           "status": "condenado",
-          "convictions": [
-            "prevaricación",
-            "malversación",
-            "cohecho",
-            "blanqueo de capitales"
-          ],
           "penalty": {
             "prisonMonths": 334
           },
@@ -243,26 +796,15 @@
         {
           "person": 219,
           "status": "condenado",
-          "convictions": [
-            "cohecho",
-            "prevaricación",
-            "falsedad documental",
-            "malversación",
-            "tráfico de influencias"
-          ],
           "penalty": {
             "prisonMonths": 612
           },
-          "firm": true
+          "firm": true,
+          "prisonCapMonths": 216
         },
         {
           "person": 220,
           "status": "condenado",
-          "convictions": [
-            "cohecho",
-            "falsedad documental",
-            "malversación"
-          ],
           "penalty": {
             "prisonMonths": 440
           },
@@ -271,17 +813,6 @@
         {
           "person": 222,
           "status": "condenado",
-          "convictions": [
-            "blanqueo de capitales",
-            "falsedad documental",
-            "cohecho",
-            "prevaricación",
-            "tráfico de influencias",
-            "malversación"
-          ],
-          "penalty": {
-            "prisonMonths": 172
-          },
           "firm": true
         },
         {
@@ -295,55 +826,62 @@
           "penalty": {
             "prisonMonths": 155
           },
+          "prisonCapMonths": 90,
           "firm": true
         }
       ]
     },
     {
       "type": "sentencia",
-      "date": "2021-07-28",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "date": "2020-11-25",
+      "court": "audiencia-nacional",
+      "piece": "visita del Papa",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/ca/Poder-Judicial/Novetats/Penas-de-hasta-15-anos-de-carcel-para-19-de-los-23-acusados-por-la-visita-del-Papa-a-Valencia-en-2006",
+          "quote": "a 13 años y 7 meses de prisión al líder del Grupo Correa Francisco C.; a 15 años y 5 meses a su mano derecha Pablo C.; a 6 años y 9 meses a su colaborador Álvaro P."
+        },
+        {
+          "url": "https://valenciaplaza.com/listado-de-condenados-en-la-audiencia-nacional-por-los-contratos-de-gurtel-para-la-visita-del-papa",
+          "quote": "Ha sido condenado a 6 años y 9 meses de cárcel por delitos de prevaricación, malversación, blanqueo, cohecho activo, fraude a la administración pública,"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-sentencia-de-la-Audiencia-Nacional-en-la-pieza--visita-del-Papa--del-caso-Gurtel--al-rechazar-el-recurso-de-siete-acusados",
+          "quote": "Pablo C., Álvaro P.A., Pedro G.G., Óscar F.D., Carlos Ignacio F.D., Ricardo R.D., José L.B., Ramón B.B., Jacobo G.L., Vicente T.C. y Rafael M.M., quienes no recurrieron la sentencia al Supremo"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 223,
+          "person": 219,
           "status": "condenado",
-          "convictions": [
-            "cohecho",
-            "prevaricación"
-          ],
           "penalty": {
-            "prisonMonths": 60
+            "prisonMonths": 163
           },
           "firm": true
         },
         {
-          "person": 224,
+          "person": 220,
           "status": "condenado",
-          "convictions": [
-            "cohecho",
-            "prevaricación"
-          ],
           "penalty": {
-            "prisonMonths": 60
+            "prisonMonths": 185
           },
           "firm": true
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2023-04-10",
-      "court": "tribunal-supremo",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 269,
           "status": "condenado",
+          "charges": [
+            "prevaricación",
+            "blanqueo de capitales",
+            "fraude a la administración"
+          ],
           "convictions": [
+            "prevaricación",
             "malversación",
+            "blanqueo de capitales",
             "cohecho",
-            "tráfico de influencias"
+            "fraude a la administración"
           ],
           "penalty": {
             "prisonMonths": 81
@@ -353,9 +891,162 @@
       ]
     },
     {
+      "type": "recurso",
+      "date": "2021-07-28",
+      "court": "tribunal-supremo",
+      "piece": "AENA",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-lineas-generales-de-la-sentencia-de-la-Audiencia-Nacional-relativa-a-la-pieza-del-caso-Gurtel-que-investigo-contratos-irregulares-de-AENA",
+          "quote": "La condena de Francisco C. pasa de los 6 años y 9 meses de prisión que le impuso la Audiencia a 6 años y 3 meses"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-lineas-generales-de-la-sentencia-de-la-Audiencia-Nacional-relativa-a-la-pieza-del-caso-Gurtel-que-investigo-contratos-irregulares-de-AENA",
+          "quote": "se confirman 5 años de prisión a cada uno"
+        },
+        {
+          "url": "https://www.deia.eus/politica/2021/09/02/confirman-pena-6-anos-carcel-1936804.html",
+          "quote": "En una sentencia de 196 folios, firmada este 28 de julio"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-lineas-generales-de-la-sentencia-de-la-Audiencia-Nacional-relativa-a-la-pieza-del-caso-Gurtel-que-investigo-contratos-irregulares-de-AENA",
+          "quote": "delitos de cohecho pasivo, prevaricación, y fraude a las Administraciones Públicas"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 219,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "fraude a la administración",
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 75
+          },
+          "firm": true
+        },
+        {
+          "person": 223,
+          "status": "condenado",
+          "charges": [
+            "fraude a la administración"
+          ],
+          "convictions": [
+            "cohecho",
+            "prevaricación",
+            "fraude a la administración"
+          ],
+          "firm": true
+        },
+        {
+          "person": 224,
+          "status": "condenado",
+          "charges": [
+            "fraude a la administración"
+          ],
+          "convictions": [
+            "cohecho",
+            "prevaricación",
+            "fraude a la administración"
+          ],
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2022-02-15",
+      "court": "tribunal-supremo",
+      "piece": "Jerez",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-pena-de-tres-anos-de-prision-a-los-dos-principales-acusados-por-la-adjudicacion-ilicita-de-tres-contratos-con-el-Ayuntamiento-de-Jerez-para-FITUR-2004",
+          "quote": "confirmado la pena de tres años de prisión y multa de 36.000 euros a Francisco C. y Pablo C. como cooperadores necesarios de un delito continuado de falsedad cometido por funcionarios públicos"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-pena-de-tres-anos-de-prision-a-los-dos-principales-acusados-por-la-adjudicacion-ilicita-de-tres-contratos-con-el-Ayuntamiento-de-Jerez-para-FITUR-2004",
+          "quote": "mantiene la condena de siete años de inhabilitación como cooperador necesario de un delito continuado de prevaricación a Francisco C., pero absuelve del mismo a Pablo C."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 219,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 36,
+            "disqualificationMonths": 84,
+            "fineEur": 36000
+          },
+          "firm": true
+        },
+        {
+          "person": 220,
+          "status": "condenado",
+          "convictions": [
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 36,
+            "fineEur": 36000
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
       "type": "sentencia",
+      "date": "2022-04-08",
       "court": "audiencia-nacional",
-      "verified": false,
+      "piece": "Boadilla",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Notas-de-prensa/La-Audiencia-Nacional-condena-a-23-personas-en-la-pieza-Gurtel-Boadilla",
+          "quote": "La Audiencia Nacional condena a 23 personas en la pieza Gürtel Boadilla"
+        },
+        {
+          "url": "https://www.noticiasdenavarra.com/actualidad/2022/04/08/audiencia-nacional-condena-tercera-vez-2086159.amp.html",
+          "quote": "Ambos han sido sentenciados a 13 años y medio de cárcel"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 219,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 162
+          }
+        },
+        {
+          "person": 220,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 162
+          }
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2024-05-27",
+      "court": "audiencia-nacional",
+      "piece": "contratos Generalitat (Orange Market)",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-Francisco-Camps-en-el-juicio-de-Gurtel-por-los-contratos-de-la-Generalitat-a-la-empresa-del-Grupo-Correa",
+          "quote": "ha absuelto al que fuera presidente de la Generalitat Valenciana Francisco Camps del delito de tráfico de influencias en concurso ideal con el delito de prevaricación"
+        },
+        {
+          "url": "https://valenciaplaza.com/camps-absuelto-gurtel",
+          "quote": "La Sección Segunda de la Sala de lo Penal de la Audiencia Nacional ha absuelto al expresidente de la Generalitat Francisco Camps de la última causa judicial que tenía"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 68,
@@ -364,12 +1055,37 @@
       ]
     },
     {
-      "type": "sobreseimiento",
-      "court": "tribunal-superior-de-justicia-de-castilla-y-leon",
-      "verified": false,
+      "type": "sentencia",
+      "date": "2025-05-07",
+      "court": "audiencia-nacional",
+      "piece": "Arganda",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/politica/audiencia-nacional-condena-ocho-anos-carcel-mayor-pelotazo-trama-gurtel_1_12281547.amp.html",
+          "quote": "Los magistrados han condenado al líder de la 'Gürtel', Francisco Correa , a 8 años y 10 meses de prisión, los mismos que para el que fuera su 'número dos', Pablo Crespo."
+        },
+        {
+          "url": "https://theobjective.com/espana/tribunales/2025-05-07/audiencia-condena-veintena-acusados-gurtel/",
+          "quote": "19 de ellos reconocieron los hechos y alcanzaron un acuerdo de conformidad con la Fiscalía Anticorrupción"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 473
+          "person": 219,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 106
+          },
+          "firm": true
+        },
+        {
+          "person": 220,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 106
+          },
+          "firm": true
         }
       ]
     }

@@ -19,7 +19,17 @@
       "type": "sentencia",
       "date": "2026-05-05",
       "court": "audiencia-nacional",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-3-anos-y-medio-de-carcel-al-acusado-de-revelar-el-contenido-del-movil-de-la-asesora-de-Pablo-Iglesias",
+          "quote": "La Audiencia Nacional ha condenado a tres años y seis meses de cárcel al comisario de Policía José Manuel V. como autor de un delito de revelación de secretos de particulares con difusión a terceros"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/audiencia-nacional-condena-villarejo-tres-anos-medio-carcel-filtrar-datos-movil-dina-bousselham-periodistas_1_13196935.html",
+          "quote": "El tribunal aplica a Villarejo la atenuante de dilaciones indebidas por el tiempo transcurrido entre la formación de la pieza judicial separada en 2017 y su enjuiciamiento"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 49,
