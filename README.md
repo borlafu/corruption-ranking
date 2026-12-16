@@ -48,7 +48,7 @@ Open <http://localhost:9002>.
 | `npm run lint` | ESLint, including jsx-a11y rules |
 | `npm test` | Unit tests, `src/lib/*.test.ts` |
 | `npm run typecheck` | `tsc --noEmit` |
-| `npm run validate-data` | Validate `data.json` and `changelog.json` against the Zod schema and cross-file rules |
+| `npm run validate-data` | Validate the data graph in `src/lib/data/`, the records compiled from it and `changelog.json` against the Zod schemas and cross-file rules |
 
 ## Project structure
 
@@ -63,8 +63,10 @@ src/
     globals.css         Design tokens (@theme)
   components/           Leaderboard, filters, insights, nav links; ui/ holds shadcn primitives
   lib/
-    schema.ts           Single source of truth: Zod schema, types, view derivation
-    data.json           The dataset
+    data/               The dataset: people.json, courts.json, causes/<id>.json
+    graph.ts            Schema of the stored graph, cross-file rules, compile() into records
+    load.ts, records.ts Read and check the graph; the compiled records every page uses
+    schema.ts           Schema of the compiled record, types, view derivation
     changelog.json      Public changelog, newest entry first
     changelog.ts        Parses changelog.json
     filters.ts          URL filter parsing and patches
@@ -79,26 +81,26 @@ firebase.json           Hosting config (public dir: out, cleanUrls)
 
 ## Data model
 
-`src/lib/schema.ts` is the single source of truth; read its JSDoc for field semantics.
+The dataset is stored as a graph in `src/lib/data/`; `src/lib/graph.ts` holds its schema and JSDoc.
 
-- One record in `data.json` is one suspect (`id`, `suspect`, `title`, `categories`, optional `party`, `startYear`, `lastUpdated`, `sourceUrls`, optional `court` and `summary` up to 300 characters).
-- `causes[]` holds each court case the suspect is in, with its own data:
-  - `status`: `investigado`, `procesado`, `condenado`, `absuelto` or `sobreseido`.
-  - `charges[]` and, only when `condenado`, `convictions[]` (a subset of charges), both from the `CRIMES` enum.
-  - `sentence` only when `condenado`: `date`, `prisonMonths`, `disqualificationMonths`, `fineEur`, `suspended`, `firm`.
-  - `amount`: total EUR of the whole case, identical for every suspect sharing the cause.
-- Suspects sharing a cause name are related. Counts shown in the UI are derived in `deriveView`, never stored.
+- `people.json`: one entry per person (`id`, `name`, `title`, `categories`, optional `party`, `causes` as cause ids in display order, `summary` up to 300 characters, `sourceUrls`).
+- `courts.json`: the courts acts refer to, one spelling each.
+- `causes/<id>.json`: one file per cause (`id`, `name`, optional `amount` in EUR for the whole case, `acts[]`).
+- `acts[]` are the facts, oldest first: `type` (`imputacion`, `procesamiento`, `sentencia`, `recurso`, `firmeza`, `sobreseimiento`, `reapertura`, `extincion`, `indulto`, `amnistia`), `date` (year, month or day), `court`, `sources[]` (URL and an optional verbatim quote), `verified`, and `effects[]` naming each person the act affects with their `charges`, `status` (on a sentencia or recurso), `convictions`, `penalty`, `firm` or indulto `scope`.
+- `verified: false` marks an act carried over from the old per-person records: approximate date, no source of its own.
+
+`compile` (`graph.ts`) folds the acts into one record per suspect, which is what the site reads and `src/lib/schema.ts` describes: `status` (`investigado`, `procesado`, `condenado`, `absuelto` or `sobreseido`), `charges[]`, `convictions[]`, `sentence`, `clemency[]`, `court`, `startYear` (first act) and `lastUpdated` (newest changelog entry naming the record). None of these is stored. Counts shown in the UI are derived in `deriveView`.
+
 - `categories` are roles (`gobierno`, `familia`, `partido`, `institucional`, `entorno`); `party` comes from the `PARTIES` enum and is separate.
 - `changelog.json` entries: `date`, `summary`, `changes[]` (`nuevo`, `actualizado` or `eliminado`, with record `ids`, `description`, optional `rationale` and `sourceUrls`), `notAdded[]`, `unverifiable[]`, `watchlist[]`, `prs[]`. Text is Spanish.
 
 `npm run validate-data` enforces, among others:
 
-- convictions and sentence present if and only if the cause is `condenado`; convictions are a subset of charges; a sentence has prison, disqualification or a fine;
-- unique ids, suspect names and cause names per suspect; same-name causes agree on `amount`;
+- no unknown keys; unique ids; a cause file named after its id, the slug of its name; every court and person an act names exists, and every court is used;
+- a person's `causes` match the cause files whose acts name them; verified acts have a date and a source and are oldest first;
+- on the compiled records: convictions and sentence present if and only if the cause is `condenado`; convictions are a subset of charges; a sentence has prison, disqualification or a fine;
 - HTTPS-only, non-duplicate sources, at least one not Wikipedia;
-- changelog entries newest first with unique dates, known record ids, and the newest entry not older than the newest `lastUpdated`.
-
-Never bump `lastUpdated` without a content change.
+- changelog entries newest first with unique dates and known record ids; every record named by at least one entry.
 
 ## Workflows
 
@@ -107,7 +109,7 @@ Never bump `lastUpdated` without a content change.
 The `/update-data` Claude Code skill (`.claude/skills/update-data/SKILL.md`) is run weekly by a local Claude Code scheduled task:
 
 1. Research per cause (not per suspect). Active causes every run, settled causes monthly. One discovery pass for new qualifying causes.
-2. Edit `src/lib/data.json`.
+2. Append acts to the cause files in `src/lib/data/causes/`; add people and courts as needed.
 3. Prepend an entry to `src/lib/changelog.json`. This happens on every run, even when no record changed.
 4. Run `npm run validate-data && npm run typecheck && npm run build`.
 5. Open a PR (`chore(data): case update YYYY-MM-DD`, or `case review` when only the changelog changed).
@@ -123,11 +125,10 @@ Both workflows run `npm ci && npm run validate-data && npm run lint && npm test 
 
 ### Contributing a data correction
 
-1. Edit `src/lib/data.json` following the schema rules above. Cite sources and do not upgrade a status beyond what a court has done.
-2. Bump `lastUpdated` on the records you changed, and only those.
-3. Prepend an entry to `src/lib/changelog.json` describing the change.
-4. Run `npm run validate-data`.
-5. Open a PR.
+1. Add or correct the act in the cause's file under `src/lib/data/causes/`, following the rules above. Cite the source on the act, mark it `verified: true`, and do not upgrade a status beyond what a court has done.
+2. Prepend an entry to `src/lib/changelog.json` describing the change and listing the ids of the records it changed, and only those: that entry's date becomes their `lastUpdated`.
+3. Run `npm run validate-data`.
+4. Open a PR.
 
 ## Disclaimer
 
