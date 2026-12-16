@@ -36,8 +36,23 @@
     {
       "type": "sentencia",
       "date": "2018-06-22",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "court": "audiencia-provincial-de-valencia",
+      "piece": "pieza principal",
+      "sources": [
+        {
+          "url": "https://www.esdiario.com/comunidad-valenciana/valencia/180622/23688/caso-depuradora-pinedo-todos-a-la-carcel.html",
+          "quote": "ha condenado a 12 años y medio de prisión al ex gerente de Emarsa, Esteban Cuesta , a 10 al ex vicepresidente de la Diputación de Valencia y ex alcalde de Manises, Enrique Crespo"
+        },
+        {
+          "url": "https://valenciaplaza.com/sentencia-caso-emarsa",
+          "quote": "la pena es de 9 años de prisión y también 20 años de inhabilitación absoluta por prevaricación, falsedad en documento oficial y malversación de caudales"
+        },
+        {
+          "url": "https://valenciaplaza.com/sentencia-caso-emarsa",
+          "quote": "Esteban Cuesta, a quien se le han impuesto 12 años y medio de cárcel, la pena más alta"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 276,
@@ -50,19 +65,25 @@
           "penalty": {
             "prisonMonths": 120
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 277,
           "status": "condenado",
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ],
           "convictions": [
             "cohecho",
-            "falsedad documental"
+            "falsedad documental",
+            "prevaricación",
+            "malversación"
           ],
           "penalty": {
             "prisonMonths": 150
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 278,
@@ -75,6 +96,112 @@
           "penalty": {
             "prisonMonths": 108
           },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2020-10-09",
+      "court": "tribunal-supremo",
+      "piece": "pieza principal",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/supremo-ratifica-penas-emarsa",
+          "quote": "La sentencia conocida este viernes confirma la condena de 12 años de cárcel para Esteban Cuesta"
+        },
+        {
+          "url": "https://valenciaplaza.com/audiencia-plazo-prision-condenados-emarsa",
+          "quote": "una vez recibida la sentencia del Tribunal Supremo que ratificaba la mayoría de las condenas"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 276,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 277,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 278,
+          "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2021-01-11",
+      "court": "juzgado-de-lo-penal-n-6-de-valencia",
+      "piece": "delitos fiscales (IVA)",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Un-juzgado-condena-a-cuatro-anos-de-prision-por-cuatro-delitos-fiscales-a-dos-antiguos-responsables-de-Emarsa-y-a-un-empresario",
+          "quote": "La titular del Juzgado de lo Penal número 6 de Valencia ha condenado a sendas penas de cuatro años de prisión por otros tantos delitos fiscales a dos antiguos responsables"
+        },
+        {
+          "url": "https://www.hortanoticias.com/el-supremo-confirma-4-anos-de-prision-para-crespo-y-cuesta-por-el-caso-emarsa/",
+          "quote": "consideró a Crespo y Cuesta autores de cuatro delitos contra la Hacienda Pública por devoluciones indebidas en las liquidaciones del IVA de Emarsa"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 276,
+          "status": "condenado",
+          "charges": [
+            "fraude a la Hacienda Pública"
+          ],
+          "convictions": [
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 48
+          },
+          "firm": false
+        },
+        {
+          "person": 277,
+          "status": "condenado",
+          "charges": [
+            "fraude a la Hacienda Pública"
+          ],
+          "convictions": [
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 48
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2023-04-04",
+      "court": "tribunal-supremo",
+      "piece": "delitos fiscales (IVA)",
+      "sources": [
+        {
+          "url": "https://www.hortanoticias.com/el-supremo-confirma-4-anos-de-prision-para-crespo-y-cuesta-por-el-caso-emarsa/",
+          "quote": "El Supremo ha confirmado la sentencia dictada en su día por la Sección Segunda de la Audiencia Provincial de Valencia, que ratificaba a su vez la emitida por el Juzgado de lo Penal 6 de Valencia"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 276,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 277,
+          "status": "condenado",
           "firm": true
         }
       ]

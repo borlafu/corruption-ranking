@@ -8,19 +8,6 @@
       "verified": false,
       "effects": [
         {
-          "person": 7,
-          "charges": [
-            "prevaricación",
-            "tráfico de influencias"
-          ]
-        },
-        {
-          "person": 9,
-          "charges": [
-            "prevaricación"
-          ]
-        },
-        {
           "person": 148,
           "charges": [
             "prevaricación"
@@ -77,10 +64,90 @@
       ]
     },
     {
+      "type": "imputacion",
+      "date": "2024-11-27",
+      "court": "juzgado-de-instruccion-n-3-de-badajoz",
+      "sources": [
+        {
+          "url": "https://elespanol.com/espana/tribunales/20241127/juez-cita-declarar-investigados-hermano-pedro-sanchez-lider-psoe-extremeno/904409910_0.html",
+          "quote": "ha citado a declarar como investigados a David Sánchez , hermano del presidente del Gobierno, Pedro Sánchez; y al presidente de la Diputación"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 7,
+          "charges": [
+            "prevaricación",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 9,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2025-04-28",
+      "court": "juzgado-de-instruccion-n-3-de-badajoz",
+      "sources": [
+        {
+          "url": "https://www.deia.eus/politica/2025/04/28/jueza-procesa-hermano-pedro-sanchez-9567798.html",
+          "quote": "La magistrada establece que prosigan las actuaciones por el trámite de procedimiento abreviado contra los investigados: David Sánchez, Miguel Ángel Gallardo y Luis Carrero"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 7
+        },
+        {
+          "person": 9
+        },
+        {
+          "person": 156
+        }
+      ]
+    },
+    {
       "type": "sentencia",
       "date": "2026-07-14",
       "court": "audiencia-provincial-de-badajoz",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/portal/site/cgpj/menuitem.65d2c4456b6ddb628e635fc1dc432ea0/?vgnextoid=915d8c66e106f910VgnVCM1000004648ac0aRCRD",
+          "quote": "La Sección 1ª de la Audiencia Provincial de Badajoz ha publicado en el día de hoy la sentencia"
+        },
+        {
+          "url": "https://www.poderjudicial.es/portal/site/cgpj/menuitem.65d2c4456b6ddb628e635fc1dc432ea0/?vgnextoid=915d8c66e106f910VgnVCM1000004648ac0aRCRD",
+          "quote": "Miguel Ángel Gallardo Miranda, mayor de edad y sin antecedentes penales, como autor de dos delitos de prevaricación administrativa"
+        },
+        {
+          "url": "https://www.poderjudicial.es/portal/site/cgpj/menuitem.65d2c4456b6ddb628e635fc1dc432ea0/?vgnextoid=915d8c66e106f910VgnVCM1000004648ac0aRCRD",
+          "quote": "A Davis Sánchez Pérez-Castejón, mayor de edad y sin antecedentes penales, como autor por cooperación necesaria de un delito de prevaricación administrativa"
+        },
+        {
+          "url": "https://www.poderjudicial.es/portal/site/cgpj/menuitem.65d2c4456b6ddb628e635fc1dc432ea0/?vgnextoid=915d8c66e106f910VgnVCM1000004648ac0aRCRD",
+          "quote": "Absolvemos libremente a los acusados del resto de las infracciones penales que se les imputaban."
+        },
+        {
+          "url": "https://www.rtve.es/noticias/20260714/claves-entender-sentencia-david-sanchez-hermano-presidente-condenado-prevaricacion/17156475.shtml",
+          "quote": "La clave de la condena por inhabilitación, sin pena de prisión , recae en que el tribunal no ha apreciado el delito más grave, el de tráfico de influencias."
+        },
+        {
+          "url": "https://www.moncloa.com/2026/10/09/fiscalia-david-sanchez-tsj-extremadura-3445543/",
+          "quote": "La Fiscalía reclama al TSJ extremeño que deje sin efecto la sentencia del pasado 14 de julio, que impuso 9 años de inhabilitación a David Sánchez y 18 años a Gallardo."
+        },
+        {
+          "url": "https://www.elespanol.com/espana/tribunales/20261013/gallardo-exlider-psoe-extremeno-recurre-condena-niega-enchufase-david-sanchez/1003744419040_0.html",
+          "quote": "Su abogado ha presentado un recurso de apelación ante el Tribunal Superior de Justicia de Extremadura"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 7,

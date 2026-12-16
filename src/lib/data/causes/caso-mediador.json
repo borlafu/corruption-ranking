@@ -4,34 +4,9 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2022",
-      "verified": false,
-      "effects": [
-        {
-          "person": 10,
-          "charges": [
-            "cohecho",
-            "prevaricación",
-            "tráfico de influencias",
-            "estafa",
-            "falsedad documental",
-            "grupo criminal"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "imputacion",
       "date": "2023",
       "verified": false,
       "effects": [
-        {
-          "person": 131,
-          "charges": [
-            "cohecho",
-            "grupo criminal"
-          ]
-        },
         {
           "person": 132,
           "charges": [
@@ -71,9 +46,53 @@
     },
     {
       "type": "imputacion",
-      "date": "2024",
+      "date": "2023-02",
       "court": "juzgado-de-instruccion-de-santa-cruz-de-tenerife",
-      "verified": false,
+      "piece": "pieza principal",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/canariasahora/tribunales/caso-mediador-jueza-investiga-cinco-delitos-trama-implica-general-excargos-psoe_1_9958254.html",
+          "quote": "También está investigado en esta causa un tío de Taishet Fuentes, Juan Bernardo Fuentes, que le precedió en el cargo de director general de Ganadería"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Noticias-Judiciales-TSJ-Canarias/La-magistrada-del--caso-Mediador--finaliza-la-instruccion-",
+          "quote": "una presunta trama de corrupción político-empresarial que trascendió a la opinión pública en febrero de 2023"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 10,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "estafa",
+            "falsedad documental",
+            "grupo criminal"
+          ]
+        },
+        {
+          "person": 131,
+          "charges": [
+            "cohecho",
+            "grupo criminal"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2024-07-10",
+      "court": "juzgado-de-instruccion-de-santa-cruz-de-tenerife",
+      "piece": "pieza principal",
+      "sources": [
+        {
+          "url": "https://rtvc.es/la-juez-de-mediador-cita-como-imputado-a-otro-exdirector-general-del-gobierno-de-canarias/",
+          "quote": "a que comparezca en su Juzgado como imputado en delitos de cohecho, tráfico de influencias, prevaricación y revelación de secretos"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 303,
@@ -87,10 +106,72 @@
       ]
     },
     {
+      "type": "procesamiento",
+      "date": "2026-02-12",
+      "court": "juzgado-de-instruccion-de-santa-cruz-de-tenerife",
+      "piece": "pieza principal",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Noticias-Judiciales-TSJ-Canarias/La-magistrada-del--caso-Mediador--finaliza-la-instruccion-",
+          "quote": "formaliza un proceso penal por la vía del procedimiento abreviado contra las 23 personas investigadas en el llamado 'caso Mediador'"
+        },
+        {
+          "url": "https://rtvc.es/la-juez-del-caso-mediador-procesa-a-23-personas-por-9-delitos-12-febrero-2026/",
+          "quote": "Álvaro de la Bárcena, que fue viceconsejero de Sector Primario, y José Domingo Fernández, que fue director general de Lucha contra el Cambio"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 10
+        },
+        {
+          "person": 131
+        },
+        {
+          "person": 132
+        },
+        {
+          "person": 133
+        },
+        {
+          "person": 142
+        },
+        {
+          "person": 143
+        },
+        {
+          "person": 144
+        },
+        {
+          "person": 303
+        }
+      ]
+    },
+    {
       "type": "sentencia",
       "date": "2026-02-25",
       "court": "audiencia-provincial-de-santa-cruz-de-tenerife",
-      "verified": false,
+      "piece": "primera pieza (placas solares)",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Noticias-Judiciales-TSJ-Canarias/-La-primera-pieza-del--caso-Mediador--se-salda-con-tres-condenas-por-cohecho--",
+          "quote": "La Audiencia Provincial de Santa Cruz de Tenerife ha condenado a las tres personas juzgadas ante un jurado en la primera pieza"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Noticias-Judiciales-TSJ-Canarias/-La-primera-pieza-del--caso-Mediador--se-salda-con-tres-condenas-por-cohecho--",
+          "quote": "El fallo impone nueve meses de prisión al general retirado y al empresario y cuatro meses y quince días al mediador"
+        },
+        {
+          "url": "https://www.eldiario.es/canariasahora/tribunales/penas-carcel-cohecho-general-espinosa-bautista-navarro-primera-pieza-caso-mediador_1_13020125.html",
+          "quote": "La Audiencia Provincial de Santa Cruz de Tenerife ha condenado por un delito de cohecho continuado al general retirado de la Guardia Civil Francisco Espinosa"
+        },
+        {
+          "url": "https://rtvc.es/condenas-de-meses-para-los-tres-encausados-en-el-caso-mediador-25-febrero-2026/",
+          "quote": "La Audiencia Provincial de Santa Cruz de Tenerife ha acordado suspender la ejecución de la pena durante dos años para el empresario y el exgeneral"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 142,
@@ -110,7 +191,8 @@
             "cohecho"
           ],
           "penalty": {
-            "prisonMonths": 9
+            "prisonMonths": 9,
+            "suspended": true
           },
           "firm": false
         },
@@ -121,7 +203,8 @@
             "cohecho"
           ],
           "penalty": {
-            "prisonMonths": 9
+            "prisonMonths": 9,
+            "suspended": true
           },
           "firm": false
         }
@@ -129,20 +212,60 @@
     },
     {
       "type": "procesamiento",
-      "court": "audiencia-provincial-de-santa-cruz-de-tenerife",
-      "verified": false,
+      "date": "2026-09-21",
+      "court": "juzgado-de-instruccion-de-santa-cruz-de-tenerife",
+      "piece": "pieza principal",
+      "sources": [
+        {
+          "url": "https://www.canarias7.es/politica/mediador-jueza-manda-banquillo-tito-berni-sobrino-20260924155602-nt.html",
+          "quote": "En un auto con fecha de 21 de septiembre"
+        },
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/09/25/abren-juicio-oral-a-tito-berni-su-sobrino-y-mas-de-una-decena-de-personas-por-los-sobornos-del-caso-mediador/",
+          "quote": "Juan Bernardo Fuentes será juzgado por los delitos de cohecho, prevaricación administrativa y pertenencia a grupo criminal y la Fiscalía solicita ocho años de cárcel"
+        },
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/09/25/abren-juicio-oral-a-tito-berni-su-sobrino-y-mas-de-una-decena-de-personas-por-los-sobornos-del-caso-mediador/",
+          "quote": "para su sobrino se piden 11 años por cohecho, estafa y pertenencia a grupo criminal"
+        },
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/09/25/abren-juicio-oral-a-tito-berni-su-sobrino-y-mas-de-una-decena-de-personas-por-los-sobornos-del-caso-mediador/",
+          "quote": "al exviceconsejero del Gobierno canario Álvaro de la Bárcena, que responderá del delito continuado de prevaricación administrativa"
+        },
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/09/25/abren-juicio-oral-a-tito-berni-su-sobrino-y-mas-de-una-decena-de-personas-por-los-sobornos-del-caso-mediador/",
+          "quote": "los delitos imputados son de tráfico de influencias y cohecho y la Fiscalía solicita dos años de prisión"
+        },
+        {
+          "url": "https://www.soldelsurtenerife.com/sociedad/tito-berni-sobrino-taishet-mediador-banquillo-peticion-13-anos-prision/20260925113122110274.html",
+          "quote": "Las penas que se piden van desde los 13 años (El Mediador) a dos (el general)."
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 10
         },
         {
-          "person": 131
+          "person": 131,
+          "charges": [
+            "estafa"
+          ]
         },
         {
           "person": 132
         },
         {
           "person": 133
+        },
+        {
+          "person": 142
+        },
+        {
+          "person": 143
+        },
+        {
+          "person": 144
         }
       ]
     }

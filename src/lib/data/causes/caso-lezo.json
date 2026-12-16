@@ -4,8 +4,23 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2017",
-      "verified": false,
+      "date": "2017-04-21",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.publico.es/politica/juez-mantiene-prision-ignacio-gonzalez-papel-decisivo-lezo.html",
+          "quote": "malversación de caudales públicos, fraude, organización criminal, prevaricación, falsificación de documentos, fraudes en las transacciones internacionales, cohechos y blanqueos de capitales"
+        },
+        {
+          "url": "https://www.menorca.info/actualidad/nacional/2017/04/21/1540362/juez-envia-prision-fianza-expresidente-madrileno-ignacio-gonzalez-1.html",
+          "quote": "Para el hermano de Ignacio González, Pablo González , exdirigente de Mercasa, Velasco ha dictado prisión eludible bajo el pago fianza de 4 millones de euros"
+        },
+        {
+          "url": "https://www.menorca.info/actualidad/nacional/2017/04/21/1540362/juez-envia-prision-fianza-expresidente-madrileno-ignacio-gonzalez-1.html",
+          "quote": "y para su cuñado Juan José Caballero, prisión bajo fianza de 100.000 euros"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 73,
@@ -13,9 +28,44 @@
             "malversación",
             "cohecho",
             "tráfico de influencias",
-            "prevaricación"
+            "prevaricación",
+            "fraude a la administración",
+            "organización criminal",
+            "falsedad documental",
+            "blanqueo de capitales"
           ]
         },
+        {
+          "person": 486,
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 487,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2017-12-27",
+      "court": "audiencia-nacional",
+      "piece": "pieza Inassa",
+      "sources": [
+        {
+          "url": "https://www.elmercuriodigital.net/2017/12/el-juez-imputa-los-colaboradores-de.html",
+          "quote": "ha acordado citar como investigados a los miembros del consejo de administración del Canal de Isabel II que aprobaron la compra presuntamente irregular de su filial Inassa en 2001"
+        },
+        {
+          "url": "https://www.elmercuriodigital.net/2017/12/el-juez-imputa-los-colaboradores-de.html",
+          "quote": "Juan Bravo, actual presidente de Adif, y el exconsejero y exconcejal Pedro Calvo"
+        }
+      ],
+      "verified": true,
+      "effects": [
         {
           "person": 479,
           "charges": [
@@ -38,6 +88,28 @@
     },
     {
       "type": "imputacion",
+      "date": "2018-04-26",
+      "court": "audiencia-nacional",
+      "piece": "pieza Inassa",
+      "sources": [
+        {
+          "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1176579",
+          "quote": "citado a declarar como investigado en la Audiencia Nacional el próximo 7 de junio por presuntos delitos de prevaricación y malversación"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 489,
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
       "date": "2019",
       "verified": false,
       "effects": [
@@ -47,20 +119,108 @@
             "malversación",
             "fraude a la administración"
           ]
-        },
-        {
-          "person": 489,
-          "charges": [
-            "malversación"
-          ]
         }
       ]
     },
     {
-      "type": "imputacion",
-      "date": "2026",
-      "verified": false,
+      "type": "procesamiento",
+      "date": "2019-05-30",
+      "court": "audiencia-nacional",
+      "piece": "pieza Inassa",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-propone-juzgar-a-22-personas-por-la-compra-de-la-sociedad-colombiana-Inassa-",
+          "quote": "el magistrado ve indicios de la comisión de los delitos de malversación de caudales públicos agravado"
+        },
+        {
+          "url": "https://www.eldiario.es/madrid/audiencia-nacional-comienza-juzgar-caso-lezo-canal-isabel-ii-diez-anos-despues_1_13491733.html",
+          "quote": "la Fiscalía Anticorrupción acusa a 22 personas, entre ellas Juan Bravo Rivera y Pedro Calvo"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 479
+        },
+        {
+          "person": 480
+        },
+        {
+          "person": 481
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "date": "2019-05-30",
+      "court": "audiencia-nacional",
+      "piece": "pieza Inassa",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-propone-juzgar-a-22-personas-por-la-compra-de-la-sociedad-colombiana-Inassa-",
+          "quote": "acuerda el sobreseimiento provisional y archivo de esta pieza respecto de 15 investigados, entre ellos Ruiz Gallardón, Ignacio González o Manuel Cobo"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/archiva-investigacion-Gallardon-Gonzalez-Inassa_0_904659760.html",
+          "quote": "al socio de éste Edmundo Rodríguez Sobrino, quien después ejerció como presidente de la empresa colombiana"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/archiva-investigacion-Gallardon-Gonzalez-Inassa_0_904659760.html",
+          "quote": "Considera que no hay indicios contra Gallardón y González al no quedar acreditado que conociera los pormenores de esa compra"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 489
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2019-11-18",
+      "court": "audiencia-nacional",
+      "piece": "pieza Emissão",
+      "sources": [
+        {
+          "url": "https://orain.eus/es/politica/2019/11/18/la-an-procesa-ignacio-gonzalez-fraude-malversacion-caso-lezo/",
+          "quote": "ha dictado un auto de procesamiento contra el exdirigente del PP de Madrid por los delitos de fraude a la administración y malversación de caudales públicos"
+        },
+        {
+          "url": "https://orain.eus/es/politica/2019/11/18/la-an-procesa-ignacio-gonzalez-fraude-malversacion-caso-lezo/",
+          "quote": "también ha procesado a Edmundo Rodríguez Sobrino"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 73
+        },
+        {
+          "person": 485
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2021-05-26",
+      "court": "audiencia-nacional",
+      "piece": "pieza campo de golf",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Archivo-de-notas-de-prensa/El-juez-de-la-Audiencia-Nacional-propone-juzgar-al-expresidente-de-la-Comunidad-de-Madrid-y-a-otras-cuatro-personas-por-cohecho-en-las-adjudicaciones-de-contratos-vinculados-al-campo-de-golf-del-Canal-de-Isabel-II",
+          "quote": "ha propuesto juzgar por un delito de cohecho al expresidente de la Comunidad de Madrid Ignacio G. y a otras cuatro personas"
+        },
+        {
+          "url": "https://www.eldiariodemadrid.es/sociedad/tribunales/ignacio-gonzalez-juicio-lezo-golf-canal-fiscalia-cinco-anos-sentencia/20261105165822146185.html",
+          "quote": "Ildefonso de Miguel , antiguo director gerente del Canal, y los socios de Tecnoconcret Proyectos de Ingeniería, S. L. (TCT)"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 73
+        },
         {
           "person": 484,
           "charges": [
@@ -68,16 +228,10 @@
           ]
         },
         {
-          "person": 486,
-          "charges": [
-            "cohecho"
-          ]
+          "person": 486
         },
         {
-          "person": 487,
-          "charges": [
-            "cohecho"
-          ]
+          "person": 487
         },
         {
           "person": 488,
@@ -89,45 +243,22 @@
     },
     {
       "type": "procesamiento",
+      "date": "2022-05-05",
       "court": "audiencia-nacional",
-      "verified": false,
-      "effects": [
+      "piece": "pieza de blanqueo",
+      "sources": [
         {
-          "person": 73
-        },
-        {
-          "person": 479
-        },
-        {
-          "person": 480
-        },
-        {
-          "person": 481
-        },
-        {
-          "person": 484
-        },
-        {
-          "person": 485
-        },
-        {
-          "person": 486
-        },
-        {
-          "person": 487
-        },
-        {
-          "person": 488
+          "url": "https://www.ondavasca.com/el-juez-archiva-la-investigacion-a-ignacio-gonzalez-por-blanqueo-en-el-caso-lezo/amp/",
+          "quote": "juicio a quien fuese director gerente del Canal de Isabel II Idelfonso de Miguel al considerar que podría haber participado o intervenido en actuaciones constitutivas de blanqueo"
         }
-      ]
-    },
-    {
-      "type": "sobreseimiento",
-      "court": "audiencia-nacional",
-      "verified": false,
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 489
+          "person": 484,
+          "charges": [
+            "blanqueo de capitales"
+          ]
         }
       ]
     }

@@ -60,10 +60,67 @@
       ]
     },
     {
-      "type": "sentencia",
-      "date": "2023-02-13",
+      "type": "procesamiento",
+      "date": "2018-03-21",
       "court": "tribunal-supremo",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-Pablo-Llarena-procesa-por-un-delito-de-rebelion-a-13-de-los-investigados-en-la-causa-por-el-proceso-secesionista-de-Cataluna",
+          "quote": "A Puigdemont, Junqueras y los siete exconsellers procesados por delito de rebelión también les procesa por malversación"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-Pablo-Llarena-procesa-por-un-delito-de-rebelion-a-13-de-los-investigados-en-la-causa-por-el-proceso-secesionista-de-Cataluna",
+          "quote": "Puig, Carles Mundó, Santi Vila y Meritxell Serret- por delitos de malversación de caudales públicos, y de desobediencia"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 94
+        },
+        {
+          "person": 95
+        },
+        {
+          "person": 96
+        },
+        {
+          "person": 97
+        },
+        {
+          "person": 98
+        },
+        {
+          "person": 99
+        },
+        {
+          "person": 100
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2019-10-14",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10467",
+          "quote": "como autor de un delito de sedición en concurso medial con un delito de malversación, agravado por razón de su cuantía, a las penas de 13 años de prisión"
+        },
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10468",
+          "quote": "como autor de un delito de sedición en concurso medial con un delito de malversación, agravado por razón de su cuantía, a las penas de 12 años de prisión"
+        },
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10463",
+          "quote": "como autora de un delito de sedición en concurso medial con un delito de malversación, agravado por razón de su cuantía, a la pena de 12 años de prisión"
+        },
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10471",
+          "quote": "como autor de un delito de sedición en concurso medial con un delito de malversación, agravado por razón de su cuantía, a las penas de 12 años de prisión"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 94,
@@ -72,6 +129,7 @@
             "malversación"
           ],
           "penalty": {
+            "prisonMonths": 156,
             "disqualificationMonths": 156
           },
           "firm": true
@@ -83,6 +141,7 @@
             "malversación"
           ],
           "penalty": {
+            "prisonMonths": 144,
             "disqualificationMonths": 144
           },
           "firm": true
@@ -94,6 +153,7 @@
             "malversación"
           ],
           "penalty": {
+            "prisonMonths": 144,
             "disqualificationMonths": 144
           },
           "firm": true
@@ -105,6 +165,7 @@
             "malversación"
           ],
           "penalty": {
+            "prisonMonths": 144,
             "disqualificationMonths": 144
           },
           "firm": true
@@ -114,7 +175,25 @@
     {
       "type": "indulto",
       "date": "2021-06-22",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10467",
+          "quote": "Vengo en indultar a don Oriol Junqueras i Vies la pena privativa de libertad pendiente de cumplimiento, a condición de que no vuelva a cometer delito grave en el plazo de seis años"
+        },
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10468",
+          "quote": "Vengo en indultar a don Raül Romeva i Rueda la pena privativa de libertad pendiente de cumplimiento, a condición de que no vuelva a cometer delito grave en el plazo de cuatro años"
+        },
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10463",
+          "quote": "Vengo en indultar a doña Dolors Bassa i Coll la pena privativa de libertad pendiente de cumplimiento, a condición de que no vuelva a cometer delito grave en el plazo de tres años"
+        },
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10471",
+          "quote": "Vengo en indultar a don Jordi Turull i Negre la pena privativa de libertad pendiente de cumplimiento, a condición de que no vuelva a cometer delito grave en el plazo de seis años"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 94,
@@ -135,9 +214,74 @@
       ]
     },
     {
+      "type": "recurso",
+      "date": "2023-02-13",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-TS-condena-a-Junqueras--Romeva--Turull-y-Bassa-por-desobediencia-en-concurso-con-malversacion-y-mantiene-sus-penas-de-inhabilitacion-absoluta",
+          "quote": "la Sala concluye que debe condenar a los acusados Oriol Junqueras, Raül Romeva, Jordi Turull y Dolors Bassa como autores de un delito de desobediencia en concurso real"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-TS-condena-a-Junqueras--Romeva--Turull-y-Bassa-por-desobediencia-en-concurso-con-malversacion-y-mantiene-sus-penas-de-inhabilitacion-absoluta",
+          "quote": "Rechaza rebajar la pena por malversación por lo que confirma la inhabilitación absoluta para Junqueras y Bassa hasta 2031"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 94,
+          "status": "condenado",
+          "penalty": {
+            "disqualificationMonths": 156
+          },
+          "firm": true
+        },
+        {
+          "person": 95,
+          "status": "condenado",
+          "penalty": {
+            "disqualificationMonths": 144
+          },
+          "firm": true
+        },
+        {
+          "person": 96,
+          "status": "condenado",
+          "penalty": {
+            "disqualificationMonths": 144
+          },
+          "firm": true
+        },
+        {
+          "person": 97,
+          "status": "condenado",
+          "penalty": {
+            "disqualificationMonths": 144
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
       "type": "amnistia",
       "date": "2026-10-19",
-      "verified": false,
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25831",
+          "quote": "la Sala de lo Penal del Tribunal Supremo ha dictado el auto 21461/2026, de 19 de octubre"
+        },
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25831",
+          "quote": "El auto 21461/2026 ha extinguido la responsabilidad criminal y finalizado definitivamente la ejecutoria"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-declara-extinguida-la-responsabilidad-penal-de-Oriol-Junqueras--Raul-Romeva--Jordi-Turull-y-Dolors-Bassa-en-aplicacion-de-la-amnistia-al-asumir-la-sentencia-del-TC",
+          "quote": "La Sala de lo Penal del Tribunal Supremo ha declarado extinguida la responsabilidad criminal derivada de la sentencia de la causa del procés respecto de los condenados Oriol Junqueras, Dolors Bassa"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 94
@@ -156,7 +300,18 @@
     {
       "type": "amnistia",
       "date": "2026-11-23",
-      "verified": false,
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.eldiariodemadrid.es/sociedad/tribunales/tribunal-supremo-amnistia-puigdemont-comin-puig-archiva-causa-proces/20261123133406147720.html",
+          "quote": "La resolución declara extinguida su eventual responsabilidad penal por la malversación que se les atribuía en la causa del procés y dispone el sobreseimiento"
+        },
+        {
+          "url": "https://www.articulo14.es/politica/el-tribunal-supremo-aplica-la-amnistia-a-puigdemont-20261123.html",
+          "quote": "Cinco magistrados de la Sala de lo Penal del Tribunal Supremo han declarado extinguida la eventual responsabilidad penal del expresidente catalán Carles Puigdemont"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 98
