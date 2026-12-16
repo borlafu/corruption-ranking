@@ -4,8 +4,18 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2015",
-      "verified": false,
+      "date": "2015-07-03",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/galicia/citan-imputado-psdeg-operacion-urbanistica_1_2587558.amp.html",
+          "quote": "La jueza Pilar de Lara acaba de citar en calidad de imputados el secretario general del PSdeG, José Ramón Gómez Besteiro, y el exalcalde de Lugo, Xosé López Orozco"
+        },
+        {
+          "url": "https://www.eldiario.es/galicia/citan-imputado-psdeg-operacion-urbanistica_1_2587558.amp.html",
+          "quote": "que tendrán que declarar a finales de mes para dilucidar si han podido ser autores de delitos como tráfico de influencias, cohecho, prevaricación y contra la ordenación del territorio"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 474,
@@ -26,8 +36,19 @@
     },
     {
       "type": "sobreseimiento",
+      "date": "2021-02-03",
       "court": "audiencia-provincial-de-lugo",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Galicia/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Lugo-archiva-la-causa-sobre-las-irregularidades-en-el-desarrollo-urbanistico-de-O-Garanon-por-falta-de-indicios-de-delito-",
+          "quote": "La sección segunda de la Audiencia Provincial de Lugo ha acordado el sobreseimiento provisional y archivo de las actuaciones relacionadas con las presuntas irregularidades"
+        },
+        {
+          "url": "https://www.moncloa.com/2021/02/03/archivada-causa-o-garanon-599824/",
+          "quote": "ha revocado el auto por el que se acordó cerrar la instrucción del caso de O Garañón y decreta el sobreseimiento provisional y archivo"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 474

@@ -17,6 +17,45 @@
           ]
         }
       ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2015-02-26",
+      "court": "tribunal-superior-de-justicia-de-canarias",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/canariasahora/especial/caso_patronato/presidenta-pp-fuerteventura-juzgada-publico_1_4361203.amp.html",
+          "quote": "La juez ve indicios de prevaricación, malversación de caudales y falsedad en documento público en las facturas trucadas del caso Patronato"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 308
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2015-12",
+      "court": "tribunal-superior-de-justicia-de-canarias",
+      "sources": [
+        {
+          "url": "https://www.canarias7.es/hemeroteca/agueda_montelongo_queda_absuelta_en_el_caso_patronato-EACSN400242",
+          "quote": "El Tribunal Superior de Justicia de Canarias ha absuelto a la diputada del PP Águeda Montelongo en el \"caso Patronato\""
+        },
+        {
+          "url": "https://eldiario.es/canariasahora/topsecret/Agueda_6_561053920.html",
+          "quote": "El TSJ de Canarias la absolvía por sorpresa el pasado mes de diciembre de 2015, en plena campaña electoral"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 308,
+          "status": "absuelto"
+        }
+      ]
     }
   ]
 }

@@ -4,8 +4,43 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2016",
-      "verified": false,
+      "date": "2013-10-11",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/politica/ruz-rajoy-toledo-pp-cospedal_1_5836132.html",
+          "quote": "Imputa al gerente del partido en Castilla-La Mancha cuya firma aparece en un recibí de 200.000 euros"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/ruz-rajoy-toledo-pp-cospedal_1_5836132.html",
+          "quote": "Luis del Rivero, expresidente de Sacyr; al actual presidente de la compañía, Manuel Manrique; y al gerente del PP en Castilla-La Mancha, José Ángel Cañas."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 427,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2016-11-14",
+      "court": "juzgado-de-primera-instancia-e-instruccion-n-3-de-toledo",
+      "sources": [
+        {
+          "url": "https://www.elindependiente.com/politica/2016/11/14/citan-declarar-al-ex-alcalde-toledo-una-supuesta-mordida-del-caso-barcenas/amp/",
+          "quote": "ha citado a declarar en calidad de investigado al ex alcalde popular de la capital regional José Manuel Molina y a su antiguo equipo de Gobierno por la posible comisión de un presunto delito de prevar"
+        },
+        {
+          "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/un-juez-de-toledo-cita-a-la-excupula-municipal-del-pp-por-el-contrato-vinculado-con-una-donacion-a-cospedal-2016-11-15/",
+          "quote": "el juez cita a Molina; al exconcejal de Hacienda y antiguo tesorero regional del PP Lamberto García Pineda y el que fuera edil Fernando Sanz Domínguez para el próximo 22 de febrero"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 425,
@@ -22,22 +57,20 @@
       ]
     },
     {
-      "type": "imputacion",
-      "date": "2017",
-      "verified": false,
-      "effects": [
-        {
-          "person": 427,
-          "charges": [
-            "cohecho"
-          ]
-        }
-      ]
-    },
-    {
       "type": "sobreseimiento",
+      "date": "2017-06-07",
       "court": "juzgado-de-primera-instancia-e-instruccion-n-3-de-toledo",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.elindependiente.com/?p=150934",
+          "quote": "ha archivado el caso sobre la supuesta adjudicación irregular de un contrato de recogida de basuras del ayuntamiento de Toledo"
+        },
+        {
+          "url": "https://www.elindependiente.com/?p=150934",
+          "quote": "En cuanto a la comisión de un delito de cohecho por parte de Ángel Cañas, también se acuerda el sobreseimiento, por entender que no se ha acreditado entrega alguna de dinero"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 425

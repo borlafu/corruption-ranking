@@ -4,12 +4,22 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2024",
-      "court": "audiencia-nacional",
-      "verified": false,
+      "date": "2025-07-24",
+      "court": "juzgado-de-instruccion-n-9-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.elindependiente.com/espana/2025/07/31/el-juez-que-investigo-al-pequeno-nicolas-imputa-a-leire-diez-por-sus-audios-contra-la-uco/amp/",
+          "quote": "liderará ahora estas diligencias por tráfico de influencias y cohecho."
+        },
+        {
+          "url": "https://www.elindependiente.com/espana/2025/07/31/el-juez-que-investigo-al-pequeno-nicolas-imputa-a-leire-diez-por-sus-audios-contra-la-uco/amp/",
+          "quote": "fechado el pasado 24 de julio y al que ha tenido acceso El Independiente , el magistrado abre una causa a raíz de la denuncia de la asociación Hazte Oír"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 6,
+          "person": 8,
           "charges": [
             "organización criminal",
             "cohecho",
@@ -26,42 +36,16 @@
     },
     {
       "type": "imputacion",
-      "date": "2025",
-      "court": "audiencia-nacional",
-      "verified": false,
+      "date": "2025-10-10",
+      "court": "juzgado-de-instruccion-n-9-de-madrid",
+      "sources": [
+        {
+          "url": "https://es.ara.cat/politica/lio-guerra-cloacas-juez-investiga-leire-diez-perez-dolset-presunto-cohecho_1_5524678.amp.html",
+          "quote": "un juez investiga a Leire Díez y Pérez Dolset por presunto cohecho"
+        }
+      ],
+      "verified": true,
       "effects": [
-        {
-          "person": 8,
-          "charges": [
-            "organización criminal",
-            "cohecho",
-            "revelación de secretos",
-            "falso testimonio",
-            "acusación falsa",
-            "falsedad documental",
-            "prevaricación",
-            "tráfico de influencias",
-            "delito contra las instituciones del Estado"
-          ]
-        },
-        {
-          "person": 11,
-          "charges": [
-            "malversación",
-            "tráfico de influencias",
-            "organización criminal",
-            "prevaricación"
-          ]
-        },
-        {
-          "person": 29,
-          "charges": [
-            "malversación",
-            "tráfico de influencias",
-            "organización criminal",
-            "prevaricación"
-          ]
-        },
         {
           "person": 36,
           "charges": [
@@ -80,12 +64,69 @@
     },
     {
       "type": "imputacion",
-      "date": "2026",
+      "date": "2025-12-13",
       "court": "audiencia-nacional",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.elespanol.com/espana/tribunales/20251213/audiencia-nacional-deja-libertad-fontanera-leire-antxon-alonso-expresidente-sepi/1003744053793_0.html",
+          "quote": "este sábado han pasado a disposición judicial, investigados por, supuestamente, formar parte de una trama corrupta"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/uco-detuvo-tercera-persona-investigacion-leire-diez-expresidente-sepi_1_12836280.html",
+          "quote": "A Díez y Fernández se les atribuyen delitos de fraude, falsedad documental, malversación, tráfico de influencias y prevaricación."
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 20,
+          "person": 8,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 11,
+          "charges": [
+            "malversación",
+            "tráfico de influencias",
+            "organización criminal",
+            "prevaricación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 29,
+          "charges": [
+            "malversación",
+            "tráfico de influencias",
+            "organización criminal",
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026-05-27",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/politica/uco-persona-sede-psoe-ferraz-investigacion-audiencia-nacional_1_13252759.html",
+          "quote": "La Audiencia Nacional imputa a Cerdán, Zarrías y la gerente del PSOE en una nueva derivada del caso contra Leire Díez"
+        },
+        {
+          "url": "https://www.vozpopuli.com/tribunales/la-audiencia-imputa-a-la-gerente-del-psoe-cerdan-y-zarrias-por-la-trama-de-financiacion-de-las-cloacas-del-partido.html",
+          "quote": "El titular del Juzgado Central de Instrucción número 5 de la Audiencia Nacional, Santiago Pedraz, ha ordenado a la Unidad Central Operativa (UCO) de la Guardia Civil acudir a la sede del PSOE"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/uco-persona-sede-psoe-ferraz-investigacion-audiencia-nacional_1_13252759.html",
+          "quote": "Gaspar Zarrías y el abogado Ismael Oliver –que defendió a Koldo García– por delitos de organización criminal, varios delitos de cohecho, revelación de secretos"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 6,
           "charges": [
             "organización criminal",
             "cohecho",
@@ -99,35 +140,17 @@
           ]
         },
         {
-          "person": 21,
+          "person": 20,
           "charges": [
-            "falsedad documental"
-          ]
-        },
-        {
-          "person": 22,
-          "charges": [
+            "organización criminal",
+            "cohecho",
+            "revelación de secretos",
+            "falso testimonio",
+            "acusación falsa",
+            "falsedad documental",
             "prevaricación",
-            "obstrucción a la justicia"
-          ]
-        },
-        {
-          "person": 23,
-          "charges": [
-            "prevaricación",
-            "obstrucción a la justicia"
-          ]
-        },
-        {
-          "person": 24,
-          "charges": [
-            "falsedad documental"
-          ]
-        },
-        {
-          "person": 33,
-          "charges": [
-            "organización criminal"
+            "tráfico de influencias",
+            "delito contra las instituciones del Estado"
           ]
         },
         {
@@ -145,6 +168,26 @@
           ]
         },
         {
+          "person": 21,
+          "charges": [
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026-05-27",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/politica/uco-persona-sede-psoe-ferraz-investigacion-audiencia-nacional_1_13252759.html",
+          "quote": "al abogado Jacobo Teijelo, encargado de la defensa de Santos Cerdán y al guardia civil Juan Sánchez Yepes por delitos de revelación de secretos, cohecho y contra las instituciones del estado"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
           "person": 35,
           "charges": [
             "revelación de secretos",
@@ -159,7 +202,25 @@
             "cohecho",
             "delito contra las instituciones del Estado"
           ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026-06-29",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
+        {
+          "url": "https://orain.eus/es/politica/2026/06/29/caso-leire-imputados-la-presidenta-la-sepi-el-expresidente-el-director-tubos-reunidos/",
+          "quote": "En una providencia fechada este lunes, Pedraz indica que, tras analizar un escrito de la Fiscalía Anticorrupción, procede a investigar \"indicios de criminalidad\"."
         },
+        {
+          "url": "https://orain.eus/es/politica/2026/06/29/caso-leire-imputados-la-presidenta-la-sepi-el-expresidente-el-director-tubos-reunidos/",
+          "quote": "Lista de los 25 imputados Belén Gualda, presidenta de la SEPI. Francisco Irazusta, expresidente de Tubos Reunidos."
+        }
+      ],
+      "verified": true,
+      "effects": [
         {
           "person": 162,
           "charges": [
@@ -383,6 +444,78 @@
             "prevaricación",
             "malversación",
             "organización criminal"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026-07-02",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
+        {
+          "url": "https://www.estrelladigital.es/articulo/tribunales/que-delitos-imputa-pedraz-mercedes-gonzalez-dao-guardia-civil-uco-caso-leire/20260702132039448229.html",
+          "quote": "ha citado como investigados a la directora general de la Guardia Civil, Mercedes González , y al Director Adjunto Operativo (DAO) del Cuerpo, el teniente general Manuel Llamas"
+        },
+        {
+          "url": "https://www.estrelladigital.es/articulo/tribunales/que-delitos-imputa-pedraz-mercedes-gonzalez-dao-guardia-civil-uco-caso-leire/20260702132039448229.html",
+          "quote": "sitúa el foco en dos posibles delitos: prevaricación administrativa continuada y delito contra la Administración de Justicia"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 22,
+          "charges": [
+            "prevaricación",
+            "obstrucción a la justicia"
+          ]
+        },
+        {
+          "person": 23,
+          "charges": [
+            "prevaricación",
+            "obstrucción a la justicia"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026-07-10",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
+        {
+          "url": "https://www.elindependiente.com/espana/2026/07/10/pedraz-imputa-al-exjefe-de-gabinete-de-sanchez-juanma-serrano-en-el-caso-leire/",
+          "quote": "El juez Santiago Pedraz ha acordado este viernes imputar en el 'caso Leire' al exjefe de Gabinete de Pedro Sánchez en el PSOE, Juanma Serrano"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 33,
+          "charges": [
+            "organización criminal"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026-10-06",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
+        {
+          "url": "https://www.infobae.com/espana/2026/10/06/el-juez-del-caso-leire-cita-como-investigado-a-un-exviceministro-chavista-por-falsificar-los-documentos-para-obtener-la-nacionalidad-a-traves-de-la-ley-de-nietos/",
+          "quote": "El juez del ‘caso Leire’ cita como investigado a un exviceministro chavista por falsificar los documentos para obtener la nacionalidad a través de la ‘ley de nietos’"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 24,
+          "charges": [
+            "falsedad documental"
           ]
         }
       ]

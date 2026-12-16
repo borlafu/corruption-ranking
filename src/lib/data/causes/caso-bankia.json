@@ -4,11 +4,22 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2012",
-      "verified": false,
+      "date": "2012-07-04",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.publico.es/economia/cronologia-proceso-judicial-salida-bolsa-bankia.html",
+          "quote": "04/07/2012. La Audiencia Nacional cita a declarar como imputados a Rodrigo Rato, al expresidente de Bancaja, José Luis Olivas, al exministro Ángel Acebes y a una treintena de exconsejeros del BFA"
+        },
+        {
+          "url": "https://www.publico.es/actualidad/33-imputados-caso-bankia.html",
+          "quote": "Esta es la lista de los citados por Andreu en su auto y una breve reseña de su trayectoria profesional"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 203,
+          "person": 78,
           "charges": [
             "estafa"
           ]
@@ -65,11 +76,22 @@
     },
     {
       "type": "imputacion",
-      "date": "2015",
-      "verified": false,
+      "date": "2013-06-05",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.publico.es/economia/cronologia-proceso-judicial-salida-bolsa-bankia.html",
+          "quote": "5/06/2013. El juez Andreu imputa a cuatro directivos y exdirectivos de la entidad"
+        },
+        {
+          "url": "https://www.publico.es/economia/cronologia-proceso-judicial-salida-bolsa-bankia.html",
+          "quote": "y el ex director general financiero y de riesgos de Bankia Ildefonso Sánchez Barcoj, imputado también en el \"caso Blesa\"."
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 78,
+          "person": 203,
           "charges": [
             "estafa"
           ]
@@ -78,8 +100,19 @@
     },
     {
       "type": "imputacion",
-      "date": "2017",
-      "verified": false,
+      "date": "2017-02-13",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-ordena-citar-como-investigados-a-los-responsables-del-Banco-de-Espana-y-de-la-CNMV-por-la-salida-a-bolsa-de-Bankia",
+          "quote": "ha ordenado que se cite a declarar como investigados a los responsables del Banco de España y la Comisión Nacional del Mercado de Valores"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-ordena-citar-como-investigados-a-los-responsables-del-Banco-de-Espana-y-de-la-CNMV-por-la-salida-a-bolsa-de-Bankia",
+          "quote": "la Sala acuerda que se cite también como investigados a los responsables del Banco de España Pedro Comín, Mariano Herrera García-Cantauri, Pedro González, Jerónimo Martínez Tello y Javier Arístegui"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 216,
@@ -108,21 +141,133 @@
       ]
     },
     {
-      "type": "sentencia",
-      "court": "audiencia-provincial-de-madrid",
-      "verified": false,
+      "type": "procesamiento",
+      "date": "2017-05-11",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/El-juez-concluye-la-instruccion-del--caso-Bankia--y-procede-contra-34-personas-fisicas-y-juridicas",
+          "quote": "para proceder contra 34 personas físicas y jurídicas como Bankia, Banco Financiero y de Ahorros, S.A. (BFA), el expresidente Rodrigo Rato, el exconsejero delegado, Francisco Verdú"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/El-juez-concluye-la-instruccion-del--caso-Bankia--y-procede-contra-34-personas-fisicas-y-juridicas",
+          "quote": "El magistrado Fernando Andreu les imputa delitos de falsedad contable y fraude de inversores"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 78,
-          "status": "absuelto"
+          "person": 78
+        },
+        {
+          "person": 204
+        },
+        {
+          "person": 206
+        },
+        {
+          "person": 209
+        },
+        {
+          "person": 210
+        },
+        {
+          "person": 211
+        },
+        {
+          "person": 213
+        },
+        {
+          "person": 214
+        },
+        {
+          "person": 215
+        },
+        {
+          "person": 203
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "date": "2017-05-11",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/El-juez-concluye-la-instruccion-del--caso-Bankia--y-procede-contra-34-personas-fisicas-y-juridicas",
+          "quote": "Quedan fuera de la causa, entre otros, el exgobernador del Banco de España Miguel Ángel Fernández Ordóñez y el exvicepresidente Javier Aríztegui."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 216
+        },
+        {
+          "person": 217
+        },
+        {
+          "person": 218
+        },
+        {
+          "person": 355
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2017-09-15",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/economia/audiencia-nacional-bankia-espana-cnmv_1_3195632.amp.html",
+          "quote": "ratificado este viernes la decisión del juez instructor, Fernando Andreu, y ha rechazado el recurso de las acusaciones para que sean juzgados Fernández Ordoñez, Fernando Restoy"
+        },
+        {
+          "url": "https://www.eldiario.es/economia/audiencia-nacional-bankia-espana-cnmv_1_3195632.amp.html",
+          "quote": "La Audiencia Nacional ha decidido que Miguel Ángel Fernández Ordoñez y el resto de la cúpula del Banco de España que llegaron a estar imputados en el caso Bankia no respondan"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 216,
+          "status": "sobreseido"
+        },
+        {
+          "person": 217,
+          "status": "sobreseido"
+        },
+        {
+          "person": 218,
+          "status": "sobreseido"
+        },
+        {
+          "person": 355,
+          "status": "sobreseido"
         }
       ]
     },
     {
       "type": "sentencia",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "date": "2020-09-29",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-34-acusados-en-el-juicio-por-la-salida-a-Bolsa-de-Bankia",
+          "quote": "La Sala de lo Penal de la Audiencia Nacional ha acordado absolver a los 34 acusados en el juicio por la salida a Bolsa de Bankia"
+        },
+        {
+          "url": "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia",
+          "quote": "También figuran José María de la Riva; Estanislao Rodríguez-Ponga, Ricardo Romero de Tejada; Juan Manuel Suárez; Arturo Fernández; Javier López-Madrid; José Antonio Moral Santín;"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 78,
+          "status": "absuelto"
+        },
         {
           "person": 203,
           "status": "absuelto"
@@ -162,21 +307,60 @@
       ]
     },
     {
-      "type": "sobreseimiento",
-      "court": "audiencia-nacional",
-      "verified": false,
+      "type": "recurso",
+      "date": "2022-10-24",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.noticiasdenavarra.com/sociedad/2022/10/28/supremo-confirma-absolucion-34-acusados-6169521.html",
+          "quote": "El Tribunal Supremo ha ratificado la absolución de los 34 acusados en el juicio por la salida a Bolsa de Bankia, entre ellos el expresidente de la entidad y ex director gerente del FMI Rodrigo Rato"
+        },
+        {
+          "url": "https://www.elindependiente.com/espana/2022/10/28/el-supremo-ratifica-la-absolucion-de-rato-y-el-resto-de-los-acusados-por-la-salida-a-bolsa-de-bankia/amp/",
+          "quote": "la absolución de los 34 acusados -incluidos José Luis Olivas, José Manuel Fernández Norniella, Ildefonso Sánchez Barcoj y Francisco Celma- ha pasado a ser firme"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 216
+          "person": 78,
+          "status": "absuelto"
         },
         {
-          "person": 217
+          "person": 203,
+          "status": "absuelto"
         },
         {
-          "person": 218
+          "person": 204,
+          "status": "absuelto"
         },
         {
-          "person": 355
+          "person": 206,
+          "status": "absuelto"
+        },
+        {
+          "person": 209,
+          "status": "absuelto"
+        },
+        {
+          "person": 210,
+          "status": "absuelto"
+        },
+        {
+          "person": 211,
+          "status": "absuelto"
+        },
+        {
+          "person": 213,
+          "status": "absuelto"
+        },
+        {
+          "person": 214,
+          "status": "absuelto"
+        },
+        {
+          "person": 215,
+          "status": "absuelto"
         }
       ]
     }

@@ -4,6 +4,38 @@
   "acts": [
     {
       "type": "imputacion",
+      "verified": false,
+      "effects": [
+        {
+          "person": 268,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2011-04",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/andalucia/justicia-termina-sentencia-mercasevilla-alaya_1_6068335.amp.html",
+          "quote": "Alaya, que conocía Zoido de cuando este era decano, imputó a Torrijos en abril de 2011"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 396,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
       "date": "2012",
       "verified": false,
       "effects": [
@@ -23,43 +55,21 @@
       ]
     },
     {
-      "type": "imputacion",
-      "date": "2014",
-      "verified": false,
-      "effects": [
+      "type": "sentencia",
+      "date": "2012-11-06",
+      "court": "audiencia-provincial-de-sevilla",
+      "piece": "cohecho",
+      "sources": [
         {
-          "person": 268,
-          "charges": [
-            "cohecho"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "imputacion",
-      "date": "2017",
-      "verified": false,
-      "effects": [
-        {
-          "person": 396,
-          "charges": [
-            "prevaricación",
-            "malversación"
-          ]
+          "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1106127",
+          "quote": "La Audiencia Provincial de Sevilla ha condenado al pago de una multa de 600.000 euros, que en caso de impago sería sustituida por un año de cárcel, y 21 meses de inhabilitación para empleo o cargo púb"
         },
         {
-          "person": 399,
-          "charges": [
-            "prevaricación"
-          ]
+          "url": "https://www.libertaddigital.com/espana/2012-11-07/condenado-un-alto-cargo-de-la-junta-por-corrupcion-1276473596/",
+          "quote": "Multa de 600.000 euros, que en caso de impago sería sustituida por un año de cárcel, y 21 meses de inhabilitación para empleo o cargo público."
         }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2014-06-03",
-      "court": "tribunal-supremo",
-      "verified": false,
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 397,
@@ -71,7 +81,7 @@
             "disqualificationMonths": 21,
             "fineEur": 600000
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 398,
@@ -83,15 +93,79 @@
             "disqualificationMonths": 21,
             "fineEur": 600000
           },
-          "firm": true
+          "firm": false
+        },
+        {
+          "person": 268,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "disqualificationMonths": 21,
+            "fineEur": 600000
+          },
+          "firm": false
         }
       ]
     },
     {
-      "type": "sentencia",
-      "court": "audiencia-provincial-de-sevilla",
-      "verified": false,
+      "type": "recurso",
+      "date": "2013-06-13",
+      "court": "tribunal-superior-de-justicia-de-andalucia",
+      "piece": "cohecho",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/andalucia/hermanos-banez-declaran-imputados-mercasevilla_1_5709821.html",
+          "quote": "El TSJA confirmaba este jueves la condena por cohecho a un exdelegado de Empleo de la Junta y a los exdirigentes de Mercasevilla Fernando Mellet y Daniel Ponce"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 397,
+          "status": "condenado",
+          "firm": false
+        },
+        {
+          "person": 398,
+          "status": "condenado",
+          "firm": false
+        },
+        {
+          "person": 268,
+          "status": "condenado",
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2014-06-03",
+      "court": "tribunal-supremo",
+      "piece": "cohecho",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-anula-la-condena-a-Antonio-Rivas-por-el-caso-Mercasevilla",
+          "quote": "Las condenas ratificadas a estos dos últimos son de multa de 600.000 euros y suspensión de cargo público durante 21 meses."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-anula-la-condena-a-Antonio-Rivas-por-el-caso-Mercasevilla",
+          "quote": "El Tribunal Supremo ha anulado la condena por cohecho al delegado provincial en Sevilla de la Consejería de Empleo de la Junta de Andalucía Antonio Rivas Sanchez"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 397,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 398,
+          "status": "condenado",
+          "firm": true
+        },
         {
           "person": 268,
           "status": "absuelto"
@@ -99,24 +173,100 @@
       ]
     },
     {
-      "type": "sentencia",
-      "court": "audiencia-nacional",
+      "type": "imputacion",
+      "date": "2017",
       "verified": false,
       "effects": [
         {
+          "person": 399,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2017-06-21",
+      "court": "juzgado-de-lo-penal-n-13-de-sevilla",
+      "piece": "venta de suelos",
+      "sources": [
+        {
+          "url": "https://www.elespanol.com/espana/20170621/225477684_0.html",
+          "quote": "El Juzgado de lo Penal número 13 de Sevilla ha absuelto a los 10 acusados por el caso Mercasevilla"
+        },
+        {
+          "url": "https://www.elespanol.com/espana/20170621/225477684_0.html",
+          "quote": "la magistrada ha absuelto al ex director general de Mercasevilla Fernando Mellet; al ex director de área de vía pública del Ayuntamiento hispalense Domingo Enrique Castaño; al exconcejal socialista Go"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
           "person": 396,
+          "status": "absuelto"
+        },
+        {
+          "person": 397,
+          "status": "absuelto"
+        },
+        {
+          "person": 399,
           "status": "absuelto"
         }
       ]
     },
     {
       "type": "sentencia",
-      "court": "juzgado-de-lo-penal-n-13-de-sevilla",
-      "verified": false,
+      "date": "2019-03-25",
+      "court": "audiencia-provincial-de-sevilla",
+      "piece": "gestión",
+      "sources": [
+        {
+          "url": "https://www.lawandtrends.com/noticias/malversacion-de-fondos-publicos/la-audiencia-de-sevilla-condena-a-dos-anos-de-carcel-al-exdirector-general-de-mercasevilla-1.html",
+          "quote": "La Sección Cuarta de la Audiencia Provincial de Sevilla ha condenado a 2 años de cárcel al exdirector general de Mercasevilla Fernando M. por un delito de malversación de caudales públicos"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 399,
-          "status": "absuelto"
+          "person": 397,
+          "status": "condenado",
+          "charges": [
+            "malversación"
+          ],
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 24,
+            "disqualificationMonths": 72
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2021-09-17",
+      "court": "tribunal-supremo",
+      "piece": "gestión",
+      "sources": [
+        {
+          "url": "https://www.esdiario.com/andalucia/210917/76853/trapicheos-psoe-andaluz-carcel-exdirector-mercasevilla.html",
+          "quote": "el Tribunal Supremo ha desestimado el recurso de casación presentado por Mellet contra la sentencia que le condenó a dos años de prisión"
+        },
+        {
+          "url": "https://okdiario.com/andalucia/mas-corrupcion-socialista-andalucia-ex-director-mercasevilla-condenado-prision-malversacion-7806027",
+          "quote": "El Tribunal Supremo (TS) ha ratificado la condena de la Audiencia de Sevilla a dos años de prisión y seis de inhabilitación para el exdirector general de Mercasevilla"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 397,
+          "status": "condenado",
+          "firm": true
         }
       ]
     }

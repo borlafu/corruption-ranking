@@ -4,8 +4,23 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2017",
-      "verified": false,
+      "date": "2017-10-17",
+      "court": "juzgado-de-instruccion-n-9-de-palma",
+      "sources": [
+        {
+          "url": "https://www.menorca.info/balears/noticias/2017/10/17/1553664/juez-admite-tramite-querella-anticorrupcion-por-contratos-mes-garau.html",
+          "quote": "El juez de instrucción 9 de Palma, Enrique Morell, ha admitido a trámite la querella interpuesta por la Fiscalía Anticorrupción sobre los contratos de distintos departamentos"
+        },
+        {
+          "url": "https://www.menorca.info/balears/noticias/2017/10/17/1553664/juez-admite-tramite-querella-anticorrupcion-por-contratos-mes-garau.html",
+          "quote": "La querella es contra Garau y también contra el exconsellera de Cultura, Ruth Mateu"
+        },
+        {
+          "url": "https://www.menorca.info/balears/noticias/2017/10/17/1553664/juez-admite-tramite-querella-anticorrupcion-por-contratos-mes-garau.html",
+          "quote": "Además, se dirige contra el ex director general de Cultura, Jaume Gomila"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 296,
@@ -13,14 +28,7 @@
             "prevaricación",
             "tráfico de influencias"
           ]
-        }
-      ]
-    },
-    {
-      "type": "imputacion",
-      "date": "2020",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 297,
           "charges": [
@@ -31,8 +39,63 @@
     },
     {
       "type": "sobreseimiento",
+      "date": "2019-03",
+      "court": "juzgado-de-instruccion-n-9-de-palma",
+      "sources": [
+        {
+          "url": "https://www.menorca.info/balears/noticias/2020/10/07/1635576/archivado-caso-contratos-1.html",
+          "quote": "el juzgado de instrucción 9 de Palma ya investigó, a instancias de la Fiscalía, a las mismas personas por hechos similares y llegó a idéntica conclusión en marzo de 2019"
+        },
+        {
+          "url": "https://www.menorca.info/balears/noticias/2019/03/05/1590040/estudia-recurrir-archivo-del-caso-contratos-mes.html",
+          "quote": "El magistrado del Juzgado de Instrucción número 9 ha decretado el archivo provisional del llamado 'caso contratos'"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 296
+        },
+        {
+          "person": 297
+        }
+      ]
+    },
+    {
+      "type": "reapertura",
+      "date": "2020-01",
       "court": "juzgado-de-instruccion-n-12-de-palma",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.menorca.info/balears/noticias/2020/10/07/1635576/archivado-caso-contratos-1.html",
+          "quote": "El pasado enero, la magistrada admitió a trámite la querella del PP por prevaricación, tráfico de influencia"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 296
+        },
+        {
+          "person": 297
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "date": "2020-10-07",
+      "court": "juzgado-de-instruccion-n-12-de-palma",
+      "sources": [
+        {
+          "url": "https://www.menorca.info/balears/noticias/2020/10/07/1635576/archivado-caso-contratos-1.html",
+          "quote": "La magistrada ha dictado un auto en el que considera que no hay ninguna prueba de que la exconsellera de Cultura Ruth Mateu"
+        },
+        {
+          "url": "https://www.menorca.info/balears/noticias/2020/10/07/1635576/archivado-caso-contratos-1.html",
+          "quote": "el ex director general de Cultura Jaume Gomila y el expresidente del Consell de Formentera Jaume Ferrer cometieran ningún delito"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 296

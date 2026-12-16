@@ -4,9 +4,19 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2026",
+      "date": "2026-01-14",
       "court": "juzgado-de-instruccion-n-3-de-palma",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.elindependiente.com/espana/2026/01/14/imputado-por-prevaricacion-el-jefe-de-gabinete-de-prohens-por-la-contratacion-del-chofer-de-la-presidenta-balear/",
+          "quote": "El juzgado de instrucción número 3 de Palma ha citado a declarar el 24 de marzo como imputado por presunto delito de prevaricación a Alejandro Jurado"
+        },
+        {
+          "url": "https://www.eldiario.es/illes-balears/politica/numero-presidencia-balear-pp-niega-jueza-amano-colocar-familiar-chofer-oficial_1_13250104.html",
+          "quote": "declarar como investigado por el presunto trato de favor a un familiar suyo"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 295,

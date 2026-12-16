@@ -3,9 +3,28 @@
   "name": "Caso Emvicesa",
   "acts": [
     {
-      "type": "imputacion",
-      "date": "2018",
-      "verified": false,
+      "type": "procesamiento",
+      "date": "2018-11-19",
+      "court": "juzgado-de-primera-instancia-e-instruccion-n-1-de-ceuta",
+      "sources": [
+        {
+          "url": "https://elfarodeceuta.es/detalles-auto-caso-emvicesa/",
+          "quote": "Se le imputan presuntos delitos continuados de malversación, falsedad documental, cohecho, blanqueo de capitales y tráfico de influencias; y prevaricación."
+        },
+        {
+          "url": "https://elfarodeceuta.es/detalles-auto-caso-emvicesa/",
+          "quote": "A la exconsejera de Fomento, continuados de prevaricación administrativa, falsedad documental y malversación de caudal público."
+        },
+        {
+          "url": "https://elfarodeceuta.es/detalles-auto-caso-emvicesa/",
+          "quote": "A Mohamed y Ali no de falsedad pero sí de tráfico de influencias"
+        },
+        {
+          "url": "https://elfarodeceuta.es/juez-ceuta-caso-emvicesa-viviendas-proteccion/amp/",
+          "quote": "En un auto fechado este lunes, la magistrada acuerda continuar el procedimiento contra estas 60 personas"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 441,
@@ -23,21 +42,24 @@
           "person": 442,
           "charges": [
             "prevaricación",
-            "falsedad documental"
+            "falsedad documental",
+            "malversación"
           ]
         },
         {
           "person": 443,
           "charges": [
             "prevaricación",
-            "falsedad documental"
+            "falsedad documental",
+            "tráfico de influencias"
           ]
         },
         {
           "person": 444,
           "charges": [
             "prevaricación",
-            "falsedad documental"
+            "falsedad documental",
+            "tráfico de influencias"
           ]
         }
       ]
@@ -46,7 +68,29 @@
       "type": "sentencia",
       "date": "2024-12-11",
       "court": "audiencia-provincial-de-cadiz-seccion-vi-ceuta",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.rtvce.es/articulo/sucesos/anos-prision-antonio-lopez-caso-emvicesa/20241211141403082949.html",
+          "quote": "ha condenado a Antonio López como autor de un delito consumado y continuado de cohecho con la atenuante simple de dilaciones indebidas a las penas de 5 años de prisión"
+        },
+        {
+          "url": "https://www.rtvce.es/articulo/sucesos/anos-prision-antonio-lopez-caso-emvicesa/20241211141403082949.html",
+          "quote": "multa de 20 meses a razón de 50 euros de cuota diaria"
+        },
+        {
+          "url": "https://okdiario.com/andalucia/cinco-anos-carcel-ex-viceconsejero-ceuta-lista-amanada-antes-del-sorteo-317-vpo-13969922",
+          "quote": "El ex diputado autonómico del PP también deberá pagar una multa de 30.000 euros"
+        },
+        {
+          "url": "https://elfarodeceuta.es/sentencia-gana-folios-proces-sacude-politica-vivienda-caso-emvicesa",
+          "quote": "También absolución para los expolíticos Susana Román, Rabea Mohamed y Mohamed Alí"
+        },
+        {
+          "url": "https://www.rtvce.es/articulo/sucesos/anos-prision-antonio-lopez-caso-emvicesa/20241211141403082949.html",
+          "quote": "También le ha condenado por un delito intentado de prevaricación con la atenuante simple de dilaciones indebidas a la pena de 5 años y 3 meses de inhabilitación especial"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 441,
@@ -56,17 +100,12 @@
             "prevaricación"
           ],
           "penalty": {
-            "prisonMonths": 60
+            "prisonMonths": 60,
+            "disqualificationMonths": 183,
+            "fineEur": 30000
           },
           "firm": false
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "court": "audiencia-provincial-de-cadiz-seccion-vi-ceuta",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 442,
           "status": "absuelto"
