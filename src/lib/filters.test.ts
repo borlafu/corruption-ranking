@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { deriveView } from "@/lib/schema";
-import { applyPatch, describeCause, filterCases, findCause, parseFilters, slug, toSearch } from "@/lib/filters";
+import { applyPatch, describeCause, filterCases, findCause, hasFilters, parseFilters, slug, toSearch } from "@/lib/filters";
 import { suspects } from "@/lib/records";
 
 const cases = deriveView(suspects);
@@ -133,4 +133,13 @@ test("names a court only when it comes from a member with that single cause", ()
   const text = describeCause(cause);
 
   for (const court of courtsOf(false)) if (!singleCourts.has(court)) assert.ok(!text.includes(court), court);
+});
+
+test("pena=cumplir is a view option: kept in the URL, toggled by a patch, never a filter", () => {
+  assert.deepEqual(parseFilters("?pena=cumplir"), { pena: "cumplir" });
+  assert.deepEqual(parseFilters("?pena=otra"), {});
+  assert.equal(toSearch({ estado: ["condenado"], pena: "cumplir" }), "?estado=condenado&pena=cumplir");
+  assert.deepEqual(applyPatch({ pena: "cumplir", q: "x" }, { pena: undefined }), { q: "x" });
+  assert.equal(hasFilters({ pena: "cumplir" }), false);
+  assert.equal(filterCases(cases, { pena: "cumplir" }).length, cases.length);
 });

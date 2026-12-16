@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { badgeVariants } from "@/components/ui/badge";
 import { StatusCounts } from "@/components/case-banner";
-import { STATUS_SEVERITY, formatPenalty, type Cause, type CaseStatus, type SuspectView } from "@/lib/schema";
+import { PenaltyInfo } from "@/components/info-popover";
+import { STATUS_SEVERITY, formatPenalty, formatToServe, type Cause, type CaseStatus, type SuspectView } from "@/lib/schema";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { clemencyLabel, formatDate, partyLabel, statusConfig } from "@/lib/status-ui";
 import { causePath, partyPath, suspectPath } from "@/lib/suspects";
@@ -125,9 +126,12 @@ function CauseRecord({ cause, summary }: { cause: Cause; summary?: string }) {
       </p>
       {cause.sentence && (
         <p>
-          <span className="text-muted-foreground">Pena: </span>
+          <span className="text-muted-foreground">Pena impuesta: </span>
           {formatPenalty(cause.sentence)} · {formatDate(cause.sentence.date)}
           {cause.clemency?.map((cl) => ` · ${clemencyLabel(cl)}`)}
+          <span className="text-muted-foreground"> · A cumplir: </span>
+          {formatToServe(cause)}
+          <PenaltyInfo />
         </p>
       )}
       {summary && <p className="text-muted-foreground leading-relaxed">{summary}</p>}

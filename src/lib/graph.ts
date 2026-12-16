@@ -6,6 +6,7 @@ import {
   PARTIES,
   STATUSES,
   SentenceSchema,
+  servable,
   type CaseStatus,
   type Cause,
   type ChangelogEntry,
@@ -71,7 +72,12 @@ export const EffectSchema = z.strictObject({
   /** Crimes this act charges the person with. A cause's charges are the union over its acts. */
   charges: z.array(z.enum(CRIMES)).min(1).optional(),
   convictions: z.array(z.enum(CRIMES)).min(1).optional(),
-  penalty: SentenceSchema.omit({ date: true, firm: true, parts: true }).optional(),
+  penalty: SentenceSchema.omit({ date: true, firm: true, parts: true, toServe: true }).strict().optional(),
+  /**
+   * The most prison a court set for this person across the cause's sentences (acumulación). The latest stands.
+   * ponytail: it also covers a sentence added after it; a court that excludes one needs a cap per piece.
+   */
+  prisonCapMonths: z.number().int().positive().optional(),
   /**
    * Only on a sentencia or recurso. false or absent beside a penalty = appeal pending; a later
    * recurso may state it alone. A firmeza act implies true.
@@ -269,6 +275,7 @@ function linkOf(cause: CauseFile, person: number, courtName: Map<string, string>
   const charges: Crime[] = [];
   const clemency: Clemency[] = [];
   const sourceUrls: string[] = [];
+  let prisonCapMonths: number | undefined;
 
   for (const act of cause.acts) {
     const effect = act.effects.find((e) => e.person === person);
@@ -286,6 +293,7 @@ function linkOf(cause: CauseFile, person: number, courtName: Map<string, string>
         : kept.sentence;
     pieces.set(act.piece ?? "", { status: pieceStatus, convictions: effect.convictions ?? kept.convictions, sentence });
     charges.push(...(effect.charges ?? []));
+    prisonCapMonths = effect.prisonCapMonths ?? prisonCapMonths;
     court = (act.court && courtName.get(act.court)) ?? court;
     firstDate ??= act.date;
     sourceUrls.push(...act.sources.map((s) => s.url));
@@ -296,7 +304,10 @@ function linkOf(cause: CauseFile, person: number, courtName: Map<string, string>
   const convictedIn = [...pieces.values()].filter((p) => p.status === "condenado");
   const convicted = convictedIn.length > 0;
   const convictions = unique(convictedIn.flatMap((p) => p.convictions ?? []));
-  const sentence = totalSentence(convictedIn.flatMap((p) => (p.sentence ? [p.sentence] : [])));
+  const sentences = convictedIn.flatMap((p) => (p.sentence ? [p.sentence] : []));
+  const total = totalSentence(sentences);
+  // A single uncapped sentence says itself what is left to serve; the site derives it (`toServe`).
+  const sentence = total && (total.parts || prisonCapMonths !== undefined) ? { ...total, toServe: servable(sentences, prisonCapMonths) } : total;
   return {
     cause: {
       name: cause.name,
