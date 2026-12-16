@@ -36,7 +36,7 @@ The stored model is a graph (`src/lib/graph.ts` holds its schema and JSDoc). The
   - An official charged with prevaricación or malversación for acts in office qualifies on that limb even when the core charges are outside `CRIMES` (Oltra); only the `CRIMES` charges are stored.
   - A private actor tried in the main piece of a venal cause is added even when acquitted (Cristina de Borbón, Nóos).
   - Grant recipients with no officeholder in the cause (UGT-A, FIE) are out.
-  - Deceased defendants are added with the last status a court reached and "fallecido" plus the year in `title` and `summary`. Extinction of liability by death before any ruling is `sobreseido`.
+  - Deceased defendants are added with the last status a court reached and "fallecido" plus the year in `title` and `summary`, and the date of death, as precise as the source gives it (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), in `death` on the person in `people.json`: the site then shows nothing left to serve of their sentences. Set `death` too when a person already listed dies. Extinction of liability by death before any ruling is `sobreseido`.
   - When only the publication date of a sentence is known, use it as the act's `date`. A conformidad is `firm: true`.
   - A consortium counts as a regional body when the regional government is a member.
   - A savings bank (caja) cause qualifies when a defendant is a public officeholder, a party official, or a board member appointed by a government or parliament (most caja boards were). Caja staff with no such post (a director general) stay out; municipal officeholders count only from a provincial capital. `party` still needs documented membership (Caja Navarra dietas: Sanz, Miranda and Maya, alcalde de Pamplona, in; Goñi staff out).

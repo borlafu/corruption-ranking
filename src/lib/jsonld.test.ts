@@ -116,3 +116,10 @@ test("a document embedded in a page cannot close its script element", () => {
   assert.equal(jsonLdScript(doc), '{"name":"\\u003c/script>\\u003cb>"}');
   assert.deepEqual(JSON.parse(jsonLdScript(doc)), doc);
 });
+
+test("a deceased person's node carries the date of death", () => {
+  const dead = suspects.find((s) => s.death);
+  if (!dead) throw new Error("no deceased person in the data");
+
+  assert.equal((suspectNode(dead) as { deathDate?: string }).deathDate, dead.death);
+});

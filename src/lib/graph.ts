@@ -55,7 +55,7 @@ export const EffectSchema = z.strictObject({
   /** Crimes this act charges the person with. A cause's charges are the union over its acts. */
   charges: z.array(z.enum(CRIMES)).min(1).optional(),
   convictions: z.array(z.enum(CRIMES)).min(1).optional(),
-  penalty: SentenceSchema.omit({ date: true, firm: true, parts: true, toServe: true }).strict().optional(),
+  penalty: SentenceSchema.omit({ date: true, firm: true, parts: true, deceased: true, toServe: true }).strict().optional(),
   /**
    * The most prison a court set for this person across the cause's sentences (acumulación). The latest stands.
    * ponytail: it also covers a sentence added after it; a court that excludes one needs a cap per piece.
@@ -136,6 +136,11 @@ export const PersonSchema = z.strictObject({
   summary: z.string().optional(),
   /** Sources not yet tied to one act. New facts cite theirs on the act instead. */
   sourceUrls: z.array(httpsUrl).optional(),
+  /**
+   * Date of death, as precise as the sources give it. Death ends criminal liability (art. 130.1.1 CP):
+   * the status each cause had stays, and nothing of its sentences is left to serve.
+   */
+  death: PartialDate.optional(),
 });
 
 export const CourtSchema = z.strictObject({ id: z.string().min(1), name: z.string().min(1) });
@@ -344,6 +349,7 @@ export function compile(g: Graph, changelog: ChangelogEntry[]): Suspect[] {
   const updated = lastChanged(changelog);
   return g.people.map((p) => {
     const links = p.causes.flatMap((id) => (causes.has(id) ? [linkOf(causes.get(id)!, p.id, courtName)] : []));
+    const deceased = (c: Cause): Cause => (p.death && c.sentence ? { ...c, sentence: { ...c.sentence, deceased: true } } : c);
     // The court of the first listed cause that has one.
     const court = links.find((l) => l.court)?.court;
     return {
@@ -352,13 +358,14 @@ export function compile(g: Graph, changelog: ChangelogEntry[]): Suspect[] {
       title: p.title,
       categories: p.categories,
       ...(p.party && { party: p.party.id }),
-      causes: links.map((l) => l.cause),
+      causes: links.map((l) => deceased(l.cause)),
       // The earliest stage across causes. A record no changelog entry names has no date and fails validation.
       startYear: Math.min(...links.map((l) => l.startYear)),
       lastUpdated: updated.get(p.id) ?? "",
       sourceUrls: unique([...(p.sourceUrls ?? []), ...links.flatMap((l) => l.sourceUrls)]),
       ...(court && { court }),
       ...(p.summary && { summary: p.summary }),
+      ...(p.death && { death: p.death }),
       acts: links.flatMap((l) => l.acts),
     };
   });

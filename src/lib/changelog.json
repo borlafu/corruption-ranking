@@ -2,7 +2,7 @@
   {
     "date": "2026-12-16",
     "prs": [],
-    "summary": "Revisión de hechos, lote 1: se contrastaron con fuentes 16 de las 73 causas que señala la auditoría de datos, las de avisos más graves (condenas sin firmeza desde hace años, resumen que contradice el estado). Sus actos dejan de ser los heredados del modelo anterior: cada uno lleva fecha, tribunal, fuente y cita textual comprobada. Un cambio de estado (tres procesados en Caso Umbra); 16 condenas pasan a constar como firmes; las causas con piezas juzgadas por separado muestran ahora la suma de sus condenas, no la última; se corrigen penas, delitos y tribunales en ERE, Púnica, Faffe, Over Marketing, Palma Arena, Voltor, Can Domenge y Cooperación. La auditoría baja de 151 a 124 registros señalados y de 73 a 67 causas; las restantes quedan para los lotes siguientes. Lote 2: otras 18 causas (procés, ILC, Pujol, ITV, David Sánchez, Koldo, Mediador, Lezo, Máster, Fondos reservados, Faisán, De Miguel, Pallerols, Emarsa, Telecentros, Perla Negra, Avales y Multimedia). Dos cambios de estado: Puigdemont, Comín y Puig constan como procesados (lo fueron en 2018) y un procesado más en Caso Mediador. Se corrigen tribunales y fechas de sentencias en Máster, Faisán, Fondos reservados e ILC, y se añaden los máximos de cumplimiento de Koldo y De Miguel. Lote 3: otras 20 causas (Gürtel, Papeles de Bárcenas, Kitchen, Dina, Palau de la Música, 3%, Taula, IVAM, Brugal, Nóos, Son Espases, Turisme Jove, Maquillaje, Scala, Bitel, Urralburu, Otano, Novo Carthago, Topillo y Desaladora de Escombreras). Dos cambios de estado: los seis acusados de Kitchen, condenados por la Audiencia Nacional el 15-dic-2026 (no firme), y dos procesados en Topillo. Gürtel pasa a contar todas sus piezas, con los máximos de cumplimiento de Bárcenas, Iglesias y Correa. Lote 4: las últimas 17 causas señaladas (Leire Díez, Bankia, Defex, Invercaria, Umax, Mercasevilla, cursos de formación, Cetursa, Emvicesa, Garañón, Garau, chófer de la presidenta, Patronato de Turismo de Fuerteventura, Mascarillas Canarias, Open de Tenis de Madrid, basuras de Toledo y Pokémon). Un cambio de estado: Montelongo, absuelta por el TSJC en dic-2015. Invercaria, Mercasevilla y Pokémon pasan a sumar sus piezas. La auditoría baja a 57 registros señalados en 38 causas. Total: 484 registros.",
+    "summary": "Revisión de hechos, lote 1: se contrastaron con fuentes 16 de las 73 causas que señala la auditoría de datos, las de avisos más graves (condenas sin firmeza desde hace años, resumen que contradice el estado). Sus actos dejan de ser los heredados del modelo anterior: cada uno lleva fecha, tribunal, fuente y cita textual comprobada. Un cambio de estado (tres procesados en Caso Umbra); 16 condenas pasan a constar como firmes; las causas con piezas juzgadas por separado muestran ahora la suma de sus condenas, no la última; se corrigen penas, delitos y tribunales en ERE, Púnica, Faffe, Over Marketing, Palma Arena, Voltor, Can Domenge y Cooperación. La auditoría baja de 151 a 124 registros señalados y de 73 a 67 causas; las restantes quedan para los lotes siguientes. Lote 2: otras 18 causas (procés, ILC, Pujol, ITV, David Sánchez, Koldo, Mediador, Lezo, Máster, Fondos reservados, Faisán, De Miguel, Pallerols, Emarsa, Telecentros, Perla Negra, Avales y Multimedia). Dos cambios de estado: Puigdemont, Comín y Puig constan como procesados (lo fueron en 2018) y un procesado más en Caso Mediador. Se corrigen tribunales y fechas de sentencias en Máster, Faisán, Fondos reservados e ILC, y se añaden los máximos de cumplimiento de Koldo y De Miguel. Lote 3: otras 20 causas (Gürtel, Papeles de Bárcenas, Kitchen, Dina, Palau de la Música, 3%, Taula, IVAM, Brugal, Nóos, Son Espases, Turisme Jove, Maquillaje, Scala, Bitel, Urralburu, Otano, Novo Carthago, Topillo y Desaladora de Escombreras). Dos cambios de estado: los seis acusados de Kitchen, condenados por la Audiencia Nacional el 15-dic-2026 (no firme), y dos procesados en Topillo. Gürtel pasa a contar todas sus piezas, con los máximos de cumplimiento de Bárcenas, Iglesias y Correa. Lote 4: las últimas 17 causas señaladas (Leire Díez, Bankia, Defex, Invercaria, Umax, Mercasevilla, cursos de formación, Cetursa, Emvicesa, Garañón, Garau, chófer de la presidenta, Patronato de Turismo de Fuerteventura, Mascarillas Canarias, Open de Tenis de Madrid, basuras de Toledo y Pokémon). Un cambio de estado: Montelongo, absuelta por el TSJC en dic-2015. Invercaria, Mercasevilla y Pokémon pasan a sumar sus piezas. Se registra la fecha de fallecimiento de siete personas, cuyas penas dejan de figurar como pendientes de cumplir. La auditoría baja a 56 registros señalados en 37 causas. Total: 484 registros.",
     "changes": [
       {
         "kind": "actualizado",
@@ -1574,6 +1574,20 @@
           "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/un-juez-de-toledo-cita-a-la-excupula-municipal-del-pp-por-el-contrato-vinculado-con-una-donacion-a-cospedal-2016-11-15/",
           "https://www.elindependiente.com/?p=150934"
         ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          202,
+          205,
+          213,
+          266,
+          267,
+          329,
+          377
+        ],
+        "description": "Fallecimiento como dato propio: Blesa (19-jul-2017), Espinar Gallego (3-sep-2026), Olivas (2025), Guerrero (11-oct-2020), Ojeda (dic-2021), Ferrusola (8-jul-2024) y Barberá (23-nov-2016). El estado de cada causa no cambia; sus penas dejan de figurar como pendientes de cumplir.",
+        "rationale": "Las fechas ya constaban en el resumen de cada registro, sin fuentes nuevas. La muerte extingue la responsabilidad penal (art. 130.1.1.º del Código Penal), así que la cifra «a cumplir» pasa a «nada (fallecimiento)»; la pena impuesta se mantiene."
       }
     ],
     "notAdded": [

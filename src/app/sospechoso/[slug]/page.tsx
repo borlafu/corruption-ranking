@@ -7,7 +7,7 @@ import { StaticNav } from "@/components/static-nav";
 import { deriveView, relatedTo, type SuspectView } from "@/lib/schema";
 import { changelog } from "@/lib/changelog";
 import { JSONLD_CONTEXT, jsonLdScript, suspectNode } from "@/lib/jsonld";
-import { formatDate, partyLabel, statusConfig } from "@/lib/status-ui";
+import { formatDate, formatPartialDate, partyLabel, statusConfig } from "@/lib/status-ui";
 import { OG_IMAGE, SITE_NAME, SITE_URL, META_MAX, clampDescription } from "@/lib/site";
 import { partyPath, suspectPath, suspectPaths, suspectSlug } from "@/lib/suspects";
 import { suspects } from "@/lib/records";
@@ -118,6 +118,7 @@ export default async function SuspectPage({ params }: Props) {
           {c.suspect}
         </h1>
         <p className="text-muted-foreground mt-2 text-center">{c.title}</p>
+        {c.death && <p className="text-muted-foreground mt-1 text-center text-sm">Falleció {c.death.length === 10 ? "el" : "en"} {formatPartialDate(c.death)}</p>}
         <div className="mt-4 flex flex-wrap items-center justify-center gap-2 text-sm">
           <span className={`${badgeVariants({ variant: "outline" })} ${status.className}`}>{status.label}</span>
           {c.party && (

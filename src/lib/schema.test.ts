@@ -71,3 +71,10 @@ test("the sort key to serve is the prison left across causes, else the disqualif
   assert.equal(view.penaltyMonths, 24);
   assert.equal(view.toServeMonths, 6);
 });
+
+test("a death leaves nothing to serve, whatever the sentence or the clemency", () => {
+  const sentence = { prisonMonths: 24, fineEur: 500, firm: true, deceased: true };
+  assert.equal(formatToServe(cause(sentence)), "nada (fallecimiento)");
+  assert.equal(formatToServe(cause(sentence, [indulto])), "nada (fallecimiento)");
+  assert.deepEqual(toServe(cause({ ...sentence, parts: 2, toServe: { prisonMonths: 10 } })), {});
+});

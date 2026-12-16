@@ -70,6 +70,7 @@ const personNode = (s: Suspect) => ({
   name: s.suspect,
   jobTitle: s.title,
   url: `${SITE_URL}${suspectPath(s.suspect)}`,
+  ...(s.death && { deathDate: s.death }),
   ...(s.party && { memberOf: { "@type": "Organization", name: partyLabel[s.party] } }),
 });
 
