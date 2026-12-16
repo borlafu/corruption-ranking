@@ -4,15 +4,15 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2016",
-      "verified": false,
-      "effects": [
+      "date": "2016-01-29",
+      "sources": [
         {
-          "person": 377,
-          "charges": [
-            "blanqueo de capitales"
-          ]
-        },
+          "url": "https://valenciaplaza.com/valenciaplaza/la-guardia-civil-toma-declaracion-como-investigados-a-los-concejales-del-pp-en-valencia",
+          "quote": "La Guardia Civil ha comenzado a tomar declaración este viernes a todos los concejales del PP en Valencia como investigados en la operación Taula."
+        }
+      ],
+      "verified": true,
+      "effects": [
         {
           "person": 453,
           "charges": [
@@ -65,6 +65,43 @@
     },
     {
       "type": "imputacion",
+      "date": "2016-09-13",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-investigara-a-la-senadora-Rita-Barbera-por-blanqueo-de-capitales",
+          "quote": "ha acordado hoy abrir una causa a la exalcaldesa de Valencia y senadora del Partido Popular Rita Barberá por un presunto delito de blanqueo de capitales"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 377,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "extincion",
+      "date": "2016-12-16",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/valenciaplaza/ElSupremoarchivalacausadeBarbertrasrecibirelcertificadodefuncin",
+          "quote": "El Tribunal Supremo ha dictado un auto de extinción de la responsabilidad penal de Rita Barberá por fallecimiento"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 377
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
       "date": "2017",
       "verified": false,
       "effects": [
@@ -80,9 +117,24 @@
     },
     {
       "type": "imputacion",
-      "date": "2018",
-      "verified": false,
+      "date": "2018-02-23",
+      "court": "juzgado-de-instruccion-n-18-de-valencia",
+      "sources": [
+        {
+          "url": "https://officialpress.es/imelsa-juez-abre-una-nueva-pieza-rus-caturla-e-investiga-pago-comisiones-ilegales/",
+          "quote": "ha abierto una nueva pieza separada en el caso Imelsa con el expresidente de la Diputación Alfonso Rus y el ex secretario autonómico de Educación Máximo Caturla"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 279,
+          "charges": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ]
+        },
         {
           "person": 281,
           "charges": [
@@ -94,17 +146,19 @@
       ]
     },
     {
-      "type": "imputacion",
-      "date": "2023",
-      "verified": false,
+      "type": "procesamiento",
+      "date": "2021-05-21",
+      "court": "juzgado-de-instruccion-n-18-de-valencia",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/abren-juicio-zombies-taula",
+          "quote": "ha decretado la apertura de juicio oral contra las 26 personas acusadas en las piezas separadas B y F"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 279,
-          "charges": [
-            "malversación",
-            "prevaricación",
-            "falsedad documental"
-          ]
+          "person": 279
         },
         {
           "person": 280,
@@ -113,6 +167,181 @@
             "prevaricación",
             "falsedad documental"
           ]
+        },
+        {
+          "person": 281
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "date": "2021-12-14",
+      "court": "audiencia-provincial-de-valencia",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/la-audiencia-de-valencia-archiva-la-causa-del-blanqueo-de-capitales-a-varios-exconcejales-del-pp",
+          "quote": "acuerda el sobreseimiento provisional de la causa contra María Jesús Puchalt, Francisco Lledó, Vicente Igual, Silvestre Senent, Lourdes Bernal, Félix Crespo y Beatriz Simón"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 453
+        },
+        {
+          "person": 454
+        },
+        {
+          "person": 455
+        },
+        {
+          "person": 456
+        },
+        {
+          "person": 457
+        },
+        {
+          "person": 458
+        },
+        {
+          "person": 459
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "date": "2021-12-15",
+      "court": "audiencia-provincial-de-valencia",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/audiencia-limita-juicio-blanqueo",
+          "quote": "sobreseen el blanqueo a las exediles Mayrén Beneyto y Ana Albert"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 460
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2023-01-24",
+      "court": "audiencia-provincial-de-valencia",
+      "piece": "pieza J",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Valencia-condena-a-penas-de-entre-siete-meses-y-nueve-anos-y-dos-meses-de-carcel-a-siete-acusados-en-la-pieza-J-del--caso-Imelsa--",
+          "quote": "Marcos B.V. (siete años y diez meses)"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Valencia-condena-a-penas-de-entre-siete-meses-y-nueve-anos-y-dos-meses-de-carcel-a-siete-acusados-en-la-pieza-J-del--caso-Imelsa--",
+          "quote": "por delitos de prevaricación, falsedad documental, malversación y blanqueo"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 280,
+          "status": "condenado",
+          "charges": [
+            "blanqueo de capitales"
+          ],
+          "convictions": [
+            "prevaricación",
+            "falsedad documental",
+            "malversación",
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 94
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2023-10-25",
+      "court": "audiencia-provincial-de-valencia",
+      "piece": "pieza call center",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Valencia-absuelve-al-expresidente-de-la-Diputacion-Provincial-y-los-otros-seis-acusados-por-la-adjudicacion-de-un-servicio-de-atencion-telefonica-",
+          "quote": "ha absuelto al expresidente de la Diputación de Valencia Alfonso R.T. y a las otras seis personas"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 279,
+          "status": "absuelto"
+        },
+        {
+          "person": 280,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2023-11-13",
+      "court": "audiencia-provincial-de-valencia",
+      "piece": "pieza B",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-cinco-anos-de-prision-al-expresidente-de-la-Diputacion-de-Valencia-Alfonso-Rus-en-el-caso-de-las-contrataciones-irregulares-de-personal-en-IMELSA-y-CIEGSA",
+          "quote": "sentencia dictada el 13 de noviembre de 2023 por la Audiencia de Valencia en esta causa, que condenó a 19 acusados"
+        },
+        {
+          "url": "https://valenciaplaza.com/alfonso-rus-condenado-cinco-anos-carcel-zombies-imelsa",
+          "quote": "Junto a Rus, han sido condenados también a cinco años de cárcel el exgerente de Imelsa Marcos Benavent y el exsecretario autonómico de Educación Máximo Caturla"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 279,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 60,
+            "disqualificationMonths": 168
+          },
+          "firm": false
+        },
+        {
+          "person": 280,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 60,
+            "disqualificationMonths": 168
+          },
+          "firm": false
+        },
+        {
+          "person": 281,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 60,
+            "disqualificationMonths": 168
+          },
+          "firm": false
         }
       ]
     },
@@ -146,59 +375,28 @@
     },
     {
       "type": "sentencia",
-      "date": "2023-11-13",
-      "court": "tribunal-supremo",
-      "verified": false,
-      "effects": [
-        {
-          "person": 279,
-          "status": "condenado",
-          "convictions": [
-            "malversación",
-            "prevaricación",
-            "falsedad documental"
-          ],
-          "penalty": {
-            "prisonMonths": 60,
-            "disqualificationMonths": 168
-          },
-          "firm": true
-        },
-        {
-          "person": 280,
-          "status": "condenado",
-          "convictions": [
-            "malversación",
-            "prevaricación",
-            "falsedad documental"
-          ],
-          "penalty": {
-            "prisonMonths": 60,
-            "disqualificationMonths": 168
-          },
-          "firm": true
-        },
-        {
-          "person": 281,
-          "status": "condenado",
-          "convictions": [
-            "malversación",
-            "prevaricación",
-            "falsedad documental"
-          ],
-          "penalty": {
-            "prisonMonths": 60,
-            "disqualificationMonths": 168
-          },
-          "firm": true
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
       "date": "2024-07-30",
       "court": "audiencia-provincial-de-valencia",
-      "verified": false,
+      "piece": "pieza A",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/-La-Audiencia-de-Valencia-condena-a-cuatro-anos-y-medio-de-prision-al-exvicealcalde-de-Valencia-por-malversacion-y-cohecho",
+          "quote": "cuatro años y medio de prisión, nueve años de inhabilitación para empleo o cargo público, otros dos años de suspensión de la misma naturaleza y al pago de una multa de cinco millones de euros"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/-La-Audiencia-de-Valencia-condena-a-cuatro-anos-y-medio-de-prision-al-exvicealcalde-de-Valencia-por-malversacion-y-cohecho",
+          "quote": "El Tribunal impone asimismo cuatro años de prisión y ocho de inhabilitación para el que fuera director de la fundación Valencia Turismo Convention Boureau (FTVBC), José S."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/-La-Audiencia-de-Valencia-condena-a-cuatro-anos-y-medio-de-prision-al-exvicealcalde-de-Valencia-por-malversacion-y-cohecho",
+          "quote": "falta de pruebas de los delitos de cohecho, malversación y falsedad documental a los otros dos acusados en este procedimiento"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/-La-Audiencia-de-Valencia-condena-a-cuatro-anos-y-medio-de-prision-al-exvicealcalde-de-Valencia-por-malversacion-y-cohecho",
+          "quote": "La sentencia, que consta de 370 páginas, no es firme y puede ser recurrida en casación ante el Tribunal Supremo."
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 372,
@@ -225,62 +423,98 @@
             "disqualificationMonths": 96
           },
           "firm": false
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "court": "audiencia-provincial-de-valencia",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 375,
           "status": "absuelto"
         },
         {
           "person": 376,
-          "status": "absuelto"
+          "status": "absuelto",
+          "charges": [
+            "cohecho",
+            "falsedad documental"
+          ]
         }
       ]
     },
     {
-      "type": "sobreseimiento",
-      "court": "tribunal-supremo",
-      "verified": false,
-      "effects": [
-        {
-          "person": 377
-        }
-      ]
-    },
-    {
-      "type": "sobreseimiento",
+      "type": "sentencia",
+      "date": "2026-06-23",
       "court": "audiencia-provincial-de-valencia",
-      "verified": false,
+      "piece": "pieza E",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Absueltos-los-cinco-acusados-de-la-pieza-E-del--caso-Taula--por-supuestas-irregularidades-en-contratos-de-la-Concejalia-de-Cultura-del-Ayuntamiento-de-Valencia",
+          "quote": "ha absuelto de los delitos de prevaricación, cohecho y malversación a las cinco personas acusadas en la pieza E"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 453
+          "person": 280,
+          "status": "absuelto",
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2026-06-26",
+      "court": "tribunal-supremo",
+      "piece": "pieza J",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/el-ts-confirma-la-pena-de-casi-8-anos-de-carcel-para-el-yonqui-del-dinero-por-thematica-primera-sentencia-de-imelsa",
+          "quote": "ha confirmado la pena de prisión de siete años y diez meses de cárcel para quien fuera gerente de la extinta empresa pública Imelsa"
         },
         {
-          "person": 454
+          "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/el-ts-confirma-la-pena-de-casi-8-anos-de-carcel-para-el-yonqui-del-dinero-por-thematica-primera-sentencia-de-imelsa",
+          "quote": "para quien fuera gerente de la extinta empresa pública Imelsa y autodenominado 'yonki del dinero' por los delitos de prevaricación, malversación y falsedad y blanqueo en la pieza J de este caso"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 280,
+          "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2026-11-18",
+      "court": "tribunal-supremo",
+      "piece": "pieza B",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-cinco-anos-de-prision-al-expresidente-de-la-Diputacion-de-Valencia-Alfonso-Rus-en-el-caso-de-las-contrataciones-irregulares-de-personal-en-IMELSA-y-CIEGSA",
+          "quote": "ha confirmado la condena a 5 años de prisión y 14 años de inhabilitación especial para empleo o cargo público al expresidente de la Diputación Provincial de Valencia Alfonso Rus Terol"
         },
         {
-          "person": 455
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-cinco-anos-de-prision-al-expresidente-de-la-Diputacion-de-Valencia-Alfonso-Rus-en-el-caso-de-las-contrataciones-irregulares-de-personal-en-IMELSA-y-CIEGSA",
+          "quote": "La misma pena y por los mismos delitos se ratifica para el exgerente de IMELSA Marcos B.V. y el exconsejero delegado de CIEGSA Máximo Guillermo C.R."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 279,
+          "status": "condenado",
+          "firm": true
         },
         {
-          "person": 456
+          "person": 281,
+          "status": "condenado",
+          "firm": true
         },
         {
-          "person": 457
-        },
-        {
-          "person": 458
-        },
-        {
-          "person": 459
-        },
-        {
-          "person": 460
+          "person": 280,
+          "status": "condenado",
+          "firm": true
         }
       ]
     }

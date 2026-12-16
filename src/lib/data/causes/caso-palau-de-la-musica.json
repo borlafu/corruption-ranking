@@ -1,6 +1,7 @@
 {
   "id": "caso-palau-de-la-musica",
   "name": "Caso Palau de la Música",
+  "amount": 23000000,
   "acts": [
     {
       "type": "imputacion",
@@ -68,28 +69,63 @@
     },
     {
       "type": "sentencia",
-      "date": "2018-01-15",
-      "court": "tribunal-supremo",
-      "verified": false,
-      "effects": [
+      "date": "2017-12-29",
+      "court": "audiencia-provincial-de-barcelona",
+      "sources": [
         {
-          "person": 103,
-          "status": "condenado",
-          "convictions": [
-            "blanqueo de capitales"
-          ],
-          "penalty": {
-            "prisonMonths": 53
-          },
-          "firm": true
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
+          "quote": "La sentencia de casación del Supremo mantiene la dictada por la Audiencia Provincial de Barcelona el 29 de diciembre de 2017 con muy ligeras variaciones."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cataluna/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "quote": "Condena a Félix Millet Tusell: nueve años y ocho meses de prisión por delito continuado de malversación y apropiación indebida"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cataluna/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "quote": "delito continuado de tráfico de influencias; delito de blanqueo de capitales; y contra la Hacienda Pública; habiéndosele aplicado las atenuantes"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cataluna/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "quote": "se le condena a una multa total de 4.120.540,17euros (2.934.207, 18euros por blanqueo de capitales y 1.186.332,99euros por delito contra la Hacienda Pública)"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cataluna/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "quote": "Condena a Jordi Montull Bagur: Siete años y seis meses de prisión por malversación de caudales públicos"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cataluna/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "quote": "tráfico de influencias; blanqueo de capitales; y delito contra la Hacienda Pública, aplicándosele las atenuantes"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cataluna/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "quote": "se le condena también a una multa de 2.998.284,81euros"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cataluna/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "quote": "Condena a Gemma MONTULL MIR: Cuatro año, seis meses y 22 días de prisión por delito continuado de malversación de caudales públicos y apropiación indebida"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cataluna/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "quote": "delito continuado de tráfico de influencias; y delito de blanqueo de capitales. Además, multa de 2.663.955,16euros"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cataluna/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "quote": "Se le absuelve del delito contra la Hacienda Pública."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cataluna/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "quote": "Condena a Daniel OSÀCAR ESCRIG a cuatro años y cinco meses de prisión por delito continuado de tráfico de influencias, delito de blanqueo de capitales"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cataluna/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "quote": "a Pedro Buenaventura Cebrián, de la acusación de delito societario de administración desleal y de la acusación de tráfico de influencias al haber prescrito los hechos que se le imputaban"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cataluna/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Seccion-10---de-la-Audiencia-de-Barcelona-hace-publica-la-sentencia-del--caso--Palau",
+          "quote": "a Juan Elízaga Corrales, de la acusación de delito societario de administración desleal y de delito de tráfico de influencias al haber prescrito los hechos que se le imputaban"
         }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2020-04-30",
-      "court": "tribunal-supremo",
-      "verified": false,
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 314,
@@ -97,6 +133,7 @@
           "convictions": [
             "malversación",
             "apropiación indebida",
+            "falsedad documental",
             "tráfico de influencias",
             "blanqueo de capitales",
             "fraude a la Hacienda Pública"
@@ -105,22 +142,23 @@
             "prisonMonths": 116,
             "fineEur": 4120540
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 315,
           "status": "condenado",
           "convictions": [
             "malversación",
+            "falsedad documental",
             "tráfico de influencias",
             "blanqueo de capitales",
             "fraude a la Hacienda Pública"
           ],
           "penalty": {
             "prisonMonths": 90,
-            "fineEur": 2998285
+            "fineEur": 2998284
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 316,
@@ -128,21 +166,34 @@
           "convictions": [
             "malversación",
             "apropiación indebida",
+            "falsedad documental",
             "tráfico de influencias",
             "blanqueo de capitales"
           ],
           "penalty": {
-            "prisonMonths": 48
+            "prisonMonths": 54,
+            "fineEur": 2663955
           },
-          "firm": true
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "court": "audiencia-provincial-de-barcelona",
-      "verified": false,
-      "effects": [
+          "firm": false
+        },
+        {
+          "person": 103,
+          "status": "condenado",
+          "charges": [
+            "tráfico de influencias",
+            "falsedad documental"
+          ],
+          "convictions": [
+            "tráfico de influencias",
+            "blanqueo de capitales",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 53,
+            "fineEur": 3796555
+          },
+          "firm": false
+        },
         {
           "person": 317,
           "status": "absuelto"
@@ -150,6 +201,72 @@
         {
           "person": 318,
           "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2020-04-30",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
+          "quote": "ha confirmado la condena de 9 años y 8 meses de prisión, y multa de 4,1 millones de euros"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
+          "quote": "y la de 7 años y 6 meses de prisión y multa de 2,9 millones de euros, al también exresponsable de la misma entidad J. M."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
+          "quote": "que pasa de 4 años y 6 meses de prisión a 4 años, manteniéndose la multa de 2,6 millones de euros"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
+          "quote": "Se le confirman 3 años y 6 meses de prisión, más multa de 3,7 millones de euros, como autor de un delito de blanqueo de capitales"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
+          "quote": "al ser absuelto del delito de tráfico de influencias y suprimirse la pena de 11 meses de prisión que se le impuso por ello."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-",
+          "quote": "El Supremo recuerda que hay tres condenados por ese delito (F. M., y J. y G. M."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 314,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 315,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 316,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 48,
+            "fineEur": 2663955
+          },
+          "firm": true
+        },
+        {
+          "person": 103,
+          "status": "condenado",
+          "convictions": [
+            "blanqueo de capitales",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 42,
+            "fineEur": 3796555
+          },
+          "firm": true
         }
       ]
     }

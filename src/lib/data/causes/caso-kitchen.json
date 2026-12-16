@@ -50,8 +50,15 @@
     },
     {
       "type": "imputacion",
-      "date": "2020",
-      "verified": false,
+      "date": "2020-09-18",
+      "court": "juzgado-central-de-instruccion-n-6",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/El-juez-Garcia-Castellon-cita-como-investigado-al-exministro-del-Interior-Jorge-Fernandez-Diaz",
+          "quote": "ha citado como investigados al exsecretario de Estado de Seguridad Francisco Martínez, el próximo 29 de octubre, y al exministro del interior Jorge Fernández Díaz, el 30."
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 45,
@@ -63,8 +70,23 @@
     },
     {
       "type": "procesamiento",
-      "court": "audiencia-nacional",
-      "verified": false,
+      "date": "2021-07-29",
+      "court": "juzgado-central-de-instruccion-n-6",
+      "sources": [
+        {
+          "url": "https://www.deia.eus/politica/2021/07/29/juez-procesa-fernandez-diaz-kitchen-1945745.amp.html",
+          "quote": "El auto de pase a procedimiento abreviado (equivalente al procesamiento) deja a las puertas de juicio a Fernández Díaz y a su ex número dos"
+        },
+        {
+          "url": "https://www.deia.eus/politica/2021/07/29/juez-procesa-fernandez-diaz-kitchen-1945745.amp.html",
+          "quote": "al exdirector adjunto Operativo de la Policía Eugenio Pino, a responsables policiales como José Luis Olivera, Marcelino Martín Blas, o Andrés Gómez Gordo"
+        },
+        {
+          "url": "https://www.deia.eus/politica/2021/07/29/juez-procesa-fernandez-diaz-kitchen-1945745.amp.html",
+          "quote": "al excomisario José Manuel Villarejo, y a Sergio Ríos Esgueva, entre otros"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 45
@@ -83,6 +105,140 @@
         },
         {
           "person": 50
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-12-15",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-Nacional-condena-a-12-anos-de-carcel-al-exministro-de-Interior-y-al-exsecretario-de-Seguridad-acusados-en-la--operacion-Kitchen--",
+          "quote": "La sentencia condena a ambos por dos delitos de descubrimiento y revelación de secretos, uno de encubrimiento y otro de malversación de caudales públicos."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-Nacional-condena-a-12-anos-de-carcel-al-exministro-de-Interior-y-al-exsecretario-de-Seguridad-acusados-en-la--operacion-Kitchen--",
+          "quote": "Por los mismos delitos impone a los comisarios Eugenio P., José Manuel V. y Andrés G.G. las penas de 11 años y 11 meses de prisión y de 9 años y 3 meses al conductor de la familia Bárcenas, Sergio R."
+        },
+        {
+          "url": "https://www.elliberal.cat/2026/12/15/sentencia-operacion-kitchen-condena-fernandez-diaz-villarejo/",
+          "quote": "La sentencia no es firme y contra ella cabe interponer recurso de apelación ante la Sala de Apelación Penal de la Audiencia Nacional en un plazo de diez días hábiles."
+        },
+        {
+          "url": "https://www.eldiario.es/politica/sentencia-judicial-operacion-kitchen_1_13738676.html",
+          "quote": "Por ello se le condena a un total de 12 años y tres meses de prisión y a una multa diaria de 100 euros durante 21 meses y 17 años de inhabilitación."
+        },
+        {
+          "url": "https://www.eldiario.es/politica/sentencia-judicial-operacion-kitchen_1_13738676.html",
+          "quote": "Por estos delitos se le condena a 12 años y tres meses de prisión, con el mismo atenuante de dilaciones procesales, 17 años de inhabilitación para ocupar empleos o cargos públicos"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/sentencia-judicial-operacion-kitchen_1_13738676.html",
+          "quote": "su condena asciende a 11 años y 11 meses de prisión y 15 años y medio de inhabilitación."
+        },
+        {
+          "url": "https://www.eldiario.es/politica/sentencia-judicial-operacion-kitchen_1_13738676.html",
+          "quote": "La Audiencia Nacional condena a Villarejo a 11 años y 11 meses de cárcel, 17 años y medio de inhabilitación y una multa diaria de 100 euros durante un año y medio."
+        },
+        {
+          "url": "https://www.eldiario.es/politica/sentencia-judicial-operacion-kitchen_1_13738676.html",
+          "quote": "La Audiencia Nacional condena a Gómez Gordo a 11 años y 11 meses de cárcel, 17 años y medio de inhabilitación y una multa diaria de 100 euros durante un año y medio."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 45,
+          "status": "condenado",
+          "charges": [
+            "revelación de secretos"
+          ],
+          "convictions": [
+            "revelación de secretos",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 147,
+            "disqualificationMonths": 204
+          },
+          "firm": false
+        },
+        {
+          "person": 46,
+          "status": "condenado",
+          "charges": [
+            "revelación de secretos"
+          ],
+          "convictions": [
+            "revelación de secretos",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 147,
+            "disqualificationMonths": 204
+          },
+          "firm": false
+        },
+        {
+          "person": 47,
+          "status": "condenado",
+          "charges": [
+            "revelación de secretos"
+          ],
+          "convictions": [
+            "revelación de secretos",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 143,
+            "disqualificationMonths": 186
+          },
+          "firm": false
+        },
+        {
+          "person": 48,
+          "status": "condenado",
+          "charges": [
+            "revelación de secretos"
+          ],
+          "convictions": [
+            "revelación de secretos",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 143,
+            "disqualificationMonths": 210
+          },
+          "firm": false
+        },
+        {
+          "person": 49,
+          "status": "condenado",
+          "charges": [
+            "revelación de secretos"
+          ],
+          "convictions": [
+            "revelación de secretos",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 143,
+            "disqualificationMonths": 210
+          },
+          "firm": false
+        },
+        {
+          "person": 50,
+          "status": "condenado",
+          "convictions": [
+            "revelación de secretos",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 111
+          },
+          "firm": false
         }
       ]
     }

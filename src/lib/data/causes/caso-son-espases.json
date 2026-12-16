@@ -4,36 +4,102 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2012",
-      "verified": false,
+      "date": "2015-07-29",
+      "court": "juzgado-de-instruccion-n-3-de-palma",
+      "sources": [
+        {
+          "url": "https://www.publico.es/politica/castro-cita-imputados-jaume-matas.html",
+          "quote": "El juez admite a trámite una querella de la Fiscalía Anticorrupción que les acusa de prevaricación continuada, falsedad documental y fraude a la administración pública"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 82,
           "charges": [
             "tráfico de influencias",
             "prevaricación",
-            "falsedad documental"
+            "falsedad documental",
+            "fraude a la administración"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2018-03-13",
+      "court": "juzgado-de-instruccion-n-3-de-palma",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-juez-abre-juicio-oral-contra-Jaume-Matas-por-el-caso-Son-Espases",
+          "quote": "ha decretado la apertura de juicio oral contra el expresidente del Govern balear Jaume Matas como autor responsable por inducción de dos delitos de prevaricación"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-juez-abre-juicio-oral-contra-Jaume-Matas-por-el-caso-Son-Espases",
+          "quote": "un delito de malversación de caudales públicos y como autor material de dos delitos de tráfico de influencias"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 82,
+          "charges": [
+            "malversación"
           ]
         }
       ]
     },
     {
       "type": "sentencia",
-      "date": "2021-11-02",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "date": "2019-07-10",
+      "court": "audiencia-provincial-de-illes-balears",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/Condenado-el-expresidente-balear-Jaume-Matas-por-el-caso--Son-Espases-",
+          "quote": "a la pena total de 10 meses de prisión e inhabilitación especial para empleo o cargo público por un tiempo de 10 años y 2 meses"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/High-Courts-of-Justice/HCJ-Balearic-Islands/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-la-condena-por-trafico-de-influencias-al-expresidente-del-Gobierno-balear-por-el-caso--Son-Espases-",
+          "quote": "sentencia de la Audiencia de Mallorca, de 10 de julio de 2019"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 82,
           "status": "condenado",
           "convictions": [
-            "tráfico de influencias",
-            "prevaricación"
+            "prevaricación",
+            "fraude a la administración",
+            "tráfico de influencias"
           ],
           "penalty": {
             "prisonMonths": 10,
-            "disqualificationMonths": 120
+            "disqualificationMonths": 122
           },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2021-11-02",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/High-Courts-of-Justice/HCJ-Balearic-Islands/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-la-condena-por-trafico-de-influencias-al-expresidente-del-Gobierno-balear-por-el-caso--Son-Espases-",
+          "quote": "ha confirmado la sentencia de la Audiencia de Mallorca, de 10 de julio de 2019, que condenó al expresidente del Gobierno balear Jaume M. a 10 meses de prisión y 10 años de inhabilitación especial"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/High-Courts-of-Justice/HCJ-Balearic-Islands/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-la-condena-por-trafico-de-influencias-al-expresidente-del-Gobierno-balear-por-el-caso--Son-Espases-",
+          "quote": "recurrió al Supremo sólo su condena por el delito de tráfico de influencias (de 6 meses de prisión y 3 años de inhabilitación)"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 82,
+          "status": "condenado",
           "firm": true
         }
       ]

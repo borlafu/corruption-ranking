@@ -4,24 +4,27 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2012",
-      "verified": false,
-      "effects": [
+      "date": "2011-12-29",
+      "court": "juzgado-de-instruccion-n-3-de-palma",
+      "sources": [
         {
-          "person": 82,
-          "charges": [
-            "prevaricación",
-            "malversación",
-            "falsedad documental",
-            "fraude a la administración"
-          ]
+          "url": "https://www.publico.es/espana/juez-imputa-inaki-urdangarin.html",
+          "quote": "ha imputado al duque de Palma, Iñaki Urdangarin, tras levantar el secreto de sumario"
+        },
+        {
+          "url": "https://www.publico.es/espana/juez-imputa-inaki-urdangarin.html",
+          "quote": "Además de Urdangarin, también han sido llamados a declarar José Luis Ballester (director general de Deportes con Jaume Matas, expresident de Balears), Gonzalo Bernal (director general de Illesport)"
+        },
+        {
+          "url": "https://www.publico.es/espana/juez-imputa-inaki-urdangarin.html",
+          "quote": "Juan Carlos Alía (director gerente de Ibatur), Diego Torres (socio de Urdangarin)"
+        },
+        {
+          "url": "https://www.publico.es/espana/juez-imputa-inaki-urdangarin.html",
+          "quote": "José Castro sostiene que el duque de Palma y su socio Diego Torres, ya imputado, utilizaron presuntamente empresas"
         }
-      ]
-    },
-    {
-      "type": "imputacion",
-      "date": "2016",
-      "verified": false,
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 285,
@@ -45,12 +48,6 @@
           ]
         },
         {
-          "person": 287,
-          "charges": [
-            "fraude a la Hacienda Pública"
-          ]
-        },
-        {
           "person": 288,
           "charges": [
             "prevaricación",
@@ -74,14 +71,27 @@
             "falsedad documental",
             "prevaricación"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2012-01-09",
+      "court": "juzgado-de-instruccion-n-3-de-palma",
+      "sources": [
         {
-          "person": 436,
+          "url": "https://orain.eus/es/politica/2012/01/10/el-juez-imputa-matas-otras-diez-personas-caso-urdangarin/",
+          "quote": "El juez del caso Palma Arena, José Castro, ha imputado al expresidente balear Jaume Matas y a otras diez personas en el caso Nóos"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 82,
           "charges": [
+            "prevaricación",
             "malversación",
             "falsedad documental",
-            "prevaricación",
-            "tráfico de influencias",
             "fraude a la administración"
           ]
         }
@@ -89,8 +99,36 @@
     },
     {
       "type": "imputacion",
-      "date": "2017",
-      "verified": false,
+      "date": "2014-01-07",
+      "court": "juzgado-de-instruccion-n-3-de-palma",
+      "sources": [
+        {
+          "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2014/01/07/115577/juez-imputa-nuevo-infanta.html",
+          "quote": "ha citado a declarar a la infanta Cristina el próximo 8 de marzo en calidad de imputada por la supuesta comisión de un delito fiscal y otro de blanqueo de capitales"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 287,
+          "charges": [
+            "fraude a la Hacienda Pública",
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2014-11-07",
+      "court": "audiencia-provincial-de-illes-balears",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-de-Palma-mantiene-la-imputacion-de-la-Infanta-Cristina-por-cooperacion-en-delitos-fiscales",
+          "quote": "La Sala estima los recursos de Manos Limpias y el grupo municipal socialista del ayuntamiento de Valencia e imputa al vicealcalde de Valencia Alfonso Grau."
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 372,
@@ -102,34 +140,248 @@
       ]
     },
     {
-      "type": "sentencia",
-      "date": "2018-06-12",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "type": "procesamiento",
+      "date": "2014-12-22",
+      "court": "juzgado-de-instruccion-n-3-de-palma",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-de-Palma-Jose-Castro-dicta-la-apertura-de-juicio-oral-por-el--caso-Noos-",
+          "quote": "En la resolución, el magistrado abre juicio oral a 17 personas, entre ellas a la infanta Dª Cristina como cooperadora necesaria en dos delitos contra la Hacienda pública."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-de-Palma-Jose-Castro-dicta-la-apertura-de-juicio-oral-por-el--caso-Noos-",
+          "quote": "El resto son Iñaki Urdangarín, Diego Torres, Ana María Tejeiro, Marco Antonio Tejeiro, Jaume Matas, José Luis Ballester, Juan Carlos Alía, Miguel Angel Bonet, Gonzalo Bernal"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-de-Palma-Jose-Castro-dicta-la-apertura-de-juicio-oral-por-el--caso-Noos-",
+          "quote": "Elisa Maldonado, Jorge Vela, Mercedes Coghen, Miguel Tejeiro y Salvador Trinxet."
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 285
+        },
+        {
+          "person": 286
+        },
+        {
+          "person": 82
+        },
+        {
+          "person": 288
+        },
+        {
+          "person": 289
+        },
+        {
+          "person": 290
+        },
+        {
+          "person": 287
+        },
+        {
+          "person": 436,
+          "charges": [
+            "malversación",
+            "falsedad documental",
+            "prevaricación",
+            "tráfico de influencias",
+            "fraude a la administración"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2017-02-17",
+      "court": "audiencia-provincial-de-illes-balears",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-",
+          "quote": "La suma de las penas es la siguiente: 6 años y 3 meses de prisión, 7 años y un mes de inhabilitación especial y multa de 512.553,68 euros."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-",
+          "quote": "La suma de las penas es la siguiente: 8 años y 6 meses de prisión, 8 de inhabilitación especial y multa de 1.723.843,10 euros."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-",
+          "quote": "La suma de las penas es la siguiente: 3 años y 8 meses de prisión y 7 años de inhabilitación especial."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-",
+          "quote": "La suma de las penas es la siguiente: 15 meses y 2 días de prisión –que se sustituyen por las penas de multa indicadas- y 4 años, 6 meses y 2 días de inhabilitación."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-",
+          "quote": "Juan Carlos Joaquín Alia Pino ha sido declarado autor responsable de: - Un delito de falsedad documental cometida por funcionario público en concurso medial con un delito de prevaricación"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-Provincial-de-les-Illes-Balears-condena-a-7-de-los-acusados-en-el--caso-Noos--a-penas-de-entre-1-ano-y-2-dias-de-prision-y-8-anos-y-3-meses-de-prision-",
+          "quote": "El tribunal ha absuelto de los delitos de los que estaban acusados a Cristina de Borbón y Grecia y a Ana María Tejeiro Losada, declarando su responsabilidad civil"
+        },
+        {
+          "url": "https://diariodeavisos.elespanol.com/2017/02/todas-las-condenas-del-caso-noos/",
+          "quote": "Jorge Vela Bargués, Elisa Maldonado Garrido, Mercedes Coghen Alber, Alfonso Grau Alonso y Salvador Trinxet Llorca"
+        },
+        {
+          "url": "https://www.periodicodeibiza.es/noticias/baleares/2017/02/17/249268/rama-valenciana-exculpada.html",
+          "quote": "La Audiencia de Palma ha absuelto al exvicealcalde de Valencia Alfonso Grau y a los otros tres acusados de la rama valenciana del caso Nóos"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 285,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "falsedad documental",
+            "malversación",
+            "fraude a la administración",
+            "tráfico de influencias",
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 75,
+            "disqualificationMonths": 85,
+            "fineEur": 512553
+          },
+          "firm": false
+        },
+        {
+          "person": 286,
+          "status": "condenado",
+          "charges": [
+            "falsedad documental",
+            "fraude a la administración"
+          ],
+          "convictions": [
+            "prevaricación",
+            "falsedad documental",
+            "malversación",
+            "fraude a la administración",
+            "tráfico de influencias",
+            "fraude a la Hacienda Pública",
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 102,
+            "disqualificationMonths": 96,
+            "fineEur": 1723843
+          },
+          "firm": false
+        },
         {
           "person": 82,
           "status": "condenado",
           "convictions": [
             "prevaricación",
-            "malversación",
             "falsedad documental",
+            "malversación",
             "fraude a la administración"
           ],
           "penalty": {
             "prisonMonths": 44,
             "disqualificationMonths": 84
           },
-          "firm": true
+          "firm": false
         },
+        {
+          "person": 288,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "falsedad documental",
+            "malversación",
+            "fraude a la administración"
+          ],
+          "penalty": {
+            "disqualificationMonths": 54
+          },
+          "firm": false
+        },
+        {
+          "person": 289,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "falsedad documental",
+            "malversación",
+            "fraude a la administración"
+          ],
+          "penalty": {
+            "disqualificationMonths": 54
+          },
+          "firm": false
+        },
+        {
+          "person": 290,
+          "status": "condenado",
+          "convictions": [
+            "falsedad documental",
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 6
+          },
+          "firm": false
+        },
+        {
+          "person": 287,
+          "status": "absuelto"
+        },
+        {
+          "person": 436,
+          "status": "absuelto"
+        },
+        {
+          "person": 372,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2018-06-12",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Inaki-Urdangarin-a-5-anos-y-10-meses-de-prision-por-malversacion--prevaricacion--fraude--dos-delitos-fiscales-y-trafico-de-influencias-en-el--caso-Noos-",
+          "quote": "se establece en 5 años y 10 meses de prisión por los delitos de prevaricación continuada y malversación (ambos en concurso), tráfico de influencias, fraude a la Administración y dos delitos fiscales"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Inaki-Urdangarin-a-5-anos-y-10-meses-de-prision-por-malversacion--prevaricacion--fraude--dos-delitos-fiscales-y-trafico-de-influencias-en-el--caso-Noos-",
+          "quote": "su condena total pasa de 8 años y 6 meses de prisión a 5 años y 8 meses al ser absuelto del delito de blanqueo de capitales"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Inaki-Urdangarin-a-5-anos-y-10-meses-de-prision-por-malversacion--prevaricacion--fraude--dos-delitos-fiscales-y-trafico-de-influencias-en-el--caso-Noos-",
+          "quote": "mantiene la condena de 3 años y 8 meses de prisión al expresidente balear Jaume Matas"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Inaki-Urdangarin-a-5-anos-y-10-meses-de-prision-por-malversacion--prevaricacion--fraude--dos-delitos-fiscales-y-trafico-de-influencias-en-el--caso-Noos-",
+          "quote": "15 meses al exdirector general de Deportes de dicha comunidad José Luis Ballester; 15 meses al exgerente de la Fundación Illesport Gonzalo Bernal; 1 año al exgerente del Instituto Balear de Turismo"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Inaki-Urdangarin-a-5-anos-y-10-meses-de-prision-por-malversacion--prevaricacion--fraude--dos-delitos-fiscales-y-trafico-de-influencias-en-el--caso-Noos-",
+          "quote": "mantiene la responsabilidad como partícipes a título lucrativo de Cristina de Borbón y Ana María Tejeiro en el delito de malversación y fraude de sus maridos, pero no en los delitos fiscales"
+        },
+        {
+          "url": "https://www.elindependiente.com/?p=323328",
+          "quote": "Una vez que ha resuelto en sentencia firme el Supremo, la decisión de si Iñaki Urdangarin entra ya en la cárcel dependerá de la Audiencia de Palma."
+        }
+      ],
+      "verified": true,
+      "effects": [
         {
           "person": 285,
           "status": "condenado",
           "convictions": [
-            "malversación",
             "prevaricación",
-            "tráfico de influencias",
+            "malversación",
             "fraude a la administración",
+            "tráfico de influencias",
             "fraude a la Hacienda Pública"
           ],
           "penalty": {
@@ -141,8 +393,8 @@
           "person": 286,
           "status": "condenado",
           "convictions": [
-            "malversación",
             "prevaricación",
+            "malversación",
             "fraude a la Hacienda Pública"
           ],
           "penalty": {
@@ -151,71 +403,27 @@
           "firm": true
         },
         {
+          "person": 82,
+          "status": "condenado",
+          "firm": true
+        },
+        {
           "person": 288,
           "status": "condenado",
-          "convictions": [
-            "prevaricación",
-            "malversación",
-            "falsedad documental",
-            "fraude a la administración"
-          ],
-          "penalty": {
-            "prisonMonths": 15,
-            "disqualificationMonths": 54
-          },
           "firm": true
         },
         {
           "person": 289,
           "status": "condenado",
-          "convictions": [
-            "prevaricación",
-            "malversación",
-            "falsedad documental",
-            "fraude a la administración"
-          ],
-          "penalty": {
-            "prisonMonths": 15,
-            "disqualificationMonths": 54
-          },
           "firm": true
         },
         {
           "person": 290,
           "status": "condenado",
-          "convictions": [
-            "falsedad documental",
-            "prevaricación"
-          ],
-          "penalty": {
-            "prisonMonths": 12
-          },
           "firm": true
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "court": "audiencia-provincial-de-illes-balears",
-      "verified": false,
-      "effects": [
-        {
-          "person": 287,
-          "status": "absuelto"
         },
         {
-          "person": 436,
-          "status": "absuelto"
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "court": "audiencia-provincial-de-valencia",
-      "verified": false,
-      "effects": [
-        {
-          "person": 372,
+          "person": 287,
           "status": "absuelto"
         }
       ]

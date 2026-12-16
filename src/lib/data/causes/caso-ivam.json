@@ -4,8 +4,14 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2021",
-      "verified": false,
+      "date": "2016-01-21",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/politica/generalitat-acusacion-imputacion-ciscar-ivam_1_4227736.amp.html",
+          "quote": "un juez de Valencia haya imputado a la exdirectora del IVAM Consuelo Císcar"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 275,
@@ -19,17 +25,61 @@
       ]
     },
     {
+      "type": "procesamiento",
+      "date": "2019-10-04",
+      "court": "juzgado-de-instruccion-n-21-de-valencia",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/consuelo-ciscar-procesada-por-comprar-obras-falsas-de-gerardo-rueda",
+          "quote": "el auto del Juzgado de Instrucción número 21 de València que la procesa como presunta autora de un fraude millonario"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 275
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2020-06-11",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/procesa-ciscar-ivam-hijo",
+          "quote": "ha dictado auto de procedimiento abreviado contra la exdirectora del museo Consuelo Císcar"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 275
+        }
+      ]
+    },
+    {
       "type": "sentencia",
       "date": "2021-08-07",
       "court": "audiencia-provincial-de-valencia",
-      "verified": false,
+      "piece": "pieza Rablaci",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/consuelo-ciscar-reconoce-que-malverso-en-el-ivam-y-acepta-un-ano-y-medio-de-carcel",
+          "quote": "ha reconocido que malversó fondos del museo para favorecer la carrera de su hijo artista, Rafael Blasco (conocido como 'Rablaci'), así como el delito de prevaricación administrativa"
+        },
+        {
+          "url": "https://valenciaplaza.com/consuelo-ciscar-reconoce-que-malverso-en-el-ivam-y-acepta-un-ano-y-medio-de-carcel",
+          "quote": "ha aceptado la condena de un año y medio de prisión y dos años y medio de inhabilitación para empleo o cargo público, si bien la pena de prisión queda suspendida"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 275,
           "status": "condenado",
           "convictions": [
-            "prevaricación",
-            "malversación"
+            "malversación",
+            "prevaricación"
           ],
           "penalty": {
             "prisonMonths": 18,
@@ -37,6 +87,29 @@
             "suspended": true
           },
           "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2021-12-17",
+      "court": "audiencia-provincial-de-valencia",
+      "piece": "pieza obras de Rueda",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/la-audiencia-de-valencia-absuelve-a-consuelo-ciscar-por-la-compra-de-las-obras-de-rueda",
+          "quote": "ha absuelto a la que fuera directora del IVAM entre 2004 y 2014, Consuelo Císcar"
+        },
+        {
+          "url": "https://www.eldebate.com/espana/20211217/audiencia-valenciana-absuelve-tres-cargos-ivam-acusados-prevaricacion-mandato-camps.html",
+          "quote": "de los delitos continuados de prevaricación, falsedad, malversación y estafa"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 275,
+          "status": "absuelto"
         }
       ]
     }

@@ -19,8 +19,20 @@
     },
     {
       "type": "sentencia",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "date": "2019-04-10",
+      "court": "audiencia-provincial-de-illes-balears",
+      "piece": "pieza derivada (pago de 120.000 euros)",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-absuelve-al-expresidente-del-Govern-balear-Jaume-Matas-en-el-caso-Turisme-Jove",
+          "quote": "ha absuelto al expresidente del Govern balear Jaume Matas de los delitos de prevaricación, malversación y falsedad en documento mercantil"
+        },
+        {
+          "url": "https://www.menorca.info/balears/noticias/2019/04/10/1592824/jaume-matas-absuelto-caso-turisme-jove.html",
+          "quote": "La Audiencia de Palma lo ha absuelto en una sentencia contra la que cabe recurso de casación."
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 82,

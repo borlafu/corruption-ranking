@@ -31,9 +31,44 @@
       ]
     },
     {
+      "type": "procesamiento",
+      "date": "2019-03-15",
+      "court": "juzgado-de-instruccion-n-2-de-murcia",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juzgado-abre-juicio-oral-por-el-caso-Novo-Carthago",
+          "quote": "Dos exconsejeros y seis ex funcionarios públicos y asesores están acusados de prevaricación"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 80
+        },
+        {
+          "person": 261
+        }
+      ]
+    },
+    {
       "type": "sentencia",
+      "date": "2025-11-20",
       "court": "audiencia-provincial-de-murcia",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Murcia-absuelve-a-todos-los-acusados-en-el-caso-Novo-Carthago-",
+          "quote": "La Sección Tercera de la Audiencia Provincial de Murcia ha dictado sentencia absolutoria para todos los acusados en el procedimiento abreviado 81/2019"
+        },
+        {
+          "url": "https://www.eldiario.es/murcia/politica/audiencia-absuelve-acusados-caso-novo-carthago_1_12782915.html",
+          "quote": "Exonerando al entonces consejero responsable de Obras Públicas, Joaquín Bascuñana, a quien se atribuía que actuó respaldado por los informes técnicos."
+        },
+        {
+          "url": "https://www.eldiario.es/murcia/politica/audiencia-absuelve-acusados-caso-novo-carthago_1_12782915.html",
+          "quote": "En relación con el entonces consejero responsable del área medioambiental, Antonio Cerdá"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 80,

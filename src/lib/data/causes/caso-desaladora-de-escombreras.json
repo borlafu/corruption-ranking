@@ -32,14 +32,35 @@
     },
     {
       "type": "procesamiento",
-      "court": "audiencia-provincial-de-murcia",
-      "verified": false,
+      "date": "2020-03-04",
+      "court": "juzgado-de-instruccion-n-5-de-murcia",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/ca/Poder-Judicial/Sala-de-Premsa/Hemeroteca/La-juez-ordena-que-continue-el-procedimiento-contra-17-investigados-y-8-empresas-en-el-caso-La-Sal--Murcia-",
+          "quote": "entre ellos el exconsejero de Agricultura y Agua y presidente del Ente, Antonio C. C."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 80
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2022-10",
+      "court": "juzgado-de-instruccion-n-1-de-murcia",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Murcia-valida-la-instruccion-de-los-dos-procedimientos-que-investigan-las-irregularidades-en-el-proyecto-de-la-desaladora-de-Escombreras",
+          "quote": "contra el auto de octubre de 2022 de transformación en procedimiento abreviado de las diligencias previas 2313/2019 del juzgado de Instrucción 1 de Murcia o caso La Sal II"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 79
-        },
-        {
-          "person": 80
         }
       ]
     }

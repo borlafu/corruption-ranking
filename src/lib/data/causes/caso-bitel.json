@@ -4,13 +4,23 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2012",
-      "verified": false,
+      "date": "2008-04-22",
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2008/04/22/438945/gerente-bitel-confiesa-queda-libre-una-fianza-200-000-euros.html",
+          "quote": "La Fiscalía Anticorrupción acusó a Vidal de los delitos de malversación de caudales públicos, fraude, soborno, falsedad documental y prevaricación"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 294,
           "charges": [
-            "malversación"
+            "malversación",
+            "fraude a la administración",
+            "cohecho",
+            "falsedad documental",
+            "prevaricación"
           ]
         }
       ]
@@ -19,17 +29,48 @@
       "type": "sentencia",
       "date": "2012-12-21",
       "court": "audiencia-provincial-de-illes-balears",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://derechos.org/nizkor/espana/doc/pp6.html",
+          "quote": "ha sido condenado por la Audiencia de Palma a una pena de cinco años de cárcel, como autor del delito de malversación de medio millón de euros de caudales público, fraude a la Administración y cohecho"
+        },
+        {
+          "url": "https://www.noudiari.es/?p=61069",
+          "quote": "La Secció Segona de l’Audiència Provincial de Palma el va condemnar el 21 de desembre de 2012 a 5 anys de presó per malversació de cabals públics, frau a l’Administració i prevaricació i suborn"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 294,
           "status": "condenado",
           "convictions": [
-            "malversación"
+            "malversación",
+            "fraude a la administración",
+            "cohecho"
           ],
           "penalty": {
             "prisonMonths": 60
           },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2014-03-14",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.noudiari.es/?p=61069",
+          "quote": "ha entrat avui dematí a la presó de Palma després que el Tribunal Suprem confirmàs la pena que se li imposà de fins a 5 anys de privació de llibertat."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 294,
+          "status": "condenado",
           "firm": true
         }
       ]

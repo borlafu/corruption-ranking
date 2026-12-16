@@ -20,13 +20,44 @@
     },
     {
       "type": "imputacion",
-      "date": "2017",
-      "verified": false,
+      "date": "2017-04-21",
+      "court": "juzgado-de-instruccion-n-1-de-el-vendrell",
+      "sources": [
+        {
+          "url": "https://www.diarimes.com/es/penedes/170421/josep-antoni-rosell-comparece-nuevo-los-juzgados-del-vendrell-por-caso-del_29387.html",
+          "quote": "ha vuelto a comparecer este viernes en los juzgados del Vendrell en calidad de investigado por el caso del 3%"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 321,
+          "charges": [
+            "prevaricación",
+            "fraude a la administración"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2017-06-02",
+      "court": "tribunal-superior-de-justicia-de-cataluna",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/politica/tsjc-investigara-exconseller-germa-gordo_1_3366899.html",
+          "quote": "investigará al diputado del PDeCAT y exconseller de Justicia, Germà Gordó, por los presuntos delitos de tráfico de influencias, prevaricación, malversación de fondos público"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 104,
           "charges": [
-            "blanqueo de capitales"
+            "blanqueo de capitales",
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación"
           ]
         }
       ]
@@ -42,32 +73,56 @@
             "prevaricación",
             "fraude a la administración"
           ]
-        },
-        {
-          "person": 321,
-          "charges": [
-            "prevaricación",
-            "fraude a la administración"
-          ]
         }
       ]
     },
     {
       "type": "procesamiento",
-      "court": "audiencia-nacional",
-      "verified": false,
-      "effects": [
+      "date": "2022-11-08",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
         {
-          "person": 104
-        },
+          "url": "https://www.eldiario.es/politica/juez-pedraz-abre-juicio-pdecat-cdc-3-exgerentes-caso-3_1_9692484.html",
+          "quote": "El juez Santiago Pedraz ha abierto juicio oral para las formaciones políticas PdeCat y CDC y sus extesoreros Germá Gordó, Daniel Osácar y Andreu Viloca por el caso del 3 %"
+        }
+      ],
+      "verified": true,
+      "effects": [
         {
           "person": 319
         },
         {
-          "person": 320
+          "person": 104
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2023-01-11",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
+        {
+          "url": "https://www.vilaweb.cat/noticies/laudiencia-espanyola-obre-judici-contra-els-disset-encausat-per-les-adjudicacions-irregulars-de-gisa/",
+          "quote": "El magistrat de l’Audiència espanyola Santiago Pedraz ha obert el judici oral contra els disset investigats del cas Gisa"
         },
         {
-          "person": 321
+          "url": "https://www.vilaweb.cat/noticies/laudiencia-espanyola-obre-judici-contra-els-disset-encausat-per-les-adjudicacions-irregulars-de-gisa/",
+          "quote": "Joan Lluís Quer i l’ex-director general Josep Antoni Rosell, a més d’altres directius i empresaris, d’organització criminal, frau a l’administració i prevaricació"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 320,
+          "charges": [
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 321,
+          "charges": [
+            "organización criminal"
+          ]
         }
       ]
     }

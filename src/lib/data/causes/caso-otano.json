@@ -30,20 +30,14 @@
     },
     {
       "type": "sentencia",
-      "court": "tribunal-supremo",
+      "date": "2004",
+      "court": "audiencia-provincial-de-navarra",
       "verified": false,
       "effects": [
         {
           "person": 341,
           "status": "absuelto"
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "court": "juzgado-de-pamplona",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 342,
           "status": "absuelto"
