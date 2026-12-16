@@ -1,6 +1,6 @@
 import { strict as assert } from "node:assert";
 import { test } from "node:test";
-import { CauseSchema } from "./schema";
+import { CauseSchema, formatPenalty } from "./schema";
 
 const convicted = {
   name: "Caso procés",
@@ -23,4 +23,10 @@ test("rejects clemency that is not oldest first", () => {
 test("checks each measure, not just the first", () => {
   const noScope = { kind: "indulto", date: "2026-11-01" };
   assert.equal(CauseSchema.safeParse({ ...convicted, clemency: [amnistia, noScope] }).success, false);
+});
+
+test("a summed sentence says how many it adds up and whether all are firm", () => {
+  const summed = { date: "2024-06-01", prisonMonths: 34, parts: 2 };
+  assert.equal(formatPenalty({ ...summed, firm: true }), "2a 10m prisión (suma de 2 sentencias)");
+  assert.equal(formatPenalty({ ...summed, firm: false }), "2a 10m prisión (suma de 2 sentencias, no todas firmes)");
 });

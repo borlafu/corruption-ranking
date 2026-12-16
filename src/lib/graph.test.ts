@@ -234,3 +234,69 @@ test("the record's court falls back to a later cause when the first has none", (
   // Act / Assert
   assert.equal(compile(g, changelog)[0].court, "Audiencia Nacional");
 });
+
+// Ana's base line: 24 months and a 500 € fine, not yet firm. Each piece below is tried apart from it.
+// (The court keeps the fixture's Supremo in use once `withActs` drops its recurso.)
+const piece = (name: string, date: string, effect: object, type = "sentencia") => ({ ...verified, type, date, court: "tribunal-supremo", piece: name, effects: [{ person: 1, ...effect }] });
+
+test("pieces tried apart add up: penalties summed, convictions united, firm only when all are", () => {
+  // Arrange
+  const g = withActs(piece("cohecho", "2024-06-01", { status: "condenado", charges: ["estafa"], convictions: ["estafa"], penalty: { prisonMonths: 10, disqualificationMonths: 60 } }));
+
+  // Act
+  const records = compile(g, changelog);
+
+  // Assert
+  assert.deepEqual(records[0].causes[0].convictions, ["cohecho", "estafa"]);
+  assert.deepEqual(records[0].causes[0].sentence, { date: "2024-06-01", prisonMonths: 34, disqualificationMonths: 60, fineEur: 500, firm: false, parts: 2 });
+  assert.deepEqual(graphIssues(g), []);
+  assert.equal(DataSchema.safeParse(records).success, true);
+});
+
+test("an appeal replaces the sentence of its own piece only", () => {
+  const g = withActs(
+    { ...verified, type: "firmeza", date: "2021-02-01", effects: [{ person: 1 }] },
+    piece("cohecho", "2024-06-01", { status: "condenado", charges: ["estafa"], convictions: ["estafa"], penalty: { prisonMonths: 10 } }),
+    piece("cohecho", "2025-02-01", { status: "condenado", penalty: { prisonMonths: 6 }, firm: true }, "recurso"),
+  );
+
+  const [ana] = compile(g, changelog);
+
+  assert.deepEqual(ana.causes[0].sentence, { date: "2025-02-01", prisonMonths: 30, fineEur: 500, firm: true, parts: 2 });
+});
+
+test("an acquittal or a new procesamiento in another piece leaves a conviction standing", () => {
+  const g = withActs(
+    piece("urbanismo", "2024-01-10", { charges: ["prevaricación"] }, "procesamiento"),
+    piece("urbanismo", "2025-06-01", { status: "absuelto" }),
+  );
+
+  const [ana] = compile(g, changelog);
+
+  assert.equal(ana.causes[0].status, "condenado");
+  assert.deepEqual(ana.causes[0].convictions, ["cohecho"]);
+  assert.deepEqual(ana.causes[0].sentence, { date: "2020-01-10", prisonMonths: 24, fineEur: 500, firm: false });
+  assert.deepEqual(graphIssues(g), []);
+});
+
+test("an imputación may open a new piece against someone convicted in another", () => {
+  const g = withActs({ ...piece("urbanismo", "2024", { charges: ["prevaricación"] }, "imputacion") });
+  assert.deepEqual(graphIssues(g), []);
+});
+
+test("flags an act with no piece that would end a conviction given in one", () => {
+  const g = withActs(
+    { ...verified, type: "recurso", date: "2021-03-01", effects: [{ person: 1, status: "absuelto" }] },
+    piece("cohecho", "2024-06-01", { status: "condenado", convictions: ["cohecho"], penalty: { prisonMonths: 10 } }),
+    { ...verified, type: "extincion", date: "2025-01-01", effects: [{ person: 1 }] },
+  );
+  assert.match(graphIssues(g).join("\n"), /extincion of person 1 names no piece/);
+});
+
+test("flags a piece that convicts with no penalty, and lets clemency name no piece", () => {
+  const g = withActs(
+    piece("cohecho", "2024-06-01", { status: "condenado", convictions: ["cohecho"] }),
+    { ...verified, type: "indulto", date: "2025-01-01", effects: [{ person: 1, scope: "total" }] },
+  );
+  assert.deepEqual(graphIssues(g), ['cause "caso-prueba": piece "cohecho" convicts person 1 with no penalty']);
+});

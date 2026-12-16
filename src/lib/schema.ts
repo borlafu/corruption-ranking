@@ -57,8 +57,10 @@ export const SentenceSchema = z.object({
   fineEur: z.number().positive().optional(),
   /** Prison term suspended (e.g. for cooperation). */
   suspended: z.boolean().optional(),
-  /** false = appeal or re-sentencing pending. */
+  /** false = appeal or re-sentencing pending. On a sum, false when any of its sentences is not firm. */
   firm: z.boolean(),
+  /** Set when this adds up the sentences of pieces tried apart: how many. `date` is then the newest. */
+  parts: z.number().int().min(2).optional(),
 });
 
 export const CauseSchema = z
@@ -344,5 +346,6 @@ export function formatPenalty(s: Sentence): string {
     s.disqualificationMonths && `${formatMonths(s.disqualificationMonths)} inhabilitación`,
     s.fineEur && `multa ${new Intl.NumberFormat("es-ES").format(s.fineEur)} €`,
   ].filter((p): p is string => Boolean(p));
-  return parts.join(" · ") + (s.firm ? "" : " (no firme)");
+  if (!s.parts) return parts.join(" · ") + (s.firm ? "" : " (no firme)");
+  return `${parts.join(" · ")} (suma de ${s.parts} sentencias${s.firm ? "" : ", no todas firmes"})`;
 }
