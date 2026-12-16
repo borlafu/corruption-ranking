@@ -8,6 +8,7 @@
 - **Test**: `npm test` (`node:test` via tsx, `src/lib/*.test.ts`)
 - **Typecheck**: `npm run typecheck` (`tsc --noEmit`)
 - **Audit data**: `npm run audit-data` (consistency warnings on the records: summary against status, sentences long not firm, convictions with no official source; never fails, and ends with the flagged records grouped by cause, the worklist of a fact-check pass)
+- **Verify quotes**: `npm run verify-quotes` (fetches every source of a verified act and checks its quote is on the page; needs network, so not in CI; exits 1 on a missing quote, and lists PDFs and unreachable pages to check by hand)
 - **Validate data**: `npm run validate-data` (graph schema and cross-file rules on `src/lib/data/`, then the compiled records against `DataSchema`; runs in CI before build)
 
 ## Stack

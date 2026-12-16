@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "validate-data": "tsx scripts/validate-data.ts",
     "audit-data": "tsx scripts/audit-data.ts",
+    "verify-quotes": "tsx scripts/verify-quotes.ts",
     "test": "tsx --test src/lib/*.test.ts"
   },
   "dependencies": {
