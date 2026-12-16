@@ -55,27 +55,45 @@
       "type": "sentencia",
       "date": "2002-01-21",
       "court": "audiencia-provincial-de-madrid",
-      "verified": false,
-      "effects": [
+      "sources": [
         {
-          "person": 197,
-          "status": "condenado",
-          "convictions": [
-            "malversación"
-          ],
-          "penalty": {
-            "prisonMonths": 48,
-            "disqualificationMonths": 120
-          },
-          "firm": true
+          "url": "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+          "quote": "la Sección Quinta de la Audiencia de Madrid condena a Rafael Vera a siete años de prisión por el delito continuado de malversación de caudales públicos y le impone una inhabilitación de 18 años"
+        },
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-13947",
+          "quote": "como autor de un delito continuado de malversación de caudales públicos, a las penas de siete años de prisión e inhabilitación absoluta por tiempo de dieciocho años"
+        },
+        {
+          "url": "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+          "quote": "Los ex ministros Barrionuevo y Corcuera han sido absueltos en la sentencia de los fondos reservados."
+        },
+        {
+          "url": "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+          "quote": "al ex jefe del Mando Único de la Lucha Contraterrorista Francisco Álvarez a once meses de prisión y 2 años de inhabilitación"
+        },
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-13301",
+          "quote": "a la pena de seis años de prisión con la accesoria de inhabilitación absoluta por tiempo de quince años"
+        },
+        {
+          "url": "https://www.libertaddigital.com/nacional/el-supremo-confirma-los-7-anos-de-carcel-para-vera-por-el-uso-irregular-de-los-fondos-reservados-1276235515/",
+          "quote": "La Audiencia de Madrid en primera instancia estableció en enero de 2002 la absolución tanto de Corcuera como del también ex titular de Interior en la etapa socialista José Barrionuevo."
+        },
+        {
+          "url": "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+          "quote": "al ex director de la Seguridad del Estado Julián Sancristóbal a cuatro años de prisión y 10 años de inhabilitación"
+        },
+        {
+          "url": "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+          "quote": "al ex gobernador civil de Vizcaya Juan Ignacio López Rodríguez a diez meses de cárcel y dos meses de inhabilitación"
+        },
+        {
+          "url": "https://www.libertaddigital.com/nacional/el-supremo-confirma-los-7-anos-de-carcel-para-vera-por-el-uso-irregular-de-los-fondos-reservados-1276235515/",
+          "quote": "quien no recurrió la sentencia de la Audiencia de Madrid"
         }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2004-10-18",
-      "court": "tribunal-supremo",
-      "verified": false,
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 195,
@@ -87,7 +105,7 @@
             "prisonMonths": 84,
             "disqualificationMonths": 216
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 196,
@@ -99,29 +117,87 @@
             "prisonMonths": 72,
             "disqualificationMonths": 180
           },
+          "firm": false
+        },
+        {
+          "person": 197,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "disqualificationMonths": 120
+          },
           "firm": true
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "court": "audiencia-provincial-de-madrid",
-      "verified": false,
-      "effects": [
+        },
+        {
+          "person": 200,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 11,
+            "disqualificationMonths": 24
+          },
+          "firm": false
+        },
+        {
+          "person": 201,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 10,
+            "disqualificationMonths": 2
+          },
+          "firm": false
+        },
         {
           "person": 198,
           "status": "absuelto"
+        },
+        {
+          "person": 199,
+          "status": "absuelto"
         }
       ]
     },
     {
-      "type": "sentencia",
+      "type": "recurso",
+      "date": "2004-10-18",
       "court": "tribunal-supremo",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.libertaddigital.com/nacional/el-supremo-confirma-los-7-anos-de-carcel-para-vera-por-el-uso-irregular-de-los-fondos-reservados-1276235515/",
+          "quote": "Por el contrario, el tribunal ha absuelto a Francisco Álvarez y Juan Ignacio López."
+        },
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-13947",
+          "quote": "el recurso de casación fue desestimado en su totalidad por la Sala Segunda del Tribunal Supremo mediante Sentencia de 18 de octubre de 2004"
+        },
+        {
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-13301",
+          "quote": "que desestimó respecto del recurrente el recurso de casación núm. 717-2002"
+        },
+        {
+          "url": "https://www.libertaddigital.com/nacional/el-supremo-confirma-los-7-anos-de-carcel-para-vera-por-el-uso-irregular-de-los-fondos-reservados-1276235515/",
+          "quote": "el Supremo rechaza sus recursos y mantiene la condena de seis años de cárcel impuesta por la Audiencia madrileña"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 199,
-          "status": "absuelto"
+          "person": 195,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 196,
+          "status": "condenado",
+          "firm": true
         },
         {
           "person": 200,
@@ -129,6 +205,10 @@
         },
         {
           "person": 201,
+          "status": "absuelto"
+        },
+        {
+          "person": 199,
           "status": "absuelto"
         }
       ]

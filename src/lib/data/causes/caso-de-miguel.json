@@ -59,10 +59,54 @@
       ]
     },
     {
+      "type": "procesamiento",
+      "date": "2015-03-10",
+      "court": "juzgado-de-instruccion-n-4-de-vitoria-gasteiz",
+      "sources": [
+        {
+          "url": "https://orain.eus/es/politica/2015/03/10/caso-de-miguel--el-juez-imputa-26-personas/",
+          "quote": "El juez Roberto Ramos ha culminado la instrucción del llamado \"caso De Miguel\" , una presunta trama de cobro de comisiones ilegales"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 110
+        },
+        {
+          "person": 111
+        },
+        {
+          "person": 112
+        },
+        {
+          "person": 344
+        }
+      ]
+    },
+    {
       "type": "sentencia",
-      "date": "2023-01-10",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "date": "2019-12-17",
+      "court": "audiencia-provincial-de-alava",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-principales-condenas-por-corrupcion-impuestas-a-integrantes-del-Partido-Nacionalista-Vasco-en-Alava",
+          "quote": "la sentencia dictada el 17 de diciembre de 2019 por la Sección 2ª de la Audiencia Provincial de Álava"
+        },
+        {
+          "url": "https://www.noticiasdenavarra.com/politica/2023/01/10/supremo-confirma-principales-penas-caso-6339669.html",
+          "quote": "rebaja de 13 años y 3 meses de cárcel a 12 años y 4 meses a Alfredo de Miguel"
+        },
+        {
+          "url": "https://orain.eus/es/politica/2019/12/17/fallo-juicio-caso-de-miguel-penas-absoluciones-impuestas-acusados/",
+          "quote": "Koldo Ochandiano ha establecido una condena de 7 años y medio de cárcel y de 6 años y medio a Aitor Tellería"
+        },
+        {
+          "url": "https://orain.eus/es/politica/2019/12/17/fallo-juicio-caso-de-miguel-penas-absoluciones-impuestas-acusados/",
+          "quote": "Javier Sánchez Robles ha sido condenado a siete años y un mes de prisión por malversación y tráfico de influencias."
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 110,
@@ -76,9 +120,9 @@
             "blanqueo de capitales"
           ],
           "penalty": {
-            "prisonMonths": 148
+            "prisonMonths": 159
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 111,
@@ -94,7 +138,7 @@
           "penalty": {
             "prisonMonths": 90
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 112,
@@ -108,9 +152,9 @@
             "blanqueo de capitales"
           ],
           "penalty": {
-            "prisonMonths": 61
+            "prisonMonths": 78
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 344,
@@ -124,6 +168,60 @@
           "penalty": {
             "prisonMonths": 85
           },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2023-01-10",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-principales-condenas-por-corrupcion-impuestas-a-integrantes-del-Partido-Nacionalista-Vasco-en-Alava",
+          "quote": "A Alfredo D.M. se le han impuesto, además de penas de inhabilitación y multa, un total de 12 años y 4 meses de prisión, con un límite legal de cumplimiento de 9 años."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-principales-condenas-por-corrupcion-impuestas-a-integrantes-del-Partido-Nacionalista-Vasco-en-Alava",
+          "quote": "7 años y 6 meses de prisión, que quedan limitados a 6 años y 9 meses de cumplimiento efectivo"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-principales-condenas-por-corrupcion-impuestas-a-integrantes-del-Partido-Nacionalista-Vasco-en-Alava",
+          "quote": "Carlos Aitor T. se le condena a un total de 5 años, 1 mes y 15 días de prisión"
+        },
+        {
+          "url": "https://www.eldebate.com/espana/pais-vasco/20230110/supremo-ratifica-carcel-excargos-pnv-caso-miguel-aunque-rebaja-condena-dos-ellos_85071.html",
+          "quote": "Alfredo De Miguel Aguirre ha pasado de 13 años y 3 meses de prisión a 12 años y 4 meses"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 110,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 148
+          },
+          "prisonCapMonths": 108,
+          "firm": true
+        },
+        {
+          "person": 111,
+          "status": "condenado",
+          "prisonCapMonths": 81,
+          "firm": true
+        },
+        {
+          "person": 112,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 61
+          },
+          "firm": true
+        },
+        {
+          "person": 344,
+          "status": "condenado",
           "firm": true
         }
       ]

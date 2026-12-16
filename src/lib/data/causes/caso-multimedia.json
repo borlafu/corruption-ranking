@@ -1,6 +1,7 @@
 {
   "id": "caso-multimedia",
   "name": "Caso Multimedia",
+  "amount": 270000,
   "acts": [
     {
       "type": "imputacion",
@@ -25,7 +26,21 @@
       "type": "sentencia",
       "date": "2024-10-15",
       "court": "audiencia-provincial-de-illes-balears",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2024/10/15/2259365/caso-multimedia-condenas-menores-para-antiguos-altos-cargos-del-psib.html",
+          "quote": "asumen condenas de quince meses de prisión por un delito de fraude a la administración"
+        },
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2024/10/15/2259365/caso-multimedia-condenas-menores-para-antiguos-altos-cargos-del-psib.html",
+          "quote": "Ninguno de los acusados ingresará en prisión siempre que, ante de noviembre del año que viene se hayan ingresado de manera íntegra los 270.000 euros defraudados."
+        },
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2024/10/15/2259365/caso-multimedia-condenas-menores-para-antiguos-altos-cargos-del-psib.html",
+          "quote": "el acuerdo que se negoció en las últimas semanas se ha plasmado en la Audiencia que ha notificado de forma inmediata la sentencia"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 300,
@@ -34,7 +49,8 @@
             "fraude a la administración"
           ],
           "penalty": {
-            "prisonMonths": 15
+            "prisonMonths": 15,
+            "suspended": true
           },
           "firm": true
         },
@@ -45,7 +61,8 @@
             "fraude a la administración"
           ],
           "penalty": {
-            "prisonMonths": 15
+            "prisonMonths": 15,
+            "suspended": true
           },
           "firm": true
         }

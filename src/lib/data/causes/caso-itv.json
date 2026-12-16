@@ -5,14 +5,19 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2013",
-      "verified": false,
+      "date": "2013-03-19",
+      "court": "tribunal-superior-de-justicia-de-cataluna",
+      "sources": [
+        {
+          "url": "https://naciodigital.cat/politica/oriol-pujol-plega-dels-carrecs-per-la-seva-imputacio-en-el-cas-itv.html",
+          "quote": "el Tribunal Superior de Justícia de Catalunya (TSJC) ha dictaminat aquest matí que calia imputar per tràfic d'influències al secretari general de Convergència Democràtica de Catalunya (CDC)"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 101,
           "charges": [
-            "cohecho",
-            "falsedad documental",
             "tráfico de influencias"
           ]
         }
@@ -40,10 +45,62 @@
       ]
     },
     {
+      "type": "procesamiento",
+      "date": "2017-09-29",
+      "sources": [
+        {
+          "url": "https://www.diarimes.com/es/actualidad/cataluna/170929/la-jueza-envia-oriol-pujol-un-juicio-con-jurado-popular-por-trama-las-itv_36179.html",
+          "quote": "La magistrada instructora del 'caso de las ITV' ha enviado a juicio Oriol Pujol, su mujer, Anna Vidal, y cuatro personas más"
+        },
+        {
+          "url": "https://www.diarimes.com/es/actualidad/cataluna/170929/la-jueza-envia-oriol-pujol-un-juicio-con-jurado-popular-por-trama-las-itv_36179.html",
+          "quote": "Sergi Pastor y Ricard Puignou también han aceptado las peticiones de pena del ministerio fiscal"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 101,
+          "charges": [
+            "cohecho",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 322
+        },
+        {
+          "person": 323
+        }
+      ]
+    },
+    {
       "type": "sentencia",
       "date": "2018-07-24",
       "court": "audiencia-provincial-de-barcelona",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/politica/oriol-pujol-acepta-condena-itv_1_2009715.html",
+          "quote": "se ha conformado además con una multa de 76.000 euros, ha asumido los delitos de cohecho, falsedad documental y tráfico de influencias"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/oriol-pujol-acepta-condena-itv_1_2009715.html",
+          "quote": "que con su condena queda inhabilitado para ejercer cualquier empleo o cargo público durante dos años."
+        },
+        {
+          "url": "https://www.eldiario.es/politica/oriol-pujol-acepta-condena-itv_1_2009715.html",
+          "quote": "Los empresarios Ricard Puignou y Sergi Pastor, por su parte, aceptan penas de cinco meses sustituibles por multas de 60.000 euros, por delitos de cohecho y tráfico de influencias."
+        },
+        {
+          "url": "https://www.elindependiente.com/politica/2019/01/17/oriol-pujol-ingresa-prision-itv/amp/",
+          "quote": "Se trata de la primera condena firme al clan Pujol"
+        },
+        {
+          "url": "https://theobjective.com/sociedad/mundo-ethos/2019-01-09/la-audiencia-e-barcelona-ordena-el-ingreso-en-prision-de-oriol-pujol-por-el-caso-de-las-itv/",
+          "quote": "para cumplir la pena de dos años y medio que le fue impuesta por el caso de las ITV"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 101,

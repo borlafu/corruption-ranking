@@ -52,6 +52,31 @@
       ]
     },
     {
+      "type": "sobreseimiento",
+      "date": "2019-05-27",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "piece": "causa matriz avales IDEA",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/andalucia/archivan-avales-idea-exaltos-junta_1_1534212.html",
+          "quote": "el exconsejero de Innovación, Ciencia y Empresa Martín Soler, el exviceconsejero Jesús María Rodríguez Román, el ex secretario general técnico Juan Francisco Sánchez García"
+        },
+        {
+          "url": "https://www.economistjurist.es/noticias-juridicas/se-archiva-la-causa-de-las-presuntas-irregularidades-en-los-avales-de-idea",
+          "quote": "ha archivado la causa por las presuntas irregularidades en los avales y préstamos concedidos por la Agencia de Innovación y Desarrollo de Andalucía (IDEA)"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 126
+        },
+        {
+          "person": 128
+        }
+      ]
+    },
+    {
       "type": "imputacion",
       "date": "2025",
       "verified": false,
@@ -89,22 +114,35 @@
     },
     {
       "type": "procesamiento",
-      "court": "audiencia-provincial-de-sevilla",
-      "verified": false,
+      "date": "2026-07-08",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "piece": "pieza Cofrutex",
+      "sources": [
+        {
+          "url": "https://www.eldebate.com/espana/andalucia/sevilla/20260709/juez-sienta-banquillo-14-ex-altos-cargos-psoe-andalucia-aval-publico-12-millones_437682.html",
+          "quote": "El magistrado José Ignacio Vilaplana ha abierto juicio oral contra 14 antiguos altos cargos y directivos socialistas de la Junta de Andalucía, así como tres empresarios"
+        },
+        {
+          "url": "https://www.eldebate.com/espana/andalucia/sevilla/20260709/juez-sienta-banquillo-14-ex-altos-cargos-psoe-andalucia-aval-publico-12-millones_437682.html",
+          "quote": "El acusado de mayor rango es el exconsejero de Innovación, Ciencia y Empresa Francisco Vallejo Serrano"
+        },
+        {
+          "url": "https://www.eldebate.com/espana/andalucia/sevilla/20260709/juez-sienta-banquillo-14-ex-altos-cargos-psoe-andalucia-aval-publico-12-millones_437682.html",
+          "quote": "el exviceconsejero Jesús María Rodríguez Román y los ex directores generales Jacinto Cañete Rolloso y Antonio Valverde Ramos"
+        },
+        {
+          "url": "https://www.eldebate.com/espana/andalucia/sevilla/20260709/juez-sienta-banquillo-14-ex-altos-cargos-psoe-andalucia-aval-publico-12-millones_437682.html",
+          "quote": "También está acusado Francisco del Río Muñoz"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 117
         },
         {
           "person": 119
-        }
-      ]
-    },
-    {
-      "type": "procesamiento",
-      "court": "juzgado-de-instruccion-n-6-de-sevilla",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 123
         },
@@ -113,26 +151,6 @@
         },
         {
           "person": 139
-        }
-      ]
-    },
-    {
-      "type": "sobreseimiento",
-      "court": "tribunal-supremo",
-      "verified": false,
-      "effects": [
-        {
-          "person": 126
-        }
-      ]
-    },
-    {
-      "type": "sobreseimiento",
-      "court": "juzgado-de-instruccion-n-6-de-sevilla",
-      "verified": false,
-      "effects": [
-        {
-          "person": 128
         }
       ]
     }

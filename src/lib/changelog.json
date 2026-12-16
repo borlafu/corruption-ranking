@@ -2,7 +2,7 @@
   {
     "date": "2026-12-16",
     "prs": [],
-    "summary": "Revisión de hechos, lote 1: se contrastaron con fuentes 16 de las 73 causas que señala la auditoría de datos, las de avisos más graves (condenas sin firmeza desde hace años, resumen que contradice el estado). Sus actos dejan de ser los heredados del modelo anterior: cada uno lleva fecha, tribunal, fuente y cita textual comprobada. Un cambio de estado (tres procesados en Caso Umbra); 16 condenas pasan a constar como firmes; las causas con piezas juzgadas por separado muestran ahora la suma de sus condenas, no la última; se corrigen penas, delitos y tribunales en ERE, Púnica, Faffe, Over Marketing, Palma Arena, Voltor, Can Domenge y Cooperación. La auditoría baja de 151 a 124 registros señalados y de 73 a 67 causas; las restantes quedan para los lotes siguientes. Total: 484 registros.",
+    "summary": "Revisión de hechos, lote 1: se contrastaron con fuentes 16 de las 73 causas que señala la auditoría de datos, las de avisos más graves (condenas sin firmeza desde hace años, resumen que contradice el estado). Sus actos dejan de ser los heredados del modelo anterior: cada uno lleva fecha, tribunal, fuente y cita textual comprobada. Un cambio de estado (tres procesados en Caso Umbra); 16 condenas pasan a constar como firmes; las causas con piezas juzgadas por separado muestran ahora la suma de sus condenas, no la última; se corrigen penas, delitos y tribunales en ERE, Púnica, Faffe, Over Marketing, Palma Arena, Voltor, Can Domenge y Cooperación. La auditoría baja de 151 a 124 registros señalados y de 73 a 67 causas; las restantes quedan para los lotes siguientes. Lote 2: otras 18 causas (procés, ILC, Pujol, ITV, David Sánchez, Koldo, Mediador, Lezo, Máster, Fondos reservados, Faisán, De Miguel, Pallerols, Emarsa, Telecentros, Perla Negra, Avales y Multimedia). Dos cambios de estado: Puigdemont, Comín y Puig constan como procesados (lo fueron en 2018) y un procesado más en Caso Mediador. Se corrigen tribunales y fechas de sentencias en Máster, Faisán, Fondos reservados e ILC, y se añaden los máximos de cumplimiento de Koldo y De Miguel. La auditoría baja a 76 registros señalados en 54 causas. Total: 484 registros.",
     "changes": [
       {
         "kind": "actualizado",
@@ -349,6 +349,439 @@
           "https://valenciaplaza.com/valenciaplaza/el-tribunal-supremo-confirma-la-condena-al-exconseller-blasco-por-el-caso-cooperacion",
           "https://valenciaplaza.com/audiencia-amplia-6-meses-condena-rafael-blasco-tras-revision-supremo"
         ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          98,
+          99,
+          100
+        ],
+        "description": "Caso procés: Puigdemont, Comín y Puig pasan de investigado a procesado; Llarena los procesó el 21-mar-2018 (nota del CGPJ) y nunca fueron juzgados. La amnistía de 23-nov-2026 no cambia el estado.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-Pablo-Llarena-procesa-por-un-delito-de-rebelion-a-13-de-los-investigados-en-la-causa-por-el-proceso-secesionista-de-Cataluna",
+          "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10467",
+          "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10468",
+          "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10463",
+          "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10471",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-TS-condena-a-Junqueras--Romeva--Turull-y-Bassa-por-desobediencia-en-concurso-con-malversacion-y-mantiene-sus-penas-de-inhabilitacion-absoluta",
+          "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25831",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-declara-extinguida-la-responsabilidad-penal-de-Oriol-Junqueras--Raul-Romeva--Jordi-Turull-y-Dolors-Bassa-en-aplicacion-de-la-amnistia-al-asumir-la-sentencia-del-TC",
+          "https://www.eldiariodemadrid.es/sociedad/tribunales/tribunal-supremo-amnistia-puigdemont-comin-puig-archiva-causa-proces/20261123133406147720.html",
+          "https://www.articulo14.es/politica/el-tribunal-supremo-aplica-la-amnistia-a-puigdemont-20261123.html"
+        ],
+        "statusChange": {
+          "cause": "Caso procés",
+          "from": "investigado",
+          "to": "procesado"
+        }
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          94,
+          95,
+          96,
+          97
+        ],
+        "description": "Caso procés: se añaden la sentencia de 14-oct-2019 (13 y 12 años), los indultos parciales con su real decreto del BOE (22-jun-2021), la revisión de 13-feb-2023 como recurso y la amnistía de 19-oct-2026 como actos verificados.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-Pablo-Llarena-procesa-por-un-delito-de-rebelion-a-13-de-los-investigados-en-la-causa-por-el-proceso-secesionista-de-Cataluna",
+          "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10467",
+          "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10468",
+          "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10463",
+          "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-10471",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-TS-condena-a-Junqueras--Romeva--Turull-y-Bassa-por-desobediencia-en-concurso-con-malversacion-y-mantiene-sus-penas-de-inhabilitacion-absoluta",
+          "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25831",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-declara-extinguida-la-responsabilidad-penal-de-Oriol-Junqueras--Raul-Romeva--Jordi-Turull-y-Dolors-Bassa-en-aplicacion-de-la-amnistia-al-asumir-la-sentencia-del-TC",
+          "https://www.eldiariodemadrid.es/sociedad/tribunales/tribunal-supremo-amnistia-puigdemont-comin-puig-archiva-causa-proces/20261123133406147720.html",
+          "https://www.articulo14.es/politica/el-tribunal-supremo-aplica-la-amnistia-a-puigdemont-20261123.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          102
+        ],
+        "description": "Caso ILC: la sentencia del TSJC es de 29-mar-2023 (constaba el 30) y no era firme; lo es desde que el Supremo la confirmó en feb-2025, acto que faltaba. El indulto parcial lleva ya su real decreto (BOE de 29-jul-2026). A Laura Borràs se le asigna partido (Junts) por su cargo de presidenta.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16525",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-condena-a-Laura-Borras-a-4-anos-y-medio-de-carcel-por-falsedad-y-a-9-anos-de-inhabilitacion--por-prevaricacion--",
+          "https://www.elindependiente.com/espana/2025/02/12/el-supremo-condena-a-la-exdirigente-de-junts-laura-borras-y-rechaza-su-amnistia/",
+          "https://es.ara.cat/politica/supremo-confirma-condena-borras-rechaza-aplicarle-amnistia_1_5282392.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          101,
+          105,
+          106,
+          324,
+          325,
+          326,
+          327,
+          328,
+          329
+        ],
+        "description": "Caso Pujol: pase a procedimiento abreviado (16-jul-2020), archivo para Marta Ferrusola (7-may-2021), sobreseimiento de Jordi Pujol Soley (27-abr-2026) y sentencia de la Audiencia Nacional (30-nov-2026) como actos verificados. La absolución de Oriol Pujol constaba en la Audiencia de Barcelona; es de la Audiencia Nacional.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/ca/Poder-Judicial/Novetats/La-Audiencia-Nacional-confirma-que-existen-indicios-para-juzgar-a-la-familia-Pujol-Ferrusola-por-formar-una-organizacion-criminal",
+          "https://www.elindependiente.com/politica/2020/07/16/de-la-mata-propone-juzgar-a-la-familia-pujol-como-organizacion-criminal-enriquecida-por-la-corrupcion/amp/",
+          "https://naciodigital.cat/politica/laudiencia-nacional-arxiva-la-causa-contra-ferrusola-perque-pateix-demencia.html",
+          "https://www.eldiario.es/catalunya/audiencia-nacional-exime-jordi-pujol-juicio-fortuna-oculta-deterioro-cognitivo_1_13166394.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-por-delitos-contra-la-Hacienda-Publica-y-otros-a-dos-hijos-del-expresident-de-la-Generalitat-Jordi-Pujol"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          101,
+          322,
+          323
+        ],
+        "description": "Caso ITV: imputación de Oriol Pujol por el TSJC (19-mar-2013), envío a juicio (29-sep-2017) y conformidad (24-jul-2018) verificados, con las mismas penas.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://naciodigital.cat/politica/oriol-pujol-plega-dels-carrecs-per-la-seva-imputacio-en-el-cas-itv.html",
+          "https://www.diarimes.com/es/actualidad/cataluna/170929/la-jueza-envia-oriol-pujol-un-juicio-con-jurado-popular-por-trama-las-itv_36179.html",
+          "https://www.eldiario.es/politica/oriol-pujol-acepta-condena-itv_1_2009715.html",
+          "https://www.elindependiente.com/politica/2019/01/17/oriol-pujol-ingresa-prision-itv/amp/",
+          "https://theobjective.com/sociedad/mundo-ethos/2019-01-09/la-audiencia-e-barcelona-ordena-el-ingreso-en-prision-de-oriol-pujol-por-el-caso-de-las-itv/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          7,
+          9,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156
+        ],
+        "description": "Caso David Sánchez: citación como investigados (27-nov-2024), procesamiento (28-abr-2025) y sentencia de la Audiencia de Badajoz (14-jul-2026, nota del CGPJ) verificados, con las mismas penas. Sigue sin ser firme.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://elespanol.com/espana/tribunales/20241127/juez-cita-declarar-investigados-hermano-pedro-sanchez-lider-psoe-extremeno/904409910_0.html",
+          "https://www.deia.eus/politica/2025/04/28/jueza-procesa-hermano-pedro-sanchez-9567798.html",
+          "https://www.poderjudicial.es/portal/site/cgpj/menuitem.65d2c4456b6ddb628e635fc1dc432ea0/?vgnextoid=915d8c66e106f910VgnVCM1000004648ac0aRCRD",
+          "https://www.rtve.es/noticias/20260714/claves-entender-sentencia-david-sanchez-hermano-presidente-condenado-prevaricacion/17156475.shtml",
+          "https://www.moncloa.com/2026/10/09/fiscalia-david-sanchez-tsj-extremadura-3445543/",
+          "https://www.elespanol.com/espana/tribunales/20261013/gallardo-exlider-psoe-extremeno-recurre-condena-niega-enchufase-david-sanchez/1003744419040_0.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          3,
+          4,
+          5,
+          6,
+          12,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32
+        ],
+        "description": "Caso Koldo: la sentencia del Supremo (22-jun-2026) consta como pieza de las mascarillas, con el máximo de cumplimiento de Ábalos (16 años y 6 meses) y de Koldo García (15 años). Imputaciones fechadas y con su tribunal: Cerdán, Alonso y los tres directivos de Acciona fueron investigados por el Supremo, no por la Audiencia Nacional. A Jéssica Rodríguez se le añade la prevaricación.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://es.ara.cat/politica/supremo-cita-abalos-dia-12-asume-investigacion-caso-koldo_1_5218710.html",
+          "https://www.vozpopuli.com/tribunales/el-juez-cita-a-isabel-pardo-de-vera-como-investigada-por-la-contratacion-de-jesica-en-ineco.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-instructor-del-Tribunal-Supremo-acuerda-la-prision-comunicada-y-sin-fianza-del-exsecretario-de-Organizacion-del-PSOE-Santos-Cerdan",
+          "https://elpais.com/espana/2025-07-08/la-audiencia-nacional-investiga-a-pardo-de-vera-por-cinco-delitos.html",
+          "https://es.ara.cat/politica/audiencia-nacional-imputa-expresidenta-adif-ex-director-general-carreteras-caso-koldo_1_5435517.html",
+          "https://rtvc.es/antxon-alonso-niega-cerdan-socio-koldo-comisionista-obra-privada-7-7-2025/",
+          "https://www.libertaddigital.com/espana/2025-07-07/supremo-no-cree-version-santos-cerdan-antxon-alonso-contrato-privado-servinabar-7273885/",
+          "https://www.elindependiente.com/espana/2025/11/18/el-juez-cita-como-investigados-a-tres-directivos-de-acciona-por-el-amano-de-obras-publicas/amp/",
+          "https://www.eldiario.es/politica/supremo-abre-juicio-oral-abalos-aldama-koldo-contratos-mascarillas_1_12836439.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-al-exministro-Jose-Luis-Abalos-y-a-su-exasesor-Koldo-Garcia-a-24-anos-y-19-anos-de-prision--respectivamente--por-delitos-de-organizacion-criminal--cohecho--malversacion-y-trafico-de-influencias",
+          "https://noticias.juridicas.com/actualidad/noticias/21117-el-supremo-condena-a-abalos-a-24-anos-de-carcel-a-19-a-koldo-y-a-4-a-aldama-pero-le-libra-de-entrar-por-colaborar/",
+          "https://www.elespanol.com/espana/tribunales/20260622/supremo-condena-abalos-anos-prision-liderar-grupo-criminal-koldo-libra-aldama-carcel-ayudar-justicia/1003744278646_0.html",
+          "https://rtvc.es/el-supremo-condena-a-abalos-a-24-anos-de-carcel-22-junio-2026/",
+          "https://www.libertaddigital.com/espana/2026-10-07/el-supremo-rechaza-anular-la-condena-de-abalos-y-koldo-que-acudiran-al-constitucional-de-conde-pumpido-7472004/",
+          "https://www.esdiario.com/nacional/260706/192483/escandalosa-cantidad-dinero-llevado-jesica-rodriguez-ex-abalos-imputada.html",
+          "https://www.eldebate.com/espana/20260720/jessica-rodriguez-expareja-abalos-niega-declarar-primera-citacion-como-imputada_441436_amp.html",
+          "https://www.diariodeleon.es/nacional/260724/2092199/juez-caso-koldo-confirma-imputacion-jessica-rodriguez-dice-debio-cobrar-trabajar.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          303
+        ],
+        "description": "Caso Mediador: Fernández Herrera pasa de investigado a procesado (auto de feb-2026 contra los 23 investigados).",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.eldiario.es/canariasahora/tribunales/caso-mediador-jueza-investiga-cinco-delitos-trama-implica-general-excargos-psoe_1_9958254.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Noticias-Judiciales-TSJ-Canarias/La-magistrada-del--caso-Mediador--finaliza-la-instruccion-",
+          "https://rtvc.es/la-juez-de-mediador-cita-como-imputado-a-otro-exdirector-general-del-gobierno-de-canarias/",
+          "https://rtvc.es/la-juez-del-caso-mediador-procesa-a-23-personas-por-9-delitos-12-febrero-2026/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Noticias-Judiciales-TSJ-Canarias/-La-primera-pieza-del--caso-Mediador--se-salda-con-tres-condenas-por-cohecho--",
+          "https://www.eldiario.es/canariasahora/tribunales/penas-carcel-cohecho-general-espinosa-bautista-navarro-primera-pieza-caso-mediador_1_13020125.html",
+          "https://rtvc.es/condenas-de-meses-para-los-tres-encausados-en-el-caso-mediador-25-febrero-2026/",
+          "https://www.canarias7.es/politica/mediador-jueza-manda-banquillo-tito-berni-sobrino-20260924155602-nt.html",
+          "https://www.infobae.com/espana/agencias/2026/09/25/abren-juicio-oral-a-tito-berni-su-sobrino-y-mas-de-una-decena-de-personas-por-los-sobornos-del-caso-mediador/",
+          "https://www.soldelsurtenerife.com/sociedad/tito-berni-sobrino-taishet-mediador-banquillo-peticion-13-anos-prision/20260925113122110274.html"
+        ],
+        "statusChange": {
+          "cause": "Caso Mediador",
+          "from": "investigado",
+          "to": "procesado"
+        }
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          10,
+          131,
+          132,
+          133,
+          142,
+          143,
+          144
+        ],
+        "description": "Caso Mediador: las tres condenas de 25-feb-2026 constan como primera pieza; las de Espinosa y Bautista, con la prisión suspendida. Procesamiento (feb-2026) y apertura de juicio oral (21-sep-2026) verificados; a Taishet Fuentes se le añade la estafa.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.eldiario.es/canariasahora/tribunales/caso-mediador-jueza-investiga-cinco-delitos-trama-implica-general-excargos-psoe_1_9958254.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Noticias-Judiciales-TSJ-Canarias/La-magistrada-del--caso-Mediador--finaliza-la-instruccion-",
+          "https://rtvc.es/la-juez-de-mediador-cita-como-imputado-a-otro-exdirector-general-del-gobierno-de-canarias/",
+          "https://rtvc.es/la-juez-del-caso-mediador-procesa-a-23-personas-por-9-delitos-12-febrero-2026/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Canarias/Noticias-Judiciales-TSJ-Canarias/-La-primera-pieza-del--caso-Mediador--se-salda-con-tres-condenas-por-cohecho--",
+          "https://www.eldiario.es/canariasahora/tribunales/penas-carcel-cohecho-general-espinosa-bautista-navarro-primera-pieza-caso-mediador_1_13020125.html",
+          "https://rtvc.es/condenas-de-meses-para-los-tres-encausados-en-el-caso-mediador-25-febrero-2026/",
+          "https://www.canarias7.es/politica/mediador-jueza-manda-banquillo-tito-berni-sobrino-20260924155602-nt.html",
+          "https://www.infobae.com/espana/agencias/2026/09/25/abren-juicio-oral-a-tito-berni-su-sobrino-y-mas-de-una-decena-de-personas-por-los-sobornos-del-caso-mediador/",
+          "https://www.soldelsurtenerife.com/sociedad/tito-berni-sobrino-taishet-mediador-banquillo-peticion-13-anos-prision/20260925113122110274.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          73,
+          479,
+          480,
+          481,
+          484,
+          485,
+          486,
+          487,
+          488,
+          489
+        ],
+        "description": "Caso Lezo: sin sentencia en ninguna pieza. Actos fechados por pieza (Inassa, Emissão, campo de golf, blanqueo). De Miguel, Pablo González, Caballero y Clemente constaban como imputados en 2026: fueron detenidos en 2017 o enviados a juicio en 2021. Se completan los delitos de Ignacio González, De Miguel y Ruiz-Gallardón.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.publico.es/politica/juez-mantiene-prision-ignacio-gonzalez-papel-decisivo-lezo.html",
+          "https://www.menorca.info/actualidad/nacional/2017/04/21/1540362/juez-envia-prision-fianza-expresidente-madrileno-ignacio-gonzalez-1.html",
+          "https://www.elmercuriodigital.net/2017/12/el-juez-imputa-los-colaboradores-de.html",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1176579",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-propone-juzgar-a-22-personas-por-la-compra-de-la-sociedad-colombiana-Inassa-",
+          "https://www.eldiario.es/madrid/audiencia-nacional-comienza-juzgar-caso-lezo-canal-isabel-ii-diez-anos-despues_1_13491733.html",
+          "https://www.eldiario.es/politica/archiva-investigacion-Gallardon-Gonzalez-Inassa_0_904659760.html",
+          "https://orain.eus/es/politica/2019/11/18/la-an-procesa-ignacio-gonzalez-fraude-malversacion-caso-lezo/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Archivo-de-notas-de-prensa/El-juez-de-la-Audiencia-Nacional-propone-juzgar-al-expresidente-de-la-Comunidad-de-Madrid-y-a-otras-cuatro-personas-por-cohecho-en-las-adjudicaciones-de-contratos-vinculados-al-campo-de-golf-del-Canal-de-Isabel-II",
+          "https://www.eldiariodemadrid.es/sociedad/tribunales/ignacio-gonzalez-juicio-lezo-golf-canal-fiscalia-cinco-anos-sentencia/20261105165822146185.html",
+          "https://www.ondavasca.com/el-juez-archiva-la-investigacion-a-ignacio-gonzalez-por-blanqueo-en-el-caso-lezo/amp/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          75,
+          76,
+          77
+        ],
+        "description": "Caso Máster: se añaden la sentencia de la Audiencia de Madrid (15-feb-2021) y la del Supremo (8-abr-2022). La rebaja de la pena de Feito a 2 años fue del TSJ de Madrid, no del Supremo. A Cifuentes se le añade el cohecho de su imputación.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.eldiario.es/sociedad/cecilia-rosado_1_2141235.html",
+          "https://www.publico.es/politica/jueza-imputa-cifuentes-caso-master.html",
+          "https://www.elindependiente.com/politica/2018/05/15/imputada-la-ex-asesora-de-cifuentes-que-presiono-en-la-urjc-al-estallar-el-caso-del-master/amp/",
+          "https://www.ultimahora.es/noticias/nacional/2018/11/28/1041307/juez-del-caso-master-procesa-cifuentes-por-falsedad-documental.html",
+          "https://www.elindependiente.com/espana/2021/02/15/cristina-cifuentes-absuelta-en-el-caso-master/amp/",
+          "https://www.eldiario.es/politica/tribunal-caso-master-absuelve-cifuentes_1_7220411.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Madrid/Noticias-Judiciales-TSJ-Madrid/El-TSJ-de-Madrid-estima-parcialmente-un-recurso-de-las-dos-trabajadoras-de-la-Universidad-Rey-Juan-Carlos-procesadas-en-el--caso-master--y-rebaja-sus-penas-",
+          "https://www.elindependiente.com/espana/2021/06/28/el-tribunal-superior-de-madrid-confirma-la-absolucion-de-cifuentes/amp/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-confirma-la-condena-a-dos-anos-de-prision-impuesta-a-una-exasesora-de-la-Consejeria-de-Educacion-la-Comunidad-de-Madrid-en-el-llamado--caso-Master-",
+          "https://www.publico.es/politica/supremo-confirma-pena-dos-anos-carcel-condenada-caso-master-absolvio-cifuentes.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201
+        ],
+        "description": "Caso Fondos reservados: las penas de Vera y Rodríguez Colorado las impuso la Audiencia de Madrid (21-ene-2002) y las confirmó el Supremo (18-oct-2004); constaban como sentencia del Supremo. Álvarez y López fueron condenados en 2002 y absueltos en 2004; faltaba su condena.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.libertaddigital.com/espana/2002-01-23/siete-anos-de-carcel-para-vera-en-una-sentencia-que-absuelve-a-sus-jefes-barrionuevo-y-corcuera-57848/",
+          "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-13947",
+          "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2011-13301",
+          "https://www.libertaddigital.com/nacional/el-supremo-confirma-los-7-anos-de-carcel-para-vera-por-el-uso-irregular-de-los-fondos-reservados-1276235515/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          242,
+          243,
+          244
+        ],
+        "description": "Caso Faisán: la sentencia de 16-oct-2013 es de la Audiencia Nacional, no del Supremo, que la confirmó el 15-jul-2014 (acto que faltaba). Se añaden el procesamiento de 2011, su revocación, el de 2012 y el archivo para García Hidalgo (11-oct-2012).",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.eldiario.es/canariasahora/nacional/procesados-policias-caso-faisan_1_5175611.html",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1051422",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1052569",
+          "https://www.diariodeleon.es/nacional/110921/1130339/audiencia-nacional-revoca-caso-faisan-falta-indicios-suficientes.html",
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1106497",
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1105392",
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1105289",
+          "https://www.ultimahora.es/noticias/nacional/2013/10/16/110529/ano-medio-prision-para-dos-policias-del-caso-faisan.html",
+          "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/pamies-y-ballesteros-condenados-a-un-ano-y-medio-de-carcel-por-el-chivatazo-a-eta-2013-10-16/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Supremo-confirma-las-penas-a-Ballesteros-y-Pamies-por-revelacion-de-secretos-a-la-banda-terrorista-ETA",
+          "https://www.libertaddigital.com/espana/2014-07-15/el-supremo-confirma-las-condenas-a-pamies-y-ballesteros-por-el-caso-faisan-1276523845/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          110,
+          111,
+          112,
+          344
+        ],
+        "description": "Caso De Miguel: procesamiento (10-mar-2015), sentencia de la Audiencia de Álava (17-dic-2019) y del Supremo (10-ene-2023) verificados, con el máximo de cumplimiento que fijó el Supremo: 9 años para De Miguel y 6 años y 9 meses para Ochandiano.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://orain.eus/es/politica/2015/03/10/caso-de-miguel--el-juez-imputa-26-personas/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-principales-condenas-por-corrupcion-impuestas-a-integrantes-del-Partido-Nacionalista-Vasco-en-Alava",
+          "https://www.noticiasdenavarra.com/politica/2023/01/10/supremo-confirma-principales-penas-caso-6339669.html",
+          "https://orain.eus/es/politica/2019/12/17/fallo-juicio-caso-de-miguel-penas-absoluciones-impuestas-acusados/",
+          "https://www.eldebate.com/espana/pais-vasco/20230110/supremo-ratifica-carcel-excargos-pnv-caso-miguel-aunque-rebaja-condena-dos-ellos_85071.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          309,
+          310,
+          311
+        ],
+        "description": "Caso Pallerols: la conformidad es de 21-ene-2013 (constaba el 17). Mismas penas.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-TS-confirma-la-pena-de-un-ano-y-medio-de-carcel-para-el-empresario-Fidel-Pallerols-por-dos-delitos-contra-la-Hacienda-Publica",
+          "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-audiencia-suspende-la-entrada-en-prision-de-pallerols-2013-04-29/",
+          "https://derechos.org/nizkor/espana/doc/cat186.html",
+          "https://lamarea.com/2013/03/07/la-audiencia-de-barcelona-ordena-el-ingreso-en-prision-de-los-condenados-por-el-caso-trabajo"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          276,
+          277,
+          278
+        ],
+        "description": "Caso Emarsa: sentencia de la Audiencia de Valencia (22-jun-2018) y del Supremo (9-oct-2020) verificadas; a Cuesta se le añaden prevaricación y malversación. Se añade la pieza de los delitos fiscales: 4 años más para Crespo y Cuesta (11-ene-2021), firmes desde 2023. Su pena pasa a ser la suma de las dos.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.esdiario.com/comunidad-valenciana/valencia/180622/23688/caso-depuradora-pinedo-todos-a-la-carcel.html",
+          "https://valenciaplaza.com/sentencia-caso-emarsa",
+          "https://valenciaplaza.com/supremo-ratifica-penas-emarsa",
+          "https://valenciaplaza.com/audiencia-plazo-prision-condenados-emarsa",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Un-juzgado-condena-a-cuatro-anos-de-prision-por-cuatro-delitos-fiscales-a-dos-antiguos-responsables-de-Emarsa-y-a-un-empresario",
+          "https://www.hortanoticias.com/el-supremo-confirma-4-anos-de-prision-para-crespo-y-cuesta-por-el-caso-emarsa/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          365,
+          366,
+          367
+        ],
+        "description": "Caso Telecentros: la sentencia del Supremo es de 13-sep-2016 (constaba el 14) y consta como recurso. Mismas penas.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-TS-condena-a-ocho-anos-y-medio-de-inhabilitacion-por-prevaricacion-a-un-exconcejal-de-Alicante-por-una-adjudicacion-de-los-telecentros-municipales",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1157416",
+          "https://valenciaplaza.com/valenciaplaza/el-supremo-condena-a-8-anos-de-inhabilitacion-al-exconcejal-del-pp-en-alicante-sanchez-luna"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          83,
+          84,
+          466,
+          467,
+          468,
+          469,
+          470,
+          471,
+          472
+        ],
+        "description": "Caso Perla Negra: sentencia de 8-ene-2025 verificada para Recio, Esgueva, Rodríguez y González Maestro; se añade la multa de 1,47 M€ de cada uno. Sigue sin constar como firme.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html",
+          "https://www.eldiario.es/castilla-y-leon/tribunales/condenados-exviceconsejeros-junta-castilla-leon-prevaricacion-caso-perla-negra_1_11935984.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          117,
+          119,
+          123,
+          126,
+          128,
+          138,
+          139
+        ],
+        "description": "Caso Avales: el archivo de 27-may-2019 para Soler y Sánchez García es del Juzgado de Instrucción nº 6 de Sevilla; el envío a juicio de 8-jul-2026 consta como pieza Cofrutex.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.eldiario.es/andalucia/archivan-avales-idea-exaltos-junta_1_1534212.html",
+          "https://www.economistjurist.es/noticias-juridicas/se-archiva-la-causa-de-las-presuntas-irregularidades-en-los-avales-de-idea",
+          "https://www.eldebate.com/espana/andalucia/sevilla/20260709/juez-sienta-banquillo-14-ex-altos-cargos-psoe-andalucia-aval-publico-12-millones_437682.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          300,
+          301
+        ],
+        "description": "Caso Multimedia: conformidad de 15-oct-2024 verificada; la prisión consta como suspendida y se añade el importe de la causa (270.000 €).",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.ultimahora.es/noticias/local/2024/10/15/2259365/caso-multimedia-condenas-menores-para-antiguos-altos-cargos-del-psib.html"
+        ]
       }
     ],
     "notAdded": [
@@ -356,6 +789,16 @@
         "who": "Francisco Granados, pieza del chivatazo",
         "cause": "Caso Púnica",
         "reason": "Condena por aprovechamiento de secreto, delito fuera de la lista de la web; su línea en la causa sigue en la pieza principal."
+      },
+      {
+        "who": "Fidel Pallerols, condena por delito fiscal",
+        "cause": "Caso Pallerols",
+        "reason": "18 meses por dos delitos contra la Hacienda Pública (Supremo, 2015) en un procedimiento instruido aparte del desvío de fondos a UDC; se menciona en su resumen."
+      },
+      {
+        "who": "Josep Pujol Ferrusola y Luis Delso",
+        "cause": "Caso Pujol",
+        "reason": "Condenados el 30-nov-2026 (2 años y 1 año y 9 meses), pero no figuran en la web: actores no principales de la causa."
       }
     ],
     "unverifiable": [
@@ -364,7 +807,17 @@
       "Caso Palma Arena (firmeza de las piezas 8 y 9)",
       "Caso Can Domenge (firmeza de Nadal, Vicens y Sanahuja en el juicio de cohecho)",
       "Caso Cooperación (pena recalculada de Tauroni; firmeza de la pieza 5)",
-      "Caso Púnica (sentencia de Granados de 2-jul-2026)"
+      "Caso Púnica (sentencia de Granados de 2-jul-2026)",
+      "Caso Avales (reapertura de 2020 para Soler y Sánchez García; si Llanes está formalmente investigado en la pieza Pickman)",
+      "Caso Perla Negra (firmeza; inhabilitación de Delgado)",
+      "Caso Emarsa (pena de Cuesta tras el Supremo)",
+      "Caso Multimedia (una sola fuente; pago de los 270.000 €)",
+      "Caso Mediador (firmeza de la primera pieza)",
+      "Caso Faisán (resultado de la petición de indulto de 2014)",
+      "Caso Koldo (traslado de la pieza de obra pública a la Audiencia Nacional; amparos ante el Constitucional)",
+      "Caso Lezo (sentencias de las piezas Inassa y campo de golf)",
+      "Caso Pujol (casación; multas de Jordi Pujol Ferrusola)",
+      "Caso ITV (si la prisión de Puignou y Pastor se sustituyó por multa)"
     ],
     "watchlist": [
       {
@@ -405,6 +858,61 @@
           383,
           384,
           385
+        ]
+      },
+      {
+        "text": "Caso Lezo: sentencia de la pieza del campo de golf (vista para sentencia desde el 5-nov-2026) y de la pieza Inassa (juicio desde el 7-sep-2026).",
+        "ids": [
+          73,
+          479,
+          480,
+          481,
+          484,
+          486,
+          487,
+          488
+        ]
+      },
+      {
+        "text": "Caso David Sánchez: apelación ante el TSJ de Extremadura.",
+        "ids": [
+          7,
+          9,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156
+        ]
+      },
+      {
+        "text": "Caso Koldo: admisión de los amparos de Ábalos y Koldo García por el Constitucional.",
+        "ids": [
+          4,
+          5
+        ]
+      },
+      {
+        "text": "Caso Pujol: recurso de casación contra la sentencia de 30-nov-2026.",
+        "ids": [
+          106,
+          328
+        ]
+      },
+      {
+        "text": "Caso Mediador: fecha del juicio de la pieza principal.",
+        "ids": [
+          10,
+          131,
+          132,
+          133,
+          142,
+          143,
+          144
         ]
       }
     ]

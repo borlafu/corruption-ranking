@@ -35,7 +35,25 @@
             "uso de información privilegiada",
             "falsedad documental"
           ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2024-12-02",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://es.ara.cat/politica/supremo-cita-abalos-dia-12-asume-investigacion-caso-koldo_1_5218710.html",
+          "quote": "El juez considera que las conductas de estas tres personas son \"indisolubles\" en la presunta trama corrupta y, por tanto, no pueden investigarse en dos procedimientos separados."
         },
+        {
+          "url": "https://es.ara.cat/politica/supremo-cita-abalos-dia-12-asume-investigacion-caso-koldo_1_5218710.html",
+          "quote": "El magistrado Leopoldo Puente ha ofrecido al exministro de Transportes declarar voluntariamente el jueves 12 de diciembre"
+        }
+      ],
+      "verified": true,
+      "effects": [
         {
           "person": 5,
           "charges": [
@@ -52,9 +70,32 @@
     },
     {
       "type": "imputacion",
-      "date": "2024",
+      "date": "2025-05-21",
       "court": "audiencia-nacional",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.vozpopuli.com/tribunales/el-juez-cita-a-isabel-pardo-de-vera-como-investigada-por-la-contratacion-de-jesica-en-ineco.html",
+          "quote": "El juez de la Audiencia Nacional Ismael Moreno ha acordado citar en calidad de investigada a la expresidenta de Adif, Isabel Pardo de Vera"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 3
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2025-06-30",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-instructor-del-Tribunal-Supremo-acuerda-la-prision-comunicada-y-sin-fianza-del-exsecretario-de-Organizacion-del-PSOE-Santos-Cerdan",
+          "quote": "Por delitos de integración en organización criminal, cohecho y tráfico de influencias"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 6,
@@ -68,9 +109,18 @@
     },
     {
       "type": "imputacion",
-      "date": "2025",
+      "date": "2025-07",
       "court": "audiencia-nacional",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://elpais.com/espana/2025-07-08/la-audiencia-nacional-investiga-a-pardo-de-vera-por-cinco-delitos.html"
+        },
+        {
+          "url": "https://es.ara.cat/politica/audiencia-nacional-imputa-expresidenta-adif-ex-director-general-carreteras-caso-koldo_1_5435517.html",
+          "quote": "La Audiencia Nacional mueve ficha y cita como investigados a la expresidenta de Adif Isabel Pardo de Vera y al ex director general de Carreteras Javier Herrero por el caso Koldo"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 3,
@@ -89,14 +139,46 @@
             "organización criminal",
             "tráfico de influencias"
           ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2025-07",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://rtvc.es/antxon-alonso-niega-cerdan-socio-koldo-comisionista-obra-privada-7-7-2025/",
+          "quote": "Alonso ha comparecido este lunes como investigado por las mordidas del caso Koldos ante el juez del Tribunal Supremo Leopoldo Puente"
         },
+        {
+          "url": "https://www.libertaddigital.com/espana/2025-07-07/supremo-no-cree-version-santos-cerdan-antxon-alonso-contrato-privado-servinabar-7273885/",
+          "quote": "pudieran considerarse como constitutivos de sendos delitos de integración en organización criminal y de cohecho activo"
+        }
+      ],
+      "verified": true,
+      "effects": [
         {
           "person": 29,
           "charges": [
             "organización criminal",
             "cohecho"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2025-11-18",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.elindependiente.com/espana/2025/11/18/el-juez-cita-como-investigados-a-tres-directivos-de-acciona-por-el-amano-de-obras-publicas/amp/",
+          "quote": "El juez también ha acordado citar como investigados a tres directivos de Acciona , Justo Vicente Pelegrini, Tomás Olarte Sanz y Manuel José García Alconchel el próximo día 3 de diciembre."
+        }
+      ],
+      "verified": true,
+      "effects": [
         {
           "person": 30,
           "charges": [
@@ -121,16 +203,144 @@
       ]
     },
     {
+      "type": "procesamiento",
+      "date": "2025-12-11",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/politica/supremo-abre-juicio-oral-abalos-aldama-koldo-contratos-mascarillas_1_12836439.html",
+          "quote": "El juez del Tribunal Supremo que investiga el caso Koldo, Leopoldo Puente, ha decidido abrir juicio oral contra el exministro José Luis Ábalos"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 5
+        },
+        {
+          "person": 4
+        },
+        {
+          "person": 12
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-06-22",
+      "court": "tribunal-supremo",
+      "piece": "pieza mascarillas",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-al-exministro-Jose-Luis-Abalos-y-a-su-exasesor-Koldo-Garcia-a-24-anos-y-19-anos-de-prision--respectivamente--por-delitos-de-organizacion-criminal--cohecho--malversacion-y-trafico-de-influencias",
+          "quote": "Koldo García a 19 años, ocho meses y un día de prisión por delitos de organización criminal, cohecho, malversación y tráfico de influencias"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-al-exministro-Jose-Luis-Abalos-y-a-su-exasesor-Koldo-Garcia-a-24-anos-y-19-anos-de-prision--respectivamente--por-delitos-de-organizacion-criminal--cohecho--malversacion-y-trafico-de-influencias",
+          "quote": "ha sido condenado a 4 años y 6 meses de prisión por delitos de organización criminal y cohecho"
+        },
+        {
+          "url": "https://noticias.juridicas.com/actualidad/noticias/21117-el-supremo-condena-a-abalos-a-24-anos-de-carcel-a-19-a-koldo-y-a-4-a-aldama-pero-le-libra-de-entrar-por-colaborar/",
+          "quote": "los absuelven de prevaricación, uso de información privilegiada y falsedad"
+        },
+        {
+          "url": "https://www.elespanol.com/espana/tribunales/20260622/supremo-condena-abalos-anos-prision-liderar-grupo-criminal-koldo-libra-aldama-carcel-ayudar-justicia/1003744278646_0.html",
+          "quote": "una condena contra la que solo cabe acudir en amparo al Tribunal Constitucional"
+        },
+        {
+          "url": "https://rtvc.es/el-supremo-condena-a-abalos-a-24-anos-de-carcel-22-junio-2026/",
+          "quote": "Al primero le impone 24 años y 3 meses de cárcel -con un máximo de cumplimiento de 16 años y medio-"
+        },
+        {
+          "url": "https://rtvc.es/el-supremo-condena-a-abalos-a-24-anos-de-carcel-22-junio-2026/",
+          "quote": "y al segundo 19 años y ocho meses de prisión -con un máximo de 15 años-"
+        },
+        {
+          "url": "https://www.elespanol.com/espana/tribunales/20260622/supremo-condena-abalos-anos-prision-liderar-grupo-criminal-koldo-libra-aldama-carcel-ayudar-justicia/1003744278646_0.html",
+          "quote": "limita a 16 años y seis meses de cárcel el tiempo máximo de cumplimiento"
+        },
+        {
+          "url": "https://www.elespanol.com/espana/tribunales/20260622/supremo-condena-abalos-anos-prision-liderar-grupo-criminal-koldo-libra-aldama-carcel-ayudar-justicia/1003744278646_0.html",
+          "quote": "Koldo García, ha sido condenado a 19 años de prisión, de los que cumplirá 15 años"
+        },
+        {
+          "url": "https://www.libertaddigital.com/espana/2026-10-07/el-supremo-rechaza-anular-la-condena-de-abalos-y-koldo-que-acudiran-al-constitucional-de-conde-pumpido-7472004/",
+          "quote": "El Tribunal Supremo ha rechazado los incidentes de nulidad presentados por las defensas del exministro José Luis Ábalos y su exasesor Koldo García"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 5,
+          "status": "condenado",
+          "convictions": [
+            "organización criminal",
+            "cohecho",
+            "tráfico de influencias",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 291
+          },
+          "prisonCapMonths": 198,
+          "firm": true
+        },
+        {
+          "person": 4,
+          "status": "condenado",
+          "convictions": [
+            "organización criminal",
+            "cohecho",
+            "tráfico de influencias",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 236
+          },
+          "prisonCapMonths": 180,
+          "firm": true
+        },
+        {
+          "person": 12,
+          "status": "condenado",
+          "convictions": [
+            "organización criminal",
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 54,
+            "suspended": true
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
       "type": "imputacion",
-      "date": "2026",
+      "date": "2026-07",
       "court": "audiencia-nacional",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.esdiario.com/nacional/260706/192483/escandalosa-cantidad-dinero-llevado-jesica-rodriguez-ex-abalos-imputada.html",
+          "quote": "La expareja de José Luis Ábalos deberá declarar como investigada el próximo 20 de julio por su contratación en dos empresas públicas."
+        },
+        {
+          "url": "https://www.eldebate.com/espana/20260720/jessica-rodriguez-expareja-abalos-niega-declarar-primera-citacion-como-imputada_441436_amp.html",
+          "quote": "Anticorrupción acusó a Rodríguez, García y Zaldívar de presuntos delitos de malversación y de un delito de tráfico de influencias"
+        },
+        {
+          "url": "https://www.diariodeleon.es/nacional/260724/2092199/juez-caso-koldo-confirma-imputacion-jessica-rodriguez-dice-debio-cobrar-trabajar.html",
+          "quote": "ha confirmado la imputación de Jéssica Rodríguez, expareja del exministro de Transportes José Luis Ábalos, por presunta prevaricación en su contratación en las empresas públicas Ineco y Tragsatec"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 25,
           "charges": [
             "malversación",
-            "tráfico de influencias"
+            "tráfico de influencias",
+            "prevaricación"
           ]
         },
         {
@@ -146,55 +356,6 @@
             "malversación",
             "tráfico de influencias"
           ]
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2026-06-22",
-      "court": "tribunal-supremo",
-      "verified": false,
-      "effects": [
-        {
-          "person": 4,
-          "status": "condenado",
-          "convictions": [
-            "organización criminal",
-            "cohecho",
-            "tráfico de influencias",
-            "malversación"
-          ],
-          "penalty": {
-            "prisonMonths": 236
-          },
-          "firm": true
-        },
-        {
-          "person": 5,
-          "status": "condenado",
-          "convictions": [
-            "organización criminal",
-            "cohecho",
-            "tráfico de influencias",
-            "malversación"
-          ],
-          "penalty": {
-            "prisonMonths": 291
-          },
-          "firm": true
-        },
-        {
-          "person": 12,
-          "status": "condenado",
-          "convictions": [
-            "organización criminal",
-            "cohecho"
-          ],
-          "penalty": {
-            "prisonMonths": 54,
-            "suspended": true
-          },
-          "firm": true
         }
       ]
     }

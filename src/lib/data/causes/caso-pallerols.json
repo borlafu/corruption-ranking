@@ -30,9 +30,27 @@
     },
     {
       "type": "sentencia",
-      "date": "2013-01-17",
+      "date": "2013-01-21",
       "court": "audiencia-provincial-de-barcelona",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-TS-confirma-la-pena-de-un-ano-y-medio-de-carcel-para-el-empresario-Fidel-Pallerols-por-dos-delitos-contra-la-Hacienda-Publica",
+          "quote": "sentencia de conformidad el 21 de enero de 2013, en la que él (entre otros acusados) fue condenado a 7 meses de prisión por delitos de fraude de subvenciones y falsedad en documento mercantil"
+        },
+        {
+          "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/la-audiencia-suspende-la-entrada-en-prision-de-pallerols-2013-04-29/",
+          "quote": "Vicenç Gavaldà, a siete meses de prisión, igual que el dueño de las academias, ambos por sendos delitos de fraude de subvenciones y falsedad documental"
+        },
+        {
+          "url": "https://derechos.org/nizkor/espana/doc/cat186.html",
+          "quote": "Fidel Pallerols y el ex secretario de organización de Unió, Vicenç Gavaldà, deberán cumplir siete meses de prisión"
+        },
+        {
+          "url": "https://lamarea.com/2013/03/07/la-audiencia-de-barcelona-ordena-el-ingreso-en-prision-de-los-condenados-por-el-caso-trabajo",
+          "quote": "El exdirector general de Trabajo, Lluís Gavaldà, deberá cumplir el año y medio de cárcel al que fue condenado por un delito continuado de malversación de caudales públicos"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 309,

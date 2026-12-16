@@ -28,10 +28,122 @@
       ]
     },
     {
+      "type": "procesamiento",
+      "date": "2011-07-13",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/canariasahora/nacional/procesados-policias-caso-faisan_1_5175611.html",
+          "quote": "En el auto en el que el magistrado procesa a los tres mandos policiales por delitos de colaboración con organización terrorista o encubrimiento y revelación de secretos"
+        },
+        {
+          "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1051422",
+          "quote": "Ruz procesó el pasado 13 de julio a García-Hidalgo, Pamiés y Ballesteros"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 242
+        },
+        {
+          "person": 243
+        },
+        {
+          "person": 244
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2011-09-21",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1052569",
+          "quote": "ha acordado revocar parcialmente el auto de procesamiento contra los imputados en la causa en la que se investiga el chivatazo a ETA"
+        },
+        {
+          "url": "https://www.diariodeleon.es/nacional/110921/1130339/audiencia-nacional-revoca-caso-faisan-falta-indicios-suficientes.html",
+          "quote": "Todos los magistrados consideran que los indicios aportados por el juez instructor Pablo Ruz \"son insuficientes\""
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 242,
+          "status": "investigado"
+        },
+        {
+          "person": 243,
+          "status": "investigado"
+        },
+        {
+          "person": 244,
+          "status": "investigado"
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2012-10-11",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
+        {
+          "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1106497",
+          "quote": "Ruz, que procesó el pasado 11 de octubre a los dos cargos policiales y archivó la investigación que se seguía contra el exdirector general de la Policía Víctor García Hidalgo"
+        },
+        {
+          "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1105392",
+          "quote": "El procesamiento, acorde con el criterio de la Fiscalía, lo justifica Ruz en la existencia de indicios contra Pamiés y Ballesteros"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 242
+        },
+        {
+          "person": 243
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "date": "2012-10-11",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
+        {
+          "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1105289",
+          "quote": "afirma que \"no ha lugar\" al procesamiento del exdirector general de la Policía, Victor"
+        },
+        {
+          "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1106497",
+          "quote": "archivó la investigación que se seguía contra el exdirector general de la Policía Víctor García Hidalgo"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 244
+        }
+      ]
+    },
+    {
       "type": "sentencia",
       "date": "2013-10-16",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/noticias/nacional/2013/10/16/110529/ano-medio-prision-para-dos-policias-del-caso-faisan.html",
+          "quote": "Enrique Pamiés y al inspector jefe José María Ballesteros a un año y medio de prisión y cuatro años de inhabilitación por revelación de secretos"
+        },
+        {
+          "url": "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/pamies-y-ballesteros-condenados-a-un-ano-y-medio-de-carcel-por-el-chivatazo-a-eta-2013-10-16/",
+          "quote": "les absuelve del delito de colaboración en organización terrorista que se les imputaba"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 242,
@@ -43,7 +155,7 @@
             "prisonMonths": 18,
             "disqualificationMonths": 48
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 243,
@@ -55,17 +167,35 @@
             "prisonMonths": 18,
             "disqualificationMonths": 48
           },
-          "firm": true
+          "firm": false
         }
       ]
     },
     {
-      "type": "sobreseimiento",
-      "court": "juzgado-central-de-instruccion-n-5",
-      "verified": false,
+      "type": "recurso",
+      "date": "2014-07-15",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Supremo-confirma-las-penas-a-Ballesteros-y-Pamies-por-revelacion-de-secretos-a-la-banda-terrorista-ETA",
+          "quote": "El Tribunal Supremo ha rechazado los recursos de casación presentados por José María Ballesteros Pastor, Enrique Pamies Medina, la Asociación de Víctimas del Terrorismo"
+        },
+        {
+          "url": "https://www.libertaddigital.com/espana/2014-07-15/el-supremo-confirma-las-condenas-a-pamies-y-ballesteros-por-el-caso-faisan-1276523845/",
+          "quote": "El Tribunal Supremo ha confirmado este martes la sentencia de la Audiencia Nacional que condenaba a un año y medio de prisión"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 244
+          "person": 242,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 243,
+          "status": "condenado",
+          "firm": true
         }
       ]
     }

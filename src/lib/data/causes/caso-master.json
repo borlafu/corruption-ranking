@@ -4,21 +4,16 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2018",
-      "verified": false,
+      "date": "2018-05-03",
+      "court": "juzgado-de-instruccion-n-51-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/sociedad/cecilia-rosado_1_2141235.html",
+          "quote": "ha llevado a una profesora de derecho constitucional a ser imputada por un presunto delito de falsedad documental"
+        }
+      ],
+      "verified": true,
       "effects": [
-        {
-          "person": 75,
-          "charges": [
-            "falsedad documental"
-          ]
-        },
-        {
-          "person": 76,
-          "charges": [
-            "falsedad documental"
-          ]
-        },
         {
           "person": 77,
           "charges": [
@@ -28,11 +23,89 @@
       ]
     },
     {
-      "type": "sentencia",
-      "date": "2021-06-28",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "type": "imputacion",
+      "date": "2018-05-11",
+      "court": "juzgado-de-instruccion-n-51-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.publico.es/politica/jueza-imputa-cifuentes-caso-master.html",
+          "quote": "ha imputado a la expresidenta madrileña y la ha citado el próximo 26 de junio por delitos de falsificación y cohecho"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 75,
+          "charges": [
+            "falsedad documental",
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2018-05-15",
+      "court": "juzgado-de-instruccion-n-51-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.elindependiente.com/politica/2018/05/15/imputada-la-ex-asesora-de-cifuentes-que-presiono-en-la-urjc-al-estallar-el-caso-del-master/amp/",
+          "quote": "ha imputado a la asesora de la Consejería de Educación e Investigación de la Comunidad de Madrid"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 76,
+          "charges": [
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2018-11-28",
+      "court": "juzgado-de-instruccion-n-51-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/noticias/nacional/2018/11/28/1041307/juez-del-caso-master-procesa-cifuentes-por-falsedad-documental.html",
+          "quote": "procesa además al exdirector del Instituto de Derecho Público Autonómico de la URJC Enrique Álvarez Conde, a la profesora Cecilia Rosado y a la exasesora de la expresidenta regional María Teresa Feito"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 75
+        },
+        {
+          "person": 76
+        },
+        {
+          "person": 77
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2021-02-15",
+      "court": "audiencia-provincial-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.elindependiente.com/espana/2021/02/15/cristina-cifuentes-absuelta-en-el-caso-master/amp/",
+          "quote": "La Audiencia Provincial de Madrid ha absuelto a la expresidenta madrileña Cristina Cifuentes en el caso Máster"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/tribunal-caso-master-absuelve-cifuentes_1_7220411.html",
+          "quote": "Los jueces sí que han condenado a un año y seis meses de cárcel a la profesora Cecilia Rosado"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 75,
+          "status": "absuelto"
+        },
         {
           "person": 76,
           "status": "condenado",
@@ -40,24 +113,54 @@
             "falsedad documental"
           ],
           "penalty": {
-            "prisonMonths": 24
+            "prisonMonths": 36
           },
-          "firm": true
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2021-06-28",
-      "court": "tribunal-superior-de-justicia-de-madrid",
-      "verified": false,
-      "effects": [
+          "firm": false
+        },
         {
           "person": 77,
           "status": "condenado",
           "convictions": [
             "falsedad documental"
           ],
+          "penalty": {
+            "prisonMonths": 18
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2021-06-28",
+      "court": "tribunal-superior-de-justicia-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Madrid/Noticias-Judiciales-TSJ-Madrid/El-TSJ-de-Madrid-estima-parcialmente-un-recurso-de-las-dos-trabajadoras-de-la-Universidad-Rey-Juan-Carlos-procesadas-en-el--caso-master--y-rebaja-sus-penas-",
+          "quote": "la segunda ve rebajada su condena de los tres años de prisión iniciales a los dos años de prisión como inductora de un delito de falsedad documental"
+        },
+        {
+          "url": "https://www.elindependiente.com/espana/2021/06/28/el-tribunal-superior-de-madrid-confirma-la-absolucion-de-cifuentes/amp/",
+          "quote": "ha rebajado a un año de cárcel la condena impuesta a la que fuera directora del polémico curso"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 75,
+          "status": "absuelto"
+        },
+        {
+          "person": 76,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 24
+          },
+          "firm": false
+        },
+        {
+          "person": 77,
+          "status": "condenado",
           "penalty": {
             "prisonMonths": 12
           },
@@ -66,13 +169,25 @@
       ]
     },
     {
-      "type": "sentencia",
-      "court": "tribunal-superior-de-justicia-de-madrid",
-      "verified": false,
+      "type": "recurso",
+      "date": "2022-04-08",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-confirma-la-condena-a-dos-anos-de-prision-impuesta-a-una-exasesora-de-la-Consejeria-de-Educacion-la-Comunidad-de-Madrid-en-el-llamado--caso-Master-",
+          "quote": "no recurrió su condena a un año de prisión por un delito de falsedad en documento oficial"
+        },
+        {
+          "url": "https://www.publico.es/politica/supremo-confirma-pena-dos-anos-carcel-condenada-caso-master-absolvio-cifuentes.html",
+          "quote": "ha confirmado la condena a dos años de cárcel a la exasesora de la Consejería madrileña"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 75,
-          "status": "absuelto"
+          "person": 76,
+          "status": "condenado",
+          "firm": true
         }
       ]
     }

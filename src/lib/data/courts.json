@@ -12,6 +12,10 @@
     "name": "Audiencia Provincial de A Coruña"
   },
   {
+    "id": "audiencia-provincial-de-alava",
+    "name": "Audiencia Provincial de Álava"
+  },
+  {
     "id": "audiencia-provincial-de-alicante",
     "name": "Audiencia Provincial de Alicante"
   },
@@ -168,6 +172,10 @@
     "name": "Juzgado de Instrucción nº 21 de Barcelona"
   },
   {
+    "id": "juzgado-de-instruccion-n-3-de-badajoz",
+    "name": "Juzgado de Instrucción nº 3 de Badajoz"
+  },
+  {
     "id": "juzgado-de-instruccion-n-3-de-bilbao",
     "name": "Juzgado de Instrucción nº 3 de Bilbao"
   },
@@ -184,12 +192,20 @@
     "name": "Juzgado de Instrucción nº 3 de Pamplona"
   },
   {
+    "id": "juzgado-de-instruccion-n-4-de-vitoria-gasteiz",
+    "name": "Juzgado de Instrucción nº 4 de Vitoria-Gasteiz"
+  },
+  {
     "id": "juzgado-de-instruccion-n-41-de-madrid",
     "name": "Juzgado de Instrucción nº 41 de Madrid"
   },
   {
     "id": "juzgado-de-instruccion-n-42-de-madrid",
     "name": "Juzgado de Instrucción nº 42 de Madrid"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-51-de-madrid",
+    "name": "Juzgado de Instrucción nº 51 de Madrid"
   },
   {
     "id": "juzgado-de-instruccion-n-6-de-sevilla",
@@ -210,6 +226,10 @@
   {
     "id": "juzgado-de-lo-penal-n-5-de-murcia",
     "name": "Juzgado de lo Penal nº 5 de Murcia"
+  },
+  {
+    "id": "juzgado-de-lo-penal-n-6-de-valencia",
+    "name": "Juzgado de lo Penal nº 6 de Valencia"
   },
   {
     "id": "juzgado-de-pamplona",

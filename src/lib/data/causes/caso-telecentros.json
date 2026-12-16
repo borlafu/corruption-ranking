@@ -31,10 +31,32 @@
       ]
     },
     {
-      "type": "sentencia",
-      "date": "2016-09-14",
+      "type": "recurso",
+      "date": "2016-09-13",
       "court": "tribunal-supremo",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-TS-condena-a-ocho-anos-y-medio-de-inhabilitacion-por-prevaricacion-a-un-exconcejal-de-Alicante-por-una-adjudicacion-de-los-telecentros-municipales",
+          "quote": "La misma condena se impone al asesor del exconcejal, Santiago Colomo."
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-TS-condena-a-ocho-anos-y-medio-de-inhabilitacion-por-prevaricacion-a-un-exconcejal-de-Alicante-por-una-adjudicacion-de-los-telecentros-municipales",
+          "quote": "La sentencia condena a siete meses de prisión y cuatro años y seis meses de inhabilitación por falsedad y prevaricación a Juan Carlos Eslava"
+        },
+        {
+          "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1157416",
+          "quote": "La misma condena se impone al asesor del exconcejal, Santiago Colomo."
+        },
+        {
+          "url": "https://valenciaplaza.com/valenciaplaza/el-supremo-condena-a-8-anos-de-inhabilitacion-al-exconcejal-del-pp-en-alicante-sanchez-luna",
+          "quote": "la sentencia condena a siete meses de prisión y 4 años y seis meses de inhabilitación por falsedad y prevaricación al diseñador Juan Carlos Eslava"
+        },
+        {
+          "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1157416",
+          "quote": "La Sala de lo Penal del Tribunal Supremo ha condenado a 8 años y 6 meses de inhabilitación especial para todo empleo público"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 365,
@@ -62,8 +84,8 @@
           "person": 367,
           "status": "condenado",
           "convictions": [
-            "prevaricación",
-            "falsedad documental"
+            "falsedad documental",
+            "prevaricación"
           ],
           "penalty": {
             "prisonMonths": 7,

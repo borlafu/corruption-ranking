@@ -89,7 +89,41 @@
       "type": "sentencia",
       "date": "2025-01-08",
       "court": "audiencia-provincial-de-valladolid",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html",
+          "quote": "a Rafael Delgado le ha impuesto dos años y seis meses de cárcel por un delito de malversación de caudales públicos»"
+        },
+        {
+          "url": "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html",
+          "quote": "tendrá que cumplir una condena de dos años y dos meses de inhabilitación por un delito continuado de prevaricación administrativa"
+        },
+        {
+          "url": "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html",
+          "quote": "Juan Carlos Sacristán se le condena a dos años, un mes y quince días de inhabilitación por un delito continuado de prevaricación administrativa"
+        },
+        {
+          "url": "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html",
+          "quote": "Martín Giraldo y Román Montes han sido condenados a once meses de prisión por un delito de violación de secretos en concurso con otro de tráfico de influencias"
+        },
+        {
+          "url": "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html",
+          "quote": "Luis Antonio Recio se le ha impuesto una pena de siete meses de prisión y una multa de 1,47 millones de euros por tráfico de influencias"
+        },
+        {
+          "url": "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html",
+          "quote": "Francisco Esgueva, Luis Ángel Rodríguez y Carlos González han sido condenados a siete meses de prisión por tráfico de influencias y también tendrán que abonar una multa de 1,47 millones de euros"
+        },
+        {
+          "url": "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html",
+          "quote": "La sentencia, según se explica en el fallo, no es firme y contra la misma cabe interponer recurso de casación ante el TS."
+        },
+        {
+          "url": "https://www.eldiario.es/castilla-y-leon/tribunales/condenados-exviceconsejeros-junta-castilla-leon-prevaricacion-caso-perla-negra_1_11935984.html",
+          "quote": "El escrito, contra el que cabe recurso de casación ante el Tribunal Supremo"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 83,
@@ -157,7 +191,8 @@
             "tráfico de influencias"
           ],
           "penalty": {
-            "prisonMonths": 7
+            "prisonMonths": 7,
+            "fineEur": 1470000
           },
           "firm": false
         },
@@ -168,7 +203,8 @@
             "tráfico de influencias"
           ],
           "penalty": {
-            "prisonMonths": 7
+            "prisonMonths": 7,
+            "fineEur": 1470000
           },
           "firm": false
         },
@@ -179,7 +215,8 @@
             "tráfico de influencias"
           ],
           "penalty": {
-            "prisonMonths": 7
+            "prisonMonths": 7,
+            "fineEur": 1470000
           },
           "firm": false
         },
@@ -190,7 +227,8 @@
             "tráfico de influencias"
           ],
           "penalty": {
-            "prisonMonths": 7
+            "prisonMonths": 7,
+            "fineEur": 1470000
           },
           "firm": false
         }
