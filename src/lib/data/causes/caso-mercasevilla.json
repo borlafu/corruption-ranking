@@ -1,0 +1,124 @@
+{
+  "id": "caso-mercasevilla",
+  "name": "Caso Mercasevilla",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 397,
+          "charges": [
+            "cohecho",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 398,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2014",
+      "verified": false,
+      "effects": [
+        {
+          "person": 268,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 396,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 399,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2014-06-03",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 397,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "disqualificationMonths": 21,
+            "fineEur": 600000
+          },
+          "firm": true
+        },
+        {
+          "person": 398,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "disqualificationMonths": 21,
+            "fineEur": 600000
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 268,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 396,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "juzgado-de-lo-penal-n-13-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 399,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

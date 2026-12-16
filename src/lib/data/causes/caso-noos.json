@@ -1,0 +1,224 @@
+{
+  "id": "caso-noos",
+  "name": "Caso Nóos",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 82,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental",
+            "fraude a la administración"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 285,
+          "charges": [
+            "malversación",
+            "prevaricación",
+            "tráfico de influencias",
+            "fraude a la administración",
+            "fraude a la Hacienda Pública",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 286,
+          "charges": [
+            "malversación",
+            "prevaricación",
+            "tráfico de influencias",
+            "fraude a la Hacienda Pública",
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 287,
+          "charges": [
+            "fraude a la Hacienda Pública"
+          ]
+        },
+        {
+          "person": 288,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental",
+            "fraude a la administración"
+          ]
+        },
+        {
+          "person": 289,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental",
+            "fraude a la administración"
+          ]
+        },
+        {
+          "person": 290,
+          "charges": [
+            "falsedad documental",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 436,
+          "charges": [
+            "malversación",
+            "falsedad documental",
+            "prevaricación",
+            "tráfico de influencias",
+            "fraude a la administración"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 372,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2018-06-12",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 82,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental",
+            "fraude a la administración"
+          ],
+          "penalty": {
+            "prisonMonths": 44,
+            "disqualificationMonths": 84
+          },
+          "firm": true
+        },
+        {
+          "person": 285,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "tráfico de influencias",
+            "fraude a la administración",
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 70
+          },
+          "firm": true
+        },
+        {
+          "person": 286,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 68
+          },
+          "firm": true
+        },
+        {
+          "person": 288,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental",
+            "fraude a la administración"
+          ],
+          "penalty": {
+            "prisonMonths": 15,
+            "disqualificationMonths": 54
+          },
+          "firm": true
+        },
+        {
+          "person": 289,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental",
+            "fraude a la administración"
+          ],
+          "penalty": {
+            "prisonMonths": 15,
+            "disqualificationMonths": 54
+          },
+          "firm": true
+        },
+        {
+          "person": 290,
+          "status": "condenado",
+          "convictions": [
+            "falsedad documental",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 12
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-illes-balears",
+      "verified": false,
+      "effects": [
+        {
+          "person": 287,
+          "status": "absuelto"
+        },
+        {
+          "person": 436,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-valencia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 372,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "caso-francis-puig",
+  "name": "Caso Francis Puig",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2021",
+      "verified": false,
+      "effects": [
+        {
+          "person": 283,
+          "charges": [
+            "falsedad documental",
+            "prevaricación",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "verified": false,
+      "effects": [
+        {
+          "person": 284,
+          "charges": [
+            "estafa",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-valencia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 283,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-provincial-de-valencia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 284
+        }
+      ]
+    }
+  ]
+}

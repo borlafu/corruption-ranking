@@ -1,0 +1,51 @@
+{
+  "id": "caso-de-los-sobres",
+  "name": "Caso de los sobres",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2021",
+      "verified": false,
+      "effects": [
+        {
+          "person": 379,
+          "charges": [
+            "malversación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 380,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 381,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-castellon",
+      "verified": false,
+      "effects": [
+        {
+          "person": 379,
+          "status": "absuelto"
+        },
+        {
+          "person": 380,
+          "status": "absuelto"
+        },
+        {
+          "person": 381,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

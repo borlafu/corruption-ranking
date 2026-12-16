@@ -1,0 +1,77 @@
+{
+  "id": "caso-palma-arena",
+  "name": "Caso Palma Arena",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 82,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental",
+            "tráfico de influencias",
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 288,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2017-10-16",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 288,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 48
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2019-06-18",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 82,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "tráfico de influencias",
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 7,
+            "disqualificationMonths": 120
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

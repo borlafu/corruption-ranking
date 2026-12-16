@@ -1,0 +1,90 @@
+{
+  "id": "caso-kitchen",
+  "name": "Caso Kitchen",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "verified": false,
+      "effects": [
+        {
+          "person": 49,
+          "charges": [
+            "cohecho",
+            "malversación"
+          ]
+        },
+        {
+          "person": 50,
+          "charges": [
+            "malversación",
+            "revelación de secretos"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2019",
+      "verified": false,
+      "effects": [
+        {
+          "person": 46,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 47,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 48,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2020",
+      "verified": false,
+      "effects": [
+        {
+          "person": 45,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 45
+        },
+        {
+          "person": 46
+        },
+        {
+          "person": 47
+        },
+        {
+          "person": 48
+        },
+        {
+          "person": 49
+        },
+        {
+          "person": 50
+        }
+      ]
+    }
+  ]
+}

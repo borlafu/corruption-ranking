@@ -1,0 +1,30 @@
+{
+  "id": "caso-davalor",
+  "name": "Caso Davalor",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2023",
+      "verified": false,
+      "effects": [
+        {
+          "person": 343,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "audiencia-provincial-de-navarra",
+      "verified": false,
+      "effects": [
+        {
+          "person": 343
+        }
+      ]
+    }
+  ]
+}

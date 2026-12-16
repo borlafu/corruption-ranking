@@ -1,0 +1,157 @@
+{
+  "id": "caso-palau-de-la-musica",
+  "name": "Caso Palau de la Música",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2009",
+      "verified": false,
+      "effects": [
+        {
+          "person": 314,
+          "charges": [
+            "malversación",
+            "apropiación indebida",
+            "tráfico de influencias",
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 315,
+          "charges": [
+            "malversación",
+            "tráfico de influencias",
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 316,
+          "charges": [
+            "malversación",
+            "apropiación indebida",
+            "tráfico de influencias",
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 103,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 317,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 318,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2018-01-15",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 103,
+          "status": "condenado",
+          "convictions": [
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 53
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2020-04-30",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 314,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "apropiación indebida",
+            "tráfico de influencias",
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 116,
+            "fineEur": 4120540
+          },
+          "firm": true
+        },
+        {
+          "person": 315,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "tráfico de influencias",
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 90,
+            "fineEur": 2998285
+          },
+          "firm": true
+        },
+        {
+          "person": 316,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "apropiación indebida",
+            "tráfico de influencias",
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 48
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-barcelona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 317,
+          "status": "absuelto"
+        },
+        {
+          "person": 318,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

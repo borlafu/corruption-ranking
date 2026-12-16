@@ -1,0 +1,54 @@
+{
+  "id": "caso-basuras-de-toledo",
+  "name": "Caso basuras de Toledo",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 425,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 426,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 427,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-primera-instancia-e-instruccion-n-3-de-toledo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 425
+        },
+        {
+          "person": 426
+        },
+        {
+          "person": 427
+        }
+      ]
+    }
+  ]
+}

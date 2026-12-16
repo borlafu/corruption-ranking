@@ -1,0 +1,54 @@
+{
+  "id": "caso-otano",
+  "name": "Caso Otano",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "1998",
+      "verified": false,
+      "effects": [
+        {
+          "person": 341,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2004",
+      "verified": false,
+      "effects": [
+        {
+          "person": 342,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 341,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "juzgado-de-pamplona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 342,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

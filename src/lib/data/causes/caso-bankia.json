@@ -1,0 +1,184 @@
+{
+  "id": "caso-bankia",
+  "name": "Caso Bankia",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 203,
+          "charges": [
+            "estafa"
+          ]
+        },
+        {
+          "person": 204,
+          "charges": [
+            "estafa"
+          ]
+        },
+        {
+          "person": 206,
+          "charges": [
+            "estafa"
+          ]
+        },
+        {
+          "person": 209,
+          "charges": [
+            "estafa"
+          ]
+        },
+        {
+          "person": 210,
+          "charges": [
+            "estafa"
+          ]
+        },
+        {
+          "person": 211,
+          "charges": [
+            "estafa"
+          ]
+        },
+        {
+          "person": 213,
+          "charges": [
+            "estafa"
+          ]
+        },
+        {
+          "person": 214,
+          "charges": [
+            "estafa"
+          ]
+        },
+        {
+          "person": 215,
+          "charges": [
+            "estafa"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 78,
+          "charges": [
+            "estafa"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 216,
+          "charges": [
+            "estafa"
+          ]
+        },
+        {
+          "person": 217,
+          "charges": [
+            "estafa"
+          ]
+        },
+        {
+          "person": 218,
+          "charges": [
+            "estafa"
+          ]
+        },
+        {
+          "person": 355,
+          "charges": [
+            "estafa"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 78,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 203,
+          "status": "absuelto"
+        },
+        {
+          "person": 204,
+          "status": "absuelto"
+        },
+        {
+          "person": 206,
+          "status": "absuelto"
+        },
+        {
+          "person": 209,
+          "status": "absuelto"
+        },
+        {
+          "person": 210,
+          "status": "absuelto"
+        },
+        {
+          "person": 211,
+          "status": "absuelto"
+        },
+        {
+          "person": 213,
+          "status": "absuelto"
+        },
+        {
+          "person": 214,
+          "status": "absuelto"
+        },
+        {
+          "person": 215,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 216
+        },
+        {
+          "person": 217
+        },
+        {
+          "person": 218
+        },
+        {
+          "person": 355
+        }
+      ]
+    }
+  ]
+}

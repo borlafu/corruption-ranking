@@ -8,7 +8,7 @@ import { CONSENT_KEY, GA_ID } from "@/lib/analytics";
 
 type Consent = "granted" | "denied" | null;
 
-// Local on purpose: legal-page.tsx imports site.ts, which would pull data.json into this client bundle.
+// Local on purpose: legal-page.tsx imports site.ts, which reads the data from disk and cannot be bundled for the browser.
 const footLinkClass =
   "hover:underline underline-offset-2 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
 

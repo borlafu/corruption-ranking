@@ -1,0 +1,288 @@
+{
+  "id": "caso-taula",
+  "name": "Caso Taula",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 377,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 453,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 454,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 455,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 456,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 457,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 458,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 459,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 460,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 372,
+          "charges": [
+            "malversación",
+            "cohecho",
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "verified": false,
+      "effects": [
+        {
+          "person": 281,
+          "charges": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2023",
+      "verified": false,
+      "effects": [
+        {
+          "person": 279,
+          "charges": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 280,
+          "charges": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "verified": false,
+      "effects": [
+        {
+          "person": 374,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 375,
+          "charges": [
+            "cohecho",
+            "malversación",
+            "falsedad documental",
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 376,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2023-11-13",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 279,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 60,
+            "disqualificationMonths": 168
+          },
+          "firm": true
+        },
+        {
+          "person": 280,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 60,
+            "disqualificationMonths": 168
+          },
+          "firm": true
+        },
+        {
+          "person": 281,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 60,
+            "disqualificationMonths": 168
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2024-07-30",
+      "court": "audiencia-provincial-de-valencia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 372,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 54,
+            "disqualificationMonths": 108,
+            "fineEur": 5000000
+          },
+          "firm": false
+        },
+        {
+          "person": 374,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "disqualificationMonths": 96
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-valencia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 375,
+          "status": "absuelto"
+        },
+        {
+          "person": 376,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 377
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "audiencia-provincial-de-valencia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 453
+        },
+        {
+          "person": 454
+        },
+        {
+          "person": 455
+        },
+        {
+          "person": 456
+        },
+        {
+          "person": 457
+        },
+        {
+          "person": 458
+        },
+        {
+          "person": 459
+        },
+        {
+          "person": 460
+        }
+      ]
+    }
+  ]
+}

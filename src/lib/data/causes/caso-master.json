@@ -1,0 +1,80 @@
+{
+  "id": "caso-master",
+  "name": "Caso Máster",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "verified": false,
+      "effects": [
+        {
+          "person": 75,
+          "charges": [
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 76,
+          "charges": [
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 77,
+          "charges": [
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2021-06-28",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 76,
+          "status": "condenado",
+          "convictions": [
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 24
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2021-06-28",
+      "court": "tribunal-superior-de-justicia-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 77,
+          "status": "condenado",
+          "convictions": [
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 12
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-superior-de-justicia-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 75,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

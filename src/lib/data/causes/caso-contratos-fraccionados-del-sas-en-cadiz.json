@@ -1,0 +1,20 @@
+{
+  "id": "caso-contratos-fraccionados-del-sas-en-cadiz",
+  "name": "Caso contratos fraccionados del SAS en Cádiz",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "court": "juzgado-de-instruccion-n-3-de-cadiz",
+      "verified": false,
+      "effects": [
+        {
+          "person": 253,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    }
+  ]
+}

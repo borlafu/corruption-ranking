@@ -1,0 +1,90 @@
+{
+  "id": "caso-cursos-de-formacion",
+  "name": "Caso cursos de formación",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 114,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2022",
+      "verified": false,
+      "effects": [
+        {
+          "person": 267,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "verified": false,
+      "effects": [
+        {
+          "person": 136,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 247,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-provincial-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 114
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 136
+        },
+        {
+          "person": 247
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 267
+        }
+      ]
+    }
+  ]
+}

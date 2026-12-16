@@ -1,0 +1,21 @@
+{
+  "id": "operacion-fuentona",
+  "name": "Operación Fuentona",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "court": "tribunal-de-instancia-de-soria-seccion-de-instruccion",
+      "verified": false,
+      "effects": [
+        {
+          "person": 437,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "caso-garcia-ortiz",
+  "name": "Caso García Ortiz",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "verified": false,
+      "effects": [
+        {
+          "person": 1,
+          "charges": [
+            "revelación de secretos"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2025-11-20",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 1,
+          "status": "condenado",
+          "convictions": [
+            "revelación de secretos"
+          ],
+          "penalty": {
+            "disqualificationMonths": 24,
+            "fineEur": 7200
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

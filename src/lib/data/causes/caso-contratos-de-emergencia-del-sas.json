@@ -1,0 +1,47 @@
+{
+  "id": "caso-contratos-de-emergencia-del-sas",
+  "name": "Caso contratos de emergencia del SAS",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "verified": false,
+      "effects": [
+        {
+          "person": 250,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 251,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 252,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-instruccion-n-13-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 250
+        },
+        {
+          "person": 251
+        },
+        {
+          "person": 252
+        }
+      ]
+    }
+  ]
+}

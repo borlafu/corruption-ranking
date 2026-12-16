@@ -1,36 +1,37 @@
 import * as fs from "fs";
 import * as path from "path";
-import { ChangelogSchema, DataSchema, changelogIssues } from "../src/lib/schema";
+import { checkGraph, checkSuspects } from "../src/lib/load";
+import { ChangelogSchema, changelogIssues } from "../src/lib/schema";
 import { slugCollisions } from "../src/lib/suspects";
 
-const DATA_PATH = path.join(__dirname, "../src/lib/data.json");
 const CHANGELOG_PATH = path.join(__dirname, "../src/lib/changelog.json");
 
-const result = DataSchema.safeParse(JSON.parse(fs.readFileSync(DATA_PATH, "utf-8")));
-if (!result.success) {
-  console.error(`data.json failed validation (${result.error.issues.length} issue(s)):`);
-  for (const issue of result.error.issues) {
-    console.error(`  ${issue.path.join(".") || "<root>"}: ${issue.message}`);
-  }
+function fail(what: string, issues: string[]): never {
+  console.error(`${what} failed validation (${issues.length} issue(s)):`);
+  for (const message of issues) console.error(`  ${message}`);
   process.exit(1);
 }
+
+// The changelog first: a record's `lastUpdated` is derived from it.
+const log = ChangelogSchema.safeParse(JSON.parse(fs.readFileSync(CHANGELOG_PATH, "utf-8")));
+if (!log.success) fail("changelog.json", log.error.issues.map((i) => `${i.path.join(".") || "<root>"}: ${i.message}`));
+
+const graph = checkGraph();
+if (!graph.value || graph.issues.length) fail("src/lib/data", graph.issues);
+const acts = graph.value.causes.flatMap((c) => c.acts);
+console.log(
+  `graph OK (${graph.value.people.length} people, ${graph.value.causes.length} causes, ${graph.value.courts.length} courts, ` +
+    `${acts.length} acts, ${acts.filter((a) => !a.verified).length} not yet verified)`,
+);
+
+const records = checkSuspects(graph.value, log.data);
+if (!records.value) fail("compiled records", records.issues);
 // Two names can normalize apart and still slug alike ("José Luis" / "José-Luis"), which would
 // collide on /sospechoso/<slug>. The schema cannot see it; the build must not ship it.
-const clashes = slugCollisions(result.data);
-if (clashes.length) {
-  console.error(`data.json slug collisions (${clashes.length}):`);
-  for (const key of clashes) console.error(`  ${key}`);
-  process.exit(1);
-}
-console.log(`data.json OK (${result.data.length} records)`);
+const clashes = slugCollisions(records.value);
+if (clashes.length) fail("suspect slugs (collisions)", clashes);
+console.log(`records OK (${records.value.length})`);
 
-const log = ChangelogSchema.safeParse(JSON.parse(fs.readFileSync(CHANGELOG_PATH, "utf-8")));
-const logIssues = log.success
-  ? changelogIssues(log.data, result.data)
-  : log.error.issues.map((i) => `${i.path.join(".") || "<root>"}: ${i.message}`);
-if (logIssues.length) {
-  console.error(`changelog.json failed validation (${logIssues.length} issue(s)):`);
-  for (const message of logIssues) console.error(`  ${message}`);
-  process.exit(1);
-}
-console.log(`changelog.json OK (${log.data!.length} entries)`);
+const logIssues = changelogIssues(log.data, records.value);
+if (logIssues.length) fail("changelog.json", logIssues);
+console.log(`changelog.json OK (${log.data.length} entries)`);

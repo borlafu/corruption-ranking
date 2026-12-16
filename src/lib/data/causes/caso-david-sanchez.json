@@ -1,0 +1,209 @@
+{
+  "id": "caso-david-sanchez",
+  "name": "Caso David Sánchez",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "verified": false,
+      "effects": [
+        {
+          "person": 7,
+          "charges": [
+            "prevaricación",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 9,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 148,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 149,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 150,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 151,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 152,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 153,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 154,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 155,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 156,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-07-14",
+      "court": "audiencia-provincial-de-badajoz",
+      "verified": false,
+      "effects": [
+        {
+          "person": 7,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 9,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 216
+          },
+          "firm": false
+        },
+        {
+          "person": 148,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 149,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 150,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 151,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 152,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 153,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 154,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 155,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 156,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        }
+      ]
+    }
+  ]
+}

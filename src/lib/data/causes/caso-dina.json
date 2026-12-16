@@ -1,0 +1,38 @@
+{
+  "id": "caso-dina",
+  "name": "Caso Dina",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "verified": false,
+      "effects": [
+        {
+          "person": 49,
+          "charges": [
+            "revelación de secretos"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-05-05",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 49,
+          "status": "condenado",
+          "convictions": [
+            "revelación de secretos"
+          ],
+          "penalty": {
+            "prisonMonths": 42
+          },
+          "firm": false
+        }
+      ]
+    }
+  ]
+}

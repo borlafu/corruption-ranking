@@ -1,0 +1,82 @@
+{
+  "id": "caso-plan-e-de-alicante",
+  "name": "Caso Plan E de Alicante",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2022",
+      "verified": false,
+      "effects": [
+        {
+          "person": 368,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 369,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 370,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 371,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2022-03-01",
+      "court": "audiencia-provincial-de-alicante",
+      "verified": false,
+      "effects": [
+        {
+          "person": 369,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 51
+          },
+          "firm": false
+        },
+        {
+          "person": 370,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 25
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-alicante",
+      "verified": false,
+      "effects": [
+        {
+          "person": 368,
+          "status": "absuelto"
+        },
+        {
+          "person": 371,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

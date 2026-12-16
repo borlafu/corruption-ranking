@@ -1,0 +1,83 @@
+{
+  "id": "operacion-pokemon",
+  "name": "Operación Pokémon",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 439,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2014",
+      "verified": false,
+      "effects": [
+        {
+          "person": 440,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2021",
+      "verified": false,
+      "effects": [
+        {
+          "person": 438,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "blanqueo de capitales",
+            "revelación de secretos"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2024-06-24",
+      "court": "audiencia-provincial-de-lugo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 438,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "prevaricación",
+            "blanqueo de capitales",
+            "revelación de secretos"
+          ],
+          "penalty": {
+            "prisonMonths": 30
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-instruccion-n-2-de-ourense",
+      "verified": false,
+      "effects": [
+        {
+          "person": 439
+        },
+        {
+          "person": 440
+        }
+      ]
+    }
+  ]
+}

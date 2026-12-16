@@ -1,0 +1,42 @@
+{
+  "id": "caso-son-espases",
+  "name": "Caso Son Espases",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 82,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2021-11-02",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 82,
+          "status": "condenado",
+          "convictions": [
+            "tráfico de influencias",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 10,
+            "disqualificationMonths": 120
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

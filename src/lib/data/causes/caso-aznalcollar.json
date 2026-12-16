@@ -1,0 +1,54 @@
+{
+  "id": "caso-aznalcollar",
+  "name": "Caso Aznalcóllar",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2021",
+      "verified": false,
+      "effects": [
+        {
+          "person": 248,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "verified": false,
+      "effects": [
+        {
+          "person": 11,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 11,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 248,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

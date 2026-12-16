@@ -1,0 +1,163 @@
+{
+  "id": "caso-umax",
+  "name": "Caso Umax",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 124,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 125,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 127,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 137,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2019",
+      "verified": false,
+      "effects": [
+        {
+          "person": 266,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2023",
+      "verified": false,
+      "effects": [
+        {
+          "person": 254,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2023-06-15",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 124,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 63,
+            "disqualificationMonths": 108
+          },
+          "firm": true
+        },
+        {
+          "person": 125,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 54,
+            "disqualificationMonths": 96
+          },
+          "firm": true
+        },
+        {
+          "person": 254,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 69,
+            "disqualificationMonths": 120
+          },
+          "firm": true
+        },
+        {
+          "person": 266,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 69,
+            "disqualificationMonths": 120
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 127,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 137,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

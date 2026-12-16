@@ -1,0 +1,90 @@
+{
+  "id": "caso-itv",
+  "name": "Caso ITV",
+  "amount": 333838,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2013",
+      "verified": false,
+      "effects": [
+        {
+          "person": 101,
+          "charges": [
+            "cohecho",
+            "falsedad documental",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 322,
+          "charges": [
+            "cohecho",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 323,
+          "charges": [
+            "cohecho",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2018-07-24",
+      "court": "audiencia-provincial-de-barcelona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 101,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "falsedad documental",
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 30,
+            "disqualificationMonths": 24,
+            "fineEur": 76000
+          },
+          "firm": true
+        },
+        {
+          "person": 322,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 5
+          },
+          "firm": true
+        },
+        {
+          "person": 323,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 5
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

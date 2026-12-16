@@ -1,0 +1,72 @@
+{
+  "id": "caso-transvia",
+  "name": "Caso Transvia",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 372,
+          "charges": [
+            "cohecho",
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2019",
+      "verified": false,
+      "effects": [
+        {
+          "person": 373,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2022-05-30",
+      "court": "audiencia-provincial-de-valencia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 372,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 9,
+            "disqualificationMonths": 24
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2022-05-30",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 373,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 9
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

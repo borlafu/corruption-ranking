@@ -1,0 +1,38 @@
+{
+  "id": "caso-despido-de-alicante",
+  "name": "Caso despido de Alicante",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2022",
+      "verified": false,
+      "effects": [
+        {
+          "person": 363,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2022-05-11",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 363,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 54
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

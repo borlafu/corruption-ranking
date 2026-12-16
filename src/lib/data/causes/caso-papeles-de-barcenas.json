@@ -1,0 +1,42 @@
+{
+  "id": "caso-papeles-de-barcenas",
+  "name": "Caso Papeles de Bárcenas",
+  "amount": 1072000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2009",
+      "verified": false,
+      "effects": [
+        {
+          "person": 65,
+          "charges": [
+            "fraude a la Hacienda Pública",
+            "falsedad documental",
+            "blanqueo de capitales",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2024-11-15",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 65,
+          "status": "condenado",
+          "convictions": [
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 8
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

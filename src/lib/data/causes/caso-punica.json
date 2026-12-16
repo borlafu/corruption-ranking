@@ -1,0 +1,180 @@
+{
+  "id": "caso-punica",
+  "name": "Caso Púnica",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2014",
+      "verified": false,
+      "effects": [
+        {
+          "person": 74,
+          "charges": [
+            "prevaricación",
+            "cohecho",
+            "tráfico de influencias",
+            "malversación",
+            "falsedad documental",
+            "fraude a la administración"
+          ]
+        },
+        {
+          "person": 259,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 81,
+          "charges": [
+            "cohecho",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 256,
+          "charges": [
+            "cohecho",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 257,
+          "charges": [
+            "cohecho",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 258,
+          "charges": [
+            "cohecho",
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 260,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2025-09-08",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 81,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "disqualificationMonths": 84
+          },
+          "firm": false
+        },
+        {
+          "person": 256,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "disqualificationMonths": 84
+          },
+          "firm": false
+        },
+        {
+          "person": 257,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "disqualificationMonths": 84
+          },
+          "firm": false
+        },
+        {
+          "person": 258,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "disqualificationMonths": 84
+          },
+          "firm": false
+        },
+        {
+          "person": 259,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 48
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-07-02",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 74,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "fraude a la administración"
+          ],
+          "penalty": {
+            "prisonMonths": 30,
+            "disqualificationMonths": 102
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 260
+        }
+      ]
+    }
+  ]
+}

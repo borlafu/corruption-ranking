@@ -1,0 +1,39 @@
+{
+  "id": "caso-urralburu",
+  "name": "Caso Urralburu",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "1998",
+      "verified": false,
+      "effects": [
+        {
+          "person": 341,
+          "charges": [
+            "cohecho",
+            "fraude a la Hacienda Pública"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2001-03-28",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 341,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 48
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

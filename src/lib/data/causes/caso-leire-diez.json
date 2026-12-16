@@ -1,0 +1,391 @@
+{
+  "id": "caso-leire-diez",
+  "name": "Caso Leire Díez",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 6,
+          "charges": [
+            "organización criminal",
+            "cohecho",
+            "revelación de secretos",
+            "falso testimonio",
+            "acusación falsa",
+            "falsedad documental",
+            "prevaricación",
+            "tráfico de influencias",
+            "delito contra las instituciones del Estado"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 8,
+          "charges": [
+            "organización criminal",
+            "cohecho",
+            "revelación de secretos",
+            "falso testimonio",
+            "acusación falsa",
+            "falsedad documental",
+            "prevaricación",
+            "tráfico de influencias",
+            "delito contra las instituciones del Estado"
+          ]
+        },
+        {
+          "person": 11,
+          "charges": [
+            "malversación",
+            "tráfico de influencias",
+            "organización criminal",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 29,
+          "charges": [
+            "malversación",
+            "tráfico de influencias",
+            "organización criminal",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 36,
+          "charges": [
+            "organización criminal",
+            "cohecho",
+            "revelación de secretos",
+            "falso testimonio",
+            "acusación falsa",
+            "falsedad documental",
+            "prevaricación",
+            "tráfico de influencias",
+            "delito contra las instituciones del Estado"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 20,
+          "charges": [
+            "organización criminal",
+            "cohecho",
+            "revelación de secretos",
+            "falso testimonio",
+            "acusación falsa",
+            "falsedad documental",
+            "prevaricación",
+            "tráfico de influencias",
+            "delito contra las instituciones del Estado"
+          ]
+        },
+        {
+          "person": 21,
+          "charges": [
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 22,
+          "charges": [
+            "prevaricación",
+            "obstrucción a la justicia"
+          ]
+        },
+        {
+          "person": 23,
+          "charges": [
+            "prevaricación",
+            "obstrucción a la justicia"
+          ]
+        },
+        {
+          "person": 24,
+          "charges": [
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 33,
+          "charges": [
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 34,
+          "charges": [
+            "organización criminal",
+            "cohecho",
+            "revelación de secretos",
+            "falso testimonio",
+            "acusación falsa",
+            "falsedad documental",
+            "prevaricación",
+            "tráfico de influencias",
+            "delito contra las instituciones del Estado"
+          ]
+        },
+        {
+          "person": 35,
+          "charges": [
+            "revelación de secretos",
+            "cohecho",
+            "delito contra las instituciones del Estado"
+          ]
+        },
+        {
+          "person": 37,
+          "charges": [
+            "revelación de secretos",
+            "cohecho",
+            "delito contra las instituciones del Estado"
+          ]
+        },
+        {
+          "person": 162,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 163,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 164,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 165,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 166,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 167,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 168,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 169,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 170,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 171,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 172,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 173,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 174,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 175,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 176,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 177,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 178,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 179,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 180,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 181,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 182,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 183,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 184,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 185,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 186,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "caso-dana",
+  "name": "Caso DANA",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "verified": false,
+      "effects": [
+        {
+          "person": 16,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 16
+        }
+      ]
+    }
+  ]
+}

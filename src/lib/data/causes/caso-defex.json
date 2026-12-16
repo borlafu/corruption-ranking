@@ -1,0 +1,34 @@
+{
+  "id": "caso-defex",
+  "name": "Caso Defex",
+  "amount": 41464729,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2014",
+      "verified": false,
+      "effects": [
+        {
+          "person": 191,
+          "charges": [
+            "malversación",
+            "apropiación indebida",
+            "blanqueo de capitales",
+            "falsedad documental",
+            "organización criminal"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 191
+        }
+      ]
+    }
+  ]
+}

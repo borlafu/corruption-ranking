@@ -1,0 +1,30 @@
+{
+  "id": "caso-campeon",
+  "name": "Caso Campeón",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2011",
+      "verified": false,
+      "effects": [
+        {
+          "person": 189,
+          "charges": [
+            "cohecho",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 189
+        }
+      ]
+    }
+  ]
+}

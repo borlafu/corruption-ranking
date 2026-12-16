@@ -1,0 +1,35 @@
+{
+  "id": "caso-mascarillas-canarias",
+  "name": "Caso Mascarillas Canarias",
+  "amount": 4000000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2022",
+      "court": "juzgado-de-instruccion-n-7-de-las-palmas-de-gran-canaria",
+      "verified": false,
+      "effects": [
+        {
+          "person": 145,
+          "charges": [
+            "prevaricación",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 146,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 147,
+          "charges": [
+            "estafa",
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    }
+  ]
+}

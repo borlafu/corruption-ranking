@@ -1,0 +1,173 @@
+{
+  "id": "caso-proces",
+  "name": "Caso procés",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 94,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 95,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 96,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 97,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 98,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 99,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 100,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2023-02-13",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 94,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 156
+          },
+          "firm": true
+        },
+        {
+          "person": 95,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 144
+          },
+          "firm": true
+        },
+        {
+          "person": 96,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 144
+          },
+          "firm": true
+        },
+        {
+          "person": 97,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 144
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "indulto",
+      "date": "2021-06-22",
+      "verified": false,
+      "effects": [
+        {
+          "person": 94,
+          "scope": "parcial"
+        },
+        {
+          "person": 95,
+          "scope": "parcial"
+        },
+        {
+          "person": 96,
+          "scope": "parcial"
+        },
+        {
+          "person": 97,
+          "scope": "parcial"
+        }
+      ]
+    },
+    {
+      "type": "amnistia",
+      "date": "2026-10-19",
+      "verified": false,
+      "effects": [
+        {
+          "person": 94
+        },
+        {
+          "person": 95
+        },
+        {
+          "person": 96
+        },
+        {
+          "person": 97
+        }
+      ]
+    },
+    {
+      "type": "amnistia",
+      "date": "2026-11-23",
+      "verified": false,
+      "effects": [
+        {
+          "person": 98
+        },
+        {
+          "person": 99
+        },
+        {
+          "person": 100
+        }
+      ]
+    }
+  ]
+}

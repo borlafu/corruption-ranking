@@ -1,0 +1,77 @@
+{
+  "id": "caso-telecentros",
+  "name": "Caso Telecentros",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 365,
+          "charges": [
+            "prevaricación",
+            "cohecho",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 366,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 367,
+          "charges": [
+            "prevaricación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2016-09-14",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 365,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 102
+          },
+          "firm": true
+        },
+        {
+          "person": 366,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 102
+          },
+          "firm": true
+        },
+        {
+          "person": 367,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 7,
+            "disqualificationMonths": 54
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "caso-umbra",
+  "name": "Caso Umbra",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 382,
+          "charges": [
+            "prevaricación",
+            "uso de información privilegiada"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "court": "juzgado-de-instruccion-n-8-de-murcia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 383,
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 384,
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 385,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-murcia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 382,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

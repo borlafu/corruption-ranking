@@ -1,0 +1,32 @@
+{
+  "id": "caso-acuamed",
+  "name": "Caso Acuamed",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 190,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "cohecho",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 190
+        }
+      ]
+    }
+  ]
+}

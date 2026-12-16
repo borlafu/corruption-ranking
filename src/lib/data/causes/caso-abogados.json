@@ -1,0 +1,30 @@
+{
+  "id": "caso-abogados",
+  "name": "Caso Abogados",
+  "amount": 395000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 445,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 445
+        }
+      ]
+    }
+  ]
+}

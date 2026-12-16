@@ -1,0 +1,45 @@
+{
+  "id": "caso-scala",
+  "name": "Caso Scala",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2011",
+      "verified": false,
+      "effects": [
+        {
+          "person": 293,
+          "charges": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental",
+            "fraude a la administración"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2013-07-29",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 293,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental",
+            "fraude a la administración"
+          ],
+          "penalty": {
+            "prisonMonths": 192,
+            "fineEur": 2255537
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

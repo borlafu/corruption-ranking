@@ -1,0 +1,99 @@
+{
+  "id": "caso-mercurio",
+  "name": "Caso Mercurio",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 331,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 332,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 333,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 334,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2016-02-22",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 331,
+          "status": "condenado",
+          "convictions": [
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 16,
+            "fineEur": 60000
+          },
+          "firm": true
+        },
+        {
+          "person": 332,
+          "status": "condenado",
+          "convictions": [
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 16,
+            "fineEur": 60000
+          },
+          "firm": true
+        },
+        {
+          "person": 333,
+          "status": "condenado",
+          "convictions": [
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 16,
+            "fineEur": 60000
+          },
+          "firm": true
+        },
+        {
+          "person": 334,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 84
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

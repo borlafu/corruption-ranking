@@ -1,0 +1,377 @@
+{
+  "id": "caso-gurtel",
+  "name": "Caso Gürtel",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2009",
+      "verified": false,
+      "effects": [
+        {
+          "person": 65,
+          "charges": [
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública"
+          ]
+        },
+        {
+          "person": 66,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "cohecho",
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 67,
+          "charges": [
+            "malversación",
+            "cohecho",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 68,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 219,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "falsedad documental",
+            "malversación",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 220,
+          "charges": [
+            "cohecho",
+            "falsedad documental",
+            "malversación"
+          ]
+        },
+        {
+          "person": 222,
+          "charges": [
+            "blanqueo de capitales",
+            "falsedad documental",
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 223,
+          "charges": [
+            "cohecho",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 224,
+          "charges": [
+            "cohecho",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 241,
+          "charges": [
+            "apropiación indebida",
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública",
+            "estafa"
+          ]
+        },
+        {
+          "person": 473,
+          "charges": [
+            "prevaricación",
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 269,
+          "charges": [
+            "malversación",
+            "cohecho",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "verified": false,
+      "effects": [
+        {
+          "person": 270,
+          "charges": [
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 271,
+          "charges": [
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 272,
+          "charges": [
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2018-05-08",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 67,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "cohecho",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 108
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2018-06-11",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 270,
+          "status": "condenado",
+          "convictions": [
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 48
+          },
+          "firm": true
+        },
+        {
+          "person": 271,
+          "status": "condenado",
+          "convictions": [
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 44
+          },
+          "firm": true
+        },
+        {
+          "person": 272,
+          "status": "condenado",
+          "convictions": [
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 40
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2020-10-14",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 65,
+          "status": "condenado",
+          "convictions": [
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 349
+          },
+          "firm": true
+        },
+        {
+          "person": 66,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación",
+            "cohecho",
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 334
+          },
+          "firm": true
+        },
+        {
+          "person": 219,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "prevaricación",
+            "falsedad documental",
+            "malversación",
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 612
+          },
+          "firm": true
+        },
+        {
+          "person": 220,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "falsedad documental",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 440
+          },
+          "firm": true
+        },
+        {
+          "person": 222,
+          "status": "condenado",
+          "convictions": [
+            "blanqueo de capitales",
+            "falsedad documental",
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 172
+          },
+          "firm": true
+        },
+        {
+          "person": 241,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida",
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 155
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2021-07-28",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 223,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 60
+          },
+          "firm": true
+        },
+        {
+          "person": 224,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 60
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2023-04-10",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 269,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "cohecho",
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 81
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 68,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "tribunal-superior-de-justicia-de-castilla-y-leon",
+      "verified": false,
+      "effects": [
+        {
+          "person": 473
+        }
+      ]
+    }
+  ]
+}

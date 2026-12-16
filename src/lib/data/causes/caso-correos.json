@@ -1,0 +1,38 @@
+{
+  "id": "caso-correos",
+  "name": "Caso Correos",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 8,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 33,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "caso-asesor-de-cadiz",
+  "name": "Caso asesor de Cádiz",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "court": "juzgado-de-instruccion-n-2-de-cadiz",
+      "verified": false,
+      "effects": [
+        {
+          "person": 400,
+          "charges": [
+            "prevaricación",
+            "revelación de secretos"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "court": "juzgado-de-instruccion-n-2-de-cadiz",
+      "verified": false,
+      "effects": [
+        {
+          "person": 401,
+          "charges": [
+            "prevaricación",
+            "revelación de secretos"
+          ]
+        },
+        {
+          "person": 402,
+          "charges": [
+            "prevaricación",
+            "revelación de secretos"
+          ]
+        },
+        {
+          "person": 403,
+          "charges": [
+            "prevaricación",
+            "revelación de secretos"
+          ]
+        },
+        {
+          "person": 404,
+          "charges": [
+            "prevaricación",
+            "revelación de secretos"
+          ]
+        }
+      ]
+    }
+  ]
+}

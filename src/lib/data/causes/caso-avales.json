@@ -1,0 +1,140 @@
+{
+  "id": "caso-avales",
+  "name": "Caso Avales",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 117,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 119,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 123,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 126,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 128,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "verified": false,
+      "effects": [
+        {
+          "person": 138,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 139,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 140,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-provincial-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 117
+        },
+        {
+          "person": 119
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 123
+        },
+        {
+          "person": 138
+        },
+        {
+          "person": 139
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 126
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 128
+        }
+      ]
+    }
+  ]
+}

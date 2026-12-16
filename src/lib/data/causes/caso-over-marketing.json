@@ -1,0 +1,63 @@
+{
+  "id": "caso-over-marketing",
+  "name": "Caso Over Marketing",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 82,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 291,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2019-06-14",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 82,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 30,
+            "disqualificationMonths": 51
+          },
+          "firm": false
+        },
+        {
+          "person": 291,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 42,
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        }
+      ]
+    }
+  ]
+}

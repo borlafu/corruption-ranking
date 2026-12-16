@@ -1,0 +1,104 @@
+{
+  "id": "caso-neurona",
+  "name": "Caso Neurona",
+  "amount": 363000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2020",
+      "verified": false,
+      "effects": [
+        {
+          "person": 86,
+          "charges": [
+            "malversación",
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 87,
+          "charges": [
+            "malversación",
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 88,
+          "charges": [
+            "malversación",
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 89,
+          "charges": [
+            "malversación",
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 90,
+          "charges": [
+            "malversación",
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 91,
+          "charges": [
+            "malversación",
+            "apropiación indebida"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2021",
+      "verified": false,
+      "effects": [
+        {
+          "person": 85,
+          "charges": [
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-instruccion-n-42-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 85
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "audiencia-provincial-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 86
+        },
+        {
+          "person": 87
+        },
+        {
+          "person": 88
+        },
+        {
+          "person": 89
+        },
+        {
+          "person": 90
+        },
+        {
+          "person": 91
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "caso-valka",
+  "name": "Caso Valka",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "court": "tribunal-de-instancia-de-las-palmas-de-gran-canaria-seccion-de-instruccion-n-2",
+      "verified": false,
+      "effects": [
+        {
+          "person": 411,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    }
+  ]
+}

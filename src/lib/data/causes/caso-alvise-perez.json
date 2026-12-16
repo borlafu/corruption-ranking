@@ -1,0 +1,21 @@
+{
+  "id": "caso-alvise-perez",
+  "name": "Caso Alvise Pérez",
+  "amount": 100000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 246,
+          "charges": [
+            "financiación ilegal de partidos"
+          ]
+        }
+      ]
+    }
+  ]
+}

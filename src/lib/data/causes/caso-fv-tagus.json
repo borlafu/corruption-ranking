@@ -1,0 +1,29 @@
+{
+  "id": "caso-fv-tagus",
+  "name": "Caso FV Tagus",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "verified": false,
+      "effects": [
+        {
+          "person": 134,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "audiencia-provincial-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 134
+        }
+      ]
+    }
+  ]
+}

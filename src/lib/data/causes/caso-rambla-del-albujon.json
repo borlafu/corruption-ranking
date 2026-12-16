@@ -1,0 +1,40 @@
+{
+  "id": "caso-rambla-del-albujon",
+  "name": "Caso Rambla del Albujón",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2020",
+      "verified": false,
+      "effects": [
+        {
+          "person": 262,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 263,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-murcia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 262,
+          "status": "absuelto"
+        },
+        {
+          "person": 263,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

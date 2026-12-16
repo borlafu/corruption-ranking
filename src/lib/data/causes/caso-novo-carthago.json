@@ -1,0 +1,49 @@
+{
+  "id": "caso-novo-carthago",
+  "name": "Caso Novo Carthago",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2013",
+      "verified": false,
+      "effects": [
+        {
+          "person": 80,
+          "charges": [
+            "prevaricación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2014",
+      "verified": false,
+      "effects": [
+        {
+          "person": 261,
+          "charges": [
+            "prevaricación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-murcia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 80,
+          "status": "absuelto"
+        },
+        {
+          "person": 261,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

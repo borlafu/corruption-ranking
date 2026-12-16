@@ -1,0 +1,58 @@
+{
+  "id": "caso-comfort-letters",
+  "name": "Caso comfort letters",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 428,
+          "charges": [
+            "prevaricación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "verified": false,
+      "effects": [
+        {
+          "person": 429,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 430,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-superior-de-justicia-de-castilla-y-leon",
+      "verified": false,
+      "effects": [
+        {
+          "person": 428,
+          "status": "absuelto"
+        },
+        {
+          "person": 429,
+          "status": "absuelto"
+        },
+        {
+          "person": 430,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

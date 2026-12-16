@@ -1,0 +1,34 @@
+{
+  "id": "caso-topillo",
+  "name": "Caso Topillo",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2013",
+      "court": "audiencia-provincial-de-murcia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 80,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2021",
+      "court": "audiencia-provincial-de-murcia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 264,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    }
+  ]
+}

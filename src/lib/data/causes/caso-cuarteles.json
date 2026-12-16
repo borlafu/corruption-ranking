@@ -1,0 +1,57 @@
+{
+  "id": "caso-cuarteles",
+  "name": "Caso Cuarteles",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2023",
+      "verified": false,
+      "effects": [
+        {
+          "person": 225,
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 226,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-11-10",
+      "court": "audiencia-provincial-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 225,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 12,
+            "disqualificationMonths": 12
+          },
+          "firm": false
+        },
+        {
+          "person": 226,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 12,
+            "disqualificationMonths": 12
+          },
+          "firm": false
+        }
+      ]
+    }
+  ]
+}

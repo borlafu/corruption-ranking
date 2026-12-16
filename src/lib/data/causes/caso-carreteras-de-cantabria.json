@@ -1,0 +1,46 @@
+{
+  "id": "caso-carreteras-de-cantabria",
+  "name": "Caso Carreteras de Cantabria",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2023",
+      "verified": false,
+      "effects": [
+        {
+          "person": 463,
+          "charges": [
+            "fraude a la administración",
+            "cohecho",
+            "blanqueo de capitales",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2025-11-28",
+      "court": "audiencia-provincial-de-cantabria",
+      "verified": false,
+      "effects": [
+        {
+          "person": 463,
+          "status": "condenado",
+          "convictions": [
+            "fraude a la administración",
+            "cohecho",
+            "blanqueo de capitales",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 84,
+            "disqualificationMonths": 111,
+            "fineEur": 963227
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

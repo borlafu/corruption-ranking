@@ -1,0 +1,165 @@
+{
+  "id": "caso-pujol",
+  "name": "Caso Pujol",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2013",
+      "verified": false,
+      "effects": [
+        {
+          "person": 101,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2014",
+      "verified": false,
+      "effects": [
+        {
+          "person": 105,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 106,
+          "charges": [
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 326,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 328,
+          "charges": [
+            "falsedad documental",
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2020",
+      "verified": false,
+      "effects": [
+        {
+          "person": 324,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 325,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 327,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 329,
+          "charges": [
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-11-30",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 106,
+          "status": "condenado",
+          "convictions": [
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 192
+          },
+          "firm": false
+        },
+        {
+          "person": 328,
+          "status": "condenado",
+          "convictions": [
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 42
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-barcelona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 101,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 105
+        },
+        {
+          "person": 329
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 324,
+          "status": "absuelto"
+        },
+        {
+          "person": 325,
+          "status": "absuelto"
+        },
+        {
+          "person": 326,
+          "status": "absuelto"
+        },
+        {
+          "person": 327,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

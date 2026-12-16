@@ -1,0 +1,51 @@
+{
+  "id": "caso-plus-ultra",
+  "name": "Caso Plus Ultra",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 13,
+          "charges": [
+            "organización criminal",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 38,
+          "charges": [
+            "blanqueo de capitales",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 39,
+          "charges": [
+            "blanqueo de capitales",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 40,
+          "charges": [
+            "tráfico de influencias",
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 41,
+          "charges": [
+            "tráfico de influencias",
+            "blanqueo de capitales",
+            "organización criminal"
+          ]
+        }
+      ]
+    }
+  ]
+}

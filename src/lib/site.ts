@@ -1,5 +1,5 @@
-import data from "@/lib/data.json";
-import changelog from "@/lib/changelog.json";
+import { changelog } from "@/lib/changelog";
+import { suspects } from "@/lib/records";
 
 /** Canonical origin. Every absolute URL — canonical, og:url, robots, sitemap — derives from it. */
 export const SITE_URL = "https://corruption-ranking.web.app";
@@ -19,7 +19,7 @@ export const SITE_TITLE = `Políticos imputados y condenados por corrupción | $
  * Year the oldest record entered its cause. Derived, not the scope date: a cause still open or
  * resolved since 2000 can have started years before.
  */
-export const FIRST_YEAR: number = Math.min(...data.map((s) => s.startYear));
+export const FIRST_YEAR: number = Math.min(...suspects.map((s) => s.startYear));
 
 /** One description for the meta tag, the Open Graph card and the JSON-LD. ~150 chars. */
 export const SITE_DESCRIPTION =
@@ -42,12 +42,8 @@ export const DATA_LICENSE = "https://creativecommons.org/licenses/by/4.0/";
 export const DATA_LICENSE_NAME = "CC BY 4.0";
 export const PRIVACY_EMAIL = "borlafu+gdpr@gmail.com";
 
-/**
- * Newest `lastUpdated` across suspects: the site's content date, for the sitemap and the
- * JSON-LD. Read off the raw JSON — `DataSchema.parse` in page.tsx and `validate-data` are
- * the validation boundary, so a second parse here would buy nothing.
- */
-export const lastUpdatedISO: string = data.map((s) => s.lastUpdated).sort().at(-1) ?? "";
+/** Newest `lastUpdated` across suspects: the site's content date, for the sitemap and the JSON-LD. */
+export const lastUpdatedISO: string = suspects.map((s) => s.lastUpdated).sort().at(-1) ?? "";
 
 /** Date of the newest data run, changed records or not: entries are newest first. */
 export const lastReviewedISO: string = changelog[0]?.date ?? "";

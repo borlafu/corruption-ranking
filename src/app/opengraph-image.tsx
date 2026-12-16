@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og';
-import { DataSchema, deriveView } from '@/lib/schema';
+import { deriveView } from '@/lib/schema';
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE } from '@/lib/site';
-import data from '@/lib/data.json';
+import { suspects } from '@/lib/records';
 
 // Required by `output: 'export'`: rendered once at build time to a static PNG.
 export const dynamic = 'force-static';
@@ -19,7 +19,7 @@ const PRIMARY = 'hsl(0 90% 66%)';
 // The share card for every page. Counts come from the same `deriveView` as the leaderboard, so
 // they match the site at the build that produced the card.
 export default function OpengraphImage() {
-  const views = deriveView(DataSchema.parse(data));
+  const views = deriveView(suspects);
   const stats = [
     { label: 'sospechosos', value: views.length },
     { label: 'condenados', value: views.filter((v) => v.status === 'condenado').length },

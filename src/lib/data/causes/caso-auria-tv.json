@@ -1,0 +1,29 @@
+{
+  "id": "caso-auria-tv",
+  "name": "Caso Auria TV",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "verified": false,
+      "effects": [
+        {
+          "person": 478,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "audiencia-provincial-de-ourense",
+      "verified": false,
+      "effects": [
+        {
+          "person": 478
+        }
+      ]
+    }
+  ]
+}
