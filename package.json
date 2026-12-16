@@ -9,6 +9,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "validate-data": "tsx scripts/validate-data.ts",
+    "audit-data": "tsx scripts/audit-data.ts",
     "test": "tsx --test src/lib/*.test.ts"
   },
   "dependencies": {
