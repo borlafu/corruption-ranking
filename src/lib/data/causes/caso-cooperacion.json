@@ -222,6 +222,10 @@
         {
           "url": "https://valenciaplaza.com/valenciaplaza/el-tribunal-supremo-confirma-la-condena-al-exconseller-blasco-por-el-caso-cooperacion",
           "quote": "El Tribunal Supremo ha confirmado la condena impuesta al exconseller del PP Rafael Blasco"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-resuelve-los-recursos-contra-la-sentencia-de-la-Audiencia-de-Valencia-en-las-piezas-del--caso-Blasco-",
+          "quote": "el Supremo recuerda que la pena máxima a Rafael B.C. será de 8 años de prisión"
         }
       ],
       "verified": true,
@@ -229,7 +233,8 @@
         {
           "person": 273,
           "status": "condenado",
-          "firm": true
+          "firm": true,
+          "prisonCapMonths": 96
         },
         {
           "person": 274,
