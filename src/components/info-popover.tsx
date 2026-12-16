@@ -31,7 +31,7 @@ export function PenaltyInfo() {
       </p>
       <p className="mt-2">
         <strong className="text-foreground">A cumplir:</strong> solo las sentencias firmes, sin la
-        prisión suspendida, nada si hubo indulto total o amnistía, y como máximo el límite que fijó
+        prisión suspendida, nada si hubo indulto total o amnistía o si la persona ha fallecido, y como máximo el límite que fijó
         el tribunal cuando consta. Si no consta ninguno, el máximo legal de 20 años de prisión
         (art. 76 del Código Penal).
       </p>

@@ -40,7 +40,7 @@ const CHECKS: Check[] = [
   },
   {
     label: `sentence not firm for over ${STALE_APPEAL_YEARS} years`,
-    flags: (s) => s.causes.filter((c) => c.sentence && !c.sentence.firm && c.sentence.date < yearsAgo(STALE_APPEAL_YEARS)).map((c) => `${c.name} ${c.sentence!.date}`),
+    flags: (s) => (s.death ? [] : s.causes).filter((c) => c.sentence && !c.sentence.firm && c.sentence.date < yearsAgo(STALE_APPEAL_YEARS)).map((c) => `${c.name} ${c.sentence!.date}`),
   },
   {
     label: `cause open for over ${LONG_OPEN_YEARS} years`,

@@ -84,6 +84,8 @@ export const SentenceSchema = z.object({
   firm: z.boolean(),
   /** Set when this adds up the sentences of pieces tried apart: how many. `date` is then the newest. */
   parts: z.number().int().min(2).optional(),
+  /** The person has died, so nothing of it is left to serve. Set by `compile` from the person's `death`. */
+  deceased: z.literal(true).optional(),
   /**
    * What of a sum or a capped sentence is left to serve (see `servable`); `capped` names the maximum
    * that cut the prison, the court's or the legal one. Absent on a single sentence with no court
@@ -187,6 +189,8 @@ export const SuspectSchema = z
     /** Court that issued the last ruling or is instructing. */
     court: z.string().optional(),
     summary: z.string().max(SUMMARY_MAX).optional(),
+    /** Date of death (year, month or day), when the person has died. The statuses stay as the courts left them. */
+    death: z.string().regex(/^\d{4}(-\d{2}){0,2}$/).optional(),
     /**
      * The acts that name this person, cause by cause in listed order and, within each, in the
      * cause file's: oldest first for verified acts, while an unverified one sits where its approximate year put it.
@@ -456,12 +460,13 @@ export function servable(sentences: Sentence[], prisonCapMonths?: number): ToSer
 type Sentenced = Pick<Cause, "sentence" | "clemency">;
 
 /**
- * Why clemency leaves no figure to serve, if it does.
+ * Why a death or clemency leaves no figure to serve, if it does.
  * ponytail: a partial indulto says only that part was remitted, so the rest reads "sin determinar";
  * a figure there needs the remitted part stored on the indulto act. Clemency is per cause, so one
  * given for a single piece of a sum would read as covering all of it; no cause has both today.
  */
-function remitted({ clemency = [] }: Sentenced): string | undefined {
+function remitted({ sentence, clemency = [] }: Sentenced): string | undefined {
+  if (sentence?.deceased) return "nada (fallecimiento)";
   if (clemency.some((c) => c.kind === "amnistía")) return "nada (amnistía)";
   if (clemency.some((c) => c.scope === "total")) return "nada (indulto total)";
   return clemency.length > 0 ? "sin determinar (indulto parcial)" : undefined;

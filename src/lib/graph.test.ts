@@ -437,5 +437,18 @@ test("a penalty in the data takes no derived or misspelled field", () => {
 
   assert.equal(withPenalty({ prisonMonths: 5 }), true);
   assert.equal(withPenalty({ prisonMonths: 5, toServe: { prisonMonths: 1 } }), false);
+  assert.equal(withPenalty({ prisonMonths: 5, deceased: true }), false);
   assert.equal(withPenalty({ prisonMonth: 5 }), false);
+});
+
+test("a death is copied to the record and marks the sentences of the deceased", () => {
+  const g = GraphSchema.parse({ ...graph, people: graph.people.map((p) => (p.id === 1 ? { ...p, death: "2024-03" } : p)) });
+
+  const [ana, blas] = compile(g, changelog);
+
+  assert.equal(ana.death, "2024-03");
+  assert.equal(ana.causes[0].sentence?.deceased, true);
+  assert.equal(ana.causes[0].status, "condenado");
+  assert.equal(blas.death, undefined);
+  assert.equal(DataSchema.safeParse(compile(g, changelog)).success, true);
 });
