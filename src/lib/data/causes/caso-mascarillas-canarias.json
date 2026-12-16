@@ -5,9 +5,23 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2022",
+      "date": "2022-07-19",
       "court": "juzgado-de-instruccion-n-7-de-las-palmas-de-gran-canaria",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/canariasahora/tribunales/admitida-querella-anticorrupcion-director-servicio-canario-salud-caso-mascarillas_1_9186789.html",
+          "quote": "A Conrado Domínguez, por los delitos de prevaricación administrativa y tráfico de influencias. A Ana María Pérez, por prevaricación."
+        },
+        {
+          "url": "https://www.eldiario.es/canariasahora/tribunales/admitida-querella-anticorrupcion-director-servicio-canario-salud-caso-mascarillas_1_9186789.html",
+          "quote": "Y a Rayco Rubén González, por estafa agravada y blanqueo de capitales."
+        },
+        {
+          "url": "https://www.eldiario.es/canariasahora/tribunales/admitida-querella-anticorrupcion-director-servicio-canario-salud-caso-mascarillas_1_9186789.html",
+          "quote": "En un auto fechado este martes, el magistrado Florencio Luis Barrera ha ordenado la práctica de todas las diligencias que solicitaba la Fiscalía"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 145,

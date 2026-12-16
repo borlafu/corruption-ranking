@@ -4,8 +4,19 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2022",
-      "verified": false,
+      "date": "2017-06-20",
+      "court": "juzgado-de-instruccion-n-21-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.elindependiente.com/?p=158798",
+          "quote": "ha citado a declarar como imputados a los concejales de Ahora Madrid, Carlos Sánchez Mato y Celia Mayer por malversación de caudales públicos, prevaricación y delito societario"
+        },
+        {
+          "url": "https://www.elindependiente.com/?p=159235",
+          "quote": "el delegado de Economía, Carlos Sánchez Mato, la responsable de Igualdad, Celia Mayer, y la ex consejera delegada de Madrid Destino, Ana Varela, -todos ellos imputados este martes-"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 433,
@@ -32,8 +43,19 @@
     },
     {
       "type": "sentencia",
+      "date": "2022-05-06",
       "court": "audiencia-provincial-de-madrid",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Madrid/Noticias-Judiciales-TSJ-Madrid/La-Audiencia-Provincial-absuelve-a-dos-exconcejales-del-Ayuntamiento-de-Madrid-por-el--caso-Open-de-Tenis-de-Madrid-",
+          "quote": "ha absuelto a los exconcejales del Ayuntamiento de Madrid, Celia M. y Carlos S.M., así como a la que fuera consejera delegada"
+        },
+        {
+          "url": "https://www.elsaltodiario.com/caja-magica/audiencia-provincial-condena-mala-fe-pp-madrileno-denunciar-sanchez-mato-celia-mayer-investigar-posibles-delitos-open-tenis",
+          "quote": "En su sentencia, con fecha de 6 de mayo y conocida hoy"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 433,

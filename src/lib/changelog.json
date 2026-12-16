@@ -2,7 +2,7 @@
   {
     "date": "2026-12-16",
     "prs": [],
-    "summary": "Revisión de hechos, lote 1: se contrastaron con fuentes 16 de las 73 causas que señala la auditoría de datos, las de avisos más graves (condenas sin firmeza desde hace años, resumen que contradice el estado). Sus actos dejan de ser los heredados del modelo anterior: cada uno lleva fecha, tribunal, fuente y cita textual comprobada. Un cambio de estado (tres procesados en Caso Umbra); 16 condenas pasan a constar como firmes; las causas con piezas juzgadas por separado muestran ahora la suma de sus condenas, no la última; se corrigen penas, delitos y tribunales en ERE, Púnica, Faffe, Over Marketing, Palma Arena, Voltor, Can Domenge y Cooperación. La auditoría baja de 151 a 124 registros señalados y de 73 a 67 causas; las restantes quedan para los lotes siguientes. Lote 2: otras 18 causas (procés, ILC, Pujol, ITV, David Sánchez, Koldo, Mediador, Lezo, Máster, Fondos reservados, Faisán, De Miguel, Pallerols, Emarsa, Telecentros, Perla Negra, Avales y Multimedia). Dos cambios de estado: Puigdemont, Comín y Puig constan como procesados (lo fueron en 2018) y un procesado más en Caso Mediador. Se corrigen tribunales y fechas de sentencias en Máster, Faisán, Fondos reservados e ILC, y se añaden los máximos de cumplimiento de Koldo y De Miguel. Lote 3: otras 20 causas (Gürtel, Papeles de Bárcenas, Kitchen, Dina, Palau de la Música, 3%, Taula, IVAM, Brugal, Nóos, Son Espases, Turisme Jove, Maquillaje, Scala, Bitel, Urralburu, Otano, Novo Carthago, Topillo y Desaladora de Escombreras). Dos cambios de estado: los seis acusados de Kitchen, condenados por la Audiencia Nacional el 15-dic-2026 (no firme), y dos procesados en Topillo. Gürtel pasa a contar todas sus piezas, con los máximos de cumplimiento de Bárcenas, Iglesias y Correa. La auditoría baja a 66 registros señalados en 46 causas. Total: 484 registros.",
+    "summary": "Revisión de hechos, lote 1: se contrastaron con fuentes 16 de las 73 causas que señala la auditoría de datos, las de avisos más graves (condenas sin firmeza desde hace años, resumen que contradice el estado). Sus actos dejan de ser los heredados del modelo anterior: cada uno lleva fecha, tribunal, fuente y cita textual comprobada. Un cambio de estado (tres procesados en Caso Umbra); 16 condenas pasan a constar como firmes; las causas con piezas juzgadas por separado muestran ahora la suma de sus condenas, no la última; se corrigen penas, delitos y tribunales en ERE, Púnica, Faffe, Over Marketing, Palma Arena, Voltor, Can Domenge y Cooperación. La auditoría baja de 151 a 124 registros señalados y de 73 a 67 causas; las restantes quedan para los lotes siguientes. Lote 2: otras 18 causas (procés, ILC, Pujol, ITV, David Sánchez, Koldo, Mediador, Lezo, Máster, Fondos reservados, Faisán, De Miguel, Pallerols, Emarsa, Telecentros, Perla Negra, Avales y Multimedia). Dos cambios de estado: Puigdemont, Comín y Puig constan como procesados (lo fueron en 2018) y un procesado más en Caso Mediador. Se corrigen tribunales y fechas de sentencias en Máster, Faisán, Fondos reservados e ILC, y se añaden los máximos de cumplimiento de Koldo y De Miguel. Lote 3: otras 20 causas (Gürtel, Papeles de Bárcenas, Kitchen, Dina, Palau de la Música, 3%, Taula, IVAM, Brugal, Nóos, Son Espases, Turisme Jove, Maquillaje, Scala, Bitel, Urralburu, Otano, Novo Carthago, Topillo y Desaladora de Escombreras). Dos cambios de estado: los seis acusados de Kitchen, condenados por la Audiencia Nacional el 15-dic-2026 (no firme), y dos procesados en Topillo. Gürtel pasa a contar todas sus piezas, con los máximos de cumplimiento de Bárcenas, Iglesias y Correa. Lote 4: las últimas 17 causas señaladas (Leire Díez, Bankia, Defex, Invercaria, Umax, Mercasevilla, cursos de formación, Cetursa, Emvicesa, Garañón, Garau, chófer de la presidenta, Patronato de Turismo de Fuerteventura, Mascarillas Canarias, Open de Tenis de Madrid, basuras de Toledo y Pokémon). Un cambio de estado: Montelongo, absuelta por el TSJC en dic-2015. Invercaria, Mercasevilla y Pokémon pasan a sumar sus piezas. La auditoría baja a 57 registros señalados en 38 causas. Total: 484 registros.",
     "changes": [
       {
         "kind": "actualizado",
@@ -1234,6 +1234,346 @@
           "https://www.eldiario.es/politica/audiencia-nacional-condena-luis-barcenas-pp-reforma-sede-genova-dinero-negro_1_8439000.amp.html",
           "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-el-delito-de-defraudacion-tributaria-en-el-caso--Papeles-de-Barcenas--y-reduce-las-penas-al-apreciar-dilaciones-indebidas"
         ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          308
+        ],
+        "description": "Caso Patronato de Turismo de Fuerteventura: Montelongo pasa de investigado a absuelto. La instructora del TSJC la envió a juicio por prevaricación, malversación y falsedad (26-feb-2015) y el TSJC la absolvió de los tres delitos en dic-2015. La causa constaba abierta desde 2014.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.eldiario.es/canariasahora/especial/caso_patronato/presidenta-pp-fuerteventura-juzgada-publico_1_4361203.amp.html",
+          "https://www.canarias7.es/hemeroteca/agueda_montelongo_queda_absuelta_en_el_caso_patronato-EACSN400242",
+          "https://eldiario.es/canariasahora/topsecret/Agueda_6_561053920.html"
+        ],
+        "statusChange": {
+          "cause": "Caso Patronato de Turismo de Fuerteventura",
+          "from": "investigado",
+          "to": "absuelto"
+        }
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          117,
+          141
+        ],
+        "description": "Caso Invercaria: constaba una sola sentencia de Pérez Sauquillo (Servivation, 3 años y medio). Se añaden sus otras piezas: condenas en Aceitunas Tatis (3 años y 6 meses; firme, Supremo, 20-oct-2022), Personal (4 años y 6 meses tras el Supremo, 19-sep-2024, firme), Fumapa (2 años tras el Supremo, 22-oct-2024, firme), Cedes Electria (3 años, 2022) y Astraea (3 años y 6 meses, mar-2026), y absoluciones en las piezas de la diseñadora de moda, Own Spa y Badennova. Suma 20 años en seis sentencias; a cumplir, 10 años de las tres firmes. La condena de Vallejo en Servivation (20-jul-2026) queda verificada con la nota del tribunal. Se retira la cuantía de 1,18 M€ de la causa: es solo el préstamo de Servivation.",
+        "rationale": "Notas de prensa del CGPJ sobre cada sentencia; las del Supremo, con una segunda fuente.",
+        "sourceUrls": [
+          "https://www.eldiario.es/andalucia/condenado-expresidente-junta-andalucia-prevaricacion_1_1043931.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Sevilla-absuelve-a-los-cuatro-acusados-en-una-pieza-separada-del-caso-Invercaria-por-los-prestamos-concedidos-a-una-disenadora-de-moda-",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-de-Sevilla-condena-a-dos-anos-y-tres-meses-de-carcel-al-expresidente-de-Invercaria-por-un-delito-de-malversacion-en-la-pieza-separada-de-personal",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-a-tres-anos-de-carcel-al-expresidente-de-Invercaria-por-delitos-de-prevaricacion-y-malversacion-en-la-concesion-de-un-prestamo-de-300-000-euros-a-Fumapa",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Sevilla-impone-condenas-de-entre-un-ano-y-medio-y-tres-anos-de-carcel-a-los-cuatro-acusados-en-una-pieza-del-caso-Invercaria-por-los-prestamos-a-Cedes-Electria",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Sevilla-absuelve-de-delitos-de-prevaricacion-y-malversacion-al-expresidente-de-Invercaria-y-a-los-otros-dos-acusados-por-el-prestamo-a-la-empresa-Own-Spa",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-al-expresidente-de-Invercaria-por-prevaricacion-y-malversacion-por-la-concesion-irregular-de-un-prestamo-de-100-000-euros",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-eleva-a-4-anos-y-medio-de-prision-la-condena-al-expresidente-de-Invercaria-por-delitos-de-prevaricacion-y-malversacion-",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1247799",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1249279",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-a-tres-anos-y-seis-meses-de-carcel-al-expresidente-de-Invercaria-en-una-pieza-separada-del-caso-por-los-prestamos-concedidos-a-la-empresa-Astraea-Astilleros",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Noticias-Judiciales-TSJ-Andalucia--Ceuta-y-Melilla/La-Audiencia-de-Sevilla-absuelve-al-expresidente-de-Invercaria-en-una-pieza-separada-por-el-prestamo-concedido-a-la-empresa-Badennova-para-el-desarrollo-de-un-baden-inteligente-de-velocidad",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-al-expresidente-de-Invercaria-y-al-exconsejero-de-innovacion-de-la-Junta-de-Andalucia-a-tres-anos-y-seis-meses-de-prision-en-la-pieza-separada-de--Servivation-"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          268,
+          396,
+          397,
+          398,
+          399
+        ],
+        "description": "Caso Mercasevilla: las sentencias pasan a constar por piezas. Cohecho: Audiencia de Sevilla (6-nov-2012), TSJA (13-jun-2013) y Supremo (3-jun-2014), que confirmó a Mellet y Ponce y absolvió a Rivas. Venta de suelos: absolución del Penal 13 de Sevilla (21-jun-2017). Gestión: Mellet, 2 años de prisión y 6 de inhabilitación por malversación (25-mar-2019), firme tras el Supremo (17-sep-2021), que se suman a su condena por cohecho. Torrijos constaba como imputado en 2017: lo estaba desde abr-2011.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.eldiario.es/andalucia/justicia-termina-sentencia-mercasevilla-alaya_1_6068335.amp.html",
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1106127",
+          "https://www.libertaddigital.com/espana/2012-11-07/condenado-un-alto-cargo-de-la-junta-por-corrupcion-1276473596/",
+          "https://www.eldiario.es/andalucia/hermanos-banez-declaran-imputados-mercasevilla_1_5709821.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-anula-la-condena-a-Antonio-Rivas-por-el-caso-Mercasevilla",
+          "https://www.elespanol.com/espana/20170621/225477684_0.html",
+          "https://www.lawandtrends.com/noticias/malversacion-de-fondos-publicos/la-audiencia-de-sevilla-condena-a-dos-anos-de-carcel-al-exdirector-general-de-mercasevilla-1.html",
+          "https://www.esdiario.com/andalucia/210917/76853/trapicheos-psoe-andaluz-carcel-exdirector-mercasevilla.html",
+          "https://okdiario.com/andalucia/mas-corrupcion-socialista-andalucia-ex-director-mercasevilla-condenado-prision-malversacion-7806027"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          438,
+          439,
+          440
+        ],
+        "description": "Operación Pokémon: constaba solo la conformidad de Liñares en la pieza de la grúa (24-jun-2024, 2 años y 6 meses). Se añade la pieza CHMS: 5 años en la Audiencia de Lugo (10-mar-2021), que el Supremo dejó en 4 años y 6 meses de prisión y 8 años y 6 meses de inhabilitación (12-jul-2023, firme). Suma 7 años en dos sentencias firmes. Liñares constaba como imputado en 2021: lo estaba desde el 24-sep-2012. Se añaden su procesamiento de 23-nov-2022, la imputación de Varela Parada (23-jun-2014) y el archivo para Rodríguez y Varela Parada (Ourense, 6-mar-2023).",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1104779",
+          "https://www.vozpopuli.com/espana/operacion_pokemon-ferrol-galicia-corrupcion_0_709429073.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-expresidente-de-la-Confederacion-Hidrografica-Mino-Sil-es-condenado-por-cohecho-y-prevaricacion-a-cinco-anos-de-carcel-y-a-veinte-de-inhabilitacion",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juzgado-que-instruyo-la-pieza-principal-de-la-Pokemon-decreta-la-apertura-de-juicio-oral-contra-once-acusados",
+          "https://www.eldiario.es/galicia/11-acusados-pieza-inicial-pokemon-llegan-acuerdo-fiscalia-rebaja-penas_1_10674911.html",
+          "https://www.eldiario.es/galicia/archivada-pieza-pokemon-candidato-psoe-alcaldia-ourense_1_10111044.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-un-expresidente-de-la-Confederacion-Hidrografica-Mino-Sil-por-cohecho-y-prevaricacion",
+          "https://www.eldebate.com/espana/galicia/20240624/pieza-original-operacion-pokemon-cierra-penas-inferiores-tres-anos-11-acusados_207858.html",
+          "https://www.elprogreso.es/articulo/lugo/acuerdo-que-multas-pesan-mas-que-carcel-cierra-caso-pokemon/202406251235571769054.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          441,
+          442,
+          443,
+          444
+        ],
+        "description": "Caso Emvicesa: a la condena de López (11-dic-2024, 5 años) se añaden la multa de 30.000 € y la inhabilitación (10 años por cohecho y 5 años y 3 meses por prevaricación intentada). El pase a juicio es de 19-nov-2018; constaba como imputación. Se retira del resumen el recurso de la Fiscalía, que no se ha podido confirmar. No es firme.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://elfarodeceuta.es/detalles-auto-caso-emvicesa/",
+          "https://elfarodeceuta.es/juez-ceuta-caso-emvicesa-viviendas-proteccion/amp/",
+          "https://www.rtvce.es/articulo/sucesos/anos-prision-antonio-lopez-caso-emvicesa/20241211141403082949.html",
+          "https://okdiario.com/andalucia/cinco-anos-carcel-ex-viceconsejero-ceuta-lista-amanada-antes-del-sorteo-317-vpo-13969922",
+          "https://elfarodeceuta.es/sentencia-gana-folios-proces-sacude-politica-vivienda-caso-emvicesa"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          249
+        ],
+        "description": "Caso Cetursa: la pena de la conformidad de López es de 2 años de prisión, suspendida, y 5 de inhabilitación; constaban 2 años y 6 meses.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.101tv.es/granada/la-exdirectora-de-cetursa-condenada-a-dos-anos-de-carcel-por-irregularidades-en-los-sueldos/",
+          "https://www.eldebate.com/espana/andalucia/20250328/exconsejera-socialista-acepta-condena-dos-anos-carcel-prevaricacion-falsedad-documental_283262.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          124,
+          125,
+          127,
+          137,
+          254,
+          266
+        ],
+        "description": "Caso Umax: se añade la sentencia de la Audiencia de Sevilla (30-may-2019), que faltaba; la del Supremo (15-jun-2023) consta como recurso. Cuadrado constaba como imputado en 2023.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://confilegal.com/20190530-cuatro-exaltos-cargos-de-la-junta-de-andalucia-condenados-a-penas-de-entre-5-anos-y-6-anos-de-carcel-por-el-caso-umax/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad",
+          "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          78,
+          203,
+          204,
+          206,
+          209,
+          210,
+          211,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          355
+        ],
+        "description": "Caso Bankia: se añaden las imputaciones (4-jul-2012, 5-jun-2013 y 13-feb-2017), el procesamiento (11-may-2017), el archivo para los exresponsables del Banco de España y la CNMV (11-may-2017, confirmado el 15-sep-2017) y la absolución de la Audiencia Nacional (29-sep-2020); la sentencia del Supremo está fechada el 24-oct-2022 (constaba 28-oct). Rato constaba como imputado en 2015: lo estaba desde 2012.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.publico.es/economia/cronologia-proceso-judicial-salida-bolsa-bankia.html",
+          "https://www.publico.es/actualidad/33-imputados-caso-bankia.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-ordena-citar-como-investigados-a-los-responsables-del-Banco-de-Espana-y-de-la-CNMV-por-la-salida-a-bolsa-de-Bankia",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/El-juez-concluye-la-instruccion-del--caso-Bankia--y-procede-contra-34-personas-fisicas-y-juridicas",
+          "https://www.eldiario.es/economia/audiencia-nacional-bankia-espana-cnmv_1_3195632.amp.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-34-acusados-en-el-juicio-por-la-salida-a-Bolsa-de-Bankia",
+          "https://valenciaplaza.com/absolucion-de-cada-uno-de-los-34-acusados-en-el-caso-bankia",
+          "https://www.noticiasdenavarra.com/sociedad/2022/10/28/supremo-confirma-absolucion-34-acusados-6169521.html",
+          "https://www.elindependiente.com/espana/2022/10/28/el-supremo-ratifica-la-absolucion-de-rato-y-el-resto-de-los-acusados-por-la-salida-a-bolsa-de-bankia/amp/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          191
+        ],
+        "description": "Caso Defex: imputación (12-jul-2014) y procesamiento (13-jul-2018) de Encinas Charro verificados; se añaden el cohecho, el grupo criminal y el fraude a la Hacienda Pública que recoge el auto.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.infodefensa.com/texto-diario/mostrar/3135876/juez-ruz-decreta-ingreso-prision-encinas-ex-presidente-defex",
+          "https://www.elindependiente.com/politica/2018/07/13/juez-procesa-27-investigados-caso-defex-angola/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-ve-indicios-para-juzgar-a-27-personas-y-a-la-sociedad-Defex-por-los-contratos-de-Angola"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          6,
+          8,
+          11,
+          20,
+          21,
+          22,
+          23,
+          24,
+          29,
+          33,
+          34,
+          35,
+          36,
+          37,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186
+        ],
+        "description": "Caso Leire Díez: las imputaciones, que constaban solo con el año, tienen ahora fecha, juzgado y fuente: Díez (24-jul-2025, Juzgado de Instrucción nº 9 de Madrid, y 13-dic-2025, Audiencia Nacional, con Fernández Guerrero y Alonso), Pérez Dolset (10-oct-2025), Cerdán, Zarrías, Oliver, Fuentes, Teijelo y Sánchez Yepes (27-may-2026), los 25 investigados de la SEPI (29-jun-2026), González y Llamas (2-jul-2026), Serrano (10-jul-2026) y Villalobos (6-oct-2026), estos ante el Juzgado Central de Instrucción nº 5. Se añade la malversación a Díez y la falsedad documental a Fernández Guerrero.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.elindependiente.com/espana/2025/07/31/el-juez-que-investigo-al-pequeno-nicolas-imputa-a-leire-diez-por-sus-audios-contra-la-uco/amp/",
+          "https://es.ara.cat/politica/lio-guerra-cloacas-juez-investiga-leire-diez-perez-dolset-presunto-cohecho_1_5524678.amp.html",
+          "https://www.elespanol.com/espana/tribunales/20251213/audiencia-nacional-deja-libertad-fontanera-leire-antxon-alonso-expresidente-sepi/1003744053793_0.html",
+          "https://www.eldiario.es/politica/uco-detuvo-tercera-persona-investigacion-leire-diez-expresidente-sepi_1_12836280.html",
+          "https://www.eldiario.es/politica/uco-persona-sede-psoe-ferraz-investigacion-audiencia-nacional_1_13252759.html",
+          "https://www.vozpopuli.com/tribunales/la-audiencia-imputa-a-la-gerente-del-psoe-cerdan-y-zarrias-por-la-trama-de-financiacion-de-las-cloacas-del-partido.html",
+          "https://orain.eus/es/politica/2026/06/29/caso-leire-imputados-la-presidenta-la-sepi-el-expresidente-el-director-tubos-reunidos/",
+          "https://www.estrelladigital.es/articulo/tribunales/que-delitos-imputa-pedraz-mercedes-gonzalez-dao-guardia-civil-uco-caso-leire/20260702132039448229.html",
+          "https://www.elindependiente.com/espana/2026/07/10/pedraz-imputa-al-exjefe-de-gabinete-de-sanchez-juanma-serrano-en-el-caso-leire/",
+          "https://www.infobae.com/espana/2026/10/06/el-juez-del-caso-leire-cita-como-investigado-a-un-exviceministro-chavista-por-falsificar-los-documentos-para-obtener-la-nacionalidad-a-traves-de-la-ley-de-nietos/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          114,
+          136,
+          247,
+          267
+        ],
+        "description": "Caso cursos de formación: se añaden la extinción de la responsabilidad de Ojeda por fallecimiento (18-ene-2022) y los procesamientos del Juzgado de Instrucción nº 6 de Sevilla: Fernández y Recio (26-sep-2022), Recio (9-ene-2025) y Velasco y Fernández (26-feb-2026). Recio constaba como investigado en ene-2025 y con entrada en 2026.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-continua-el-procedimiento-contra-dos-exconsejeros-de-Empleo-de-la-Junta-de-Andalucia-y-otros-seis-investigados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-Angel-Ojeda",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-abre-juicio-oral-contra-dos-exconsejeros-de-Empleo-de-la-Junta-y-otros-seis-acusados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-de-Hacienda",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-continua-el-procedimiento-contra-un-exconsejero-de-la-Junta-de-Andalucia-y-otros-dos-investigados-en-una-pieza-separada-de-la-causa-de-la-formacion-por-la-contratacion--ficticia--de-extrabajadores-de-Delphi",
+          "https://www.eldebate.com/espana/andalucia/20260226/juez-situa-paso-banquillo-ex-numero-dos-psoe-trama-cursos-formacion_389718.html",
+          "https://www.elespanol.com/espana/andalucia/20260226/procesan-ex-numero-psoe-andaluz-rafael-velasco-cursos-formacion-anos-despues-dimision/1003744146619_0.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          474,
+          475
+        ],
+        "description": "Caso Garañón: imputación de Besteiro y Orozco (3-jul-2015) y archivo de la Audiencia de Lugo (3-feb-2021, nota del CGPJ) verificados.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.eldiario.es/galicia/citan-imputado-psdeg-operacion-urbanistica_1_2587558.amp.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Galicia/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Lugo-archiva-la-causa-sobre-las-irregularidades-en-el-desarrollo-urbanistico-de-O-Garanon-por-falta-de-indicios-de-delito-",
+          "https://www.moncloa.com/2021/02/03/archivada-causa-o-garanon-599824/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          296,
+          297
+        ],
+        "description": "Caso Garau: querella admitida el 17-oct-2017 (Gomila constaba en 2020), archivo provisional (mar-2019), reapertura por la querella del PP (ene-2020) y archivo del Juzgado de Instrucción nº 12 de Palma (7-oct-2020).",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.menorca.info/balears/noticias/2017/10/17/1553664/juez-admite-tramite-querella-anticorrupcion-por-contratos-mes-garau.html",
+          "https://www.menorca.info/balears/noticias/2020/10/07/1635576/archivado-caso-contratos-1.html",
+          "https://www.menorca.info/balears/noticias/2019/03/05/1590040/estudia-recurrir-archivo-del-caso-contratos-mes.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          295
+        ],
+        "description": "Caso chófer de la presidenta: imputación de Jurado (14-ene-2026) verificada.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.elindependiente.com/espana/2026/01/14/imputado-por-prevaricacion-el-jefe-de-gabinete-de-prohens-por-la-contratacion-del-chofer-de-la-presidenta-balear/",
+          "https://www.eldiario.es/illes-balears/politica/numero-presidencia-balear-pp-niega-jueza-amano-colocar-familiar-chofer-oficial_1_13250104.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          145,
+          146,
+          147
+        ],
+        "description": "Caso Mascarillas Canarias: admisión de la querella de Anticorrupción (19-jul-2022) verificada para los tres investigados.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.eldiario.es/canariasahora/tribunales/admitida-querella-anticorrupcion-director-servicio-canario-salud-caso-mascarillas_1_9186789.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          433,
+          434,
+          435
+        ],
+        "description": "Caso Open de Tenis de Madrid: Sánchez Mato, Mayer y Varela constaban con entrada en 2022; fueron imputados el 20-jun-2017. Absolución de la Audiencia de Madrid (6-may-2022) verificada.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.elindependiente.com/?p=158798",
+          "https://www.elindependiente.com/?p=159235",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Madrid/Noticias-Judiciales-TSJ-Madrid/La-Audiencia-Provincial-absuelve-a-dos-exconcejales-del-Ayuntamiento-de-Madrid-por-el--caso-Open-de-Tenis-de-Madrid-",
+          "https://www.elsaltodiario.com/caja-magica/audiencia-provincial-condena-mala-fe-pp-madrileno-denunciar-sanchez-mato-celia-mayer-investigar-posibles-delitos-open-tenis"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          425,
+          426,
+          427
+        ],
+        "description": "Caso basuras de Toledo: Cañas fue imputado por el juez Ruz el 11-oct-2013 (constaba 2017); Molina y García Pineda, el 14-nov-2016. Archivo del juzgado de Toledo (7-jun-2017) verificado.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de estado, firmeza o pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.eldiario.es/politica/ruz-rajoy-toledo-pp-cospedal_1_5836132.html",
+          "https://www.elindependiente.com/politica/2016/11/14/citan-declarar-al-ex-alcalde-toledo-una-supuesta-mordida-del-caso-barcenas/amp/",
+          "https://www.legaltoday.com/actualidad-juridica/noticias-de-derecho/un-juez-de-toledo-cita-a-la-excupula-municipal-del-pp-por-el-contrato-vinculado-con-una-donacion-a-cospedal-2016-11-15/",
+          "https://www.elindependiente.com/?p=150934"
+        ]
       }
     ],
     "notAdded": [
@@ -1266,6 +1606,26 @@
         "who": "Multas del caso Kitchen",
         "cause": "Caso Kitchen",
         "reason": "Las fuentes no coinciden en el importe (cuota diaria de 100 € durante 21 o 18 meses, o el doble); no se recogen hasta tener la sentencia."
+      },
+      {
+        "who": "Tomás Pérez Sauquillo, pieza FIVA",
+        "cause": "Caso Invercaria",
+        "reason": "La nota del tribunal sobre la absolución no nombra a los acusados."
+      },
+      {
+        "who": "Tomás Pérez Sauquillo, imputación de 2014",
+        "cause": "Caso Invercaria",
+        "reason": "La única fuente es una reproducción de la noticia en un archivo ajeno al medio; la imputación sigue sin verificar."
+      },
+      {
+        "who": "Multas de Liñares en la pieza de la grúa",
+        "cause": "Operación Pokémon",
+        "reason": "Las fuentes no coinciden en el importe (100.000 o 105.000 €)."
+      },
+      {
+        "who": "Firmeza de la absolución",
+        "cause": "Caso Open de Tenis de Madrid",
+        "reason": "El modelo solo recoge la firmeza de una condena; la de la absolución (ene-2023) consta en el resumen."
       }
     ],
     "unverifiable": [
@@ -1303,7 +1663,21 @@
       "Caso Otano (fecha y forma de la resolución de 2004; año de la imputación de Otano)",
       "Caso Novo Carthago (firmeza; imputaciones)",
       "Caso Topillo (primera imputación de Cerdá)",
-      "Caso Desaladora de Escombreras (primeras imputaciones; fechas de juicio)"
+      "Caso Desaladora de Escombreras (primeras imputaciones; fechas de juicio)",
+      "Caso Invercaria (firmeza de Cedes Electria, Astraea y Servivation; inhabilitación de Fumapa tras el Supremo; si hay un máximo de cumplimiento por acumulación; imputaciones de Vallejo y Pérez Sauquillo)",
+      "Operación Pokémon (si el Supremo mantuvo la multa de 7.200 € de la pieza CHMS; firmeza de la conformidad de la grúa; primera imputación de Rodríguez; un segundo archivo en Ourense citado en ene-2026)",
+      "Caso Patronato de Turismo de Fuerteventura (día de la sentencia; firmeza; segunda fuente del auto de feb-2015; fecha de la imputación)",
+      "Caso Defex (si se celebró el juicio previsto entre abr y jul-2026)",
+      "Caso Emvicesa (resolución del Supremo; firmeza de las tres absoluciones)",
+      "Caso Mercasevilla (firmeza de la absolución de 2017; fechas de imputación de Mellet, Ponce, Rivas y Crespo; segunda fuente independiente de la condena de 2019)",
+      "Caso Leire Díez (delitos de cada uno de los 25 investigados de la SEPI; delito atribuido a Serrano; juzgado que instruye hoy la parte de Pérez Dolset)",
+      "Caso Umax (fechas de imputación)",
+      "Caso Cetursa (fecha de la imputación y de la sentencia; consta la de publicación)",
+      "Caso cursos de formación (primera imputación de Fernández; apertura de juicio oral de oct-2023)",
+      "Caso Bankia (juzgado central que instruyó)",
+      "Caso basuras de Toledo (juzgado central de la imputación de 2013)",
+      "Caso Garañón (juzgado de la imputación de 2015; delitos de cada uno)",
+      "Caso Garau (día del archivo provisional y de la reapertura)"
     ],
     "watchlist": [
       {
@@ -1442,6 +1816,42 @@
           79,
           80,
           264
+        ]
+      },
+      {
+        "text": "Caso Leire Díez: declaraciones citadas para el 20-ene-2027 y división de la causa en dos piezas.",
+        "ids": [
+          6,
+          8,
+          11,
+          20
+        ]
+      },
+      {
+        "text": "Caso Emvicesa: casación de López ante el Supremo.",
+        "ids": [
+          441
+        ]
+      },
+      {
+        "text": "Caso Invercaria: recursos contra las sentencias de Cedes Electria, Astraea y Servivation.",
+        "ids": [
+          117,
+          141
+        ]
+      },
+      {
+        "text": "Caso Defex: celebración del juicio y sentencia.",
+        "ids": [
+          191
+        ]
+      },
+      {
+        "text": "Caso cursos de formación: señalamiento de los juicios.",
+        "ids": [
+          114,
+          136,
+          247
         ]
       }
     ]

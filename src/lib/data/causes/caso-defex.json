@@ -5,8 +5,19 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2014",
-      "verified": false,
+      "date": "2014-07-12",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.infodefensa.com/texto-diario/mostrar/3135876/juez-ruz-decreta-ingreso-prision-encinas-ex-presidente-defex",
+          "quote": "ha decretado prisión provisional comunicada y sin fianza para José Ignacio Encinas Charro , expresidente de la empresa DEFEX SA"
+        },
+        {
+          "url": "https://www.infodefensa.com/texto-diario/mostrar/3135876/juez-ruz-decreta-ingreso-prision-encinas-ex-presidente-defex",
+          "quote": "presuntos delitos de corrupción en las transacciones comerciales internacionales, contra la Hacienda Pública, cohecho, blanqueo de capitales, organización y grupo criminal, y falsedad documental"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 191,
@@ -15,15 +26,29 @@
             "apropiación indebida",
             "blanqueo de capitales",
             "falsedad documental",
-            "organización criminal"
+            "organización criminal",
+            "cohecho",
+            "grupo criminal",
+            "fraude a la Hacienda Pública"
           ]
         }
       ]
     },
     {
       "type": "procesamiento",
+      "date": "2018-07-13",
       "court": "audiencia-nacional",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.elindependiente.com/politica/2018/07/13/juez-procesa-27-investigados-caso-defex-angola/",
+          "quote": "Entre los procesados figuran José Ignacio Encinas, expresidente de Defex"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-ve-indicios-para-juzgar-a-27-personas-y-a-la-sociedad-Defex-por-los-contratos-de-Angola",
+          "quote": "existen indicios para jugar a 27 personas investigadas"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 191

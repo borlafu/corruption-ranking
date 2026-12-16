@@ -32,17 +32,87 @@
       ]
     },
     {
-      "type": "imputacion",
-      "date": "2026",
-      "verified": false,
+      "type": "extincion",
+      "date": "2022-01-18",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-continua-el-procedimiento-contra-dos-exconsejeros-de-Empleo-de-la-Junta-de-Andalucia-y-otros-seis-investigados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-Angel-Ojeda",
+          "quote": "por auto de 18 de enero de 2022 se declaró extinguida su responsabilidad penal"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 267
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2022-09-26",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-abre-juicio-oral-contra-dos-exconsejeros-de-Empleo-de-la-Junta-y-otros-seis-acusados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-de-Hacienda",
+          "quote": "En un auto dictado el día 26 de septiembre de 2022, el magistrado acordó continuar como procedimiento abreviado las diligencias previas seguidas contra los ocho investigados"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-abre-juicio-oral-contra-dos-exconsejeros-de-Empleo-de-la-Junta-y-otros-seis-acusados-por-las-subvenciones-de-33-3-millones-a-las-sociedades-del-exconsejero-de-Hacienda",
+          "quote": "acuerda abrir juicio oral contra los dos exconsejeros de Empleo citados como presuntos responsables penales y civiles directos de la comisión de delitos continuados de prevaricación administrativa y m"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 114
+        },
         {
           "person": 136,
           "charges": [
             "prevaricación",
             "malversación"
           ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2025-01-09",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-continua-el-procedimiento-contra-un-exconsejero-de-la-Junta-de-Andalucia-y-otros-dos-investigados-en-una-pieza-separada-de-la-causa-de-la-formacion-por-la-contratacion--ficticia--de-extrabajadores-de-Delphi",
+          "quote": "En un auto fechado el día 9 de enero y notificado hoy martes a las partes personadas en el procedimiento"
         },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-continua-el-procedimiento-contra-un-exconsejero-de-la-Junta-de-Andalucia-y-otros-dos-investigados-en-una-pieza-separada-de-la-causa-de-la-formacion-por-la-contratacion--ficticia--de-extrabajadores-de-Delphi",
+          "quote": "El magistrado les atribuye presuntos delitos de fraude de subvenciones, prevaricación y malversación vinculados con la subvención de 20,2 millones concedida a Fueca"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 136
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2026-02-26",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "sources": [
+        {
+          "url": "https://www.eldebate.com/espana/andalucia/20260226/juez-situa-paso-banquillo-ex-numero-dos-psoe-trama-cursos-formacion_389718.html",
+          "quote": "ha acordado continuar las diligencias previas como procedimiento abreviado en la pieza relativa al «entramado empresarial» de Rafael Velasco"
+        },
+        {
+          "url": "https://www.elespanol.com/espana/andalucia/20260226/procesan-ex-numero-psoe-andaluz-rafael-velasco-cursos-formacion-anos-despues-dimision/1003744146619_0.html",
+          "quote": "Se investigan posibles delitos de prevaricación, falsedad documental y malversación"
+        }
+      ],
+      "verified": true,
+      "effects": [
         {
           "person": 247,
           "charges": [
@@ -50,39 +120,9 @@
             "malversación",
             "falsedad documental"
           ]
-        }
-      ]
-    },
-    {
-      "type": "procesamiento",
-      "court": "audiencia-provincial-de-sevilla",
-      "verified": false,
-      "effects": [
-        {
-          "person": 114
-        }
-      ]
-    },
-    {
-      "type": "procesamiento",
-      "court": "juzgado-de-instruccion-n-6-de-sevilla",
-      "verified": false,
-      "effects": [
-        {
-          "person": 136
         },
         {
-          "person": 247
-        }
-      ]
-    },
-    {
-      "type": "sobreseimiento",
-      "court": "juzgado-de-instruccion-n-6-de-sevilla",
-      "verified": false,
-      "effects": [
-        {
-          "person": 267
+          "person": 114
         }
       ]
     }

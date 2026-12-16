@@ -4,6 +4,20 @@
   "acts": [
     {
       "type": "imputacion",
+      "verified": false,
+      "effects": [
+        {
+          "person": 254,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
       "date": "2015",
       "verified": false,
       "effects": [
@@ -62,26 +76,130 @@
       ]
     },
     {
-      "type": "imputacion",
-      "date": "2023",
-      "verified": false,
+      "type": "sentencia",
+      "date": "2019-05-30",
+      "court": "audiencia-provincial-de-sevilla",
+      "sources": [
+        {
+          "url": "https://confilegal.com/20190530-cuatro-exaltos-cargos-de-la-junta-de-andalucia-condenados-a-penas-de-entre-5-anos-y-6-anos-de-carcel-por-el-caso-umax/",
+          "quote": "Guerrero Benítez , a quien el tribunal de la Sección Tercera de la Audiencia de Sevilla ha condenado a 5 años y 9 meses de prisión y 10 años de inhabilitación absoluta"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad",
+          "quote": "impuesta por la Audiencia Provincial de Sevilla"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 254,
-          "charges": [
-            "prevaricación",
+          "person": 266,
+          "status": "condenado",
+          "convictions": [
             "malversación",
+            "prevaricación",
             "falsedad documental"
-          ]
+          ],
+          "penalty": {
+            "prisonMonths": 69,
+            "disqualificationMonths": 120
+          },
+          "firm": false
+        },
+        {
+          "person": 254,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 69,
+            "disqualificationMonths": 120
+          },
+          "firm": false
+        },
+        {
+          "person": 124,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 63,
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 125,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 63,
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 127,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 63,
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 137,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 84
+          },
+          "firm": false
         }
       ]
     },
     {
-      "type": "sentencia",
+      "type": "recurso",
       "date": "2023-06-15",
       "court": "tribunal-supremo",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-penas-de-entre-4-anos-y-medio-y-5-anos-y-9-meses-de-prision-a-cuatro-acusados-del--caso-Umax--por-malversacion--prevaricacion-y-falsedad",
+          "quote": "El Supremo ha confirmado íntegramente la condena a 5 años y 9 meses de prisión y 10 años de inhabilitación absoluta impuesta por la Audiencia Provincial de Sevilla"
+        },
+        {
+          "url": "https://www.eldiario.es/andalucia/supremo-confirma-condenas-carcel-tres-exaltos-cargos-junta-andalucia-caso-umax-corrupcion_1_10298143.html",
+          "quote": "Los cinco años y nueve meses de cárcel impuestos al fallecido Guerrero, cuyo recurso fue sostenido por sus herederos tras su muerte"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 266,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 254,
+          "status": "condenado",
+          "firm": true
+        },
         {
           "person": 124,
           "status": "condenado",
@@ -89,10 +207,6 @@
             "malversación",
             "falsedad documental"
           ],
-          "penalty": {
-            "prisonMonths": 63,
-            "disqualificationMonths": 108
-          },
           "firm": true
         },
         {
@@ -108,51 +222,9 @@
           "firm": true
         },
         {
-          "person": 254,
-          "status": "condenado",
-          "convictions": [
-            "prevaricación",
-            "malversación",
-            "falsedad documental"
-          ],
-          "penalty": {
-            "prisonMonths": 69,
-            "disqualificationMonths": 120
-          },
-          "firm": true
-        },
-        {
-          "person": 266,
-          "status": "condenado",
-          "convictions": [
-            "prevaricación",
-            "malversación",
-            "falsedad documental"
-          ],
-          "penalty": {
-            "prisonMonths": 69,
-            "disqualificationMonths": 120
-          },
-          "firm": true
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "court": "tribunal-supremo",
-      "verified": false,
-      "effects": [
-        {
           "person": 127,
           "status": "absuelto"
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "court": "audiencia-provincial-de-sevilla",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 137,
           "status": "absuelto"

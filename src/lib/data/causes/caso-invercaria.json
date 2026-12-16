@@ -1,7 +1,6 @@
 {
   "id": "caso-invercaria",
   "name": "Caso Invercaria",
-  "amount": 1180000,
   "acts": [
     {
       "type": "imputacion",
@@ -33,9 +32,291 @@
     },
     {
       "type": "sentencia",
+      "date": "2020-03-04",
+      "court": "audiencia-provincial-de-sevilla",
+      "piece": "Aceitunas Tatis",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/andalucia/condenado-expresidente-junta-andalucia-prevaricacion_1_1043931.html",
+          "quote": "ha condenado a tres años y seis meses de cárcel y a seis años y medio de inhabilitación absoluta al ex presidente de Invercaria Tomás Pérez-Sauquillo"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 141,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 42,
+            "disqualificationMonths": 78
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2021-07-21",
+      "court": "audiencia-provincial-de-sevilla",
+      "piece": "Diseñadora de moda",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Sevilla-absuelve-a-los-cuatro-acusados-en-una-pieza-separada-del-caso-Invercaria-por-los-prestamos-concedidos-a-una-disenadora-de-moda-",
+          "quote": "los magistrados absuelven de este modo al expresidente de Invercaria Tomás P.S."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 141,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2021-11-04",
+      "court": "audiencia-provincial-de-sevilla",
+      "piece": "Personal",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/-La-Audiencia-de-Sevilla-condena-a-dos-anos-y-tres-meses-de-carcel-al-expresidente-de-Invercaria-por-un-delito-de-malversacion-en-la-pieza-separada-de-personal",
+          "quote": "La Sección Cuarta de la Audiencia Provincial de Sevilla ha condenado a dos años y tres meses de cárcel y a cuatro años de inhabilitación absoluta al expresidente de Invercaria Tomás P.S."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 141,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 27,
+            "disqualificationMonths": 48
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2021-12-21",
+      "court": "audiencia-provincial-de-sevilla",
+      "piece": "Fumapa",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-a-tres-anos-de-carcel-al-expresidente-de-Invercaria-por-delitos-de-prevaricacion-y-malversacion-en-la-concesion-de-un-prestamo-de-300-000-euros-a-Fumapa",
+          "quote": "ha condenado a tres años y un día de cárcel y a seis años y un día de inhabilitación absoluta al ex presidente de Invercaria Tomás P.S."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 141,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 36,
+            "disqualificationMonths": 72
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2022-06-23",
+      "court": "audiencia-provincial-de-sevilla",
+      "piece": "Cedes Electria",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Sevilla-impone-condenas-de-entre-un-ano-y-medio-y-tres-anos-de-carcel-a-los-cuatro-acusados-en-una-pieza-del-caso-Invercaria-por-los-prestamos-a-Cedes-Electria",
+          "quote": "y les impone tres años y un día de prisión e inhabilitación absoluta por tiempo de seis años y un día"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 141,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 36,
+            "disqualificationMonths": 72
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2022-10-06",
+      "court": "audiencia-provincial-de-sevilla",
+      "piece": "Own Spa",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Sevilla-absuelve-de-delitos-de-prevaricacion-y-malversacion-al-expresidente-de-Invercaria-y-a-los-otros-dos-acusados-por-el-prestamo-a-la-empresa-Own-Spa",
+          "quote": "el tribunal absuelve a los tres investigados al entender que, en este caso y tras el análisis de la prueba practicada,"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 141,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2022-10-20",
+      "court": "tribunal-supremo",
+      "piece": "Aceitunas Tatis",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-al-expresidente-de-Invercaria-por-prevaricacion-y-malversacion-por-la-concesion-irregular-de-un-prestamo-de-100-000-euros",
+          "quote": "La Sala de lo Penal ha confirmado la condena a 3 años y medio de prisión y a 6 años y medio de inhabilitación absoluta al expresidente de Invercaria Tomás P.S."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 141,
+          "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2024-09-19",
+      "court": "tribunal-supremo",
+      "piece": "Personal",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-eleva-a-4-anos-y-medio-de-prision-la-condena-al-expresidente-de-Invercaria-por-delitos-de-prevaricacion-y-malversacion-",
+          "quote": "La Sala de lo Penal del Tribunal Supremo ha condenado a 4 años y 6 meses de prisión, a 8 años de inhabilitación absoluta y 12 años de inhabilitación especial al expresidente"
+        },
+        {
+          "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1247799",
+          "quote": "El Tribunal Supremo (TS) ha elevado a cuatro años y medio de prisión, la condena a dos años y tres meses de cárcel que había impuesto la Audiencia de Sevilla"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 141,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 54,
+            "disqualificationMonths": 240
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2024-10-22",
+      "court": "tribunal-supremo",
+      "piece": "Fumapa",
+      "sources": [
+        {
+          "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1249279",
+          "quote": "El Tribunal Supremo (TS) ha rebajado de tres años y un día de cárcel a dos años y un día de prisión, la condena impuesta al expresidente de Invercaria TPS"
+        },
+        {
+          "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1249279",
+          "quote": "Así figura en una sentencia del Supremo emitida el pasado 22 de octubre y difundida por la Oficina de Comunicación del Tribunal Superior de Justicia de Andalucía"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 141,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 24
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-03-18",
+      "court": "audiencia-provincial-de-sevilla",
+      "piece": "Astraea",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-a-tres-anos-y-seis-meses-de-carcel-al-expresidente-de-Invercaria-en-una-pieza-separada-del-caso-por-los-prestamos-concedidos-a-la-empresa-Astraea-Astilleros",
+          "quote": "le impone tres años y medio de prisión e inhabilitación absoluta por tiempo de ocho años, así como que indemnice a Invercaria en la cantidad de 300.000 euros"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 141,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 42,
+            "disqualificationMonths": 96
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-06-12",
+      "court": "audiencia-provincial-de-sevilla",
+      "piece": "Badennova",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Noticias-Judiciales-TSJ-Andalucia--Ceuta-y-Melilla/La-Audiencia-de-Sevilla-absuelve-al-expresidente-de-Invercaria-en-una-pieza-separada-por-el-prestamo-concedido-a-la-empresa-Badennova-para-el-desarrollo-de-un-baden-inteligente-de-velocidad",
+          "quote": "La Audiencia de Sevilla absuelve al expresidente de Invercaria en una pieza separada por el préstamo concedido a la empresa Badennova"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 141,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
       "date": "2026-07-20",
       "court": "audiencia-provincial-de-sevilla",
-      "verified": false,
+      "piece": "Servivation",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-al-expresidente-de-Invercaria-y-al-exconsejero-de-innovacion-de-la-Junta-de-Andalucia-a-tres-anos-y-seis-meses-de-prision-en-la-pieza-separada-de--Servivation-",
+          "quote": "condena al exconsejero a inhabilitación absoluta por tiempo de seis años y medio y para el expresidente de Invercaria, inhabilitación absoluta por un tiempo de seis años"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 117,

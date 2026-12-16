@@ -20,7 +20,17 @@
       "type": "sentencia",
       "date": "2025-03-28",
       "court": "audiencia-provincial-de-granada",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.101tv.es/granada/la-exdirectora-de-cetursa-condenada-a-dos-anos-de-carcel-por-irregularidades-en-los-sueldos/",
+          "quote": "La Audiencia de Granada ha condenado a dos años de prisión y cinco de inhabilitación especial para empleo o cargo público a la exconsejera delegada de Cetursa"
+        },
+        {
+          "url": "https://www.eldebate.com/espana/andalucia/20250328/exconsejera-socialista-acepta-condena-dos-anos-carcel-prevaricacion-falsedad-documental_283262.html",
+          "quote": "La sentencia, que es firme, acuerda asimismo la suspensión de las penas de prisión por un periodo de tres años"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 249,
@@ -30,8 +40,9 @@
             "falsedad documental"
           ],
           "penalty": {
-            "prisonMonths": 30,
-            "disqualificationMonths": 60
+            "prisonMonths": 24,
+            "disqualificationMonths": 60,
+            "suspended": true
           },
           "firm": true
         }
