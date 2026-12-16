@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { EntityPage, byStatusThenName, type Member } from "@/components/entity-page";
-import { DataSchema, PARTIES, deriveView, type Party } from "@/lib/schema";
+import { PARTIES, deriveView, type Party } from "@/lib/schema";
 import { OG_IMAGE, SITE_NAME, clampDescription } from "@/lib/site";
 import { partyLabel, statusCount, statusTally } from "@/lib/status-ui";
 import { partyPath } from "@/lib/suspects";
-import data from "@/lib/data.json";
+import { suspects } from "@/lib/records";
 
-const cases = deriveView(DataSchema.parse(data));
+const cases = deriveView(suspects);
 
 /** Each suspect with their worst status, the same one the leaderboard's Estado badge shows. */
 const membersOf = (party: Party): Member[] =>

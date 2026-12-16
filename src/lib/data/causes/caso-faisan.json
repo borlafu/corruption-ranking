@@ -1,0 +1,73 @@
+{
+  "id": "caso-faisan",
+  "name": "Caso Faisán",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2010",
+      "verified": false,
+      "effects": [
+        {
+          "person": 242,
+          "charges": [
+            "revelación de secretos"
+          ]
+        },
+        {
+          "person": 243,
+          "charges": [
+            "revelación de secretos"
+          ]
+        },
+        {
+          "person": 244,
+          "charges": [
+            "revelación de secretos"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2013-10-16",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 242,
+          "status": "condenado",
+          "convictions": [
+            "revelación de secretos"
+          ],
+          "penalty": {
+            "prisonMonths": 18,
+            "disqualificationMonths": 48
+          },
+          "firm": true
+        },
+        {
+          "person": 243,
+          "status": "condenado",
+          "convictions": [
+            "revelación de secretos"
+          ],
+          "penalty": {
+            "prisonMonths": 18,
+            "disqualificationMonths": 48
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "verified": false,
+      "effects": [
+        {
+          "person": 244
+        }
+      ]
+    }
+  ]
+}

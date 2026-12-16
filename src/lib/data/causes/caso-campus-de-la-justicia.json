@@ -1,0 +1,67 @@
+{
+  "id": "caso-campus-de-la-justicia",
+  "name": "Caso Campus de la Justicia",
+  "amount": 40000000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2020",
+      "verified": false,
+      "effects": [
+        {
+          "person": 482,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "verified": false,
+      "effects": [
+        {
+          "person": 483,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2025-03-12",
+      "court": "audiencia-nacional-sala-de-apelacion",
+      "verified": false,
+      "effects": [
+        {
+          "person": 482,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 84
+          },
+          "firm": false
+        },
+        {
+          "person": 483,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 42
+          },
+          "firm": false
+        }
+      ]
+    }
+  ]
+}

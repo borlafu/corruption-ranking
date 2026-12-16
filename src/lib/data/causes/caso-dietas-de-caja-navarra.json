@@ -1,0 +1,47 @@
+{
+  "id": "caso-dietas-de-caja-navarra",
+  "name": "Caso dietas de Caja Navarra",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2013",
+      "verified": false,
+      "effects": [
+        {
+          "person": 349,
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 350,
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 351,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-instruccion-n-3-de-pamplona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 349
+        },
+        {
+          "person": 350
+        },
+        {
+          "person": 351
+        }
+      ]
+    }
+  ]
+}

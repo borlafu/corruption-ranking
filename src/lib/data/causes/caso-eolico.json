@@ -1,0 +1,71 @@
+{
+  "id": "caso-eolico",
+  "name": "Caso Eólico",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2006",
+      "verified": false,
+      "effects": [
+        {
+          "person": 298,
+          "charges": [
+            "cohecho",
+            "malversación",
+            "revelación de secretos"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "verified": false,
+      "effects": [
+        {
+          "person": 299,
+          "charges": [
+            "cohecho",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2018-09-07",
+      "court": "audiencia-provincial-de-las-palmas",
+      "verified": false,
+      "effects": [
+        {
+          "person": 298,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "malversación",
+            "revelación de secretos"
+          ],
+          "penalty": {
+            "prisonMonths": 28,
+            "disqualificationMonths": 69,
+            "fineEur": 259000
+          },
+          "firm": false
+        },
+        {
+          "person": 299,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 11,
+            "fineEur": 14000
+          },
+          "firm": false
+        }
+      ]
+    }
+  ]
+}

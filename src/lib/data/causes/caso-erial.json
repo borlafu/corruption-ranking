@@ -1,0 +1,113 @@
+{
+  "id": "caso-erial",
+  "name": "Caso Erial",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 213,
+          "charges": [
+            "cohecho",
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "verified": false,
+      "effects": [
+        {
+          "person": 69,
+          "charges": [
+            "prevaricación",
+            "cohecho",
+            "falsedad documental",
+            "blanqueo de capitales",
+            "grupo criminal"
+          ]
+        },
+        {
+          "person": 70,
+          "charges": [
+            "prevaricación",
+            "cohecho",
+            "falsedad documental",
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 71,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2024-10-15",
+      "court": "audiencia-provincial-de-valencia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 69,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "cohecho",
+            "falsedad documental",
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 125,
+            "disqualificationMonths": 214,
+            "fineEur": 25000000
+          },
+          "firm": false
+        },
+        {
+          "person": 70,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "cohecho",
+            "falsedad documental",
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 35
+          },
+          "firm": false
+        },
+        {
+          "person": 71,
+          "status": "condenado",
+          "convictions": [
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 60,
+            "fineEur": 20000000
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 213,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

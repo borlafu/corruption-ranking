@@ -1,0 +1,22 @@
+{
+  "id": "caso-hidrocarburos",
+  "name": "Caso Hidrocarburos",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2023",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 12,
+          "charges": [
+            "fraude a la Hacienda Pública",
+            "blanqueo de capitales",
+            "organización criminal"
+          ]
+        }
+      ]
+    }
+  ]
+}

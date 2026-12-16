@@ -1,0 +1,246 @@
+[
+  {
+    "id": "audiencia-nacional",
+    "name": "Audiencia Nacional"
+  },
+  {
+    "id": "audiencia-nacional-sala-de-apelacion",
+    "name": "Audiencia Nacional (Sala de Apelación)"
+  },
+  {
+    "id": "audiencia-provincial-de-a-coruna",
+    "name": "Audiencia Provincial de A Coruña"
+  },
+  {
+    "id": "audiencia-provincial-de-alicante",
+    "name": "Audiencia Provincial de Alicante"
+  },
+  {
+    "id": "audiencia-provincial-de-asturias",
+    "name": "Audiencia Provincial de Asturias"
+  },
+  {
+    "id": "audiencia-provincial-de-badajoz",
+    "name": "Audiencia Provincial de Badajoz"
+  },
+  {
+    "id": "audiencia-provincial-de-barcelona",
+    "name": "Audiencia Provincial de Barcelona"
+  },
+  {
+    "id": "audiencia-provincial-de-bizkaia",
+    "name": "Audiencia Provincial de Bizkaia"
+  },
+  {
+    "id": "audiencia-provincial-de-cadiz-seccion-vi-ceuta",
+    "name": "Audiencia Provincial de Cádiz, Sección VI (Ceuta)"
+  },
+  {
+    "id": "audiencia-provincial-de-cantabria",
+    "name": "Audiencia Provincial de Cantabria"
+  },
+  {
+    "id": "audiencia-provincial-de-castellon",
+    "name": "Audiencia Provincial de Castellón"
+  },
+  {
+    "id": "audiencia-provincial-de-granada",
+    "name": "Audiencia Provincial de Granada"
+  },
+  {
+    "id": "audiencia-provincial-de-illes-balears",
+    "name": "Audiencia Provincial de Illes Balears"
+  },
+  {
+    "id": "audiencia-provincial-de-jaen",
+    "name": "Audiencia Provincial de Jaén"
+  },
+  {
+    "id": "audiencia-provincial-de-las-palmas",
+    "name": "Audiencia Provincial de Las Palmas"
+  },
+  {
+    "id": "audiencia-provincial-de-lugo",
+    "name": "Audiencia Provincial de Lugo"
+  },
+  {
+    "id": "audiencia-provincial-de-madrid",
+    "name": "Audiencia Provincial de Madrid"
+  },
+  {
+    "id": "audiencia-provincial-de-murcia",
+    "name": "Audiencia Provincial de Murcia"
+  },
+  {
+    "id": "audiencia-provincial-de-navarra",
+    "name": "Audiencia Provincial de Navarra"
+  },
+  {
+    "id": "audiencia-provincial-de-ourense",
+    "name": "Audiencia Provincial de Ourense"
+  },
+  {
+    "id": "audiencia-provincial-de-santa-cruz-de-tenerife",
+    "name": "Audiencia Provincial de Santa Cruz de Tenerife"
+  },
+  {
+    "id": "audiencia-provincial-de-sevilla",
+    "name": "Audiencia Provincial de Sevilla"
+  },
+  {
+    "id": "audiencia-provincial-de-tarragona",
+    "name": "Audiencia Provincial de Tarragona"
+  },
+  {
+    "id": "audiencia-provincial-de-valencia",
+    "name": "Audiencia Provincial de Valencia"
+  },
+  {
+    "id": "audiencia-provincial-de-valladolid",
+    "name": "Audiencia Provincial de Valladolid"
+  },
+  {
+    "id": "audiencia-provincial-de-zaragoza",
+    "name": "Audiencia Provincial de Zaragoza"
+  },
+  {
+    "id": "juzgado-central-de-instruccion-n-5",
+    "name": "Juzgado Central de Instrucción nº 5"
+  },
+  {
+    "id": "juzgado-de-instruccion-de-santa-cruz-de-tenerife",
+    "name": "Juzgado de Instrucción de Santa Cruz de Tenerife"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-12-de-palma",
+    "name": "Juzgado de Instrucción nº 12 de Palma"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-13-de-sevilla",
+    "name": "Juzgado de Instrucción nº 13 de Sevilla"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-15-de-valencia",
+    "name": "Juzgado de Instrucción nº 15 de Valencia"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-16-de-sevilla",
+    "name": "Juzgado de Instrucción nº 16 de Sevilla"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-18-de-barcelona",
+    "name": "Juzgado de Instrucción nº 18 de Barcelona"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-19-de-valencia",
+    "name": "Juzgado de Instrucción nº 19 de Valencia"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-2-de-cadiz",
+    "name": "Juzgado de Instrucción nº 2 de Cádiz"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-2-de-melilla",
+    "name": "Juzgado de Instrucción nº 2 de Melilla"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-2-de-ourense",
+    "name": "Juzgado de Instrucción nº 2 de Ourense"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-2-de-tarragona",
+    "name": "Juzgado de Instrucción nº 2 de Tarragona"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-21-de-barcelona",
+    "name": "Juzgado de Instrucción nº 21 de Barcelona"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-3-de-cadiz",
+    "name": "Juzgado de Instrucción nº 3 de Cádiz"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-3-de-palma",
+    "name": "Juzgado de Instrucción nº 3 de Palma"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-3-de-pamplona",
+    "name": "Juzgado de Instrucción nº 3 de Pamplona"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-41-de-madrid",
+    "name": "Juzgado de Instrucción nº 41 de Madrid"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-42-de-madrid",
+    "name": "Juzgado de Instrucción nº 42 de Madrid"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-6-de-sevilla",
+    "name": "Juzgado de Instrucción nº 6 de Sevilla"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-7-de-las-palmas-de-gran-canaria",
+    "name": "Juzgado de Instrucción nº 7 de Las Palmas de Gran Canaria"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-8-de-murcia",
+    "name": "Juzgado de Instrucción nº 8 de Murcia"
+  },
+  {
+    "id": "juzgado-de-lo-penal-n-13-de-sevilla",
+    "name": "Juzgado de lo Penal nº 13 de Sevilla"
+  },
+  {
+    "id": "juzgado-de-pamplona",
+    "name": "Juzgado de Pamplona"
+  },
+  {
+    "id": "juzgado-de-primera-instancia-e-instruccion-n-3-de-toledo",
+    "name": "Juzgado de Primera Instancia e Instrucción nº 3 de Toledo"
+  },
+  {
+    "id": "tribunal-de-instancia-de-las-palmas-de-gran-canaria-seccion-de-instruccion-n-2",
+    "name": "Tribunal de Instancia de Las Palmas de Gran Canaria, Sección de Instrucción nº 2"
+  },
+  {
+    "id": "tribunal-de-instancia-de-soria-seccion-de-instruccion",
+    "name": "Tribunal de Instancia de Soria, Sección de Instrucción"
+  },
+  {
+    "id": "tribunal-de-instancia-n-1-de-teruel",
+    "name": "Tribunal de Instancia nº 1 de Teruel"
+  },
+  {
+    "id": "tribunal-superior-de-justicia-de-andalucia",
+    "name": "Tribunal Superior de Justicia de Andalucía"
+  },
+  {
+    "id": "tribunal-superior-de-justicia-de-asturias",
+    "name": "Tribunal Superior de Justicia de Asturias"
+  },
+  {
+    "id": "tribunal-superior-de-justicia-de-canarias",
+    "name": "Tribunal Superior de Justicia de Canarias"
+  },
+  {
+    "id": "tribunal-superior-de-justicia-de-castilla-y-leon",
+    "name": "Tribunal Superior de Justicia de Castilla y León"
+  },
+  {
+    "id": "tribunal-superior-de-justicia-de-cataluna",
+    "name": "Tribunal Superior de Justicia de Cataluña"
+  },
+  {
+    "id": "tribunal-superior-de-justicia-de-madrid",
+    "name": "Tribunal Superior de Justicia de Madrid"
+  },
+  {
+    "id": "tribunal-superior-de-justicia-del-pais-vasco",
+    "name": "Tribunal Superior de Justicia del País Vasco"
+  },
+  {
+    "id": "tribunal-supremo",
+    "name": "Tribunal Supremo"
+  }
+]

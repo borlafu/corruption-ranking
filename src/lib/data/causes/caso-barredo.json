@@ -1,0 +1,29 @@
+{
+  "id": "caso-barredo",
+  "name": "Caso Barredo",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "verified": false,
+      "effects": [
+        {
+          "person": 348,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "tribunal-superior-de-justicia-del-pais-vasco",
+      "verified": false,
+      "effects": [
+        {
+          "person": 348
+        }
+      ]
+    }
+  ]
+}

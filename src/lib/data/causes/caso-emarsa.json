@@ -1,0 +1,83 @@
+{
+  "id": "caso-emarsa",
+  "name": "Caso Emarsa",
+  "amount": 23500000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "verified": false,
+      "effects": [
+        {
+          "person": 276,
+          "charges": [
+            "prevaricación",
+            "falsedad documental",
+            "malversación"
+          ]
+        },
+        {
+          "person": 277,
+          "charges": [
+            "cohecho",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 278,
+          "charges": [
+            "prevaricación",
+            "falsedad documental",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2018-06-22",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 276,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "falsedad documental",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 120
+          },
+          "firm": true
+        },
+        {
+          "person": 277,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 150
+          },
+          "firm": true
+        },
+        {
+          "person": 278,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "falsedad documental",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 108
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

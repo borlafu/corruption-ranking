@@ -1,0 +1,85 @@
+{
+  "id": "caso-cooperacion",
+  "name": "Caso Cooperación",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2013",
+      "verified": false,
+      "effects": [
+        {
+          "person": 273,
+          "charges": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2020",
+      "verified": false,
+      "effects": [
+        {
+          "person": 274,
+          "charges": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental",
+            "cohecho",
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2020-04-24",
+      "court": "audiencia-provincial-de-valencia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 274,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental",
+            "cohecho",
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 24,
+            "fineEur": 40000
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2024-02-20",
+      "court": "audiencia-provincial-de-valencia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 273,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental",
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 18
+          },
+          "firm": false
+        }
+      ]
+    }
+  ]
+}

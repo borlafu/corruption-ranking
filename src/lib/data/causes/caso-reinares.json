@@ -1,0 +1,38 @@
+{
+  "id": "caso-reinares",
+  "name": "Caso Reinares",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2014",
+      "verified": false,
+      "effects": [
+        {
+          "person": 452,
+          "charges": [
+            "revelación de secretos"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2015-02-27",
+      "court": "audiencia-provincial-de-asturias",
+      "verified": false,
+      "effects": [
+        {
+          "person": 452,
+          "status": "condenado",
+          "convictions": [
+            "revelación de secretos"
+          ],
+          "penalty": {
+            "prisonMonths": 12
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

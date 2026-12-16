@@ -1,0 +1,38 @@
+{
+  "id": "caso-organizacion-del-1-o",
+  "name": "Caso organización del 1-O",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2019",
+      "verified": false,
+      "effects": [
+        {
+          "person": 107,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 108,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "tribunal-superior-de-justicia-de-cataluna",
+      "verified": false,
+      "effects": [
+        {
+          "person": 107
+        },
+        {
+          "person": 108
+        }
+      ]
+    }
+  ]
+}

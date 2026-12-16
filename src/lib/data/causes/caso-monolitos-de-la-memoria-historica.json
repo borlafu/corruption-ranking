@@ -1,0 +1,38 @@
+{
+  "id": "caso-monolitos-de-la-memoria-historica",
+  "name": "Caso monolitos de la memoria histórica",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2014",
+      "verified": false,
+      "effects": [
+        {
+          "person": 461,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2015-05-13",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 461,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 84
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

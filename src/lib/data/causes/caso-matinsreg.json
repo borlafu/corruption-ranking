@@ -1,0 +1,75 @@
+{
+  "id": "caso-matinsreg",
+  "name": "Caso Matinsreg",
+  "amount": 3465372.9,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2021",
+      "verified": false,
+      "effects": [
+        {
+          "person": 386,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 387,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 388,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-02-11",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 386,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "disqualificationMonths": 120
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-superior-de-justicia-de-andalucia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 387,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-jaen",
+      "verified": false,
+      "effects": [
+        {
+          "person": 388,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "caso-las-teresitas",
+  "name": "Caso Las Teresitas",
+  "amount": 61600000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 405,
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 406,
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 407,
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 408,
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 409,
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 410,
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2019-03-28",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 405,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 84,
+            "disqualificationMonths": 210
+          },
+          "firm": true
+        },
+        {
+          "person": 406,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 84
+          },
+          "firm": true
+        },
+        {
+          "person": 407,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 48
+          },
+          "firm": true
+        },
+        {
+          "person": 408,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 54
+          },
+          "firm": true
+        },
+        {
+          "person": 409,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 63
+          },
+          "firm": true
+        },
+        {
+          "person": 410,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 63
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

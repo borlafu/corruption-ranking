@@ -1,0 +1,32 @@
+{
+  "id": "caso-subvenciones-de-colau",
+  "name": "Caso subvenciones de Colau",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2022",
+      "verified": false,
+      "effects": [
+        {
+          "person": 412,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "tráfico de influencias",
+            "fraude a la administración"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-instruccion-n-21-de-barcelona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 412
+        }
+      ]
+    }
+  ]
+}

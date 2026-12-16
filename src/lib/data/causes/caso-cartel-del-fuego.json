@@ -1,0 +1,44 @@
+{
+  "id": "caso-cartel-del-fuego",
+  "name": "Caso Cártel del Fuego",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 72,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2025-02-06",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 72,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 21
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

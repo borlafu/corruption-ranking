@@ -1,0 +1,62 @@
+{
+  "id": "caso-pgou-de-valladolid",
+  "name": "Caso PGOU de Valladolid",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2019",
+      "verified": false,
+      "effects": [
+        {
+          "person": 431,
+          "charges": [
+            "prevaricación",
+            "falsedad documental",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 432,
+          "charges": [
+            "prevaricación",
+            "falsedad documental",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2019-12-03",
+      "court": "audiencia-provincial-de-valladolid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 431,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 24,
+            "disqualificationMonths": 24
+          },
+          "firm": false
+        },
+        {
+          "person": 432,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 15
+          },
+          "firm": false
+        }
+      ]
+    }
+  ]
+}

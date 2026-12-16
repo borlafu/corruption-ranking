@@ -1,0 +1,75 @@
+{
+  "id": "caso-3",
+  "name": "Caso 3%",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 319,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 104,
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2022",
+      "verified": false,
+      "effects": [
+        {
+          "person": 320,
+          "charges": [
+            "prevaricación",
+            "fraude a la administración"
+          ]
+        },
+        {
+          "person": 321,
+          "charges": [
+            "prevaricación",
+            "fraude a la administración"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 104
+        },
+        {
+          "person": 319
+        },
+        {
+          "person": 320
+        },
+        {
+          "person": 321
+        }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { DataSchema, deriveView } from "@/lib/schema";
+import { deriveView } from "@/lib/schema";
 import { applyPatch, describeCause, filterCases, findCause, parseFilters, slug, toSearch } from "@/lib/filters";
-import data from "@/lib/data.json";
+import { suspects } from "@/lib/records";
 
-const cases = deriveView(DataSchema.parse(data));
+const cases = deriveView(suspects);
 const names = (f: Parameters<typeof filterCases>[1]) => filterCases(cases, f).map((c) => c.suspect);
 
 test("query string round-trips through parseFilters/toSearch", () => {

@@ -1,0 +1,40 @@
+{
+  "id": "caso-codesport",
+  "name": "Caso Codesport",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 338,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 339,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-zaragoza",
+      "verified": false,
+      "effects": [
+        {
+          "person": 338,
+          "status": "absuelto"
+        },
+        {
+          "person": 339,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

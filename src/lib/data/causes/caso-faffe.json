@@ -1,0 +1,86 @@
+{
+  "id": "caso-faffe",
+  "name": "Caso Faffe",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "verified": false,
+      "effects": [
+        {
+          "person": 129,
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 130,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 135,
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2023-09-21",
+      "court": "audiencia-provincial-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 130,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 54
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2025-04-30",
+      "court": "audiencia-provincial-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 129,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 42,
+            "disqualificationMonths": 84
+          },
+          "firm": false
+        },
+        {
+          "person": 135,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 27,
+            "disqualificationMonths": 48
+          },
+          "firm": false
+        }
+      ]
+    }
+  ]
+}

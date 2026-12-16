@@ -1,0 +1,74 @@
+{
+  "id": "caso-hotel-del-palau",
+  "name": "Caso Hotel del Palau",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2009",
+      "verified": false,
+      "effects": [
+        {
+          "person": 314,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 315,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2010",
+      "verified": false,
+      "effects": [
+        {
+          "person": 413,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 414,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 314,
+          "status": "absuelto"
+        },
+        {
+          "person": 315,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-barcelona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 413,
+          "status": "absuelto"
+        },
+        {
+          "person": 414,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

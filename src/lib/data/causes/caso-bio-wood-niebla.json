@@ -1,0 +1,55 @@
+{
+  "id": "caso-bio-wood-niebla",
+  "name": "Caso Bio Wood Niebla",
+  "amount": 2500000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2020",
+      "verified": false,
+      "effects": [
+        {
+          "person": 109,
+          "charges": [
+            "estafa"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "verified": false,
+      "effects": [
+        {
+          "person": 160,
+          "charges": [
+            "estafa"
+          ]
+        },
+        {
+          "person": 161,
+          "charges": [
+            "estafa"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-provincial-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 109
+        },
+        {
+          "person": 160
+        },
+        {
+          "person": 161
+        }
+      ]
+    }
+  ]
+}

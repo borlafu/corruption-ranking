@@ -1,0 +1,202 @@
+{
+  "id": "caso-koldo",
+  "name": "Caso Koldo",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2023",
+      "verified": false,
+      "effects": [
+        {
+          "person": 12,
+          "charges": [
+            "organización criminal",
+            "cohecho",
+            "prevaricación",
+            "uso de información privilegiada",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "verified": false,
+      "effects": [
+        {
+          "person": 4,
+          "charges": [
+            "organización criminal",
+            "cohecho",
+            "tráfico de influencias",
+            "malversación",
+            "prevaricación",
+            "uso de información privilegiada",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 5,
+          "charges": [
+            "organización criminal",
+            "cohecho",
+            "tráfico de influencias",
+            "malversación",
+            "prevaricación",
+            "uso de información privilegiada",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 6,
+          "charges": [
+            "organización criminal",
+            "cohecho",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 3,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "organización criminal",
+            "malversación",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 28,
+          "charges": [
+            "cohecho",
+            "organización criminal",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 29,
+          "charges": [
+            "organización criminal",
+            "cohecho"
+          ]
+        },
+        {
+          "person": 30,
+          "charges": [
+            "cohecho",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 31,
+          "charges": [
+            "cohecho",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 32,
+          "charges": [
+            "cohecho",
+            "organización criminal"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 25,
+          "charges": [
+            "malversación",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 26,
+          "charges": [
+            "malversación",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 27,
+          "charges": [
+            "malversación",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-06-22",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 4,
+          "status": "condenado",
+          "convictions": [
+            "organización criminal",
+            "cohecho",
+            "tráfico de influencias",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 236
+          },
+          "firm": true
+        },
+        {
+          "person": 5,
+          "status": "condenado",
+          "convictions": [
+            "organización criminal",
+            "cohecho",
+            "tráfico de influencias",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 291
+          },
+          "firm": true
+        },
+        {
+          "person": 12,
+          "status": "condenado",
+          "convictions": [
+            "organización criminal",
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 54,
+            "suspended": true
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

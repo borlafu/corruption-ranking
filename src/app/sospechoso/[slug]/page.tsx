@@ -4,15 +4,15 @@ import { notFound } from "next/navigation";
 import { badgeVariants } from "@/components/ui/badge";
 import { CaseDetailRow } from "@/components/case-detail-row";
 import { StaticNav } from "@/components/static-nav";
-import { DataSchema, deriveView, relatedTo, type SuspectView } from "@/lib/schema";
+import { deriveView, relatedTo, type SuspectView } from "@/lib/schema";
 import { changelog } from "@/lib/changelog";
 import { formatDate, partyLabel, statusConfig } from "@/lib/status-ui";
 import { OG_IMAGE, SITE_NAME, SITE_URL, META_MAX, clampDescription } from "@/lib/site";
 import { partyPath, suspectPath, suspectPaths, suspectSlug } from "@/lib/suspects";
-import data from "@/lib/data.json";
+import { suspects } from "@/lib/records";
 
 // Parsed once at build time, like the other pages; every slug is prerendered.
-const cases = deriveView(DataSchema.parse(data), changelog);
+const cases = deriveView(suspects, changelog);
 const bySlug = new Map(cases.map((c) => [suspectSlug(c.suspect), c]));
 const pathsById = suspectPaths(cases);
 

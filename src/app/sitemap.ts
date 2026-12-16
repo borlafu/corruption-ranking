@@ -1,8 +1,7 @@
 import type { MetadataRoute } from "next";
-import { DataSchema } from "@/lib/schema";
 import { SITE_URL, lastReviewedISO, lastUpdatedISO } from "@/lib/site";
 import { causePath, partyPath, suspectPath } from "@/lib/suspects";
-import data from "@/lib/data.json";
+import { suspects as records } from "@/lib/records";
 
 // Required by `output: 'export'`: metadata routes are routes, so they must opt into static.
 export const dynamic = "force-static";
@@ -11,7 +10,6 @@ export const dynamic = "force-static";
 // the root and all canonicalise to it, so they are deliberately absent. Emitted as a static
 // /sitemap.xml.
 export default function sitemap(): MetadataRoute.Sitemap {
-  const records = DataSchema.parse(data);
   const suspects = records.map((s) => ({
     url: `${SITE_URL}${suspectPath(s.suspect)}`,
     lastModified: s.lastUpdated,

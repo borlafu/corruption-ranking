@@ -1,0 +1,20 @@
+{
+  "id": "caso-chofer-de-la-presidenta",
+  "name": "Caso chófer de la presidenta",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "court": "juzgado-de-instruccion-n-3-de-palma",
+      "verified": false,
+      "effects": [
+        {
+          "person": 295,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    }
+  ]
+}

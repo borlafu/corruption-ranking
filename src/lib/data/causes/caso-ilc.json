@@ -1,0 +1,53 @@
+{
+  "id": "caso-ilc",
+  "name": "Caso ILC",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2020",
+      "verified": false,
+      "effects": [
+        {
+          "person": 102,
+          "charges": [
+            "prevaricación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2023-03-30",
+      "court": "tribunal-superior-de-justicia-de-cataluna",
+      "verified": false,
+      "effects": [
+        {
+          "person": 102,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 54,
+            "disqualificationMonths": 156,
+            "fineEur": 36000
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "indulto",
+      "date": "2026-07-28",
+      "verified": false,
+      "effects": [
+        {
+          "person": 102,
+          "scope": "parcial"
+        }
+      ]
+    }
+  ]
+}

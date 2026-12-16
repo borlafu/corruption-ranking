@@ -1,0 +1,55 @@
+{
+  "id": "caso-santana-motor",
+  "name": "Caso Santana Motor",
+  "amount": 44023930,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 138,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 157,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 158,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 159,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    }
+  ]
+}

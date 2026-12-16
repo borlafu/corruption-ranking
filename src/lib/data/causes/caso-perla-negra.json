@@ -1,0 +1,200 @@
+{
+  "id": "caso-perla-negra",
+  "name": "Caso Perla Negra",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2014",
+      "verified": false,
+      "effects": [
+        {
+          "person": 83,
+          "charges": [
+            "malversación",
+            "prevaricación",
+            "revelación de secretos",
+            "tráfico de influencias",
+            "cohecho",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 84,
+          "charges": [
+            "prevaricación",
+            "revelación de secretos",
+            "tráfico de influencias",
+            "cohecho",
+            "organización criminal"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "verified": false,
+      "effects": [
+        {
+          "person": 466,
+          "charges": [
+            "prevaricación",
+            "fraude a la administración",
+            "revelación de secretos",
+            "malversación",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 467,
+          "charges": [
+            "revelación de secretos",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 468,
+          "charges": [
+            "revelación de secretos",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 469,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 470,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 471,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 472,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2025-01-08",
+      "court": "audiencia-provincial-de-valladolid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 83,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 30,
+            "disqualificationMonths": 42
+          },
+          "firm": false
+        },
+        {
+          "person": 84,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 26
+          },
+          "firm": false
+        },
+        {
+          "person": 466,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 25
+          },
+          "firm": false
+        },
+        {
+          "person": 467,
+          "status": "condenado",
+          "convictions": [
+            "revelación de secretos",
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 11
+          },
+          "firm": false
+        },
+        {
+          "person": 468,
+          "status": "condenado",
+          "convictions": [
+            "revelación de secretos",
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 11
+          },
+          "firm": false
+        },
+        {
+          "person": 469,
+          "status": "condenado",
+          "convictions": [
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 7
+          },
+          "firm": false
+        },
+        {
+          "person": 470,
+          "status": "condenado",
+          "convictions": [
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 7
+          },
+          "firm": false
+        },
+        {
+          "person": 471,
+          "status": "condenado",
+          "convictions": [
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 7
+          },
+          "firm": false
+        },
+        {
+          "person": 472,
+          "status": "condenado",
+          "convictions": [
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 7
+          },
+          "firm": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "caso-garau",
+  "name": "Caso Garau",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 296,
+          "charges": [
+            "prevaricación",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2020",
+      "verified": false,
+      "effects": [
+        {
+          "person": 297,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-instruccion-n-12-de-palma",
+      "verified": false,
+      "effects": [
+        {
+          "person": 296
+        },
+        {
+          "person": 297
+        }
+      ]
+    }
+  ]
+}

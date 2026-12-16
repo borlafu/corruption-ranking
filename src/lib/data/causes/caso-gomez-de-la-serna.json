@@ -1,0 +1,42 @@
+{
+  "id": "caso-gomez-de-la-serna",
+  "name": "Caso Gómez de la Serna",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 187,
+          "charges": [
+            "cohecho",
+            "falsedad documental",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 188,
+          "charges": [
+            "cohecho",
+            "falsedad documental",
+            "organización criminal"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 187
+        },
+        {
+          "person": 188
+        }
+      ]
+    }
+  ]
+}

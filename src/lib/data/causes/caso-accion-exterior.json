@@ -1,0 +1,32 @@
+{
+  "id": "caso-accion-exterior",
+  "name": "Caso Acción Exterior",
+  "amount": 7400,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2022",
+      "court": "juzgado-de-instruccion-n-18-de-barcelona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 330,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "amnistia",
+      "date": "2024-07-19",
+      "verified": false,
+      "effects": [
+        {
+          "person": 330
+        }
+      ]
+    }
+  ]
+}

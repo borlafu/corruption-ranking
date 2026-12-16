@@ -1,0 +1,148 @@
+{
+  "id": "caso-montoro",
+  "name": "Caso Montoro",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "court": "juzgado-de-instruccion-n-2-de-tarragona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 63,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "court": "juzgado-de-instruccion-n-2-de-tarragona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 51,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 52,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 53,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 54,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 55,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 56,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 57,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 58,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 59,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 60,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 61,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 62,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 64,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        }
+      ]
+    }
+  ]
+}

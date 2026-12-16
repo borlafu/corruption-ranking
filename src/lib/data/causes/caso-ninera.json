@@ -1,0 +1,45 @@
+{
+  "id": "caso-ninera",
+  "name": "Caso Niñera",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2021",
+      "verified": false,
+      "effects": [
+        {
+          "person": 92,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2022",
+      "verified": false,
+      "effects": [
+        {
+          "person": 93,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-instruccion-n-42-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 92
+        },
+        {
+          "person": 93
+        }
+      ]
+    }
+  ]
+}

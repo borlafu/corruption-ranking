@@ -1,0 +1,73 @@
+{
+  "id": "caso-voltor",
+  "name": "Caso Voltor",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2010",
+      "verified": false,
+      "effects": [
+        {
+          "person": 292,
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2011",
+      "verified": false,
+      "effects": [
+        {
+          "person": 302,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2012-10-22",
+      "court": "audiencia-provincial-de-illes-balears",
+      "verified": false,
+      "effects": [
+        {
+          "person": 292,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "disqualificationMonths": 96
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2016-05-10",
+      "court": "audiencia-provincial-de-illes-balears",
+      "verified": false,
+      "effects": [
+        {
+          "person": 302,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 12
+          },
+          "firm": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "caso-emvicesa",
+  "name": "Caso Emvicesa",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "verified": false,
+      "effects": [
+        {
+          "person": 441,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "malversación",
+            "organización criminal",
+            "blanqueo de capitales",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 442,
+          "charges": [
+            "prevaricación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 443,
+          "charges": [
+            "prevaricación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 444,
+          "charges": [
+            "prevaricación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2024-12-11",
+      "court": "audiencia-provincial-de-cadiz-seccion-vi-ceuta",
+      "verified": false,
+      "effects": [
+        {
+          "person": 441,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 60
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-cadiz-seccion-vi-ceuta",
+      "verified": false,
+      "effects": [
+        {
+          "person": 442,
+          "status": "absuelto"
+        },
+        {
+          "person": 443,
+          "status": "absuelto"
+        },
+        {
+          "person": 444,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "caso-ivam",
+  "name": "Caso IVAM",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2021",
+      "verified": false,
+      "effects": [
+        {
+          "person": 275,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental",
+            "estafa"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2021-08-07",
+      "court": "audiencia-provincial-de-valencia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 275,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 18,
+            "disqualificationMonths": 30,
+            "suspended": true
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

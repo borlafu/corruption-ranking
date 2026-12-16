@@ -1,0 +1,59 @@
+{
+  "id": "caso-plaza",
+  "name": "Caso Plaza",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 338,
+          "charges": [
+            "malversación",
+            "apropiación indebida",
+            "prevaricación",
+            "tráfico de influencias",
+            "cohecho"
+          ]
+        },
+        {
+          "person": 339,
+          "charges": [
+            "cohecho",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 340,
+          "charges": [
+            "malversación",
+            "apropiación indebida",
+            "prevaricación",
+            "tráfico de influencias",
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-zaragoza",
+      "verified": false,
+      "effects": [
+        {
+          "person": 338,
+          "status": "absuelto"
+        },
+        {
+          "person": 339,
+          "status": "absuelto"
+        },
+        {
+          "person": 340,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

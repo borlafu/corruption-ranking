@@ -1,0 +1,21 @@
+{
+  "id": "caso-zonas-regables",
+  "name": "Caso zonas regables",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2022",
+      "court": "juzgado-de-instruccion-n-16-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 265,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    }
+  ]
+}

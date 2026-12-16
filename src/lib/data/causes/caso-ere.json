@@ -1,0 +1,513 @@
+{
+  "id": "caso-ere",
+  "name": "Caso ERE",
+  "amount": 680000000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2014",
+      "verified": false,
+      "effects": [
+        {
+          "person": 268,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 14,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 15,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 113,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 114,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 115,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 116,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 117,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 118,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 119,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 120,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 121,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 122,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 123,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 124,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 125,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 126,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 127,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 128,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 137,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2019",
+      "verified": false,
+      "effects": [
+        {
+          "person": 266,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "verified": false,
+      "effects": [
+        {
+          "person": 20,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 136,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2019-11-19",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 266,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 95,
+            "disqualificationMonths": 234
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2022-07-26",
+      "court": "audiencia-provincial-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 14,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 180
+          },
+          "firm": false
+        },
+        {
+          "person": 15,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 114,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 95,
+            "disqualificationMonths": 234
+          },
+          "firm": false
+        },
+        {
+          "person": 115,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 116,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 72,
+            "disqualificationMonths": 180
+          },
+          "firm": false
+        },
+        {
+          "person": 117,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 84,
+            "disqualificationMonths": 216
+          },
+          "firm": false
+        },
+        {
+          "person": 118,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 84,
+            "disqualificationMonths": 216
+          },
+          "firm": false
+        },
+        {
+          "person": 119,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 72,
+            "disqualificationMonths": 180
+          },
+          "firm": false
+        },
+        {
+          "person": 120,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 121,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 122,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 78,
+            "disqualificationMonths": 204
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2022-07-26",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 20,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2022-07-26",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 113,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 84,
+            "disqualificationMonths": 216
+          },
+          "firm": true
+        },
+        {
+          "person": 124,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 36,
+            "disqualificationMonths": 90
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2022-07-26",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 123,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 102
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2025-01-07",
+      "court": "audiencia-provincial-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 268,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 42,
+            "disqualificationMonths": 84
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-06-03",
+      "court": "audiencia-provincial-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 137,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 12,
+            "disqualificationMonths": 60
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 125,
+          "status": "absuelto"
+        },
+        {
+          "person": 126,
+          "status": "absuelto"
+        },
+        {
+          "person": 127,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 128
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 136
+        }
+      ]
+    }
+  ]
+}

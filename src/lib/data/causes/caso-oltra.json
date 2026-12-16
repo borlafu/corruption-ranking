@@ -1,0 +1,29 @@
+{
+  "id": "caso-oltra",
+  "name": "Caso Oltra",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "verified": false,
+      "effects": [
+        {
+          "person": 282,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "juzgado-de-instruccion-n-15-de-valencia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 282
+        }
+      ]
+    }
+  ]
+}

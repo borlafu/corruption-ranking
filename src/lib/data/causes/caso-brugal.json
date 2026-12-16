@@ -1,0 +1,76 @@
+{
+  "id": "caso-brugal",
+  "name": "Caso Brugal",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 360,
+          "charges": [
+            "cohecho",
+            "tráfico de influencias",
+            "revelación de secretos"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2021",
+      "verified": false,
+      "effects": [
+        {
+          "person": 361,
+          "charges": [
+            "cohecho",
+            "tráfico de influencias",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 362,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2024-05-06",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 362,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "fineEur": 18000
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 360,
+          "status": "absuelto"
+        },
+        {
+          "person": 361,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

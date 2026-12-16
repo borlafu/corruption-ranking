@@ -1,0 +1,55 @@
+{
+  "id": "caso-multimedia",
+  "name": "Caso Multimedia",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "verified": false,
+      "effects": [
+        {
+          "person": 300,
+          "charges": [
+            "fraude a la administración"
+          ]
+        },
+        {
+          "person": 301,
+          "charges": [
+            "fraude a la administración"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2024-10-15",
+      "court": "audiencia-provincial-de-illes-balears",
+      "verified": false,
+      "effects": [
+        {
+          "person": 300,
+          "status": "condenado",
+          "convictions": [
+            "fraude a la administración"
+          ],
+          "penalty": {
+            "prisonMonths": 15
+          },
+          "firm": true
+        },
+        {
+          "person": 301,
+          "status": "condenado",
+          "convictions": [
+            "fraude a la administración"
+          ],
+          "penalty": {
+            "prisonMonths": 15
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

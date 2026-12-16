@@ -1,0 +1,64 @@
+{
+  "id": "caso-inipro",
+  "name": "Caso Inipro",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2020",
+      "verified": false,
+      "effects": [
+        {
+          "person": 415,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 416,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 417,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 418,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-provincial-de-tarragona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 415
+        },
+        {
+          "person": 416
+        },
+        {
+          "person": 417
+        },
+        {
+          "person": 418
+        }
+      ]
+    }
+  ]
+}

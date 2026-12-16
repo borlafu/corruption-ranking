@@ -1,10 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { DataSchema, deriveView, STATUSES } from "@/lib/schema";
+import { deriveView, STATUSES } from "@/lib/schema";
 import { NO_PARTY, statusCounts, yearPartyRows } from "@/lib/insights";
-import data from "@/lib/data.json";
+import { suspects } from "@/lib/records";
 
-const cases = deriveView(DataSchema.parse(data));
+const cases = deriveView(suspects);
 
 test("statusCounts covers every status and totals the input", () => {
   const counts = statusCounts(cases);

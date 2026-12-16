@@ -1,0 +1,38 @@
+{
+  "id": "caso-hepatitis-c-del-sergas",
+  "name": "Caso hepatitis C del Sergas",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 476,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 477,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "audiencia-provincial-de-a-coruna",
+      "verified": false,
+      "effects": [
+        {
+          "person": 476
+        },
+        {
+          "person": 477
+        }
+      ]
+    }
+  ]
+}

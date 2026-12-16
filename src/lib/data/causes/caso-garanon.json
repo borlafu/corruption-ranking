@@ -1,0 +1,41 @@
+{
+  "id": "caso-garanon",
+  "name": "Caso Garañón",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 474,
+          "charges": [
+            "prevaricación",
+            "tráfico de influencias",
+            "cohecho"
+          ]
+        },
+        {
+          "person": 475,
+          "charges": [
+            "prevaricación",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "audiencia-provincial-de-lugo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 474
+        },
+        {
+          "person": 475
+        }
+      ]
+    }
+  ]
+}

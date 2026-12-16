@@ -1,0 +1,41 @@
+{
+  "id": "caso-rato",
+  "name": "Caso Rato",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 78,
+          "charges": [
+            "fraude a la Hacienda Pública",
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2024-12-20",
+      "court": "audiencia-provincial-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 78,
+          "status": "condenado",
+          "convictions": [
+            "fraude a la Hacienda Pública",
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 57,
+            "fineEur": 2000000
+          },
+          "firm": false
+        }
+      ]
+    }
+  ]
+}

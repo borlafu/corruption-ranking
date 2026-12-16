@@ -109,6 +109,10 @@ export const CauseSchema = z
     });
   });
 
+/**
+ * One record as the site reads it. Compiled from the graph in `src/lib/data` by `compile`
+ * (`graph.ts`), not stored: the stored model is people, courts and the judicial acts of each cause.
+ */
 export const SuspectSchema = z
   .object({
     id: z.number().int().positive(),
@@ -120,7 +124,7 @@ export const SuspectSchema = z
     causes: z.array(CauseSchema).min(1),
     /** Year the suspect entered the case. Shown as "Año" and used by the year filter. */
     startYear: z.number().int().min(1970).max(2040),
-    /** Date of the last content change. Never bump without a change. */
+    /** Date of the newest changelog entry that changed the record. Derived by `compile`, not stored. */
     lastUpdated: z.iso.date(),
     sourceUrls: z.array(z.url({ protocol: /^https$/ })).min(1),
     /** Court that issued the last ruling or is instructing. */
@@ -212,8 +216,6 @@ export function changelogIssues(log: ChangelogEntry[], suspects: Suspect[]): str
         .forEach((id) => issue(`${e.date}: record ${id} has no cause "${c.statusChange!.cause}"`));
     }
   });
-  const newestData = suspects.map((s) => s.lastUpdated).sort().at(-1) ?? "";
-  if (log[0].date < newestData) issue(`newest changelog entry ${log[0].date} is older than data lastUpdated ${newestData}`);
   return issues;
 }
 

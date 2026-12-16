@@ -1,0 +1,40 @@
+{
+  "id": "caso-tabacalera",
+  "name": "Caso Tabacalera",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2003",
+      "verified": false,
+      "effects": [
+        {
+          "person": 193,
+          "charges": [
+            "uso de información privilegiada"
+          ]
+        },
+        {
+          "person": 194,
+          "charges": [
+            "uso de información privilegiada"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 193,
+          "status": "absuelto"
+        },
+        {
+          "person": 194,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

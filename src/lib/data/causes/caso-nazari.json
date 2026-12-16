@@ -1,0 +1,57 @@
+{
+  "id": "caso-nazari",
+  "name": "Caso Nazarí",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2020",
+      "verified": false,
+      "effects": [
+        {
+          "person": 389,
+          "charges": [
+            "prevaricación",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 390,
+          "charges": [
+            "prevaricación",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2022-11-10",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 389,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 84
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 390,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

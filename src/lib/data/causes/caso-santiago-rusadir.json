@@ -1,0 +1,63 @@
+{
+  "id": "caso-santiago-rusadir",
+  "name": "Caso Santiago-Rusadir",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "court": "juzgado-de-instruccion-n-2-de-melilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 446,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "organización criminal",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 447,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 448,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 449,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 450,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 451,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "caso-desaladora-de-escombreras",
+  "name": "Caso Desaladora de Escombreras",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2013",
+      "verified": false,
+      "effects": [
+        {
+          "person": 80,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2020",
+      "verified": false,
+      "effects": [
+        {
+          "person": 79,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-provincial-de-murcia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 79
+        },
+        {
+          "person": 80
+        }
+      ]
+    }
+  ]
+}

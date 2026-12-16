@@ -1,0 +1,539 @@
+{
+  "id": "caso-tarjetas-black",
+  "name": "Caso Tarjetas black",
+  "amount": 12000000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 203,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 204,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 206,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 209,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 210,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 211,
+          "charges": [
+            "apropiación indebida"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2014",
+      "verified": false,
+      "effects": [
+        {
+          "person": 202,
+          "charges": [
+            "apropiación indebida"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 63,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 78,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 205,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 207,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 208,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 212,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 228,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 229,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 231,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 232,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 233,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 234,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 235,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 236,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 237,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 238,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 240,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 245,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 354,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 358,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 359,
+          "charges": [
+            "apropiación indebida"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2017-02-23",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 202,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 72
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2018-10-03",
+      "court": "juzgado-de-instruccion-n-2-de-tarragona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 63,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 7,
+            "fineEur": 2400
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2018-10-03",
+      "court": "audiencia-provincial-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 78,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 54
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2018-10-03",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 203,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 11
+          },
+          "firm": true
+        },
+        {
+          "person": 204,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 48
+          },
+          "firm": true
+        },
+        {
+          "person": 205,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 11
+          },
+          "firm": true
+        },
+        {
+          "person": 206,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 38
+          },
+          "firm": true
+        },
+        {
+          "person": 207,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 24
+          },
+          "firm": true
+        },
+        {
+          "person": 208,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 4
+          },
+          "firm": true
+        },
+        {
+          "person": 209,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 11
+          },
+          "firm": true
+        },
+        {
+          "person": 210,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 11
+          },
+          "firm": true
+        },
+        {
+          "person": 211,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 10
+          },
+          "firm": true
+        },
+        {
+          "person": 212,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 8
+          },
+          "firm": true
+        },
+        {
+          "person": 228,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 12
+          },
+          "firm": true
+        },
+        {
+          "person": 229,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 24
+          },
+          "firm": true
+        },
+        {
+          "person": 231,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 38
+          },
+          "firm": true
+        },
+        {
+          "person": 232,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 4
+          },
+          "firm": true
+        },
+        {
+          "person": 233,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 30
+          },
+          "firm": true
+        },
+        {
+          "person": 234,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 11
+          },
+          "firm": true
+        },
+        {
+          "person": 235,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 10
+          },
+          "firm": true
+        },
+        {
+          "person": 236,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 38
+          },
+          "firm": true
+        },
+        {
+          "person": 237,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 30
+          },
+          "firm": true
+        },
+        {
+          "person": 238,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 30
+          },
+          "firm": true
+        },
+        {
+          "person": 240,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 8
+          },
+          "firm": true
+        },
+        {
+          "person": 245,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 18
+          },
+          "firm": true
+        },
+        {
+          "person": 354,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 30
+          },
+          "firm": true
+        },
+        {
+          "person": 358,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 8,
+            "fineEur": 2400
+          },
+          "firm": true
+        },
+        {
+          "person": 359,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 10,
+            "fineEur": 3000
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

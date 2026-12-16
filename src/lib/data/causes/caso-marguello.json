@@ -1,0 +1,75 @@
+{
+  "id": "caso-marguello",
+  "name": "Caso Margüello",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 345,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 346,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 347,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2018-09-10",
+      "court": "audiencia-provincial-de-bizkaia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 345,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 346,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 84
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-bizkaia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 347,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

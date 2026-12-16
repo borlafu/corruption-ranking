@@ -1,0 +1,30 @@
+{
+  "id": "caso-dietas-de-tenedora-de-inversiones-cam",
+  "name": "Caso dietas de Tenedora de Inversiones (CAM)",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2014",
+      "verified": false,
+      "effects": [
+        {
+          "person": 357,
+          "charges": [
+            "apropiación indebida"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 357,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

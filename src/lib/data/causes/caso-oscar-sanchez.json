@@ -1,0 +1,22 @@
+{
+  "id": "caso-oscar-sanchez",
+  "name": "Caso Óscar Sánchez",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 227,
+          "charges": [
+            "cohecho",
+            "blanqueo de capitales",
+            "revelación de secretos"
+          ]
+        }
+      ]
+    }
+  ]
+}

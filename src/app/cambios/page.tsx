@@ -4,16 +4,14 @@ import { ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { ChangelogHashOpen } from "@/components/changelog-hash-open";
 import { SourceList } from "@/components/source-list";
-import { DataSchema } from "@/lib/schema";
 import { changelog, countLine } from "@/lib/changelog";
 import { KIND_LABEL, entryId, formatDate, statusConfig } from "@/lib/status-ui";
 import { badgeVariants } from "@/components/ui/badge";
 import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 import { suspectPaths } from "@/lib/suspects";
-import data from "@/lib/data.json";
+import { suspects } from "@/lib/records";
 
 // Server component in a static export: parsed once at build time, like the root page.
-const suspects = DataSchema.parse(data);
 const names = new Map(suspects.map((s) => [s.id, s.suspect]));
 const paths = suspectPaths(suspects);
 

@@ -1,0 +1,52 @@
+{
+  "id": "caso-superilla-del-eixample",
+  "name": "Caso Superilla del Eixample",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2022",
+      "verified": false,
+      "effects": [
+        {
+          "person": 412,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2023",
+      "verified": false,
+      "effects": [
+        {
+          "person": 465,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-instruccion-n-21-de-barcelona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 412
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "audiencia-provincial-de-barcelona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 465
+        }
+      ]
+    }
+  ]
+}

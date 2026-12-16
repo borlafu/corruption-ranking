@@ -1,0 +1,76 @@
+{
+  "id": "caso-dietas-de-la-cam",
+  "name": "Caso dietas de la CAM",
+  "amount": 600000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "verified": false,
+      "effects": [
+        {
+          "person": 352,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 353,
+          "charges": [
+            "apropiación indebida"
+          ]
+        },
+        {
+          "person": 356,
+          "charges": [
+            "apropiación indebida"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2021-04-08",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 352,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 9,
+            "fineEur": 9000
+          },
+          "firm": true
+        },
+        {
+          "person": 353,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 12,
+            "fineEur": 13500
+          },
+          "firm": true
+        },
+        {
+          "person": 356,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 12,
+            "fineEur": 13500
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "caso-forestalia",
+  "name": "Caso Forestalia",
+  "amount": 5200000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "court": "tribunal-de-instancia-n-1-de-teruel",
+      "verified": false,
+      "effects": [
+        {
+          "person": 19,
+          "charges": [
+            "prevaricación",
+            "cohecho",
+            "blanqueo de capitales",
+            "organización criminal"
+          ]
+        }
+      ]
+    }
+  ]
+}

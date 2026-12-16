@@ -1,0 +1,135 @@
+{
+  "id": "caso-lezo",
+  "name": "Caso Lezo",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 73,
+          "charges": [
+            "malversación",
+            "cohecho",
+            "tráfico de influencias",
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 479,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 480,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 481,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2019",
+      "verified": false,
+      "effects": [
+        {
+          "person": 485,
+          "charges": [
+            "malversación",
+            "fraude a la administración"
+          ]
+        },
+        {
+          "person": 489,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "verified": false,
+      "effects": [
+        {
+          "person": 484,
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 486,
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 487,
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 488,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 73
+        },
+        {
+          "person": 479
+        },
+        {
+          "person": 480
+        },
+        {
+          "person": 481
+        },
+        {
+          "person": 484
+        },
+        {
+          "person": 485
+        },
+        {
+          "person": 486
+        },
+        {
+          "person": 487
+        },
+        {
+          "person": 488
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 489
+        }
+      ]
+    }
+  ]
+}

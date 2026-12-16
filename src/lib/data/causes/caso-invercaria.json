@@ -1,0 +1,69 @@
+{
+  "id": "caso-invercaria",
+  "name": "Caso Invercaria",
+  "amount": 1180000,
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 117,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2016",
+      "verified": false,
+      "effects": [
+        {
+          "person": 141,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-07-20",
+      "court": "audiencia-provincial-de-sevilla",
+      "verified": false,
+      "effects": [
+        {
+          "person": 117,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 42,
+            "disqualificationMonths": 78
+          },
+          "firm": false
+        },
+        {
+          "person": 141,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 42,
+            "disqualificationMonths": 72
+          },
+          "firm": false
+        }
+      ]
+    }
+  ]
+}

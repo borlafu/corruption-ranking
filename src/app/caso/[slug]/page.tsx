@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { EntityPage, byStatusThenName } from "@/components/entity-page";
-import { DataSchema, deriveView } from "@/lib/schema";
+import { deriveView } from "@/lib/schema";
 import { describeCause, findCause, slug } from "@/lib/filters";
 import { OG_IMAGE, SITE_NAME, clampDescription } from "@/lib/site";
 import { causePath } from "@/lib/suspects";
-import data from "@/lib/data.json";
+import { suspects } from "@/lib/records";
 
-const cases = deriveView(DataSchema.parse(data));
+const cases = deriveView(suspects);
 
 export const dynamicParams = false;
 

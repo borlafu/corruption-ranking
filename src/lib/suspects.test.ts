@@ -1,10 +1,9 @@
 import { strict as assert } from "node:assert";
 import { test } from "node:test";
-import { DataSchema, deriveFromCauses, deriveView, toRow } from "./schema";
+import { deriveFromCauses, deriveView, toRow } from "./schema";
 import { causePath, pagePath, partyPath, slugCollisions, suspectPath, suspectPaths, suspectSlug } from "./suspects";
-import data from "./data.json";
+import { suspects } from "./records";
 
-const suspects = DataSchema.parse(data);
 
 test("strips accents, case and punctuation from a name", () => {
   // Arrange / Act / Assert
@@ -58,8 +57,8 @@ test("maps a single-facet filter to its own page, anything else to none", () => 
 });
 
 test("the slim leaderboard row derives the same view the suspect pages show", () => {
-  const full = deriveView(DataSchema.parse(data));
-  for (const s of DataSchema.parse(data)) {
+  const full = deriveView(suspects);
+  for (const s of suspects) {
     const row = toRow(s);
     assert.ok(!("summary" in row) && !("sourceUrls" in row) && !("lastUpdated" in row), `${s.id} ships heavy fields`);
     const view = full.find((v) => v.id === s.id)!;

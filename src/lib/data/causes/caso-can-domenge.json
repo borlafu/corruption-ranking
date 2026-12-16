@@ -1,0 +1,152 @@
+{
+  "id": "caso-can-domenge",
+  "name": "Caso Can Domenge",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2010",
+      "verified": false,
+      "effects": [
+        {
+          "person": 292,
+          "charges": [
+            "prevaricación",
+            "fraude a la administración",
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 304,
+          "charges": [
+            "prevaricación",
+            "fraude a la administración",
+            "revelación de secretos",
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2013",
+      "verified": false,
+      "effects": [
+        {
+          "person": 305,
+          "charges": [
+            "prevaricación",
+            "cohecho"
+          ]
+        },
+        {
+          "person": 306,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 307,
+          "charges": [
+            "cohecho"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2013-07-23",
+      "court": "audiencia-provincial-de-illes-balears",
+      "verified": false,
+      "effects": [
+        {
+          "person": 306,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 12
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2016-10-21",
+      "court": "audiencia-provincial-de-illes-balears",
+      "verified": false,
+      "effects": [
+        {
+          "person": 292,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "fraude a la administración",
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 22,
+            "fineEur": 3000000
+          },
+          "firm": false
+        },
+        {
+          "person": 305,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 18,
+            "fineEur": 2000000
+          },
+          "firm": false
+        },
+        {
+          "person": 307,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 9
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2018-01-19",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 304,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "fraude a la administración",
+            "revelación de secretos",
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 30,
+            "disqualificationMonths": 96,
+            "fineEur": 5000000
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

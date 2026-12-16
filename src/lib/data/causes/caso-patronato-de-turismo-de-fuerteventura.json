@@ -1,0 +1,22 @@
+{
+  "id": "caso-patronato-de-turismo-de-fuerteventura",
+  "name": "Caso Patronato de Turismo de Fuerteventura",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2014",
+      "court": "tribunal-superior-de-justicia-de-canarias",
+      "verified": false,
+      "effects": [
+        {
+          "person": 308,
+          "charges": [
+            "malversación",
+            "prevaricación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    }
+  ]
+}

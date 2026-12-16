@@ -1,0 +1,41 @@
+{
+  "id": "caso-cetursa",
+  "name": "Caso Cetursa",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "verified": false,
+      "effects": [
+        {
+          "person": 249,
+          "charges": [
+            "prevaricación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2025-03-28",
+      "court": "audiencia-provincial-de-granada",
+      "verified": false,
+      "effects": [
+        {
+          "person": 249,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 30,
+            "disqualificationMonths": 60
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

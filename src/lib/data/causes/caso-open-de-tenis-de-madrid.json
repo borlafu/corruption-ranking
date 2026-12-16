@@ -1,0 +1,53 @@
+{
+  "id": "caso-open-de-tenis-de-madrid",
+  "name": "Caso Open de Tenis de Madrid",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2022",
+      "verified": false,
+      "effects": [
+        {
+          "person": 433,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 434,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        },
+        {
+          "person": 435,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 433,
+          "status": "absuelto"
+        },
+        {
+          "person": 434,
+          "status": "absuelto"
+        },
+        {
+          "person": 435,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

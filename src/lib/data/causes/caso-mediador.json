@@ -1,0 +1,150 @@
+{
+  "id": "caso-mediador",
+  "name": "Caso Mediador",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2022",
+      "verified": false,
+      "effects": [
+        {
+          "person": 10,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "estafa",
+            "falsedad documental",
+            "grupo criminal"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2023",
+      "verified": false,
+      "effects": [
+        {
+          "person": 131,
+          "charges": [
+            "cohecho",
+            "grupo criminal"
+          ]
+        },
+        {
+          "person": 132,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 133,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 142,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 143,
+          "charges": [
+            "cohecho",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 144,
+          "charges": [
+            "cohecho",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "court": "juzgado-de-instruccion-de-santa-cruz-de-tenerife",
+      "verified": false,
+      "effects": [
+        {
+          "person": 303,
+          "charges": [
+            "cohecho",
+            "tráfico de influencias",
+            "prevaricación",
+            "revelación de secretos"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-02-25",
+      "court": "audiencia-provincial-de-santa-cruz-de-tenerife",
+      "verified": false,
+      "effects": [
+        {
+          "person": 142,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 4
+          },
+          "firm": false
+        },
+        {
+          "person": 143,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 9
+          },
+          "firm": false
+        },
+        {
+          "person": 144,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 9
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-provincial-de-santa-cruz-de-tenerife",
+      "verified": false,
+      "effects": [
+        {
+          "person": 10
+        },
+        {
+          "person": 131
+        },
+        {
+          "person": 132
+        },
+        {
+          "person": 133
+        }
+      ]
+    }
+  ]
+}

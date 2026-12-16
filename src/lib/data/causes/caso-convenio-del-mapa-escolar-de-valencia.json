@@ -1,0 +1,30 @@
+{
+  "id": "caso-convenio-del-mapa-escolar-de-valencia",
+  "name": "Caso convenio del mapa escolar de València",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2019",
+      "verified": false,
+      "effects": [
+        {
+          "person": 464,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-instruccion-n-19-de-valencia",
+      "verified": false,
+      "effects": [
+        {
+          "person": 464
+        }
+      ]
+    }
+  ]
+}

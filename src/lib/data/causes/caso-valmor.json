@@ -1,0 +1,29 @@
+{
+  "id": "caso-valmor",
+  "name": "Caso Valmor",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2009",
+      "verified": false,
+      "effects": [
+        {
+          "person": 68,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 68
+        }
+      ]
+    }
+  ]
+}

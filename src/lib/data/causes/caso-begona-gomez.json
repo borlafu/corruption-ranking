@@ -1,0 +1,77 @@
+{
+  "id": "caso-begona-gomez",
+  "name": "Caso Begoña Gómez",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "verified": false,
+      "effects": [
+        {
+          "person": 2,
+          "charges": [
+            "tráfico de influencias",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2024",
+      "court": "juzgado-de-instruccion-n-41-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 43,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "verified": false,
+      "effects": [
+        {
+          "person": 42,
+          "charges": [
+            "malversación"
+          ]
+        },
+        {
+          "person": 44,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "court": "audiencia-provincial-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 2
+        },
+        {
+          "person": 42
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "court": "juzgado-de-instruccion-n-41-de-madrid",
+      "verified": false,
+      "effects": [
+        {
+          "person": 44
+        }
+      ]
+    }
+  ]
+}

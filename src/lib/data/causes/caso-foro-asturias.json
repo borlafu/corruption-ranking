@@ -1,0 +1,30 @@
+{
+  "id": "caso-foro-asturias",
+  "name": "Caso Foro Asturias",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2025",
+      "verified": false,
+      "effects": [
+        {
+          "person": 462,
+          "charges": [
+            "apropiación indebida"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-superior-de-justicia-de-asturias",
+      "verified": false,
+      "effects": [
+        {
+          "person": 462,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

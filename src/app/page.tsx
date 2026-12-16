@@ -1,13 +1,13 @@
 import { CaseLeaderboardPage } from "@/components/case-leaderboard-page";
-import { DataSchema, toRow } from "@/lib/schema";
+import { toRow } from "@/lib/schema";
 import { formatDate } from "@/lib/status-ui";
 import { DATA_AUTHOR, DATA_LICENSE, FIRST_YEAR, SITE_DESCRIPTION, SITE_NAME, SITE_URL, lastReviewedISO, lastUpdatedISO } from "@/lib/site";
-import data from "@/lib/data.json";
+import { suspects } from "@/lib/records";
 
 // Server component in a static export: parsing and formatting run once at build time. Only the
 // slim rows ride in this page's payload; each record's summary, sources and history are fetched
 // from /detalle/<id>.json when its row is opened.
-const rows = DataSchema.parse(data).map(toRow);
+const rows = suspects.map(toRow);
 const longDate = (iso: string) => (iso ? formatDate(iso, { day: "numeric", month: "long", year: "numeric" }) : "");
 const lastUpdated = longDate(lastUpdatedISO);
 const lastReviewed = longDate(lastReviewedISO);

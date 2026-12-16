@@ -1,0 +1,33 @@
+{
+  "id": "caso-mercasa",
+  "name": "Caso Mercasa",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2019",
+      "verified": false,
+      "effects": [
+        {
+          "person": 192,
+          "charges": [
+            "malversación",
+            "blanqueo de capitales",
+            "falsedad documental",
+            "organización criminal"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 192,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

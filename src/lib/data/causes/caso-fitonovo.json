@@ -1,0 +1,131 @@
+{
+  "id": "caso-fitonovo",
+  "name": "Caso Fitonovo",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2017",
+      "verified": false,
+      "effects": [
+        {
+          "person": 396,
+          "charges": [
+            "cohecho",
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2023",
+      "verified": false,
+      "effects": [
+        {
+          "person": 391,
+          "charges": [
+            "cohecho",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 392,
+          "charges": [
+            "cohecho",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 393,
+          "charges": [
+            "cohecho",
+            "tráfico de influencias"
+          ]
+        },
+        {
+          "person": 394,
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 395,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2023-01-09",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 391,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 9,
+            "fineEur": 1800
+          },
+          "firm": true
+        },
+        {
+          "person": 392,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 9,
+            "fineEur": 1800
+          },
+          "firm": false
+        },
+        {
+          "person": 393,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 9,
+            "fineEur": 1800
+          },
+          "firm": true
+        },
+        {
+          "person": 394,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 6,
+            "fineEur": 360
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-nacional",
+      "verified": false,
+      "effects": [
+        {
+          "person": 395,
+          "status": "absuelto"
+        },
+        {
+          "person": 396,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

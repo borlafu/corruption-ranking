@@ -1,0 +1,32 @@
+{
+  "id": "caso-turisme-jove",
+  "name": "Caso Turisme Jove",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 82,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 82,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

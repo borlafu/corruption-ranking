@@ -1,0 +1,50 @@
+{
+  "id": "caso-vacunacion-covid-a-policias-y-guardias-civiles",
+  "name": "Caso vacunación covid a policías y guardias civiles",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2023",
+      "verified": false,
+      "effects": [
+        {
+          "person": 335,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 336,
+          "charges": [
+            "prevaricación"
+          ]
+        },
+        {
+          "person": 337,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "court": "audiencia-provincial-de-barcelona",
+      "verified": false,
+      "effects": [
+        {
+          "person": 335,
+          "status": "absuelto"
+        },
+        {
+          "person": 336,
+          "status": "absuelto"
+        },
+        {
+          "person": 337,
+          "status": "absuelto"
+        }
+      ]
+    }
+  ]
+}

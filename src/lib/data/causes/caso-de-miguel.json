@@ -1,0 +1,132 @@
+{
+  "id": "caso-de-miguel",
+  "name": "Caso De Miguel",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2010",
+      "verified": false,
+      "effects": [
+        {
+          "person": 110,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "cohecho",
+            "malversación",
+            "falsedad documental",
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 111,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "cohecho",
+            "malversación",
+            "falsedad documental",
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 112,
+          "charges": [
+            "tráfico de influencias",
+            "prevaricación",
+            "cohecho",
+            "malversación",
+            "falsedad documental",
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2015",
+      "verified": false,
+      "effects": [
+        {
+          "person": 344,
+          "charges": [
+            "malversación",
+            "tráfico de influencias",
+            "falsedad documental",
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2023-01-10",
+      "court": "tribunal-supremo",
+      "verified": false,
+      "effects": [
+        {
+          "person": 110,
+          "status": "condenado",
+          "convictions": [
+            "tráfico de influencias",
+            "prevaricación",
+            "cohecho",
+            "malversación",
+            "falsedad documental",
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 148
+          },
+          "firm": true
+        },
+        {
+          "person": 111,
+          "status": "condenado",
+          "convictions": [
+            "tráfico de influencias",
+            "prevaricación",
+            "cohecho",
+            "malversación",
+            "falsedad documental",
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 90
+          },
+          "firm": true
+        },
+        {
+          "person": 112,
+          "status": "condenado",
+          "convictions": [
+            "tráfico de influencias",
+            "prevaricación",
+            "cohecho",
+            "malversación",
+            "falsedad documental",
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 61
+          },
+          "firm": true
+        },
+        {
+          "person": 344,
+          "status": "condenado",
+          "convictions": [
+            "malversación",
+            "tráfico de influencias",
+            "falsedad documental",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 85
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}

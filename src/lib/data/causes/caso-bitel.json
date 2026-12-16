@@ -1,0 +1,38 @@
+{
+  "id": "caso-bitel",
+  "name": "Caso Bitel",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2012",
+      "verified": false,
+      "effects": [
+        {
+          "person": 294,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2012-12-21",
+      "court": "audiencia-provincial-de-illes-balears",
+      "verified": false,
+      "effects": [
+        {
+          "person": 294,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 60
+          },
+          "firm": true
+        }
+      ]
+    }
+  ]
+}
