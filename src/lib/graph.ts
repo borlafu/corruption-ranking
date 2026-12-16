@@ -1,12 +1,14 @@
 import { z } from "zod";
 import { slug } from "@/lib/filters";
 import {
+  ACT_TYPES,
   CATEGORIES,
   CRIMES,
   PARTIES,
   STATUSES,
   SentenceSchema,
   servable,
+  type ActType,
   type CaseStatus,
   type Cause,
   type ChangelogEntry,
@@ -14,6 +16,7 @@ import {
   type Crime,
   type Sentence,
   type Suspect,
+  type SuspectAct,
 } from "@/lib/schema";
 
 /**
@@ -21,26 +24,6 @@ import {
  * are the facts. Everything the site shows about a person in a cause — status, charges, sentence,
  * clemency, court, year — is derived from those acts by `compile`, never stored.
  */
-
-/**
- * What a court or the government did in a cause. Add a value here rather than free text.
- * imputacion = named investigado by a court; procesamiento = auto de procesamiento or apertura de
- * juicio oral; recurso = ruling on an appeal (apelación, casación, amparo); firmeza = the sentence
- * becomes firm with no new ruling; extincion = liability extinguished (death).
- */
-export const ACT_TYPES = [
-  "imputacion",
-  "procesamiento",
-  "sentencia",
-  "recurso",
-  "firmeza",
-  "sobreseimiento",
-  "reapertura",
-  "extincion",
-  "indulto",
-  "amnistia",
-] as const;
-export type ActType = (typeof ACT_TYPES)[number];
 
 /** Status an act gives the people it names. Absent = the act states it per person, or moves none. */
 const IMPLIED_STATUS: Partial<Record<ActType, CaseStatus>> = {
@@ -238,7 +221,7 @@ export function graphIssues(g: Graph): string[] {
   return issues;
 }
 
-type Link = { cause: Cause; startYear: number; court?: string; sourceUrls: string[] };
+type Link = { cause: Cause; startYear: number; court?: string; sourceUrls: string[]; acts: SuspectAct[] };
 
 type PieceStanding = { status?: CaseStatus; convictions?: Crime[]; sentence?: Sentence };
 
@@ -275,11 +258,28 @@ function linkOf(cause: CauseFile, person: number, courtName: Map<string, string>
   const charges: Crime[] = [];
   const clemency: Clemency[] = [];
   const sourceUrls: string[] = [];
+  const acts: SuspectAct[] = [];
   let prisonCapMonths: number | undefined;
 
-  for (const act of cause.acts) {
+  for (const [index, act] of cause.acts.entries()) {
     const effect = act.effects.find((e) => e.person === person);
     if (!effect) continue;
+    const actCourt = act.court && courtName.get(act.court);
+    acts.push({
+      cause: cause.name,
+      index,
+      type: act.type,
+      ...(act.date && { date: act.date }),
+      ...(actCourt && { court: actCourt }),
+      ...(act.piece && { piece: act.piece }),
+      ...(effect.status && { status: effect.status }),
+      ...(effect.penalty && { penalty: effect.penalty }),
+      ...(effect.firm !== undefined && { firm: effect.firm }),
+      ...(effect.scope && { scope: effect.scope }),
+      // One page may back an act with several quotes.
+      sourceUrls: unique(act.sources.map((s) => s.url)),
+      verified: act.verified,
+    });
     status = effect.status ?? IMPLIED_STATUS[act.type] ?? status;
     const was = pieces.get(act.piece ?? "") ?? {};
     const pieceStatus = effect.status ?? IMPLIED_STATUS[act.type] ?? was.status;
@@ -294,7 +294,7 @@ function linkOf(cause: CauseFile, person: number, courtName: Map<string, string>
     pieces.set(act.piece ?? "", { status: pieceStatus, convictions: effect.convictions ?? kept.convictions, sentence });
     charges.push(...(effect.charges ?? []));
     prisonCapMonths = effect.prisonCapMonths ?? prisonCapMonths;
-    court = (act.court && courtName.get(act.court)) ?? court;
+    court = actCourt ?? court;
     firstDate ??= act.date;
     sourceUrls.push(...act.sources.map((s) => s.url));
     if (act.type === "indulto" || act.type === "amnistia")
@@ -322,6 +322,7 @@ function linkOf(cause: CauseFile, person: number, courtName: Map<string, string>
     startYear: Number(firstDate?.slice(0, 4)),
     court,
     sourceUrls,
+    acts,
   };
 }
 
@@ -358,6 +359,7 @@ export function compile(g: Graph, changelog: ChangelogEntry[]): Suspect[] {
       sourceUrls: unique([...(p.sourceUrls ?? []), ...links.flatMap((l) => l.sourceUrls)]),
       ...(court && { court }),
       ...(p.summary && { summary: p.summary }),
+      acts: links.flatMap((l) => l.acts),
     };
   });
 }

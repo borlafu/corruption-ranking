@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { CauseTimeline } from "@/components/act-timeline";
 import { EntityPage, byStatusThenName } from "@/components/entity-page";
 import { deriveView } from "@/lib/schema";
-import { describeCause, findCause, slug } from "@/lib/filters";
+import { causeTimeline, describeCause, findCause, slug } from "@/lib/filters";
 import { OG_IMAGE, SITE_NAME, clampDescription } from "@/lib/site";
 import { causePath } from "@/lib/suspects";
 import { suspects } from "@/lib/records";
@@ -46,6 +47,7 @@ export default async function CausePage({ params }: Props) {
       members={[...cause.members].sort(byStatusThenName)}
     >
       <p className="mb-6 text-muted-foreground leading-relaxed">{describeCause(cause)}</p>
+      <CauseTimeline acts={causeTimeline(cause)} />
     </EntityPage>
   );
 }

@@ -1,7 +1,9 @@
 import { strict as assert } from "node:assert";
 import { test } from "node:test";
 import { ActSchema, GraphSchema, compile, graphIssues, type Graph } from "./graph";
-import { DataSchema, type ChangelogEntry } from "./schema";
+import { DataSchema, deriveView, type ChangelogEntry, type SuspectAct } from "./schema";
+import { causeTimeline, findCause } from "./filters";
+import { actOutcome, formatPartialDate } from "./status-ui";
 
 const SOURCE = { url: "https://www.poderjudicial.es/sentencia" };
 
@@ -71,6 +73,23 @@ test("compiles acts into the record the site reads", () => {
     lastUpdated: "2026-12-01",
     sourceUrls: ["https://example.org/a", SOURCE.url],
     court: "Tribunal Supremo",
+    acts: [
+      { cause: "Caso Prueba", index: 0, type: "imputacion", date: "2014", sourceUrls: [], verified: false },
+      { cause: "Caso Prueba", index: 1, type: "procesamiento", date: "2018-05", sourceUrls: [], verified: false },
+      {
+        cause: "Caso Prueba",
+        index: 2,
+        type: "sentencia",
+        date: "2020-01-10",
+        court: "Audiencia Nacional",
+        status: "condenado",
+        penalty: { prisonMonths: 24, fineEur: 500 },
+        sourceUrls: [SOURCE.url],
+        verified: true,
+      },
+      { cause: "Caso Prueba", index: 3, type: "recurso", date: "2022-03-01", court: "Tribunal Supremo", status: "condenado", firm: true, sourceUrls: [SOURCE.url], verified: true },
+      { cause: "Caso Prueba", index: 4, type: "indulto", date: "2023-05-05", scope: "parcial", sourceUrls: [SOURCE.url], verified: true },
+    ],
   });
   assert.equal(blas.causes[0].status, "absuelto");
   assert.equal(blas.causes[0].sentence, undefined);
@@ -79,7 +98,78 @@ test("compiles acts into the record the site reads", () => {
 });
 
 test("the compiled records pass the site's own schema", () => {
-  assert.ok(DataSchema.safeParse(compile(graph, changelog)).success);
+  const parsed = DataSchema.safeParse(compile(graph, changelog));
+  assert.ok(parsed.success);
+  // The schema strips what it does not declare, so the timeline must survive it.
+  assert.equal(parsed.data[0].acts?.length, 5);
+});
+
+test("a person's timeline holds only the acts that name them, each with the piece it belongs to", () => {
+  // Arrange
+  const pieces = structuredClone(graph);
+  pieces.causes[0].acts[2].piece = "pieza 1";
+  pieces.causes[0].acts[3].piece = "pieza 1";
+
+  // Act
+  const [, blas] = compile(pieces, changelog);
+
+  // Assert
+  assert.deepEqual(blas.acts?.map((a) => a.index), [0, 1, 2]);
+  assert.deepEqual(blas.acts?.[2], {
+    cause: "Caso Prueba",
+    index: 2,
+    type: "sentencia",
+    date: "2020-01-10",
+    court: "Audiencia Nacional",
+    piece: "pieza 1",
+    status: "absuelto",
+    sourceUrls: [SOURCE.url],
+    verified: true,
+  });
+});
+
+test("an act citing one page for two quotes links it once", () => {
+  // Arrange
+  const twice = structuredClone(graph);
+  twice.causes[0].acts[2].sources = [
+    { ...SOURCE, quote: "condena a Ana Uno" },
+    { ...SOURCE, quote: "absuelve a Blas Dos" },
+  ];
+
+  // Act
+  const [ana] = compile(twice, changelog);
+
+  // Assert
+  assert.deepEqual(ana.acts?.[2].sourceUrls, [SOURCE.url]);
+});
+
+test("a cause's timeline lists each act once, oldest first, with the people it names", () => {
+  // Arrange
+  const cause = findCause(deriveView(compile(graph, changelog)), "caso-prueba");
+  assert.ok(cause);
+
+  // Act
+  const timeline = causeTimeline(cause);
+
+  // Assert
+  assert.deepEqual(timeline.map((t) => t.act.type), ["imputacion", "procesamiento", "sentencia", "recurso", "indulto"]);
+  assert.deepEqual(timeline[2].people.map((p) => [p.name, p.act.status]), [["Ana Uno", "condenado"], ["Blas Dos", "absuelto"]]);
+  assert.deepEqual(timeline[3].people.map((p) => p.name), ["Ana Uno"]);
+});
+
+test("an act's outcome reads as status, penalty and firmness", () => {
+  const act = (extra: Partial<SuspectAct>): SuspectAct => ({ cause: "Caso Prueba", index: 0, type: "sentencia", sourceUrls: [], verified: true, ...extra });
+  assert.equal(actOutcome(act({ status: "condenado", penalty: { prisonMonths: 24, fineEur: 500 } })), "Condenado/a · 2a prisión · multa 500 € · no firme");
+  assert.equal(actOutcome(act({ type: "recurso", status: "condenado", firm: true })), "Condenado/a · firme");
+  assert.equal(actOutcome(act({ status: "absuelto" })), "Absuelto/a");
+  assert.equal(actOutcome(act({ type: "indulto", scope: "parcial" })), "parcial");
+  assert.equal(actOutcome(act({ type: "imputacion" })), "");
+});
+
+test("a partial date is shown at the precision it has", () => {
+  assert.equal(formatPartialDate("2014"), "2014");
+  assert.equal(formatPartialDate("2018-05"), "may 2018");
+  assert.equal(formatPartialDate("2020-01-10"), "10 ene 2020");
 });
 
 test("a conviction revoked on appeal drops its sentence", () => {

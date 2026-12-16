@@ -44,6 +44,25 @@ export const CRIMES = [
   "financiación ilegal de partidos",
 ] as const;
 
+/**
+ * What a court or the government did in a cause. Add a value here rather than free text.
+ * imputacion = named investigado by a court; procesamiento = auto de procesamiento or apertura de
+ * juicio oral; recurso = ruling on an appeal (apelación, casación, amparo); firmeza = the sentence
+ * becomes firm with no new ruling; extincion = liability extinguished (death).
+ */
+export const ACT_TYPES = [
+  "imputacion",
+  "procesamiento",
+  "sentencia",
+  "recurso",
+  "firmeza",
+  "sobreseimiento",
+  "reapertura",
+  "extincion",
+  "indulto",
+  "amnistia",
+] as const;
+
 /** Most serious first. Used to pick the badge shown in the table. */
 export const STATUS_SEVERITY: readonly CaseStatus[] = ["condenado", "procesado", "investigado", "absuelto", "sobreseido"];
 
@@ -71,6 +90,32 @@ export const SentenceSchema = z.object({
    * cap: `toServe` derives it there.
    */
   toServe: z.object({ ...PENALTY, capped: z.enum(["tribunal", "legal"]).optional() }).optional(),
+});
+
+/**
+ * One judicial act as it touched one person: a line of their timeline. `compile` copies it from
+ * the cause file; the status, sentence and clemency shown beside it are the fold of these.
+ */
+export const SuspectActSchema = z.object({
+  /** Name of the cause the act belongs to. */
+  cause: z.string().min(1),
+  /** Position in the cause's acts: the same act carries the same index on every person it names. */
+  index: z.number().int().nonnegative(),
+  type: z.enum(ACT_TYPES),
+  /** "2014", "2014-06" or "2014-06-03". An unverified act's is approximate, or absent. */
+  date: z.string().optional(),
+  court: z.string().optional(),
+  piece: z.string().optional(),
+  /** Stated by a sentencia or recurso; every other act type implies its own. */
+  status: z.enum(STATUSES).optional(),
+  penalty: z.object({ ...PENALTY, suspended: z.boolean().optional() }).optional(),
+  firm: z.boolean().optional(),
+  /** indulto only. */
+  scope: z.enum(["total", "parcial"]).optional(),
+  /** Empty on an unverified act, whose sources are still in the record's own list. */
+  sourceUrls: z.array(z.url({ protocol: /^https$/ })),
+  /** false = carried over from the old per-person records and not yet re-checked against a source. */
+  verified: z.boolean(),
 });
 
 export const CauseSchema = z
@@ -142,6 +187,11 @@ export const SuspectSchema = z
     /** Court that issued the last ruling or is instructing. */
     court: z.string().optional(),
     summary: z.string().max(SUMMARY_MAX).optional(),
+    /**
+     * The acts that name this person, cause by cause in listed order and, within each, in the
+     * cause file's: oldest first for verified acts, while an unverified one sits where its approximate year put it.
+     */
+    acts: z.array(SuspectActSchema).optional(),
   })
   .superRefine((s, ctx) => {
     const issue = (message: string, path: string[] = []) => ctx.addIssue({ code: "custom", message, path });
@@ -238,6 +288,8 @@ export type Allegiance = (typeof CATEGORIES)[number];
 export type Party = (typeof PARTIES)[number];
 export type CaseStatus = (typeof STATUSES)[number];
 export type Crime = (typeof CRIMES)[number];
+export type ActType = (typeof ACT_TYPES)[number];
+export type SuspectAct = z.infer<typeof SuspectActSchema>;
 export type Sentence = z.infer<typeof SentenceSchema>;
 export type ToServe = NonNullable<Sentence["toServe"]>;
 export type Clemency = NonNullable<Cause["clemency"]>[number];
@@ -280,7 +332,7 @@ export type SuspectRow = Pick<Suspect, "id" | "suspect" | "title" | "categories"
 };
 
 /** A row's heavy fields, emitted per record at `detailPath(id)` and fetched on demand. */
-export type SuspectDetail = Pick<SuspectView, "summary" | "sourceUrls" | "history">;
+export type SuspectDetail = Pick<SuspectView, "summary" | "sourceUrls" | "history" | "acts">;
 
 /** A leaderboard row in the browser. */
 export type RowView = SuspectRow & CauseDerived;
@@ -356,7 +408,8 @@ function formatMonths(months: number): string {
   return [y && `${y}a`, m && `${m}m`].filter(Boolean).join(" ");
 }
 
-const amounts = (p: ToServe, suspended = false): string =>
+/** Prison, disqualification and fine in words; empty when there is none. */
+export const amounts = (p: ToServe, suspended = false): string =>
   [
     p.prisonMonths && `${formatMonths(p.prisonMonths)} prisión${suspended ? " (suspendida)" : ""}`,
     p.disqualificationMonths && `${formatMonths(p.disqualificationMonths)} inhabilitación`,
