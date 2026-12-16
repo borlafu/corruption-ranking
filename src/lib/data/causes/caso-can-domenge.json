@@ -63,6 +63,7 @@
       "type": "sentencia",
       "date": "2013-07-23",
       "court": "audiencia-provincial-de-illes-balears",
+      "piece": "adjudicación",
       "sources": [
         {
           "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Documentos-de-Interes/La-Audiencia-de-Palma-condena-a-Munar-a-6-anos-de-carcel-por-el-caso-Can-Domenge",
@@ -83,6 +84,14 @@
         {
           "url": "https://www.ultimahora.es/noticias/local/2013/07/02/102894/fiscal-mantiene-peticion-anos-carcel-para-munar-rebaja-nadal.html",
           "quote": "al que se retira el delito de revelación de secretos y al que ahora se pide un año de cárcel"
+        },
+        {
+          "url": "https://ultimahora.es/noticias/local/2013/07/23/104539/munar-condenada-seis-anos-carcel-por-caso-can-domenge.html",
+          "quote": "castiga con un año de cárcel al empresario Román Sanahuja"
+        },
+        {
+          "url": "https://ultimahora.es/noticias/local/2013/07/23/104539/munar-condenada-seis-anos-carcel-por-caso-can-domenge.html",
+          "quote": "a ocho meses al exconseller de Territorio Bartomeu Vicens"
         }
       ],
       "verified": true,
@@ -127,6 +136,22 @@
             "prisonMonths": 12
           },
           "firm": false
+        },
+        {
+          "person": 305,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 8
+          },
+          "firm": false
+        },
+        {
+          "person": 307,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 12
+          },
+          "firm": false
         }
       ]
     },
@@ -134,6 +159,7 @@
       "type": "recurso",
       "date": "2014-05-26",
       "court": "tribunal-supremo",
+      "piece": "adjudicación",
       "sources": [
         {
           "url": "https://ultimahora.es/noticias/local/2014/05/26/125011/supremo-confima-anos-carcel-impuestos-munar-por-caso-can-domenge.html",
@@ -146,6 +172,14 @@
         {
           "url": "https://www.ultimahora.es/historia/can-domenge.html",
           "quote": "El Tribunal Supremo cierra el primer capítulo del ‘caso Can Domenge’ y lo deja en el mismo punto que la Audiencia"
+        },
+        {
+          "url": "https://ultimahora.es/noticias/local/2014/05/26/125011/supremo-confima-anos-carcel-impuestos-munar-por-caso-can-domenge.html",
+          "quote": "y una pena menor para el responsable de Sacresa, Román Sanahuja"
+        },
+        {
+          "url": "https://ultimahora.es/noticias/local/2014/05/26/125011/supremo-confima-anos-carcel-impuestos-munar-por-caso-can-domenge.html",
+          "quote": "que se había conformado a una pena menor recurría para pasar de ser responsable civil directo a subsidiario"
         }
       ],
       "verified": true,
@@ -164,6 +198,16 @@
           "person": 306,
           "status": "condenado",
           "firm": true
+        },
+        {
+          "person": 305,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 307,
+          "status": "condenado",
+          "firm": true
         }
       ]
     },
@@ -171,6 +215,7 @@
       "type": "sentencia",
       "date": "2016-10-21",
       "court": "audiencia-provincial-de-illes-balears",
+      "piece": "cohecho",
       "sources": [
         {
           "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Balears-condena-a-Munar-a-tres-anos-de-carcel-por-el-cohecho-de-Can-Domenge",
@@ -244,6 +289,7 @@
       "type": "recurso",
       "date": "2017-03-02",
       "court": "tribunal-superior-de-justicia-de-las-illes-balears",
+      "piece": "cohecho",
       "sources": [
         {
           "url": "https://www.ultimahora.es/noticias/local/2017/03/02/252032/tsjib-rebaja-anos-condena-munar-por-can-domenge.html",
@@ -272,6 +318,7 @@
       "type": "recurso",
       "date": "2018-01-19",
       "court": "tribunal-supremo",
+      "piece": "cohecho",
       "sources": [
         {
           "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-de-la-expresidenta-del-Consell-de-Mallorca-Maria-Antonia-Munar-por-la-adjudicacion-de-los-terrenos-de--Can-Domenge-",

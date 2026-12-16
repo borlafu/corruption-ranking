@@ -2,7 +2,7 @@
   {
     "date": "2026-12-16",
     "prs": [],
-    "summary": "Revisión de hechos, lote 1: se contrastaron con fuentes 16 de las 73 causas que señala la auditoría de datos, las de avisos más graves (condenas sin firmeza desde hace años, resumen que contradice el estado). Sus actos dejan de ser los heredados del modelo anterior: cada uno lleva fecha, tribunal, fuente y cita textual comprobada. Un cambio de estado (tres procesados en Caso Umbra); 16 condenas pasan a constar como firmes; se corrigen penas, delitos y tribunales en ERE, Púnica, Faffe, Over Marketing, Palma Arena, Voltor, Can Domenge y Cooperación. La auditoría baja de 151 a 121 registros señalados y de 73 a 63 causas; las restantes quedan para los lotes siguientes. Total: 484 registros.",
+    "summary": "Revisión de hechos, lote 1: se contrastaron con fuentes 16 de las 73 causas que señala la auditoría de datos, las de avisos más graves (condenas sin firmeza desde hace años, resumen que contradice el estado). Sus actos dejan de ser los heredados del modelo anterior: cada uno lleva fecha, tribunal, fuente y cita textual comprobada. Un cambio de estado (tres procesados en Caso Umbra); 16 condenas pasan a constar como firmes; las causas con piezas juzgadas por separado muestran ahora la suma de sus condenas, no la última; se corrigen penas, delitos y tribunales en ERE, Púnica, Faffe, Over Marketing, Palma Arena, Voltor, Can Domenge y Cooperación. La auditoría baja de 151 a 124 registros señalados y de 73 a 67 causas; las restantes quedan para los lotes siguientes. Total: 484 registros.",
     "changes": [
       {
         "kind": "actualizado",
@@ -63,7 +63,7 @@
           266,
           268
         ],
-        "description": "Caso ERE: la causa pasa a actos verificados (Audiencia de Sevilla, 19-nov-2019; Supremo, 26-jul-2022; amparos del Constitucional de jun-jul 2024; piezas de 2025-2026). Son firmes las condenas que el Supremo confirmó y el Constitucional no anuló (entre ellas Barberá, Salgueiro y Cañete). A Martínez Aguayo, Vallejo y Serrano, amparados por la malversación, les queda la prevaricación y se retira la pena de prisión, a la espera de la nueva sentencia. La entrada de Zarrías en la causa pasa de 2026 a 2015.",
+        "description": "Caso ERE: la causa pasa a actos verificados (Audiencia de Sevilla, 19-nov-2019; Supremo, 26-jul-2022; amparos del Constitucional de jun-jul 2024; piezas de 2025-2026). Son firmes las condenas que el Supremo confirmó y el Constitucional no anuló (entre ellas Barberá, Salgueiro y Cañete). A Martínez Aguayo, Vallejo y Serrano, amparados por la malversación, les queda la prevaricación y se retira la pena de prisión, a la espera de la nueva sentencia. Las tres condenas de Rivera en piezas separadas se suman (7 años, no firmes). La entrada de Zarrías en la causa pasa de 2026 a 2015.",
         "rationale": "Notas del CGPJ y del Tribunal Constitucional. La pena de quienes obtuvieron amparo parcial sigue el criterio ya aplicado a Griñán: solo la inhabilitación por prevaricación, no firme.",
         "sourceUrls": [
           "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Archivo-de-notas-de-prensa/La-Audiencia-Provincial-de-Sevilla-notifica-la-sentencia-del-caso-de-los-ERE",
@@ -133,7 +133,7 @@
           130,
           135
         ],
-        "description": "Caso Faffe: sentencias del jurado (21-sep-2023), de la pieza del enchufe (29-abr-2025, antes fechada el 30) y del TSJA (22-abr-2026). Se corrige la pena de 2023 de Ana Valls (5 años y 2 meses, por malversación y falsedad). Siguen sin ser firmes: casación pendiente.",
+        "description": "Caso Faffe: sentencias del jurado (21-sep-2023), de la pieza del enchufe (29-abr-2025, antes fechada el 30) y del TSJA (22-abr-2026). Se corrige la pena de 2023 de Ana Valls (5 años y 2 meses, por malversación y falsedad). Siguen sin ser firmes: casación pendiente. Las dos piezas de Villén (tarjetas y enchufe) se suman.",
         "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
         "sourceUrls": [
           "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-a-seis-anos-de-carcel-al-exdirector-de-la-Faffe-por-la-utilizacion-de-tarjetas-bancarias-de-la-fundacion-en-prostibulos",
@@ -260,7 +260,7 @@
           82,
           291
         ],
-        "description": "Caso Over Marketing: las dos condenas pasan a firmes. Matas pactó su pena en el juicio (14-jun-2019); se añaden el fraude a la administración, la multa de 18.000 € que sustituye a la prisión y el total de inhabilitación (11 años y 3 meses). El Supremo confirmó en jul-2022 la de José María Rodríguez. El tribunal que constaba (Supremo) era erróneo: sentenció la Audiencia de Baleares.",
+        "description": "Caso Over Marketing: las dos condenas pasan a firmes. Matas pactó su pena en el juicio (14-jun-2019); se añade el fraude a la administración, la pena pasa a ser la multa de 18.000 € que sustituyó a los 2 años y medio de prisión, y se anota el total de inhabilitación (11 años y 3 meses). El Supremo confirmó en jul-2022 la de José María Rodríguez. El tribunal que constaba (Supremo) era erróneo: sentenció la Audiencia de Baleares.",
         "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
         "sourceUrls": [
           "https://www.periodicodeibiza.es/pitiusas/ibiza/2012/11/06/84923/matas-rodriguez-areal-imputados-caso-over.html",
@@ -276,9 +276,10 @@
           82,
           288
         ],
-        "description": "Caso Palma Arena: se añaden el procesamiento de la pieza 8 (29-ene-2016), la sentencia de las piezas 8 y 9 (16-oct-2017) y la de la pieza Ópera (25-oct-2017). En la condena del Supremo a Matas (18-jun-2019) se retira el cohecho, que no figura en el fallo, y se añade la multa de 211.827 €. La sentencia de Ballester la dictó la Audiencia, no el Supremo; su firmeza no se ha podido establecer.",
+        "description": "Caso Palma Arena: se añaden la condena del Supremo por tráfico de influencias (23-jul-2013, 9 meses), el procesamiento de la pieza 8 (29-ene-2016), la sentencia de las piezas 8 y 9 (16-oct-2017) y la de la pieza Ópera (25-oct-2017); la causa muestra la suma de las tres piezas de Matas. En la condena del Supremo a Matas (18-jun-2019) se retira el cohecho, que no figura en el fallo, y se añade la multa de 211.827 €. La sentencia de Ballester la dictó la Audiencia, no el Supremo; su firmeza no se ha podido establecer.",
         "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
         "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-por-trafico-de-influencias-al-ex-presidente-de-Baleares-Jaume-Matas-a-la-pena-de-9-meses-de-prision",
           "https://www.periodicodeibiza.es/noticias/baleares/2016/01/29/173519/castro-abre-procedimiento-contra-matas-pepote-por-palma-arena.html",
           "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Balears-condena-a-8-anos-de-inhabilitacion-a-Jaume-Matas-por-prevaricacion",
           "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-Jaume-Matas-a-7-anos-de-inhabilitacion-por-prevaricacion-por-el--caso-Opera-",
@@ -291,7 +292,7 @@
           292,
           302
         ],
-        "description": "Caso Voltor: la condena de Nadal (4 años, 22-oct-2012) pasa a firme (Supremo, 23-jul-2013). De Buils se añaden la condena a 3 años (jun-2012), firme desde el 19-jul-2013, y se corrige la de 10-may-2016: conformidad por fraude y cohecho (no malversación), 12 meses sustituidos por multa de 4.320 € y 7 años de inhabilitación, firme.",
+        "description": "Caso Voltor: la condena de Nadal (4 años, 22-oct-2012) pasa a firme (Supremo, 23-jul-2013). Se añade su multa de la pieza 6 (12-sep-2016). De Buils constan ahora sus cinco condenas, todas firmes, y la causa muestra su suma: 3 años (jun-2012; Supremo, 19-jul-2013), 1 año (20-nov-2015), 9 meses (30-nov-2015), la de 10-may-2016 corregida (conformidad por fraude y cohecho, no malversación: multa de 4.320 € en lugar de 12 meses y 7 años de inhabilitación) y 8 años y 5 meses de inhabilitación (28-jul-2020).",
         "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
         "sourceUrls": [
           "https://www.ultimahora.es/noticias/local/2011/02/23/33425/la-juez-del-caso-voltor-abre-una-nueva-pieza-y-cita-a-buils-como-imputado.html",
@@ -299,7 +300,12 @@
           "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Documentos-de-Interes/La-Audiencia-de-Palma-condena-a-ex-conseller-de-Turismo-y-ex-dirigente-de-UM-a-4-anos-de-carcel-por-el-caso-Voltor",
           "https://www.ultimahora.es/historia/caso-inestur.html",
           "https://www.periodicodeibiza.es/pitiusas/ibiza/2013/07/23/104538/confirmada-condena-anos-carcel-miquel-nadal.html",
-          "https://www.ultimahora.es/noticias/local/2016/05/10/192074/seis-altos-cargos-pagaran-multas-por-defraudar-administracion.html"
+          "https://www.ultimahora.es/noticias/local/2015/11/20/167548/buils-acepta-ano-carcel-por-comprar-favor-periodista.html",
+          "https://www.ultimahora.es/noticias/local/2015/11/30/168481/exconseller-buils-admite-pena-meses-por-malversar-000-euros.html",
+          "https://www.ultimahora.es/noticias/local/2016/05/10/192074/seis-altos-cargos-pagaran-multas-por-defraudar-administracion.html",
+          "https://www.ultimahora.es/noticias/local/2016/09/12/219810/miquel-nadal-condenado-pagar-800-por-comprar-libros-innecesarios.html",
+          "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1201136",
+          "https://www.ultimahora.es/sucesos/ultimas/2020/07/28/1184403/audiencia-despide-caso-voltor-otro-pacto.html"
         ]
       },
       {
@@ -311,7 +317,7 @@
           306,
           307
         ],
-        "description": "Caso Can Domenge: se separan los dos juicios. El de 2013 (Munar 6 años, Nadal 4, Flaquer 1) es firme desde el Supremo de 26-may-2014. En el de cohecho (21-oct-2016) se añaden inhabilitaciones y multas; la condena de Munar (TSJIB, 2-mar-2017; Supremo, 19-ene-2018) es firme. La condena vigente de Munar, Nadal y Vicens en la causa lista ahora solo el cohecho; las de 2013 quedan en el historial.",
+        "description": "Caso Can Domenge: se separan los dos juicios. El de 2013 (Munar 6 años, Nadal 4, Flaquer 1) es firme desde el Supremo de 26-may-2014. En el de cohecho (21-oct-2016) se añaden inhabilitaciones y multas; la condena de Munar (TSJIB, 2-mar-2017; Supremo, 19-ene-2018) es firme. La causa muestra para cada condenado la suma de los dos juicios (Munar: 8 años y 6 meses, firmes). De Vicens y Sanahuja se anota la pena de 2013 sin delito, que las fuentes no detallan.",
         "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
         "sourceUrls": [
           "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Documentos-de-Interes/La-Audiencia-de-Palma-condena-a-Munar-a-6-anos-de-carcel-por-el-caso-Can-Domenge",
@@ -331,7 +337,7 @@
           273,
           274
         ],
-        "description": "Caso Cooperación: se añaden la imputación de Blasco (18-oct-2012), la sentencia del TSJCV (28-may-2014) y la del Supremo sobre la pieza 1 (jun-2015). Las condenas de las piezas 2 y 3 pasan a firmes: el Supremo las confirmó el 20-dic-2022 y la Audiencia fijó la de Blasco en 1 año y 6 meses (20-feb-2024). La entrada de Tauroni en la causa pasa de 2020 a 2014.",
+        "description": "Caso Cooperación: se añaden la imputación de Blasco (18-oct-2012), la sentencia del TSJCV (28-may-2014) y la del Supremo sobre la pieza 1 (jun-2015). Las condenas de las piezas 2 y 3 pasan a firmes: el Supremo las confirmó el 20-dic-2022 y la Audiencia fijó la de Blasco en 1 año y 6 meses (20-feb-2024). Se añade la pieza 5 (20-dic-2021, inhabilitación). La causa muestra la suma de las piezas: 8 años de prisión para Blasco, el máximo que fijó el Supremo. La entrada de Tauroni en la causa pasa de 2020 a 2014.",
         "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
         "sourceUrls": [
           "https://laadministracionaldia.inap.es/noticia.asp?id=1105496",
@@ -339,6 +345,7 @@
           "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-condena-a-seis-anos-y-medio-al-exconseller--de-la-Comunidad-Valenciana-Rafael-Blasco",
           "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-resuelve-los-recursos-contra-la-sentencia-de-la-Audiencia-de-Valencia-en-las-piezas-del--caso-Blasco-",
           "https://valenciaplaza.com/la-audiencia-impone-un-ano-de-carcel-a-blasco-y-otros-dos-a-tauroni-por-malversar-ayudas-a-ongs",
+          "https://valenciaplaza.com/valenciaplaza/blascocondenadoaochoaosdeinhabilitacionporelamaodeloscontratosdeinformatica",
           "https://valenciaplaza.com/valenciaplaza/el-tribunal-supremo-confirma-la-condena-al-exconseller-blasco-por-el-caso-cooperacion",
           "https://valenciaplaza.com/audiencia-amplia-6-meses-condena-rafael-blasco-tras-revision-supremo"
         ]
@@ -349,11 +356,6 @@
         "who": "Francisco Granados, pieza del chivatazo",
         "cause": "Caso Púnica",
         "reason": "Condena por aprovechamiento de secreto, delito fuera de la lista de la web; su línea en la causa sigue en la pieza principal."
-      },
-      {
-        "who": "Bartomeu Vicens y Román Sanahuja, juicio de 2013",
-        "cause": "Caso Can Domenge",
-        "reason": "Las fuentes dan sus penas (8 meses y 1 año) pero no el delito de cada uno; quedan en el resumen, no como acto."
       }
     ],
     "unverifiable": [
@@ -361,7 +363,7 @@
       "Caso Plan E de Alicante (firmeza)",
       "Caso Palma Arena (firmeza de las piezas 8 y 9)",
       "Caso Can Domenge (firmeza de Nadal, Vicens y Sanahuja en el juicio de cohecho)",
-      "Caso Cooperación (pena recalculada de Tauroni)",
+      "Caso Cooperación (pena recalculada de Tauroni; firmeza de la pieza 5)",
       "Caso Púnica (sentencia de Granados de 2-jul-2026)"
     ],
     "watchlist": [

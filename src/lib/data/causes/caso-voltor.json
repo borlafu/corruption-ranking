@@ -40,6 +40,7 @@
       "type": "sentencia",
       "date": "2012-06-25",
       "court": "audiencia-provincial-de-illes-balears",
+      "piece": "pieza 4",
       "sources": [
         {
           "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1102245",
@@ -69,6 +70,7 @@
       "type": "sentencia",
       "date": "2012-10-22",
       "court": "audiencia-provincial-de-illes-balears",
+      "piece": "pieza 1",
       "sources": [
         {
           "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Documentos-de-Interes/La-Audiencia-de-Palma-condena-a-ex-conseller-de-Turismo-y-ex-dirigente-de-UM-a-4-anos-de-carcel-por-el-caso-Voltor",
@@ -96,6 +98,7 @@
       "type": "recurso",
       "date": "2013-07-19",
       "court": "tribunal-supremo",
+      "piece": "pieza 4",
       "sources": [
         {
           "url": "https://www.ultimahora.es/historia/caso-inestur.html",
@@ -119,6 +122,7 @@
       "type": "recurso",
       "date": "2013-07-23",
       "court": "tribunal-supremo",
+      "piece": "pieza 1",
       "sources": [
         {
           "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2013/07/23/104538/confirmada-condena-anos-carcel-miquel-nadal.html",
@@ -140,8 +144,73 @@
     },
     {
       "type": "sentencia",
+      "date": "2015-11-20",
+      "court": "audiencia-provincial-de-illes-balears",
+      "piece": "informes de un periodista",
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2015/11/20/167548/buils-acepta-ano-carcel-por-comprar-favor-periodista.html",
+          "quote": "por lo que la Audiencia de Palma le ha condenado a 1 año de prisión"
+        },
+        {
+          "url": "https://www.ultimahora.es/historia/caso-inestur.html",
+          "quote": "Buils acepta un año de cárcel por comprar el favor de un periodista"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 302,
+          "status": "condenado",
+          "charges": [
+            "fraude a la administración"
+          ],
+          "convictions": [
+            "fraude a la administración"
+          ],
+          "penalty": {
+            "prisonMonths": 12
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2015-11-30",
+      "court": "audiencia-provincial-de-illes-balears",
+      "piece": "pieza 3",
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2015/11/30/168481/exconseller-buils-admite-pena-meses-por-malversar-000-euros.html",
+          "quote": "Buils ha admitido una condena de 9 meses por malversación, así como inhabilitación especial para cargo autonómico durante 9 años"
+        },
+        {
+          "url": "https://www.ultimahora.es/historia/caso-inestur.html",
+          "quote": "El exconseller Buils admite una pena de 9 meses por malversar 30.000 euros"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 302,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 9,
+            "disqualificationMonths": 108
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
       "date": "2016-05-10",
       "court": "audiencia-provincial-de-illes-balears",
+      "piece": "estudios de turismo",
       "sources": [
         {
           "url": "https://www.ultimahora.es/noticias/local/2016/05/10/192074/seis-altos-cargos-pagaran-multas-por-defraudar-administracion.html",
@@ -166,9 +235,72 @@
             "cohecho"
           ],
           "penalty": {
-            "prisonMonths": 12,
             "disqualificationMonths": 84,
             "fineEur": 4320
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2016-09-12",
+      "court": "audiencia-provincial-de-illes-balears",
+      "piece": "pieza 6",
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2016/09/12/219810/miquel-nadal-condenado-pagar-800-por-comprar-libros-innecesarios.html",
+          "quote": "han sido condenados este lunes a pagar una multa de 1.800 euros cada uno por fraude y prevaricación en la compra de unos libros innecesarios"
+        },
+        {
+          "url": "https://www.ultimahora.es/historia/caso-inestur.html",
+          "quote": "Miquel Nadal, condenado a pagar 1.800 € por comprar libros innecesarios"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 292,
+          "status": "condenado",
+          "charges": [
+            "fraude a la administración"
+          ],
+          "convictions": [
+            "fraude a la administración",
+            "prevaricación"
+          ],
+          "penalty": {
+            "fineEur": 1800
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2020-07-28",
+      "court": "audiencia-provincial-de-illes-balears",
+      "piece": "pieza 14",
+      "sources": [
+        {
+          "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1201136",
+          "quote": "a la pena de inhabilitación especial para empleo o cargo público durante ocho años y cinco meses"
+        },
+        {
+          "url": "https://www.ultimahora.es/sucesos/ultimas/2020/07/28/1184403/audiencia-despide-caso-voltor-otro-pacto.html",
+          "quote": "por un delito continuado de prevaricación"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 302,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 101
           },
           "firm": true
         }

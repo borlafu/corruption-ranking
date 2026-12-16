@@ -736,6 +736,7 @@
       "type": "sentencia",
       "date": "2025-01-07",
       "court": "audiencia-provincial-de-sevilla",
+      "piece": "Surcolor",
       "sources": [
         {
           "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-impone-condenas-de-tres-anos-y-medio-y-tres-anos-de-carcel-a-dos-exaltos-cargos-de-la-Junta-de-Andalucia-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-a-Surcolor",
@@ -790,6 +791,7 @@
       "type": "sentencia",
       "date": "2026-03-05",
       "court": "audiencia-provincial-de-sevilla",
+      "piece": "Autologística",
       "sources": [
         {
           "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Sevilla-condena-a-tres-anos-de-carcel-a-un-ex-alto-cargo-de-la-Junta-en-una-pieza-separada-del-caso-ERE-por-una-ayuda-a-la-empresa-Autologistica-de-Andalucia",
@@ -813,6 +815,7 @@
       "type": "procesamiento",
       "date": "2026-04-29",
       "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "piece": "Boliden",
       "sources": [
         {
           "url": "https://www.eldiario.es/sevilla/juez-procesa-siete-ex-altos-cargos-junta-dar-ayudas-54-millones-ere-boliden-minera-aznalcollar_1_13181414.html",
@@ -830,6 +833,7 @@
       "type": "sentencia",
       "date": "2026-06-03",
       "court": "audiencia-provincial-de-sevilla",
+      "piece": "encimeras",
       "sources": [
         {
           "url": "https://www.eldiario.es/sevilla/nueva-condena-ere-ano-carcel-exdirector-trabajo-ayudas-empresa-encimeras-alcala_1_13271257.html",

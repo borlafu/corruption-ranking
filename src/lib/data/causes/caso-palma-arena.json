@@ -20,9 +20,38 @@
       ]
     },
     {
+      "type": "recurso",
+      "date": "2013-07-23",
+      "court": "tribunal-supremo",
+      "piece": "discursos",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-condena-por-trafico-de-influencias-al-ex-presidente-de-Baleares-Jaume-Matas-a-la-pena-de-9-meses-de-prision",
+          "quote": "confirma la condena como autor de un delito de tráfico de influencias a la pena de nueve meses y un día de prisión, multa en cuantía de 6.000 euros"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 82,
+          "status": "condenado",
+          "convictions": [
+            "tráfico de influencias"
+          ],
+          "penalty": {
+            "prisonMonths": 9,
+            "disqualificationMonths": 54,
+            "fineEur": 6000
+          },
+          "firm": true
+        }
+      ]
+    },
+    {
       "type": "procesamiento",
       "date": "2016-01-29",
       "court": "juzgado-de-instruccion-n-3-de-palma",
+      "piece": "piezas 8 y 9",
       "sources": [
         {
           "url": "https://www.periodicodeibiza.es/noticias/baleares/2016/01/29/173519/castro-abre-procedimiento-contra-matas-pepote-por-palma-arena.html",
@@ -48,6 +77,7 @@
       "type": "sentencia",
       "date": "2017-10-16",
       "court": "audiencia-provincial-de-illes-balears",
+      "piece": "piezas 8 y 9",
       "sources": [
         {
           "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Balears-condena-a-8-anos-de-inhabilitacion-a-Jaume-Matas-por-prevaricacion",
@@ -88,6 +118,7 @@
       "type": "sentencia",
       "date": "2017-10-25",
       "court": "audiencia-provincial-de-illes-balears",
+      "piece": "pieza 3 (Ópera)",
       "sources": [
         {
           "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-Jaume-Matas-a-7-anos-de-inhabilitacion-por-prevaricacion-por-el--caso-Opera-",
@@ -114,6 +145,7 @@
       "type": "recurso",
       "date": "2019-06-18",
       "court": "tribunal-supremo",
+      "piece": "pieza 3 (Ópera)",
       "sources": [
         {
           "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-al-expresidente-del-Govern-Balear-a-devolver-a-la-comunidad-autonoma-1-2-millones-euros-que-cobro-el-arquitecto-Santiago-Calatrava",
