@@ -6,7 +6,14 @@ import { DataSchema, type ChangelogEntry, type Suspect } from "@/lib/schema";
 /** Where the stored model lives: people.json, courts.json and causes/<id>.json. */
 export const DATA_DIR = path.join(process.cwd(), "src/lib/data");
 
-const readJson = (file: string): unknown => JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf-8"));
+/** Parses one data file; a syntax error names the file, which `JSON.parse` alone does not. */
+function readJson(file: string): unknown {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf-8"));
+  } catch (error) {
+    throw new Error(`src/lib/data/${file}: ${error instanceof Error ? error.message : String(error)}`, { cause: error });
+  }
+}
 
 type Checked<T> = { value?: T; issues: string[] };
 

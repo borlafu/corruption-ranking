@@ -62,7 +62,7 @@ const QUOTE_MAX = 200;
 const httpsUrl = z.url({ protocol: /^https$/ });
 const personId = z.number().int().positive();
 /** ISO date cut to what is known: "2014", "2014-06" or "2014-06-03". */
-const PartialDate = z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/);
+const PartialDate = z.string().regex(/^\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$/);
 
 export const EffectSchema = z.strictObject({
   person: personId,
@@ -72,7 +72,10 @@ export const EffectSchema = z.strictObject({
   charges: z.array(z.enum(CRIMES)).min(1).optional(),
   convictions: z.array(z.enum(CRIMES)).min(1).optional(),
   penalty: SentenceSchema.omit({ date: true, firm: true }).optional(),
-  /** false or absent on a penalty = appeal pending. A later act may set it alone. */
+  /**
+   * Only on a sentencia or recurso. false or absent beside a penalty = appeal pending; a later
+   * recurso may state it alone. A firmeza act implies true.
+   */
   firm: z.boolean().optional(),
   /** indulto only. */
   scope: z.enum(["total", "parcial"]).optional(),
@@ -102,6 +105,7 @@ export const ActSchema = z
       if (stated && !e.status) issue(`a ${a.type} states each person's status`, at);
       if (stated && e.status && !stated.includes(e.status)) issue(`a ${a.type} cannot leave a person ${e.status}`, at);
       if (!stated && e.status) issue(`status is implied by a ${a.type}`, at);
+      if (!stated && e.firm !== undefined) issue("firm is stated only on a sentencia or recurso; a firmeza implies it", at);
       if ((e.penalty || e.convictions) && e.status !== "condenado") issue("penalty and convictions need status condenado", at);
       if (e.scope && a.type !== "indulto") issue("scope applies to indultos only", at);
     });
@@ -172,13 +176,26 @@ export function graphIssues(g: Graph): string[] {
     if (c.id !== slug(c.name)) issues.push(`cause id "${c.id}" must be "${slug(c.name)}", the slug of its name`);
     named.set(c.id, new Set(c.acts.flatMap((a) => a.effects.map((e) => e.person))));
     let newest = "";
+    const standing = new Map<number, { status?: CaseStatus; sentenced: boolean }>();
     for (const a of c.acts) {
+      for (const e of a.effects) {
+        const was = standing.get(e.person) ?? { sentenced: false };
+        const who = `cause "${c.id}": ${a.type} of person ${e.person}`;
+        if (a.type === "imputacion" && was.status && was.status !== "investigado")
+          issues.push(`${who}, who is already ${was.status}; a cause reopened against them is a reapertura`);
+        if (!was.status && !e.status && !IMPLIED_STATUS[a.type]) issues.push(`${who} before any act gives them a status`);
+        if ((a.type === "firmeza" || (e.firm !== undefined && !e.penalty)) && !was.sentenced) issues.push(`${who}, who has no sentence to make firm`);
+        const status = e.status ?? IMPLIED_STATUS[a.type] ?? was.status;
+        standing.set(e.person, { status, sentenced: status === "condenado" && (was.sentenced || Boolean(e.penalty)) });
+      }
       if (a.court) usedCourts.add(a.court);
       if (a.court && !courtIds.has(a.court)) issues.push(`cause "${c.id}": unknown court "${a.court}"`);
       a.effects.filter((e) => !personIds.has(e.person)).forEach((e) => issues.push(`cause "${c.id}": unknown person ${e.person}`));
       // Unverified acts carry the old records' approximate years, so only verified ones are ordered.
       if (!a.verified || !a.date) continue;
-      if (a.date < newest) issues.push(`cause "${c.id}": acts must be oldest first (${a.type} ${a.date} after ${newest})`);
+      // Compared at the precision both share: "2014-06" does not come before "2014-06-03".
+      const shared = Math.min(a.date.length, newest.length);
+      if (a.date.slice(0, shared) < newest.slice(0, shared)) issues.push(`cause "${c.id}": acts must be oldest first (${a.type} ${a.date} after ${newest})`);
       newest = a.date;
     }
   }
@@ -200,7 +217,11 @@ export function graphIssues(g: Graph): string[] {
 
 type Link = { cause: Cause; startYear: number; court?: string; sourceUrls: string[] };
 
-/** One person's standing in one cause: its acts folded in order, each overriding what it restates. */
+/**
+ * One person's standing in one cause: its acts folded in order, each overriding what it restates.
+ * ponytail: one line of acts per person per cause. Pieces of a macro-cause tried apart would
+ * overwrite each other here; give a piece its own cause when its rulings must show side by side.
+ */
 function linkOf(cause: CauseFile, person: number, courtName: Map<string, string>): Link {
   let status: CaseStatus | undefined;
   let convictions: Crime[] | undefined;
@@ -215,10 +236,13 @@ function linkOf(cause: CauseFile, person: number, courtName: Map<string, string>
     const effect = act.effects.find((e) => e.person === person);
     if (!effect) continue;
     status = effect.status ?? IMPLIED_STATUS[act.type] ?? status;
+    // Nothing of a conviction outlives a status that is not one: a later re-conviction restates it.
+    if (status !== "condenado") [convictions, sentence] = [undefined, undefined];
     charges.push(...(effect.charges ?? []));
     convictions = effect.convictions ?? convictions;
-    if (effect.penalty) sentence = { date: act.date ?? "", ...effect.penalty, firm: effect.firm ?? false };
-    else if (sentence && effect.firm !== undefined) sentence = { ...sentence, firm: effect.firm };
+    const firm = act.type === "firmeza" ? true : effect.firm;
+    if (effect.penalty) sentence = { date: act.date ?? "", ...effect.penalty, firm: firm ?? false };
+    else if (sentence && firm !== undefined) sentence = { ...sentence, firm };
     court = (act.court && courtName.get(act.court)) ?? court;
     firstDate ??= act.date;
     sourceUrls.push(...act.sources.map((s) => s.url));
@@ -262,6 +286,8 @@ export function compile(g: Graph, changelog: ChangelogEntry[]): Suspect[] {
   const updated = lastChanged(changelog);
   return g.people.map((p) => {
     const links = p.causes.flatMap((id) => (causes.has(id) ? [linkOf(causes.get(id)!, p.id, courtName)] : []));
+    // The court of the first listed cause that has one.
+    const court = links.find((l) => l.court)?.court;
     return {
       id: p.id,
       suspect: p.name,
@@ -273,7 +299,7 @@ export function compile(g: Graph, changelog: ChangelogEntry[]): Suspect[] {
       startYear: Math.min(...links.map((l) => l.startYear)),
       lastUpdated: updated.get(p.id) ?? "",
       sourceUrls: unique([...(p.sourceUrls ?? []), ...links.flatMap((l) => l.sourceUrls)]),
-      ...(links[0]?.court && { court: links[0].court }),
+      ...(court && { court }),
       ...(p.summary && { summary: p.summary }),
     };
   });

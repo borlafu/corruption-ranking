@@ -151,3 +151,86 @@ test("rejects a misspelled key instead of dropping it", () => {
   const act = { type: "imputacion", date: "2020", verified: false, effects: [{ person: 1, chargs: ["cohecho"] }] };
   assert.equal(ActSchema.safeParse(act).success, false);
 });
+
+/** The fixture cut to its first three acts (imputación, procesamiento, sentencia), plus the given ones. */
+const withActs = (...acts: unknown[]): Graph => {
+  const g = structuredClone(graph);
+  g.causes[0].acts = [...g.causes[0].acts.slice(0, 3), ...acts.map((a) => ActSchema.parse(a))];
+  return g;
+};
+const verified = { sources: [SOURCE], verified: true };
+
+test("a firmeza makes the sentence firm without restating it", () => {
+  const [ana] = compile(withActs({ ...verified, type: "firmeza", date: "2021-02-01", effects: [{ person: 1 }] }), changelog);
+  assert.deepEqual(ana.causes[0].sentence, { date: "2020-01-10", prisonMonths: 24, fineEur: 500, firm: true });
+});
+
+test("firm is stated only on a sentencia or recurso", () => {
+  const base = { date: "2021", verified: false };
+  assert.equal(ActSchema.safeParse({ ...base, type: "firmeza", effects: [{ person: 1, firm: true }] }).success, false);
+  assert.equal(ActSchema.safeParse({ ...base, type: "imputacion", effects: [{ person: 1, firm: true }] }).success, false);
+});
+
+test("a conviction restored after an acquittal must restate its penalty", () => {
+  // Arrange: condenado -> absuelto on appeal -> condenado again, with nothing restated.
+  const g = withActs(
+    { ...verified, type: "recurso", date: "2021-03-01", effects: [{ person: 1, status: "absuelto" }] },
+    { ...verified, type: "recurso", date: "2022-03-01", effects: [{ person: 1, status: "condenado" }] },
+  );
+
+  // Act
+  const [ana] = compile(g, changelog);
+
+  // Assert: the first penalty does not come back on its own, so the site's schema rejects the record.
+  assert.equal(ana.causes[0].sentence, undefined);
+  assert.equal(ana.causes[0].convictions, undefined);
+  assert.equal(DataSchema.safeParse(compile(g, changelog)).success, false);
+});
+
+test("flags an imputación that would undo a ruling", () => {
+  const g = withActs({ type: "imputacion", date: "2023", verified: false, effects: [{ person: 1, charges: ["estafa"] }] });
+  assert.match(graphIssues(g).join("\n"), /imputacion of person 1, who is already condenado/);
+});
+
+test("allows new charges against someone still investigado", () => {
+  const g = structuredClone(graph);
+  g.causes[0].acts.splice(1, 0, ActSchema.parse({ type: "imputacion", date: "2015", verified: false, effects: [{ person: 1, charges: ["estafa"] }] }));
+  assert.deepEqual(graphIssues(g), []);
+});
+
+test("flags clemency or firmeza with nothing to act on", () => {
+  const g = structuredClone(graph);
+  g.causes[0].acts = [
+    ActSchema.parse({ ...verified, type: "indulto", date: "2013-01-01", effects: [{ person: 1, scope: "total" }] }),
+    ...g.causes[0].acts.slice(0, 3),
+    ActSchema.parse({ ...verified, type: "firmeza", date: "2021-01-01", effects: [{ person: 2 }] }),
+  ];
+  const issues = graphIssues(g).join("\n");
+  assert.match(issues, /indulto of person 1 before any act gives them a status/);
+  assert.match(issues, /firmeza of person 2, who has no sentence/);
+});
+
+test("dates of different precision in the same month are not out of order", () => {
+  const g = withActs(
+    { ...verified, type: "recurso", date: "2022-03-01", court: "tribunal-supremo", effects: [{ person: 1, status: "condenado", firm: true }] },
+    { ...verified, type: "indulto", date: "2022-03", effects: [{ person: 1, scope: "parcial" }] },
+  );
+  assert.deepEqual(graphIssues(g), []);
+});
+
+test("rejects a date that is not a calendar date", () => {
+  const act = { type: "imputacion", verified: false, effects: [{ person: 1 }] };
+  assert.equal(ActSchema.safeParse({ ...act, date: "2014-13" }).success, false);
+  assert.equal(ActSchema.safeParse({ ...act, date: "2014-06-32" }).success, false);
+});
+
+test("the record's court falls back to a later cause when the first has none", () => {
+  // Arrange: a second cause with a court; the first cause's acts lose theirs.
+  const g = structuredClone(graph);
+  g.causes[0].acts.forEach((a) => delete a.court);
+  g.causes.push({ id: "caso-dos", name: "Caso Dos", acts: [ActSchema.parse({ type: "imputacion", date: "2019", court: "audiencia-nacional", verified: false, effects: [{ person: 1, charges: ["estafa"] }] })] });
+  g.people[0].causes = ["caso-prueba", "caso-dos"];
+
+  // Act / Assert
+  assert.equal(compile(g, changelog)[0].court, "Audiencia Nacional");
+});
