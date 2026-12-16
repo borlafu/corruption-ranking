@@ -63,8 +63,60 @@
       "type": "sentencia",
       "date": "2013-07-23",
       "court": "audiencia-provincial-de-illes-balears",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Documentos-de-Interes/La-Audiencia-de-Palma-condena-a-Munar-a-6-anos-de-carcel-por-el-caso-Can-Domenge",
+          "quote": "como responsable de los delitos de prevaricación, fraude a la administración y revelación de información confidencial"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Documentos-de-Interes/La-Audiencia-de-Palma-condena-a-Munar-a-6-anos-de-carcel-por-el-caso-Can-Domenge",
+          "quote": "Y por otra parte, por el delito de revelación de secretos a 3 años de prisión, e inhabilitación especial para cargo o empleo público por el tiempo de 5 años"
+        },
+        {
+          "url": "https://ultimahora.es/noticias/local/2013/07/23/104539/munar-condenada-seis-anos-carcel-por-caso-can-domenge.html",
+          "quote": "como autor de los mismos delitos, aunque le impone cuatro años de prisión por su menor responsabilidad jerárquica"
+        },
+        {
+          "url": "https://ultimahora.es/noticias/local/2013/07/23/104539/munar-condenada-seis-anos-carcel-por-caso-can-domenge.html",
+          "quote": "a un año al exconseller de Economía Miquel Àngel Flaquer"
+        },
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2013/07/02/102894/fiscal-mantiene-peticion-anos-carcel-para-munar-rebaja-nadal.html",
+          "quote": "al que se retira el delito de revelación de secretos y al que ahora se pide un año de cárcel"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 304,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "fraude a la administración",
+            "revelación de secretos"
+          ],
+          "penalty": {
+            "prisonMonths": 72,
+            "disqualificationMonths": 180
+          },
+          "firm": false
+        },
+        {
+          "person": 292,
+          "status": "condenado",
+          "charges": [
+            "revelación de secretos"
+          ],
+          "convictions": [
+            "prevaricación",
+            "fraude a la administración",
+            "revelación de secretos"
+          ],
+          "penalty": {
+            "prisonMonths": 48
+          },
+          "firm": false
+        },
         {
           "person": 306,
           "status": "condenado",
@@ -79,21 +131,84 @@
       ]
     },
     {
+      "type": "recurso",
+      "date": "2014-05-26",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://ultimahora.es/noticias/local/2014/05/26/125011/supremo-confima-anos-carcel-impuestos-munar-por-caso-can-domenge.html",
+          "quote": "cuatro para el exvicepresidente, Miquel Nadal; uno para el conseller de Hacienda, Miquel Àngel Flaquer"
+        },
+        {
+          "url": "https://ultimahora.es/noticias/local/2014/05/26/125011/supremo-confima-anos-carcel-impuestos-munar-por-caso-can-domenge.html",
+          "quote": "La sentencia es la segunda pena firme que recibe Munar"
+        },
+        {
+          "url": "https://www.ultimahora.es/historia/can-domenge.html",
+          "quote": "El Tribunal Supremo cierra el primer capítulo del ‘caso Can Domenge’ y lo deja en el mismo punto que la Audiencia"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 304,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 292,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 306,
+          "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
       "type": "sentencia",
       "date": "2016-10-21",
       "court": "audiencia-provincial-de-illes-balears",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Balears-condena-a-Munar-a-tres-anos-de-carcel-por-el-cohecho-de-Can-Domenge",
+          "quote": "condena a Miquel Nadal a 1 año y 10 meses de prisión, multa de 3 millones de euros e inhabilitación especial para empleo o cargo público de 7 años"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Balears-condena-a-Munar-a-tres-anos-de-carcel-por-el-cohecho-de-Can-Domenge",
+          "quote": "condena a Ramón Sanahuja a 9 meses de prisión, multa de 5 meses con cuota diaria de 125 euros, como autor de un cohecho activo"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Balears-condena-a-Munar-a-tres-anos-de-carcel-por-el-cohecho-de-Can-Domenge",
+          "quote": "La sentencia, notificada hoy, no es firme, ya que puede ser recurrida ante la Sala Civil y Penal del TSJIB."
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 304,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 36,
+            "disqualificationMonths": 99,
+            "fineEur": 6000000
+          },
+          "firm": false
+        },
         {
           "person": 292,
           "status": "condenado",
           "convictions": [
-            "prevaricación",
-            "fraude a la administración",
             "cohecho"
           ],
           "penalty": {
             "prisonMonths": 22,
+            "disqualificationMonths": 84,
             "fineEur": 3000000
           },
           "firm": false
@@ -102,11 +217,11 @@
           "person": 305,
           "status": "condenado",
           "convictions": [
-            "prevaricación",
             "cohecho"
           ],
           "penalty": {
             "prisonMonths": 18,
+            "disqualificationMonths": 60,
             "fineEur": 2000000
           },
           "firm": false
@@ -118,32 +233,60 @@
             "cohecho"
           ],
           "penalty": {
-            "prisonMonths": 9
+            "prisonMonths": 9,
+            "fineEur": 18750
           },
           "firm": false
         }
       ]
     },
     {
-      "type": "sentencia",
-      "date": "2018-01-19",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "type": "recurso",
+      "date": "2017-03-02",
+      "court": "tribunal-superior-de-justicia-de-las-illes-balears",
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2017/03/02/252032/tsjib-rebaja-anos-condena-munar-por-can-domenge.html",
+          "quote": "ha rebajado de 3 a 2 años y medio de prisión la pena"
+        },
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2017/03/02/252032/tsjib-rebaja-anos-condena-munar-por-can-domenge.html",
+          "quote": "la multa de 6 millones de euros que se le impuso queda en 5 millones y su inhabilitación en 8 años"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 304,
           "status": "condenado",
-          "convictions": [
-            "prevaricación",
-            "fraude a la administración",
-            "revelación de secretos",
-            "cohecho"
-          ],
           "penalty": {
             "prisonMonths": 30,
             "disqualificationMonths": 96,
             "fineEur": 5000000
           },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2018-01-19",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-de-la-expresidenta-del-Consell-de-Mallorca-Maria-Antonia-Munar-por-la-adjudicacion-de-los-terrenos-de--Can-Domenge-",
+          "quote": "ha confirmado la condena de dos años y medio de prisión, ocho años de inhabilitación y multa de 5 millones de euros"
+        },
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2018/01/19/321529/supremo-confirma-condena-dos-anos-medio-munar-por-soborno.html",
+          "quote": "El Supremo ratifica así la sentencia del Tribunal Superior de Justicia de Baleares"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 304,
+          "status": "condenado",
           "firm": true
         }
       ]

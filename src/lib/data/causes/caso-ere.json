@@ -137,6 +137,12 @@
             "prevaricación",
             "malversación"
           ]
+        },
+        {
+          "person": 20,
+          "charges": [
+            "prevaricación"
+          ]
         }
       ]
     },
@@ -177,60 +183,30 @@
       ]
     },
     {
-      "type": "imputacion",
-      "date": "2026",
-      "verified": false,
-      "effects": [
-        {
-          "person": 20,
-          "charges": [
-            "prevaricación"
-          ]
-        },
-        {
-          "person": 136,
-          "charges": [
-            "prevaricación",
-            "malversación",
-            "falsedad documental"
-          ]
-        }
-      ]
-    },
-    {
       "type": "sentencia",
       "date": "2019-11-19",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "court": "audiencia-provincial-de-sevilla",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Archivo-de-notas-de-prensa/La-Audiencia-Provincial-de-Sevilla-notifica-la-sentencia-del-caso-de-los-ERE",
+          "quote": "ha notificado este martes la sentencia del caso de los ERE, que condena a 19 de los 21 acusados y absuelve a los otros dos"
+        },
+        {
+          "url": "https://www.publico.es/politica/todas-condenas-caso-ere.html",
+          "quote": "Recibe una pena de 7 años y 1 día de prisión por malversación continuada y 18 años y un día de inhabilitación absoluta por prevaricación continuada."
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 266,
+          "person": 14,
           "status": "condenado",
           "convictions": [
             "prevaricación",
             "malversación"
           ],
           "penalty": {
-            "prisonMonths": 95,
-            "disqualificationMonths": 234
-          },
-          "firm": false
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2022-07-26",
-      "court": "audiencia-provincial-de-sevilla",
-      "verified": false,
-      "effects": [
-        {
-          "person": 14,
-          "status": "condenado",
-          "convictions": [
-            "prevaricación"
-          ],
-          "penalty": {
+            "prisonMonths": 72,
             "disqualificationMonths": 180
           },
           "firm": false
@@ -243,6 +219,19 @@
           ],
           "penalty": {
             "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 113,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 84,
+            "disqualificationMonths": 216
           },
           "firm": false
         },
@@ -274,7 +263,8 @@
           "person": 116,
           "status": "condenado",
           "convictions": [
-            "prevaricación"
+            "prevaricación",
+            "malversación"
           ],
           "penalty": {
             "prisonMonths": 72,
@@ -286,7 +276,8 @@
           "person": 117,
           "status": "condenado",
           "convictions": [
-            "prevaricación"
+            "prevaricación",
+            "malversación"
           ],
           "penalty": {
             "prisonMonths": 84,
@@ -346,75 +337,15 @@
           "person": 122,
           "status": "condenado",
           "convictions": [
-            "prevaricación"
+            "prevaricación",
+            "malversación"
           ],
           "penalty": {
             "prisonMonths": 78,
             "disqualificationMonths": 204
           },
           "firm": false
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2022-07-26",
-      "court": "audiencia-nacional",
-      "verified": false,
-      "effects": [
-        {
-          "person": 20,
-          "status": "condenado",
-          "convictions": [
-            "prevaricación"
-          ],
-          "penalty": {
-            "disqualificationMonths": 108
-          },
-          "firm": false
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2022-07-26",
-      "court": "tribunal-supremo",
-      "verified": false,
-      "effects": [
-        {
-          "person": 113,
-          "status": "condenado",
-          "convictions": [
-            "prevaricación",
-            "malversación"
-          ],
-          "penalty": {
-            "prisonMonths": 84,
-            "disqualificationMonths": 216
-          },
-          "firm": true
         },
-        {
-          "person": 124,
-          "status": "condenado",
-          "convictions": [
-            "prevaricación",
-            "malversación"
-          ],
-          "penalty": {
-            "prisonMonths": 36,
-            "disqualificationMonths": 90
-          },
-          "firm": true
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2022-07-26",
-      "court": "juzgado-de-instruccion-n-6-de-sevilla",
-      "verified": false,
-      "effects": [
         {
           "person": 123,
           "status": "condenado",
@@ -425,56 +356,178 @@
             "disqualificationMonths": 102
           },
           "firm": false
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2025-01-07",
-      "court": "audiencia-provincial-de-sevilla",
-      "verified": false,
-      "effects": [
+        },
         {
-          "person": 268,
+          "person": 124,
           "status": "condenado",
           "convictions": [
             "prevaricación",
             "malversación"
           ],
           "penalty": {
-            "prisonMonths": 42,
-            "disqualificationMonths": 84
+            "prisonMonths": 84,
+            "disqualificationMonths": 216
           },
           "firm": false
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2026-06-03",
-      "court": "audiencia-provincial-de-sevilla",
-      "verified": false,
-      "effects": [
+        },
         {
-          "person": 137,
+          "person": 125,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 126,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 127,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 102
+          },
+          "firm": false
+        },
+        {
+          "person": 20,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 108
+          },
+          "firm": false
+        },
+        {
+          "person": 266,
           "status": "condenado",
           "convictions": [
             "prevaricación",
             "malversación"
           ],
           "penalty": {
-            "prisonMonths": 12,
-            "disqualificationMonths": 60
+            "prisonMonths": 95,
+            "disqualificationMonths": 234
           },
           "firm": false
         }
       ]
     },
     {
-      "type": "sentencia",
+      "type": "recurso",
+      "date": "2022-07-26",
       "court": "tribunal-supremo",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/andalucia/ere-condena-definitiva_1_9199953.html",
+          "quote": "El Tribunal Supremo ha confirmado las principales condenas por el caso de los ERE y, salvo respecto a cuatro personas, ha mantenido la mayor parte de los pronunciamientos"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Nota-informativa-de-la-Sala-II-del-Tribunal-Supremo-sobre-la-sentencia-del--caso-ERE--y-voto-particular",
+          "quote": "Los tres condenados que tenían ese cargo han sido absueltos del delito de prevaricación"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Sevilla-rechaza-dejar-en-libertad-a-un-exviceconsejero-de-Empleo-de-la-Junta-de-Andalucia-condenado-por-el-caso-ERE",
+          "quote": "es el propio penado el que consintió su actual situación, por lo que es firme su condena"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 14,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 15,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 20,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 113,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 114,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 115,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 116,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 117,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 118,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 119,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 120,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 121,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 122,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 123,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 124,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 36,
+            "disqualificationMonths": 90
+          },
+          "firm": true
+        },
         {
           "person": 125,
           "status": "absuelto"
@@ -490,22 +543,319 @@
       ]
     },
     {
+      "type": "recurso",
+      "date": "2024-06-17",
+      "court": "tribunal-constitucional",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/politica/constitucional-rechaza-primer-recurso-condenado-ere-andalucia_1_11454607.html",
+          "quote": "ha rechazado por unanimidad el recurso del extitular de Empleo y Desarrollo Tecnológico, José Antonio Viera"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 113,
+          "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2024-06-19",
+      "court": "tribunal-constitucional",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/andalucia/constitucional-anula-condena-magdalena-alvarez-ere-andalucia-tumba-delito-prevaricacion_1_11456778.html",
+          "quote": "obligando a repetir la sentencia pero sin casi la totalidad de acusaciones que pesaron sobre ella"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 115,
+          "status": "condenado",
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2024-07",
+      "court": "tribunal-constitucional",
+      "sources": [
+        {
+          "url": "https://elespanol.com/espana/andalucia/20240718/situacion-condenados-caso-ere-borrado-tc-solo-siguen-prision/871163154_0.html",
+          "quote": "Respecto a Juan Márquez el Constitucional ha desestimado por unanimidad el recurso de amparo"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 124,
+          "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2024-07-02",
+      "court": "tribunal-constitucional",
+      "sources": [
+        {
+          "url": "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2024_068/NOTA%20INFORMATIVA%20N%C2%BA%2068-2024.pdf",
+          "quote": "El Tribunal declara que se ha vulnerado el derecho a la legalidad penal y su presunción de inocencia."
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 122,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 204
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2024-07-03",
+      "court": "tribunal-constitucional",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/politica/constitucional-borra-malversacion-exconsejeros-andaluces-ere_1_11497252.html",
+          "quote": "ha exonerado este miércoles del delito de malversación a los exconsejeros andaluces de Hacienda Carmen Martínez Aguayo e Innovación Francisco Vallejo"
+        },
+        {
+          "url": "https://www.eldiario.es/andalucia/constitucional-reduce-malversacion-exconsejero-empleo-recibio-condena-carcel-alta-ere_1_11496827.html",
+          "quote": "ha estimado parcialmente el recurso de Antonio Fernández, exconsejero de Empleo de la Junta de Andalucía, contra su condena de 7 años y 11 meses por prevaricación y malversación"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 114,
+          "status": "condenado",
+          "firm": false
+        },
+        {
+          "person": 116,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 180
+          },
+          "firm": false
+        },
+        {
+          "person": 117,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 216
+          },
+          "firm": false
+        },
+        {
+          "person": 119,
+          "status": "condenado",
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2024-07-16",
+      "court": "tribunal-constitucional",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/andalucia/constitucional-ordena-rebajar-condena-inhabilitacion-expresidente-chaves-ere-andalucia_1_11525694.html",
+          "quote": "la sentencia anula su condena de seis años de prisión por malversación y además encarga una nueva resolución al tribunal sevillano para que rebaje los 15 años de inhabilitación"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 15,
+          "status": "condenado",
+          "firm": false
+        },
+        {
+          "person": 14,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 180
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2024-07-17",
+      "court": "tribunal-constitucional",
+      "sources": [
+        {
+          "url": "https://www.elplural.com/politica/espana/constitucional-anula-condena-gaspar-zarrias-caso-ere_333880102",
+          "quote": "ha amparado parcialmente este miércoles al exconsejero de Presidencia de la Junta andaluza Gaspar Zarrías en el caso de los ERE"
+        },
+        {
+          "url": "https://www.elplural.com/politica/espana/constitucional-anula-condena-gaspar-zarrias-caso-ere_333880102",
+          "quote": "el Pleno del Constitucional ha estimado parcialmente el recurso de amparo interpuesto por Antonio Vicente Lozano Peña"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 20,
+          "status": "condenado",
+          "firm": false
+        },
+        {
+          "person": 121,
+          "status": "condenado",
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2025-01-07",
+      "court": "audiencia-provincial-de-sevilla",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-impone-condenas-de-tres-anos-y-medio-y-tres-anos-de-carcel-a-dos-exaltos-cargos-de-la-Junta-de-Andalucia-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-a-Surcolor",
+          "quote": "La Audiencia de Sevilla impone condenas de tres años y medio y tres años de cárcel a dos exaltos cargos de la Junta de Andalucía en una pieza separada del caso ERE por las ayudas a Surcolor"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 268,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 42,
+            "disqualificationMonths": 84
+          },
+          "firm": false
+        },
+        {
+          "person": 137,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación",
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 36
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026",
+      "verified": false,
+      "effects": [
+        {
+          "person": 136,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-03-05",
+      "court": "audiencia-provincial-de-sevilla",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Sevilla-condena-a-tres-anos-de-carcel-a-un-ex-alto-cargo-de-la-Junta-en-una-pieza-separada-del-caso-ERE-por-una-ayuda-a-la-empresa-Autologistica-de-Andalucia",
+          "quote": "ha condenado a tres años y un día de cárcel al ex director general de Trabajo y Seguridad Social de la Junta de Andalucía Daniel Alberto Rivera"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 137,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 36,
+            "disqualificationMonths": 72
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2026-04-29",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/sevilla/juez-procesa-siete-ex-altos-cargos-junta-dar-ayudas-54-millones-ere-boliden-minera-aznalcollar_1_13181414.html",
+          "quote": "El juez procesa a siete ex altos cargos de la Junta por dar ayudas de 54 millones en el ERE de Boliden"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 136
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-06-03",
+      "court": "audiencia-provincial-de-sevilla",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/sevilla/nueva-condena-ere-ano-carcel-exdirector-trabajo-ayudas-empresa-encimeras-alcala_1_13271257.html",
+          "quote": "La Sección Cuarta de la Audiencia Provincial de Sevilla ha condenado a un año de cárcel"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 137,
+          "status": "condenado",
+          "penalty": {
+            "prisonMonths": 12,
+            "disqualificationMonths": 60
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
       "type": "sobreseimiento",
       "court": "juzgado-de-instruccion-n-6-de-sevilla",
       "verified": false,
       "effects": [
         {
           "person": 128
-        }
-      ]
-    },
-    {
-      "type": "procesamiento",
-      "court": "juzgado-de-instruccion-n-6-de-sevilla",
-      "verified": false,
-      "effects": [
-        {
-          "person": 136
         }
       ]
     }

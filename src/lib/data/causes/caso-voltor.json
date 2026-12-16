@@ -18,8 +18,15 @@
     },
     {
       "type": "imputacion",
-      "date": "2011",
-      "verified": false,
+      "date": "2011-02-23",
+      "court": "juzgado-de-instruccion-n-10-de-palma",
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2011/02/23/33425/la-juez-del-caso-voltor-abre-una-nueva-pieza-y-cita-a-buils-como-imputado.html",
+          "quote": "ha citado a declarar en calidad de imputados, entre otros, al ex conseller de Turisme, Francesc Buils"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 302,
@@ -31,9 +38,44 @@
     },
     {
       "type": "sentencia",
+      "date": "2012-06-25",
+      "court": "audiencia-provincial-de-illes-balears",
+      "sources": [
+        {
+          "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1102245",
+          "quote": "ha condenado al exconsejero de Turismo, Francesc Buils, a tres años de cárcel"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 302,
+          "status": "condenado",
+          "charges": [
+            "prevaricación"
+          ],
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 36
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
       "date": "2012-10-22",
       "court": "audiencia-provincial-de-illes-balears",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Documentos-de-Interes/La-Audiencia-de-Palma-condena-a-ex-conseller-de-Turismo-y-ex-dirigente-de-UM-a-4-anos-de-carcel-por-el-caso-Voltor",
+          "quote": "es condenado a 4 años de cárcel e inhabilitación absoluta por un periodo de 8 años por el delito de malversación"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 292,
@@ -51,21 +93,84 @@
       ]
     },
     {
-      "type": "sentencia",
-      "date": "2016-05-10",
-      "court": "audiencia-provincial-de-illes-balears",
-      "verified": false,
+      "type": "recurso",
+      "date": "2013-07-19",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/historia/caso-inestur.html",
+          "quote": "El Tribunal Supremo ha confirmado la condena de tres años de prisión impuesta por la Audiencia al exconseller de Turisme Francesc Buils"
+        },
+        {
+          "url": "https://www.ultimahora.es/historia/caso-inestur.html",
+          "quote": "para cumplir con la condena de tres años de prisión ratificada por el Supremo"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 302,
           "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2013-07-23",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2013/07/23/104538/confirmada-condena-anos-carcel-miquel-nadal.html",
+          "quote": "que ha desestimado su recurso contra la condena de la Audiencia de Palma"
+        },
+        {
+          "url": "https://www.ultimahora.es/historia/caso-inestur.html",
+          "quote": "tras confirmarse su condena a 4 años de cárcel por el caso Voltor"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 292,
+          "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2016-05-10",
+      "court": "audiencia-provincial-de-illes-balears",
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/noticias/local/2016/05/10/192074/seis-altos-cargos-pagaran-multas-por-defraudar-administracion.html",
+          "quote": "que se ha conformado con 12 meses de prisión sustituidos por multa de 4.320 euros e inhabilitación por 7 años"
+        },
+        {
+          "url": "https://www.ultimahora.es/historia/caso-inestur.html",
+          "quote": "Buils y Flaquer confiesan fraude y cohecho para reducir sus penas"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 302,
+          "status": "condenado",
+          "charges": [
+            "fraude a la administración",
+            "cohecho"
+          ],
           "convictions": [
-            "malversación"
+            "fraude a la administración",
+            "cohecho"
           ],
           "penalty": {
-            "prisonMonths": 12
+            "prisonMonths": 12,
+            "disqualificationMonths": 84,
+            "fineEur": 4320
           },
-          "firm": false
+          "firm": true
         }
       ]
     }

@@ -1,5 +1,413 @@
 [
   {
+    "date": "2026-12-16",
+    "prs": [],
+    "summary": "Revisión de hechos, lote 1: se contrastaron con fuentes 16 de las 73 causas que señala la auditoría de datos, las de avisos más graves (condenas sin firmeza desde hace años, resumen que contradice el estado). Sus actos dejan de ser los heredados del modelo anterior: cada uno lleva fecha, tribunal, fuente y cita textual comprobada. Un cambio de estado (tres procesados en Caso Umbra); 16 condenas pasan a constar como firmes; se corrigen penas, delitos y tribunales en ERE, Púnica, Faffe, Over Marketing, Palma Arena, Voltor, Can Domenge y Cooperación. La auditoría baja de 151 a 121 registros señalados y de 73 a 63 causas; las restantes quedan para los lotes siguientes. Total: 484 registros.",
+    "changes": [
+      {
+        "kind": "actualizado",
+        "ids": [
+          383,
+          384,
+          385
+        ],
+        "description": "Caso Umbra, pieza Teatro Circo: Berberena, Guerra y Peñalver pasan de investigado a procesado; el juzgado abrió juicio oral en jul-2020 y la vista está señalada para dic-2027.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-confirma-la-absolucion-del-exalcalde-de-Murcia-en-el-caso-Nueva-Condomina",
+          "https://murciaplaza.com/murciaplaza/la-antigua-cupula-de-urbanismo-del-ayuntamiento-de-murcia-recibe-la-acusacion-de-fiscal-de-caso-umbra",
+          "https://murciaplaza.com/murciaplaza/el-juicio-de-la-pieza-casino-del-caso-umbra-tardara-tres-anos-en-comenzar"
+        ],
+        "statusChange": {
+          "cause": "Caso Umbra",
+          "from": "investigado",
+          "to": "procesado"
+        }
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          382
+        ],
+        "description": "Caso Umbra, pieza Nueva Condomina: la absolución de Miguel Ángel Cámara (Juzgado de lo Penal nº 5 de Murcia, 8-jun-2018; Audiencia de Murcia, 23-abr-2021) queda como actos verificados.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-confirma-la-absolucion-del-exalcalde-de-Murcia-en-el-caso-Nueva-Condomina",
+          "https://murciaplaza.com/murciaplaza/la-antigua-cupula-de-urbanismo-del-ayuntamiento-de-murcia-recibe-la-acusacion-de-fiscal-de-caso-umbra",
+          "https://murciaplaza.com/murciaplaza/el-juicio-de-la-pieza-casino-del-caso-umbra-tardara-tres-anos-en-comenzar"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          14,
+          15,
+          20,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          136,
+          137,
+          266,
+          268
+        ],
+        "description": "Caso ERE: la causa pasa a actos verificados (Audiencia de Sevilla, 19-nov-2019; Supremo, 26-jul-2022; amparos del Constitucional de jun-jul 2024; piezas de 2025-2026). Son firmes las condenas que el Supremo confirmó y el Constitucional no anuló (entre ellas Barberá, Salgueiro y Cañete). A Martínez Aguayo, Vallejo y Serrano, amparados por la malversación, les queda la prevaricación y se retira la pena de prisión, a la espera de la nueva sentencia. La entrada de Zarrías en la causa pasa de 2026 a 2015.",
+        "rationale": "Notas del CGPJ y del Tribunal Constitucional. La pena de quienes obtuvieron amparo parcial sigue el criterio ya aplicado a Griñán: solo la inhabilitación por prevaricación, no firme.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Archivo-de-notas-de-prensa/La-Audiencia-Provincial-de-Sevilla-notifica-la-sentencia-del-caso-de-los-ERE",
+          "https://www.publico.es/politica/todas-condenas-caso-ere.html",
+          "https://www.eldiario.es/andalucia/ere-condena-definitiva_1_9199953.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Nota-informativa-de-la-Sala-II-del-Tribunal-Supremo-sobre-la-sentencia-del--caso-ERE--y-voto-particular",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Sevilla-rechaza-dejar-en-libertad-a-un-exviceconsejero-de-Empleo-de-la-Junta-de-Andalucia-condenado-por-el-caso-ERE",
+          "https://www.eldiario.es/politica/constitucional-rechaza-primer-recurso-condenado-ere-andalucia_1_11454607.html",
+          "https://www.eldiario.es/andalucia/constitucional-anula-condena-magdalena-alvarez-ere-andalucia-tumba-delito-prevaricacion_1_11456778.html",
+          "https://elespanol.com/espana/andalucia/20240718/situacion-condenados-caso-ere-borrado-tc-solo-siguen-prision/871163154_0.html",
+          "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2024_068/NOTA%20INFORMATIVA%20N%C2%BA%2068-2024.pdf",
+          "https://www.eldiario.es/politica/constitucional-borra-malversacion-exconsejeros-andaluces-ere_1_11497252.html",
+          "https://www.eldiario.es/andalucia/constitucional-reduce-malversacion-exconsejero-empleo-recibio-condena-carcel-alta-ere_1_11496827.html",
+          "https://www.eldiario.es/andalucia/constitucional-ordena-rebajar-condena-inhabilitacion-expresidente-chaves-ere-andalucia_1_11525694.html",
+          "https://www.elplural.com/politica/espana/constitucional-anula-condena-gaspar-zarrias-caso-ere_333880102",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-impone-condenas-de-tres-anos-y-medio-y-tres-anos-de-carcel-a-dos-exaltos-cargos-de-la-Junta-de-Andalucia-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-a-Surcolor",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Sevilla-condena-a-tres-anos-de-carcel-a-un-ex-alto-cargo-de-la-Junta-en-una-pieza-separada-del-caso-ERE-por-una-ayuda-a-la-empresa-Autologistica-de-Andalucia",
+          "https://www.eldiario.es/sevilla/juez-procesa-siete-ex-altos-cargos-junta-dar-ayudas-54-millones-ere-boliden-minera-aznalcollar_1_13181414.html",
+          "https://www.eldiario.es/sevilla/nueva-condena-ere-ano-carcel-exdirector-trabajo-ayudas-empresa-encimeras-alcala_1_13271257.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          63,
+          78,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          228,
+          229,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          240,
+          245,
+          354,
+          358,
+          359
+        ],
+        "description": "Caso Tarjetas black: se añaden la sentencia de la Audiencia Nacional (23-feb-2017) con las multas, la del Supremo (3-oct-2018) y la inadmisión del amparo de Rato (abr-2019); se corrigen dos tribunales. La condena de Blesa consta como firme: el Supremo declaró desierto su recurso tras su muerte (21-nov-2017) y extinguida su responsabilidad penal. Espinar, fallecido en 2026, conserva su condena firme.",
+        "rationale": "Penas cotejadas con el texto de la sentencia del Supremo y las notas del CGPJ. La nota del CGPJ dice que la sentencia de Blesa ganó firmeza al quedar desierto el recurso; el resumen anterior decía lo contrario.",
+        "sourceUrls": [
+          "https://www.uv.es/iccp/Not%C3%ADcias/STS%20tarjetas%20black.pdf",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/Condenas-desde-tres-meses-a-seis-anos-de-prision-a-los-65-acusados-de-las--tarjetas-black-",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-declara-desierto-el-recurso-de-Miguel-Blesa-contra-la-sentencia-que-le-condeno-por--tarjetas-black-",
+          "https://www.publico.es/economia/constitucional-inadmite-recurso-rato-condena-tarjetas-black.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          129,
+          130,
+          135
+        ],
+        "description": "Caso Faffe: sentencias del jurado (21-sep-2023), de la pieza del enchufe (29-abr-2025, antes fechada el 30) y del TSJA (22-abr-2026). Se corrige la pena de 2023 de Ana Valls (5 años y 2 meses, por malversación y falsedad). Siguen sin ser firmes: casación pendiente.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-a-seis-anos-de-carcel-al-exdirector-de-la-Faffe-por-la-utilizacion-de-tarjetas-bancarias-de-la-fundacion-en-prostibulos",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-condena-a-tres-anos-y-seis-meses-de-carcel-al-exdirector-de-la-Faffe-por-la-contratacion--ilegal--y--absolutamente-irregular--de-un-exalcalde-",
+          "https://www.lavozdelsur.es/actualidad/politica/tsja-director-faffe-32000-euros-dinero-prostibulos-falseo-documentos_356535_102.html",
+          "https://okdiario.com/andalucia/rebajan-condena-retrasos-proceso-director-faffe-que-gasto-32-566-prostibulos-16671089"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          74,
+          81,
+          256,
+          257,
+          258,
+          259,
+          260
+        ],
+        "description": "Caso Púnica: sobreseimiento de 2020, sentencia de la rama murciana (8-sep-2025) y procesamiento de Granados (22-may-2026) como actos verificados. A José Antonio Alonso se le retira la condena por prevaricación y sus 7 años de inhabilitación: la sentencia se los impone a otros cuatro acusados, no a él.",
+        "rationale": "La crónica que detalla el fallo enumera a los condenados por prevaricación y Alonso no figura; sus 4 años por fraude y cohecho se mantienen.",
+        "sourceUrls": [
+          "https://www.iustel.com/diario_del_derecho_municipal/noticia.asp?ref_iustel=1204018",
+          "https://www.eldiario.es/murcia/politica/trama-murciana-caso-punica-acaba-nueve-condenados-decada-despues_1_12587138.html",
+          "https://www.eldebate.com/espana/20250909/audiencia-nacional-impone-hasta-cuatro-anos-carcel-trama-murciana-caso-punica_332666.html",
+          "https://www.infobae.com/espana/2026/06/01/procesados-12-anos-despues-41-ex-politicos-funcionarios-y-empresarios-por-amanar-contratos-en-viviendas-y-metro-una-de-las-tramas-de-corrupcion-del-gobierno-de-esperanza-aguirre/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          227
+        ],
+        "description": "Caso Óscar Sánchez: procesamiento (6-mar-2026) y su revocación por la Sala de lo Penal (may-2026) como actos verificados. Sigue investigado; el aviso de la auditoría era un falso positivo.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.elespanol.com/espana/tribunales/20260306/procesado-audiencia-nacional-exjefe-udef-emparedados-casa-trafico-drogas/1003744159293_0.html",
+          "https://www.eldebate.com/espana/20260512/juez-tumba-procesamiento-exjefe-udef-acusado-colaborar-introduccion-73-toneladas-cocaina_416715.html",
+          "https://www.democrata.es/tribunales/la-audiencia-nacional-anula-el-procesamiento-del-exjefe-de-la-udef-que-ocultaba-20-millones-en-casa-pero-mantiene-su-imputacion/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          298,
+          299
+        ],
+        "description": "Caso Eólico: prisión provisional (14-feb-2006) y sentencia de la Audiencia de Las Palmas (7-sep-2018) verificadas, con las mismas penas. No se ha podido establecer si es firme.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.lavozdelanzarote.com/en/news/politics/judge-parramon-issues-an-order-of-provisional-imprisonment-without-bail-for-celso-perdomo-and-monica-quintana_38276_102.html",
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/High-Courts-of-Justice/HCJ-Canary-Islands/Pressroom/Press-Archive/La-Audiencia-de-Las-Palmas-condena-a-dos-anos-y-cuatro-meses-de-carcel-al-principal-imputado-en-el--caso-eolico--",
+          "https://www.eldiario.es/canariasahora/tribunales/penas-fuertes-acusados-eolico-ingresar_1_1951326.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          345,
+          346,
+          347
+        ],
+        "description": "Caso Margüello: el Supremo (oct-2020) rebajó las inhabilitaciones de Margüello (de 9 años a 5 años y 3 meses) y de María Nieves Fernández (de 7 a 3 años y medio); ambas condenas pasan a firmes.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://orain.eus/es/politica/2017/01/24/caso-marguello-el-juzgado-decide-apertura-juicio-oral/",
+          "https://www.elindependiente.com/politica/2018/09/10/condenados-prevariacion-ex-altos-cargos-sanidad-pnv/amp/",
+          "https://www.naiz.eus/eu/info/noticia/20201028/el-ts-rebaja-entre-1-y-4-anos-las-penas-de-inhabilitacion-a-los-tres-condenados-por-el-caso-marguello",
+          "https://www.deia.eus/politica/2020/10/28/supremo-reduce-condenas-caso-margueello-4672016.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          368,
+          369,
+          370,
+          371
+        ],
+        "description": "Caso Plan E de Alicante: procesamiento de Llorens (17-may-2018) y sentencia de la Audiencia de Alicante (1-mar-2022) verificados. No se ha podido establecer si las condenas de Lidón y Valdivieso son firmes.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://alicanteplaza.es/alicanteplaza/procesado-el-exconcejal-andres-llorens-pp-por-la-adjudicacion-irregular-de-obras-del-plan-e",
+          "https://www.elespanol.com/alicante/20220301/absuelven-exvicealcalde-alicante-condenan-tecnico-empresario-plan/653935062_0.html",
+          "https://alicanteplaza.es/la-audiencia-absuelve-al-exedil-llorens-por-el-amano-en-las-obras-del-plan-e-de-alicante"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          431,
+          432
+        ],
+        "description": "Caso PGOU de Valladolid: las condenas de García de Coca y Mezquita (3-dic-2019) pasan a firmes; el Supremo desestimó en feb-2022 los recursos de casación y García de Coca no recurrió.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.eldiario.es/castilla-y-leon/ayuntamiento-valladolid-leon-riva-instruccion_1_1200045.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Valladolid-condena-al-exconcejal-de-Urbanismo-de-la-capital-por-las-irregularidades-cometidas-en-la-modificacion-del-Plan-General-en-2003",
+          "https://www.elespanol.com/castilla-y-leon/region/valladolid/20220223/supremo-desestima-recursos-mezquita-aller-pgou-valladolid/652435090_0.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          391,
+          392,
+          393,
+          394,
+          395,
+          396
+        ],
+        "description": "Caso Fitonovo: el Supremo rechazó los recursos (6-may-2026); la condena de Francisco Amores pasa a firme, como las de los otros tres condenados.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-entre-2-y-9-meses-de-carcel-a-10-de-los-17-acusados-por-las-adjudicaciones-a-Fitonovo-en-Sevilla-y-Algeciras-",
+          "https://theobjective.com/espana/tribunales/2023-01-10/psoe-iu-fitonovo-sevilla/",
+          "https://derecholocal.es/?p=17566",
+          "https://www.eldebate.com/espana/andalucia/sevilla/20260530/psoe-suelta-lastre-judicial-mientras-crecen-sospechas-financiacion-ilegal-ferraz_423068_amp.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          82,
+          291
+        ],
+        "description": "Caso Over Marketing: las dos condenas pasan a firmes. Matas pactó su pena en el juicio (14-jun-2019); se añaden el fraude a la administración, la multa de 18.000 € que sustituye a la prisión y el total de inhabilitación (11 años y 3 meses). El Supremo confirmó en jul-2022 la de José María Rodríguez. El tribunal que constaba (Supremo) era erróneo: sentenció la Audiencia de Baleares.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.periodicodeibiza.es/pitiusas/ibiza/2012/11/06/84923/matas-rodriguez-areal-imputados-caso-over.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-el-expresidente-del-Govern-balear-por-el--caso-Over-",
+          "https://www.ultimahora.es/noticias/local/2019/06/14/1087847/jose-maria-rodriguez-condenado-tres-anos-medio-carcel-por-caso-over.html",
+          "https://www.ultimahora.es/noticias/local/2022/07/11/1756311/jose-maria-rodriguez-supremo-confirma-condena-tres-anos-medio-carcel.html",
+          "https://www.eldiario.es/illes-balears/politica/jose-maria-rodriguez-recoge-orden-entrada-prision-condena-caso-over_1_9610812.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          82,
+          288
+        ],
+        "description": "Caso Palma Arena: se añaden el procesamiento de la pieza 8 (29-ene-2016), la sentencia de las piezas 8 y 9 (16-oct-2017) y la de la pieza Ópera (25-oct-2017). En la condena del Supremo a Matas (18-jun-2019) se retira el cohecho, que no figura en el fallo, y se añade la multa de 211.827 €. La sentencia de Ballester la dictó la Audiencia, no el Supremo; su firmeza no se ha podido establecer.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.periodicodeibiza.es/noticias/baleares/2016/01/29/173519/castro-abre-procedimiento-contra-matas-pepote-por-palma-arena.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Balears-condena-a-8-anos-de-inhabilitacion-a-Jaume-Matas-por-prevaricacion",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-Jaume-Matas-a-7-anos-de-inhabilitacion-por-prevaricacion-por-el--caso-Opera-",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-al-expresidente-del-Govern-Balear-a-devolver-a-la-comunidad-autonoma-1-2-millones-euros-que-cobro-el-arquitecto-Santiago-Calatrava"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          292,
+          302
+        ],
+        "description": "Caso Voltor: la condena de Nadal (4 años, 22-oct-2012) pasa a firme (Supremo, 23-jul-2013). De Buils se añaden la condena a 3 años (jun-2012), firme desde el 19-jul-2013, y se corrige la de 10-may-2016: conformidad por fraude y cohecho (no malversación), 12 meses sustituidos por multa de 4.320 € y 7 años de inhabilitación, firme.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.ultimahora.es/noticias/local/2011/02/23/33425/la-juez-del-caso-voltor-abre-una-nueva-pieza-y-cita-a-buils-como-imputado.html",
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1102245",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Documentos-de-Interes/La-Audiencia-de-Palma-condena-a-ex-conseller-de-Turismo-y-ex-dirigente-de-UM-a-4-anos-de-carcel-por-el-caso-Voltor",
+          "https://www.ultimahora.es/historia/caso-inestur.html",
+          "https://www.periodicodeibiza.es/pitiusas/ibiza/2013/07/23/104538/confirmada-condena-anos-carcel-miquel-nadal.html",
+          "https://www.ultimahora.es/noticias/local/2016/05/10/192074/seis-altos-cargos-pagaran-multas-por-defraudar-administracion.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          292,
+          304,
+          305,
+          306,
+          307
+        ],
+        "description": "Caso Can Domenge: se separan los dos juicios. El de 2013 (Munar 6 años, Nadal 4, Flaquer 1) es firme desde el Supremo de 26-may-2014. En el de cohecho (21-oct-2016) se añaden inhabilitaciones y multas; la condena de Munar (TSJIB, 2-mar-2017; Supremo, 19-ene-2018) es firme. La condena vigente de Munar, Nadal y Vicens en la causa lista ahora solo el cohecho; las de 2013 quedan en el historial.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Documentos-de-Interes/La-Audiencia-de-Palma-condena-a-Munar-a-6-anos-de-carcel-por-el-caso-Can-Domenge",
+          "https://ultimahora.es/noticias/local/2013/07/23/104539/munar-condenada-seis-anos-carcel-por-caso-can-domenge.html",
+          "https://www.ultimahora.es/noticias/local/2013/07/02/102894/fiscal-mantiene-peticion-anos-carcel-para-munar-rebaja-nadal.html",
+          "https://ultimahora.es/noticias/local/2014/05/26/125011/supremo-confima-anos-carcel-impuestos-munar-por-caso-can-domenge.html",
+          "https://www.ultimahora.es/historia/can-domenge.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Illes-Balears/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Balears-condena-a-Munar-a-tres-anos-de-carcel-por-el-cohecho-de-Can-Domenge",
+          "https://www.ultimahora.es/noticias/local/2017/03/02/252032/tsjib-rebaja-anos-condena-munar-por-can-domenge.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-de-la-expresidenta-del-Consell-de-Mallorca-Maria-Antonia-Munar-por-la-adjudicacion-de-los-terrenos-de--Can-Domenge-",
+          "https://www.ultimahora.es/noticias/local/2018/01/19/321529/supremo-confirma-condena-dos-anos-medio-munar-por-soborno.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          273,
+          274
+        ],
+        "description": "Caso Cooperación: se añaden la imputación de Blasco (18-oct-2012), la sentencia del TSJCV (28-may-2014) y la del Supremo sobre la pieza 1 (jun-2015). Las condenas de las piezas 2 y 3 pasan a firmes: el Supremo las confirmó el 20-dic-2022 y la Audiencia fijó la de Blasco en 1 año y 6 meses (20-feb-2024). La entrada de Tauroni en la causa pasa de 2020 a 2014.",
+        "rationale": "Actos fechados con su fuente y cita textual, comprobada en la página; los cambios de firmeza o de pena, con dos fuentes o con la nota del propio tribunal.",
+        "sourceUrls": [
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1105496",
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/Pressroom/News-archive/La-Sala-Civil-y-Penal-del-TSJCV-condena-a-prision-a-nueve-acusados-de-fraude-millonario-en-ayudas-a-la-cooperacion-internacional",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-condena-a-seis-anos-y-medio-al-exconseller--de-la-Comunidad-Valenciana-Rafael-Blasco",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-resuelve-los-recursos-contra-la-sentencia-de-la-Audiencia-de-Valencia-en-las-piezas-del--caso-Blasco-",
+          "https://valenciaplaza.com/la-audiencia-impone-un-ano-de-carcel-a-blasco-y-otros-dos-a-tauroni-por-malversar-ayudas-a-ongs",
+          "https://valenciaplaza.com/valenciaplaza/el-tribunal-supremo-confirma-la-condena-al-exconseller-blasco-por-el-caso-cooperacion",
+          "https://valenciaplaza.com/audiencia-amplia-6-meses-condena-rafael-blasco-tras-revision-supremo"
+        ]
+      }
+    ],
+    "notAdded": [
+      {
+        "who": "Francisco Granados, pieza del chivatazo",
+        "cause": "Caso Púnica",
+        "reason": "Condena por aprovechamiento de secreto, delito fuera de la lista de la web; su línea en la causa sigue en la pieza principal."
+      },
+      {
+        "who": "Bartomeu Vicens y Román Sanahuja, juicio de 2013",
+        "cause": "Caso Can Domenge",
+        "reason": "Las fuentes dan sus penas (8 meses y 1 año) pero no el delito de cada uno; quedan en el resumen, no como acto."
+      }
+    ],
+    "unverifiable": [
+      "Caso Eólico (firmeza)",
+      "Caso Plan E de Alicante (firmeza)",
+      "Caso Palma Arena (firmeza de las piezas 8 y 9)",
+      "Caso Can Domenge (firmeza de Nadal, Vicens y Sanahuja en el juicio de cohecho)",
+      "Caso Cooperación (pena recalculada de Tauroni)",
+      "Caso Púnica (sentencia de Granados de 2-jul-2026)"
+    ],
+    "watchlist": [
+      {
+        "text": "Caso ERE: nueva sentencia de la Audiencia de Sevilla para los amparados por el Constitucional, tras la inadmisión de la cuestión prejudicial por el TJUE (2-dic-2026).",
+        "ids": [
+          14,
+          15,
+          20,
+          114,
+          115,
+          116,
+          117,
+          119,
+          121,
+          122
+        ]
+      },
+      {
+        "text": "Caso Faffe: recurso de casación contra la sentencia del TSJA de 22-abr-2026.",
+        "ids": [
+          129,
+          130
+        ]
+      },
+      {
+        "text": "Caso Púnica: casación de la rama murciana (sentencia de 8-sep-2025).",
+        "ids": [
+          81,
+          256,
+          257,
+          258,
+          259
+        ]
+      },
+      {
+        "text": "Caso Umbra: juicio de la pieza Teatro Circo señalado para dic-2027.",
+        "ids": [
+          383,
+          384,
+          385
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "prs": [],
     "summary": "Revisión semanal: se investigaron las 65 causas activas (sin repaso mensual de las resueltas) y una pasada de descubrimiento del 9 al 15-dic-2026. El buscador devolvió poco posterior al 2-dic, así que las causas sin novedad se leen como no verificadas, no como confirmadas. Un cambio de estado: el TSJC aplica la amnistía a Jové y Salvadó (Caso organización del 1-O) y archiva la causa el 10-dic. Además se actualiza el resumen de Caso Inipro (visto para sentencia el 11-dic). No se encontró ninguna causa nueva que cumpla el requisito de apertura judicial. Además, revisión de partido de los 196 cargos sin partido con el nuevo criterio (Wikipedia solo como pista hacia la fuente que cita): se asigna partido a 16 (PP 6, Compromís 2, IU 1, Podemos 1, PNV 1, PSOE 1, UM 1, ICV 1, BNG 1, SALF 1; ICV, BNG y SALF son valores nuevos); 74 quedan sin partido por su cargo (funcionarios, policías, gestores) y el resto, sin prueba suficiente. Total: 484 registros.",

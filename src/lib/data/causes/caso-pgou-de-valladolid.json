@@ -3,9 +3,15 @@
   "name": "Caso PGOU de Valladolid",
   "acts": [
     {
-      "type": "imputacion",
-      "date": "2019",
-      "verified": false,
+      "type": "procesamiento",
+      "date": "2016",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/castilla-y-leon/ayuntamiento-valladolid-leon-riva-instruccion_1_1200045.html",
+          "quote": "La apertura de juicio oral se decretó en 2016"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 431,
@@ -29,7 +35,17 @@
       "type": "sentencia",
       "date": "2019-12-03",
       "court": "audiencia-provincial-de-valladolid",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Valladolid-condena-al-exconcejal-de-Urbanismo-de-la-capital-por-las-irregularidades-cometidas-en-la-modificacion-del-Plan-General-en-2003",
+          "quote": "dos de inhabilitación para el cargo de concejal por un delito de falsedad en documento oficial y varios delitos de prevaricación"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Valladolid-condena-al-exconcejal-de-Urbanismo-de-la-capital-por-las-irregularidades-cometidas-en-la-modificacion-del-Plan-General-en-2003",
+          "quote": "Los tres acusados son absueltos del delito de tráfico de influencias"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 431,
@@ -52,9 +68,47 @@
             "falsedad documental"
           ],
           "penalty": {
-            "prisonMonths": 15
+            "prisonMonths": 15,
+            "disqualificationMonths": 15,
+            "fineEur": 1350
           },
           "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2022-02",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20220223/supremo-desestima-recursos-mezquita-aller-pgou-valladolid/652435090_0.html",
+          "quote": "El Tribunal Supremo ha desestimado los recursos de casación contra la sentencia condenatoria por el denominado 'caso PGOU' de Valladolid"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 432,
+          "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
+      "type": "firmeza",
+      "date": "2022-02",
+      "court": "audiencia-provincial-de-valladolid",
+      "sources": [
+        {
+          "url": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20220223/supremo-desestima-recursos-mezquita-aller-pgou-valladolid/652435090_0.html",
+          "quote": "Mezquita y Álvarez Aller, únicos que recurren al Supremo la sentencia por 'caso PGOU'"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 431
         }
       ]
     }

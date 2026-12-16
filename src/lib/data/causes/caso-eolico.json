@@ -4,8 +4,15 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2006",
-      "verified": false,
+      "date": "2006-02-14",
+      "court": "juzgado-de-instruccion-n-7-de-las-palmas-de-gran-canaria",
+      "sources": [
+        {
+          "url": "https://www.lavozdelanzarote.com/en/news/politics/judge-parramon-issues-an-order-of-provisional-imprisonment-without-bail-for-celso-perdomo-and-monica-quintana_38276_102.html",
+          "quote": "has issued an order of provisional imprisonment without bail"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 298,
@@ -14,14 +21,7 @@
             "malversación",
             "revelación de secretos"
           ]
-        }
-      ]
-    },
-    {
-      "type": "imputacion",
-      "date": "2018",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 299,
           "charges": [
@@ -35,7 +35,17 @@
       "type": "sentencia",
       "date": "2018-09-07",
       "court": "audiencia-provincial-de-las-palmas",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/High-Courts-of-Justice/HCJ-Canary-Islands/Pressroom/Press-Archive/La-Audiencia-de-Las-Palmas-condena-a-dos-anos-y-cuatro-meses-de-carcel-al-principal-imputado-en-el--caso-eolico--",
+          "quote": "condenando al principal acusado, el exdirector general de Industria del Gobierno de Canarias a un total de dos años y cuatro meses de cárcel"
+        },
+        {
+          "url": "https://www.eldiario.es/canariasahora/tribunales/penas-fuertes-acusados-eolico-ingresar_1_1951326.html",
+          "quote": "es susceptible de recurso de apelación ante el Tribunal Superior de Justicia"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 298,
