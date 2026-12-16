@@ -1,4 +1,4 @@
-import { CATEGORIES, CRIMES, PARTIES, STATUSES, normalize, type Allegiance, type Party, type Cause, type CaseStatus, type Crime, type ListedSuspect, type SuspectView } from "@/lib/schema";
+import { CATEGORIES, CRIMES, PARTIES, STATUSES, normalize, type Allegiance, type Party, type Cause, type CaseStatus, type Crime, type ListedSuspect, type SuspectAct, type SuspectView } from "@/lib/schema";
 import { formatEur, statusCount, statusTally } from "@/lib/status-ui";
 
 /**
@@ -136,6 +136,21 @@ export function findCause<T extends ListedSuspect>(cases: T[], caso: string): Ca
     amount: cause.amount,
     members: inCause.map(({ suspect, cause: k }) => ({ suspect, status: k.status, cause: k })),
   };
+}
+
+/** One act of a cause with everyone it names; `act` is the first person's copy, for the fields all share. */
+export type CauseAct = { act: SuspectAct; people: { name: string; act: SuspectAct }[] };
+
+/** A cause's acts, each once and oldest first, rebuilt from its members' own timelines. */
+export function causeTimeline(cause: CauseOverview): CauseAct[] {
+  const byIndex = new Map<number, CauseAct>();
+  for (const { suspect } of cause.members)
+    for (const act of suspect.acts ?? []) {
+      if (act.cause !== cause.name) continue;
+      const entry = byIndex.get(act.index) ?? { act, people: [] };
+      byIndex.set(act.index, { ...entry, people: [...entry.people, { name: suspect.suspect, act }] });
+    }
+  return [...byIndex.values()].sort((a, b) => a.act.index - b.act.index);
 }
 
 /** Distinct values, most frequent first, ties in first-seen order. */

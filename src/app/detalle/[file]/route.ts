@@ -12,7 +12,7 @@ const fileOf = (id: number) => detailPath(id).split("/").at(-1)!;
 const details = new Map<string, SuspectDetail>(
   deriveView(suspects, changelog).map((c) => [
     fileOf(c.id),
-    { summary: c.summary, sourceUrls: c.sourceUrls, history: c.history },
+    { summary: c.summary, sourceUrls: c.sourceUrls, history: c.history, acts: c.acts },
   ]),
 );
 

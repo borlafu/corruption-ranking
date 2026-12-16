@@ -2,6 +2,7 @@ import { Scale, Euro, Gavel } from "lucide-react";
 import { badgeVariants } from "@/components/ui/badge";
 import { FilterLink, SuspectLink } from "@/components/nav";
 import { SourceList } from "@/components/source-list";
+import { PersonTimeline } from "@/components/act-timeline";
 import { PenaltyInfo } from "@/components/info-popover";
 import { formatPenalty, formatToServe, type ListedSuspect, type Suspect, type SuspectDetail } from "@/lib/schema";
 import { slug } from "@/lib/filters";
@@ -86,6 +87,7 @@ export function CaseDetailRow({ caseData: c, related: relatedCases }: Props) {
                     </div>
                   </div>
                 )}
+                <PersonTimeline acts={c.acts?.filter((act) => act.cause === cause.name) ?? []} />
               </li>
             ))}
           </ul>

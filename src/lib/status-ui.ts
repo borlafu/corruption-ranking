@@ -1,5 +1,5 @@
 import { Briefcase, Handshake, Landmark, Users, Vote, type LucideIcon } from "lucide-react";
-import { STATUS_SEVERITY, type Allegiance, type CaseStatus, type ChangeKind, type Clemency, type Party } from "@/lib/schema";
+import { STATUS_SEVERITY, amounts, type ActType, type Allegiance, type CaseStatus, type ChangeKind, type Clemency, type Party, type SuspectAct } from "@/lib/schema";
 
 // Class names are spelled out in full so Tailwind can detect them.
 export const statusConfig: Record<CaseStatus, { label: string; className: string }> = {
@@ -53,6 +53,38 @@ const UTC_DATE: Intl.DateTimeFormatOptions = { timeZone: "UTC", day: "numeric", 
 /** Formats an ISO date (YYYY-MM-DD) without shifting it to the visitor's time zone. */
 export function formatDate(iso: string, options: Intl.DateTimeFormatOptions = UTC_DATE): string {
   return new Date(iso).toLocaleDateString("es-ES", { ...options, timeZone: "UTC" });
+}
+
+/** A date cut to what is known ("2014", "2014-06", "2014-06-03"), shown at that precision. */
+export function formatPartialDate(date: string): string {
+  if (date.length === 4) return date;
+  return date.length === 7 ? formatDate(`${date}-01`, { month: "short", year: "numeric" }) : formatDate(date);
+}
+
+export const ACT_LABEL: Record<ActType, string> = {
+  imputacion: "Imputación",
+  procesamiento: "Procesamiento",
+  sentencia: "Sentencia",
+  recurso: "Recurso",
+  firmeza: "Firmeza",
+  sobreseimiento: "Sobreseimiento",
+  reapertura: "Reapertura",
+  extincion: "Extinción de la responsabilidad",
+  indulto: "Indulto",
+  amnistia: "Amnistía",
+};
+
+/** What an act left one person with, beyond what its type already says; empty when nothing. */
+export function actOutcome(act: SuspectAct): string {
+  return [
+    act.status && statusConfig[act.status].label,
+    act.penalty && amounts(act.penalty, act.penalty.suspended),
+    // Beside a penalty, no word on firmness means an appeal is pending.
+    act.firm ? "firme" : act.penalty && "no firme",
+    act.scope,
+  ]
+    .filter(Boolean)
+    .join(" · ");
 }
 
 /** "1 condenado/a", "5 condenados/as": every status label ends in "o/a". */

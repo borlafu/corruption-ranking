@@ -1,6 +1,7 @@
 import { ExternalLink } from "lucide-react";
 
-function hostname(url: string): string {
+/** A URL's host without "www.", as the label of its link. */
+export function hostname(url: string): string {
   try {
     return new URL(url).hostname.replace(/^www\./, "");
   } catch {
