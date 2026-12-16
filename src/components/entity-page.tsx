@@ -3,6 +3,7 @@ import { badgeVariants } from "@/components/ui/badge";
 import { StatusCounts } from "@/components/case-banner";
 import { PenaltyInfo } from "@/components/info-popover";
 import { STATUS_SEVERITY, formatPenalty, formatToServe, type Cause, type CaseStatus, type SuspectView } from "@/lib/schema";
+import { jsonLdScript } from "@/lib/jsonld";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { clemencyLabel, formatDate, partyLabel, statusConfig } from "@/lib/status-ui";
 import { causePath, partyPath, suspectPath } from "@/lib/suspects";
@@ -47,7 +48,7 @@ export function EntityPage({ title, path, subtitle, members, children }: Props) 
 
   return (
     <main className="container mx-auto px-4 py-8 md:py-12 max-w-4xl">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdScript(breadcrumbJsonLd) }} />
 
       <header className="mb-8 text-center">
         <p className="font-headline text-2xl font-bold uppercase tracking-wider">

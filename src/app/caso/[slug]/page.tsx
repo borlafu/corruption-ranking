@@ -4,9 +4,10 @@ import { CauseTimeline } from "@/components/act-timeline";
 import { EntityPage, byStatusThenName } from "@/components/entity-page";
 import { deriveView } from "@/lib/schema";
 import { causeTimeline, describeCause, findCause, slug } from "@/lib/filters";
+import { JSONLD_CONTEXT, causeNode, jsonLdScript } from "@/lib/jsonld";
 import { OG_IMAGE, SITE_NAME, clampDescription } from "@/lib/site";
 import { causePath } from "@/lib/suspects";
-import { suspects } from "@/lib/records";
+import { graph, suspects } from "@/lib/records";
 
 const cases = deriveView(suspects);
 
@@ -39,6 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CausePage({ params }: Props) {
   const cause = findCause(cases, (await params).slug);
   if (!cause) notFound();
+  const stored = graph.causes.find((c) => c.name === cause.name);
 
   return (
     <EntityPage
@@ -46,6 +48,12 @@ export default async function CausePage({ params }: Props) {
       path={causePath(cause.name)}
       members={[...cause.members].sort(byStatusThenName)}
     >
+      {stored && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: jsonLdScript({ "@context": JSONLD_CONTEXT, ...causeNode(stored, suspects) }) }}
+        />
+      )}
       <p className="mb-6 text-muted-foreground leading-relaxed">{describeCause(cause)}</p>
       <CauseTimeline acts={causeTimeline(cause)} />
     </EntityPage>

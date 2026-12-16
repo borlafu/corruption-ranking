@@ -6,6 +6,7 @@ import { CaseDetailRow } from "@/components/case-detail-row";
 import { StaticNav } from "@/components/static-nav";
 import { deriveView, relatedTo, type SuspectView } from "@/lib/schema";
 import { changelog } from "@/lib/changelog";
+import { JSONLD_CONTEXT, jsonLdScript, suspectNode } from "@/lib/jsonld";
 import { formatDate, partyLabel, statusConfig } from "@/lib/status-ui";
 import { OG_IMAGE, SITE_NAME, SITE_URL, META_MAX, clampDescription } from "@/lib/site";
 import { partyPath, suspectPath, suspectPaths, suspectSlug } from "@/lib/suspects";
@@ -85,18 +86,13 @@ export default async function SuspectPage({ params }: Props) {
 
   const jsonLd = [
     {
-      "@context": "https://schema.org",
+      "@context": JSONLD_CONTEXT,
       "@type": "ProfilePage",
       url: `${SITE_URL}${path}`,
       inLanguage: "es",
       dateModified: c.lastUpdated,
-      // Identity only: the causes themselves are in the page text, not asserted as schema claims.
-      mainEntity: {
-        "@type": "Person",
-        name: c.suspect,
-        jobTitle: c.title,
-        ...(c.party && { memberOf: { "@type": "Organization", name: partyLabel[c.party] } }),
-      },
+      // Who they are in schema.org terms, and where they stand in each cause in the site's own (`ec:`).
+      mainEntity: suspectNode(c),
     },
     {
       "@context": "https://schema.org",
@@ -110,7 +106,7 @@ export default async function SuspectPage({ params }: Props) {
 
   return (
     <main className="container mx-auto px-4 py-8 md:py-12 max-w-4xl">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdScript(jsonLd) }} />
 
       <header className="mb-8">
         <p className="font-headline text-2xl font-bold uppercase tracking-wider text-center">

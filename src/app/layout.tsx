@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Inter, Oswald } from 'next/font/google';
 import { Analytics } from '@/components/analytics';
+import { DATA_PATH } from '@/lib/jsonld';
 import { DATA_AUTHOR, DATA_LICENSE, DATA_LICENSE_NAME, SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from '@/lib/site';
 import './globals.css';
 
@@ -64,7 +65,11 @@ export default function RootLayout({
           <a href={DATA_LICENSE} rel="license" className={footLinkClass}>
             {DATA_LICENSE_NAME}
           </a>
-          : puedes reutilizarlos citando la fuente.
+          : puedes{' '}
+          <a href={DATA_PATH} className={footLinkClass}>
+            descargarlos
+          </a>{' '}
+          y reutilizarlos citando la fuente.
         </p>
         <Analytics />
       </body>

@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 import { ChangelogHashOpen } from "@/components/changelog-hash-open";
 import { SourceList } from "@/components/source-list";
 import { changelog, countLine } from "@/lib/changelog";
+import { jsonLdScript } from "@/lib/jsonld";
 import { KIND_LABEL, entryId, formatDate, statusConfig } from "@/lib/status-ui";
 import { badgeVariants } from "@/components/ui/badge";
 import { OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -92,7 +93,7 @@ export default function ChangelogPage() {
   );
   return (
     <main className="container mx-auto px-4 py-8 md:py-12 max-w-5xl">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdScript(breadcrumbJsonLd) }} />
       <ChangelogHashOpen />
       <header className="mb-8 text-center">
         <p className="font-headline text-3xl font-bold uppercase tracking-wider">
