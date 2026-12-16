@@ -28,6 +28,16 @@
             "value": "image/png"
           }
         ]
+      },
+      {
+        "comment": "The linked-data download: Hosting knows no type for .jsonld and would serve it as application/octet-stream.",
+        "source": "**/graph.jsonld",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/ld+json; charset=utf-8"
+          }
+        ]
       }
     ]
   }

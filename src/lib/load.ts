@@ -46,11 +46,11 @@ export function checkSuspects(graph: Graph, changelog: ChangelogEntry[]): Checke
   return { issues: parsed.error.issues.map((i) => `${where(i.path)}: ${i.message}`) };
 }
 
-/** The records, or an error listing every issue. `validate-data` prints the same issues one per line. */
-export function loadSuspects(changelog: ChangelogEntry[]): Suspect[] {
+/** The stored graph and its records, or an error listing every issue. `validate-data` prints the same issues one per line. */
+export function loadData(changelog: ChangelogEntry[]): { graph: Graph; suspects: Suspect[] } {
   const graph = checkGraph();
   const suspects = graph.value && graph.issues.length === 0 ? checkSuspects(graph.value, changelog) : undefined;
   const issues = [...graph.issues, ...(suspects?.issues ?? [])];
-  if (!suspects?.value || issues.length > 0) throw new Error(`src/lib/data failed validation:\n  ${issues.join("\n  ")}`);
-  return suspects.value;
+  if (!graph.value || !suspects?.value || issues.length > 0) throw new Error(`src/lib/data failed validation:\n  ${issues.join("\n  ")}`);
+  return { graph: graph.value, suspects: suspects.value };
 }

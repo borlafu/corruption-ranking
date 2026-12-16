@@ -34,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${SITE_URL}/`, lastModified: lastUpdatedISO, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE_URL}/cambios`, lastModified: lastReviewedISO, changeFrequency: "weekly", priority: 0.5 },
+    { url: `${SITE_URL}/datos`, lastModified: lastUpdatedISO, changeFrequency: "weekly", priority: 0.5 },
     ...groups,
     ...suspects,
   ];
