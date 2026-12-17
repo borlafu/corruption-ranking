@@ -34,6 +34,11 @@
         "who": "Los cinco investigados de la pieza archivada del Caso ERE (exconsejero de Innovación, dos exdirectivos de IDEA, dos representantes de empresas)",
         "cause": "Caso ERE (7-dic-2026)",
         "reason": "La única fuente leída no da nombres ni fecha del auto; el registro 128 (Martín Soler) ya consta como sobreseído."
+      },
+      {
+        "who": "José Ángel Fuentes Gago, Bonifacio Díez Sevillano, Marcelino Martín Blas y José Luis Olivera (mandos policiales absueltos)",
+        "cause": "Caso Kitchen (sentencia de 15-dic-2026)",
+        "reason": "Fueron juzgados y absueltos en el mismo procedimiento, pero la única fuente leída (Artículo 14) da una lista general de delitos de la acusación, no los de cada uno, ni su cargo; sin delitos por persona no se añaden. Se añadirán si el texto de la sentencia o una nota del CGPJ los detalla."
       }
     ],
     "unverifiable": [
@@ -122,6 +127,17 @@
       {
         "text": "Caso Altafulla: causa abierta por el Supremo contra Cantorné; solo entraría si se acredita imputación de un cargo autonómico o nacional en la época de los hechos.",
         "ids": []
+      },
+      {
+        "text": "Caso Kitchen: apelación ante la Sala de Apelación de la Audiencia Nacional contra la sentencia de 15-dic-2026 (Fernández Díaz y Martínez anuncian recurso).",
+        "ids": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
       }
     ]
   },
