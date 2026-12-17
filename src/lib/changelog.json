@@ -1,5 +1,131 @@
 [
   {
+    "date": "2026-12-17",
+    "prs": [],
+    "summary": "Revisión diaria sin cambios en los registros: se investigaron las 53 causas activas (sin repaso mensual de las resueltas) y una pasada de descubrimiento del 1 al 17-dic-2026. El buscador devolvió poco posterior a diciembre y muchas causas quedan como no verificadas, no como confirmadas. Se vigilan hitos que no cambian el estado derivado (juicio oral en Caso 3% pieza Infraestructuras desde el 18-nov, Caso Inipro visto para sentencia el 11-dic, archivo de una pieza del Caso ERE el 7-dic, apertura de juicio oral en Caso Mediador). No se encontró ninguna causa nueva que cumpla el requisito de apertura judicial y el alcance. Total: 484 registros.",
+    "changes": [],
+    "notAdded": [
+      {
+        "who": "Félix Alonso Cantorné (diputado de Sumar en Comú Podem)",
+        "cause": "Altafulla (contratos menores)",
+        "reason": "El Supremo abrió causa el 24-abr-2026 por prevaricación, pero los hechos son de su etapa de alcalde de Altafulla (2011-2019), anterior a su escaño; no concurre cargo autonómico o nacional en los hechos. La imputación de Joan Ignasi Elena y Joan Herrera por el TSJC no se ha podido confirmar en una fuente leída."
+      },
+      {
+        "who": "Baltasar Santos (exalcalde de Navalcarnero)",
+        "cause": "Navalcarnero (piedras de granito)",
+        "reason": "Condenado por prevaricación (Audiencia Provincial de Madrid, 16-dic-2026): municipal fuera de capital de provincia y sin cargo autonómico o nacional."
+      },
+      {
+        "who": "Jaime Salmerón (testaferro de Aldama)",
+        "cause": "Caso Hidrocarburos",
+        "reason": "Actor privado periférico citado por Pedraz para el 21-dic-2026; sin cargo público."
+      },
+      {
+        "who": "Eladio Muñiz (concejal de Ribeira), alcaldes de Utrera y San Juan de la Rambla, alcalde de Estepona",
+        "cause": "varias",
+        "reason": "Municipales fuera de capital de provincia, sin cargo autonómico o nacional; el de Ribeira es además una causa de narcotráfico."
+      },
+      {
+        "who": "Manuel I.S. (exdirector comercial de Defex, condenado en 2023 en la pieza Camerún)",
+        "cause": "Caso Defex",
+        "reason": "Las notas del CGPJ solo dan sus iniciales y ninguna fuente leída lo vincula con el registro existente (José Ignacio Encinas Charro); se mantiene sin añadir hasta identificarlo."
+      },
+      {
+        "who": "Los cinco investigados de la pieza archivada del Caso ERE (exconsejero de Innovación, dos exdirectivos de IDEA, dos representantes de empresas)",
+        "cause": "Caso ERE (7-dic-2026)",
+        "reason": "La única fuente leída no da nombres ni fecha del auto; el registro 128 (Martín Soler) ya consta como sobreseído."
+      }
+    ],
+    "unverifiable": [
+      "Caso Acuamed",
+      "Caso Alvise Pérez",
+      "Caso Koldo (nada posterior a la sentencia del Supremo)",
+      "Caso Leire Díez",
+      "Caso Mascarillas Canarias",
+      "Caso Palma Arena",
+      "Caso Perla Negra",
+      "Caso Santana Motor",
+      "Caso Santiago Rusadir",
+      "Caso Umbra",
+      "Caso Zonas Regables"
+    ],
+    "watchlist": [
+      {
+        "text": "Caso 3%: sentencia de la pieza Infraestructuras (juicio en la Audiencia Nacional desde el 18-nov-2026, 17 acusados).",
+        "ids": []
+      },
+      {
+        "text": "Caso Inipro: sentencia de la Audiencia de Tarragona (visto para sentencia el 11-dic-2026; nueve acusados).",
+        "ids": [
+          415,
+          416,
+          417,
+          418
+        ]
+      },
+      {
+        "text": "Caso Mediador: fecha del juicio de la pieza principal, abierto el 25-sep-2026.",
+        "ids": [
+          10,
+          131,
+          132,
+          133,
+          142,
+          143,
+          144
+        ]
+      },
+      {
+        "text": "Caso Leire Díez: declaraciones como investigados de Leire Díez, Santos Cerdán y Pérez Dolset ante Pedraz en ene-2027; la querella de Vox por Correos pasa a la Audiencia Nacional.",
+        "ids": [
+          6,
+          8,
+          11,
+          24,
+          33
+        ]
+      },
+      {
+        "text": "Caso Begoña Gómez: juicio con jurado (confirmado por la Audiencia Provincial de Madrid en jul-2026), fecha por señalar.",
+        "ids": [
+          2,
+          42,
+          43
+        ]
+      },
+      {
+        "text": "Caso Oltra: juicio oral abierto el 5-mar-2026, sin fecha de juicio.",
+        "ids": [
+          282
+        ]
+      },
+      {
+        "text": "Caso Emvicesa: casación del Ministerio Fiscal contra las absoluciones.",
+        "ids": [
+          441,
+          442,
+          443,
+          444
+        ]
+      },
+      {
+        "text": "Caso David Sánchez: recurso ante el TSJ de Extremadura (previsto antes del verano de 2027).",
+        "ids": [
+          7,
+          9
+        ]
+      },
+      {
+        "text": "Caso Tezanos (CIS): diligencias abiertas por el juez Carretero sobre una denuncia de Manos Limpias, ratificación citada el 21-dic-2026; sin imputación admitida.",
+        "ids": []
+      },
+      {
+        "text": "Caso Altafulla: causa abierta por el Supremo contra Cantorné; solo entraría si se acredita imputación de un cargo autonómico o nacional en la época de los hechos.",
+        "ids": []
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "prs": [],
     "summary": "Revisión de hechos, lote 1: se contrastaron con fuentes 16 de las 73 causas que señala la auditoría de datos, las de avisos más graves (condenas sin firmeza desde hace años, resumen que contradice el estado). Sus actos dejan de ser los heredados del modelo anterior: cada uno lleva fecha, tribunal, fuente y cita textual comprobada. Un cambio de estado (tres procesados en Caso Umbra); 16 condenas pasan a constar como firmes; las causas con piezas juzgadas por separado muestran ahora la suma de sus condenas, no la última; se corrigen penas, delitos y tribunales en ERE, Púnica, Faffe, Over Marketing, Palma Arena, Voltor, Can Domenge y Cooperación. La auditoría baja de 151 a 124 registros señalados y de 73 a 67 causas; las restantes quedan para los lotes siguientes. Lote 2: otras 18 causas (procés, ILC, Pujol, ITV, David Sánchez, Koldo, Mediador, Lezo, Máster, Fondos reservados, Faisán, De Miguel, Pallerols, Emarsa, Telecentros, Perla Negra, Avales y Multimedia). Dos cambios de estado: Puigdemont, Comín y Puig constan como procesados (lo fueron en 2018) y un procesado más en Caso Mediador. Se corrigen tribunales y fechas de sentencias en Máster, Faisán, Fondos reservados e ILC, y se añaden los máximos de cumplimiento de Koldo y De Miguel. Lote 3: otras 20 causas (Gürtel, Papeles de Bárcenas, Kitchen, Dina, Palau de la Música, 3%, Taula, IVAM, Brugal, Nóos, Son Espases, Turisme Jove, Maquillaje, Scala, Bitel, Urralburu, Otano, Novo Carthago, Topillo y Desaladora de Escombreras). Dos cambios de estado: los seis acusados de Kitchen, condenados por la Audiencia Nacional el 15-dic-2026 (no firme), y dos procesados en Topillo. Gürtel pasa a contar todas sus piezas, con los máximos de cumplimiento de Bárcenas, Iglesias y Correa. Lote 4: las últimas 17 causas señaladas (Leire Díez, Bankia, Defex, Invercaria, Umax, Mercasevilla, cursos de formación, Cetursa, Emvicesa, Garañón, Garau, chófer de la presidenta, Patronato de Turismo de Fuerteventura, Mascarillas Canarias, Open de Tenis de Madrid, basuras de Toledo y Pokémon). Un cambio de estado: Montelongo, absuelta por el TSJC en dic-2015. Invercaria, Mercasevilla y Pokémon pasan a sumar sus piezas. Se registra la fecha de fallecimiento de siete personas, cuyas penas dejan de figurar como pendientes de cumplir. La auditoría baja a 56 registros señalados en 37 causas. Total: 484 registros.",
