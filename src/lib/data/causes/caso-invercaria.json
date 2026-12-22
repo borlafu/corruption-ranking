@@ -259,6 +259,26 @@
       ]
     },
     {
+      "type": "recurso",
+      "date": "2025-07-16",
+      "court": "tribunal-supremo",
+      "piece": "Cedes Electria",
+      "sources": [
+        {
+          "url": "https://www.elpespunte.es/espana/hasta-3-anos-de-carcel-para-el-expresidente-de-invercaria-y-otros-tres-acusados-por-prestamos-irregulares-a-una-empresa/20250716170500076375.html",
+          "quote": "La Sala desestima los recursos de casación interpuestos por Sauquillo y Haro contra la sentencia"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 141,
+          "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
       "type": "sentencia",
       "date": "2026-03-18",
       "court": "audiencia-provincial-de-sevilla",

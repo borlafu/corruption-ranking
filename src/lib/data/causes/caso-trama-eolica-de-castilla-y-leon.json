@@ -1,0 +1,261 @@
+{
+  "id": "caso-trama-eolica-de-castilla-y-leon",
+  "name": "Caso trama eólica de Castilla y León",
+  "acts": [
+    {
+      "type": "imputacion",
+      "date": "2017-05-10",
+      "court": "juzgado-de-instruccion-n-4-de-valladolid",
+      "sources": [
+        {
+          "url": "https://www.publico.es/economia/juez-abre-diligencias-trama-eolica.html",
+          "quote": "ha admitido la querella de la Fiscalía Anticorrupción"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 83
+        },
+        {
+          "person": 490
+        },
+        {
+          "person": 470
+        },
+        {
+          "person": 491
+        },
+        {
+          "person": 492
+        },
+        {
+          "person": 493
+        },
+        {
+          "person": 467
+        },
+        {
+          "person": 494
+        },
+        {
+          "person": 495
+        },
+        {
+          "person": 496
+        },
+        {
+          "person": 497
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2021-11-18",
+      "court": "juzgado-de-instruccion-n-4-de-valladolid",
+      "sources": [
+        {
+          "url": "https://www.diariodecastillayleon.es/castilla-y-leon/211118/34271/juez-ordena-abrir-juicio-16-acusados-trama-eolica-suma-138-anos-carcel-848m-multa.html",
+          "quote": "El juez ordena abrir juicio a los 16 acusados de la trama eólica"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 83
+        },
+        {
+          "person": 490
+        },
+        {
+          "person": 470
+        },
+        {
+          "person": 491
+        },
+        {
+          "person": 492
+        },
+        {
+          "person": 493
+        },
+        {
+          "person": 467
+        },
+        {
+          "person": 494
+        },
+        {
+          "person": 495
+        },
+        {
+          "person": 496
+        },
+        {
+          "person": 497
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-12-02",
+      "court": "audiencia-provincial-de-valladolid",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valladolid-condena-a-seis-acusados-y-absuelve-a-otros-cinco-en-el-caso-de-la-Trama-Eolica",
+          "quote": "La Audiencia ha condenado a Rafael D. N. a quince años de prisión por un delito continuado de extorsión"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valladolid-condena-a-seis-acusados-y-absuelve-a-otros-cinco-en-el-caso-de-la-Trama-Eolica",
+          "quote": "Ricardo B. S., Francisco E. G., Alberto E. G. y Andrés M. P. han sido condenados como cooperadores necesarios en delitos de cohecho"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valladolid-condena-a-seis-acusados-y-absuelve-a-otros-cinco-en-el-caso-de-la-Trama-Eolica",
+          "quote": "La sentencia dictada por la Audiencia Provincial de Valladolid no es firme"
+        },
+        {
+          "url": "https://www.diariodevalladolid.es/valladolid/261202/288797/sentencia-trama-eolica-condenan-a-15-anos-de-carcel-al-ex-viceconsejero-de-economia-de-castilla-y-leon.html",
+          "quote": "La última de las condenas es para Andrés Martín de Paz, el ex director de Deportes de la Junta de Castilla y León"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 83,
+          "status": "condenado",
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "fraude a la Hacienda Pública"
+          ],
+          "convictions": [
+            "cohecho",
+            "prevaricación",
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 180,
+            "disqualificationMonths": 264,
+            "fineEur": 172696156
+          },
+          "firm": false
+        },
+        {
+          "person": 490,
+          "status": "condenado",
+          "charges": [
+            "fraude a la Hacienda Pública"
+          ],
+          "convictions": [
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "fineEur": 670696
+          },
+          "firm": false
+        },
+        {
+          "person": 470,
+          "status": "condenado",
+          "charges": [
+            "cohecho"
+          ],
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "disqualificationMonths": 114,
+            "fineEur": 106212160
+          },
+          "firm": false
+        },
+        {
+          "person": 491,
+          "status": "condenado",
+          "charges": [
+            "cohecho"
+          ],
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 23,
+            "disqualificationMonths": 83,
+            "fineEur": 47106080
+          },
+          "firm": false
+        },
+        {
+          "person": 492,
+          "status": "condenado",
+          "charges": [
+            "cohecho"
+          ],
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 60,
+            "disqualificationMonths": 132,
+            "fineEur": 100000000
+          },
+          "firm": false
+        },
+        {
+          "person": 493,
+          "status": "condenado",
+          "charges": [
+            "cohecho"
+          ],
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 16,
+            "disqualificationMonths": 60,
+            "fineEur": 2117870
+          },
+          "firm": false
+        },
+        {
+          "person": 467,
+          "status": "absuelto",
+          "charges": [
+            "cohecho",
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 494,
+          "status": "absuelto",
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 495,
+          "status": "absuelto",
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 496,
+          "status": "absuelto",
+          "charges": [
+            "cohecho"
+          ]
+        },
+        {
+          "person": 497,
+          "status": "absuelto",
+          "charges": [
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -153,6 +153,24 @@
           "person": 139
         }
       ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2026-09-08",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "piece": "TPM",
+      "sources": [
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/09/08/procesan-a-un-exconsejero-andaluz-y-17-personas-mas-por-ayudas-irregulares-a-una-empresa/",
+          "quote": "Un juzgado de Sevilla ha procesado por posibles delitos de prevaricación administrativa y malversación al exconsejero andaluz"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 117
+        }
+      ]
     }
   ]
 }

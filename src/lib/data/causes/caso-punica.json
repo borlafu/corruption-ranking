@@ -215,7 +215,7 @@
       "type": "sentencia",
       "date": "2026-07-02",
       "court": "audiencia-nacional",
-      "verified": false,
+      "verified": true,
       "effects": [
         {
           "person": 74,
@@ -229,6 +229,15 @@
             "disqualificationMonths": 102
           },
           "firm": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-dos-anos-y-seis-meses-de-carcel-al-exconsejero-de-la-Presidencia-de-la-Comunidad-de-Madrid-Francisco-Granados-por-delitos-de-fraude-continuado-y-prevaricacion",
+          "quote": "a 2 años y 6 meses de cárcel por delitos de fraude continuado y prevaricación"
+        },
+        {
+          "url": "https://www.infobae.com/espana/2026/07/02/la-audiencia-nacional-condena-a-francisco-granados-a-dos-anos-y-medio-de-carcel-por-amanar-contratos-publicos-en-favor-de-una-empresa-de-festejos-del-caso-punica/"
         }
       ]
     }

@@ -9,7 +9,7 @@
     "causes": [
       "caso-garcia-ortiz"
     ],
-    "summary": "Condenado por el Tribunal Supremo a 2 años de inhabilitación y multa de 7.200 € por revelar datos fiscales de Alberto González Amador. El Supremo informó en contra del indulto (jun-2026) y confirmó 39.009 € de costas (jul-2026). Recurso de amparo ante el TC pendiente.",
+    "summary": "Condenado por el Supremo a 2 años de inhabilitación y multa de 7.200 € por revelar datos fiscales de González Amador. 21-dic-2026: indulto parcial, queda un mes de inhabilitación. Amparo ante el TC pendiente.",
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Alvaro-Garcia-Ortiz-por-un-delito-de-revelacion-de-secretos-a-pena-de-multa-y-2-anos-de-inhabilitacion-para-el-cargo-de-fiscal-general-del-Estado",
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Notas-de-prensa/El-Tribunal-Supremo-informa-desfavorablemente-al-indulto-del-exfiscal-general-del-Estado-Alvaro-Garcia-Ortiz-al-no-apreciar-razones-de-justicia--equidad-o-utilidad-publica",
@@ -1530,9 +1530,10 @@
       "institucional"
     ],
     "causes": [
-      "caso-perla-negra"
+      "caso-perla-negra",
+      "caso-trama-eolica-de-castilla-y-leon"
     ],
-    "summary": "8-ene-2025: condenado a 2a6m por malversación y 3a6m de inhabilitación por prevaricación (edificio Arroyo y polígono Portillo); absuelto del resto. Recurrible en casación. Juzgado también en la trama eólica, vista para sentencia en ene-2026.",
+    "summary": "8-ene-2025, Perla Negra: 2a6m por malversación (casación pendiente). 2-dic-2026, trama eólica: 15 años por extorsión, cohecho, prevaricación y dos delitos contra Hacienda; 172,7 M€ de multa. No firme.",
     "sourceUrls": [
       "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html",
       "https://www.elespanol.com/castilla-y-leon/region/20260121/trama-eolica-queda-vista-sentencia-meses-juicio-valladolid/1003744098153_0.html"
@@ -6908,7 +6909,7 @@
       "caso-azud",
       "caso-noos"
     ],
-    "summary": "Taula (pieza A): 30-jul-2024, 4 años y medio, 9 de inhabilitación y 5 M€ de multa por malversación y cohecho; recurrible. Transvia: TS 30-may-2022, 9 meses y 1 día y 2 años y 1 día de suspensión por cohecho. Azud: procesado (3-sep-2026). Nóos: absuelto (2017).",
+    "summary": "Taula (pieza A): 30-jul-2024, 4 años y medio, 9 de inhabilitación y 5 M€ de multa por malversación y cohecho; recurrible. Transvia: TS 30-may-2022, 9 meses y 1 día y 2 años y 1 día de suspensión por cohecho. Azud: juicio oral abierto (17-dic-2026). Nóos: absuelto (2017).",
     "sourceUrls": [
       "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/-La-Audiencia-de-Valencia-condena-a-cuatro-anos-y-medio-de-prision-al-exvicealcalde-de-Valencia-por-malversacion-y-cohecho",
       "https://valenciaplaza.com/la-audiencia-rechaza-el-recurso-de-grau-y-confirma-su-procesamiento-en-la-causa-del-pitufeo",
@@ -7019,7 +7020,7 @@
     "causes": [
       "caso-azud"
     ],
-    "summary": "Caso Azud (subpieza colegios): investigado desde el auto de 1-oct-2019 por cohecho y prevaricación (regalos del constructor Febrer). 8-jun-2026: la Audiencia de Valencia confirma su imputación; dimite como director general y el PP inicia su suspensión de militancia.",
+    "summary": "Caso Azud: investigado desde oct-2019 por cohecho y prevaricación. 8-jun-2026: la Audiencia de Valencia confirma la imputación; dimite como director general. 3-ago-2026: procesado. 17-dic-2026: juicio oral.",
     "sourceUrls": [
       "https://theobjective.com/espana/tribunales/2026-06-08/audiencia-imputacion-exconcejal-pp-jorge-bellver/",
       "https://www.elespanol.com/valencia/20260608/audiencia-valencia-ratifica-imputacion-jorge-bellver-caso-azud-no-ve-prescripcion-nulidad/1003744277383_0.html",
@@ -8113,13 +8114,14 @@
     "causes": [
       "operacion-fuentona"
     ],
-    "summary": "23-jun-2026: detenida en la Operación Fuentona por contratos municipales con Biosfera Soria, empresa que administró hasta 2019 (226.599 € en 2019-2026); pasa a disposición judicial y queda en libertad. Deja el acta y el PSOE. Secreto prorrogado hasta el 22-dic-2026.",
+    "summary": "23-jun-2026: detenida en la Operación Fuentona por contratos municipales con Biosfera Soria, empresa que administró hasta 2019 (226.599 € en 2019-2026); pasa a disposición judicial y queda en libertad. Deja el acta y el PSOE. Secreto prorrogado hasta el 22-ene-2027.",
     "sourceUrls": [
       "https://www.elespanol.com/castilla-y-leon/region/soria/20260624/concejala-medio-ambiente-soria-pasa-disposicion-judicial-detenidos-libertad/1003744298050_0.html",
       "https://www.esdiario.com/castilla-y-leon/260624/191463/edil-psoe-detenida-soria-sale-libertad-provisional-sigue-investigacion-contrataciones.html",
       "https://www.eldebate.com/espana/castilla-y-leon/20260722/asi-avanza-investigacion-caso-corrupcion-psoe-ayuntamiento-soria_442625.html",
       "https://en.ara.cat/politics/soria-councilor-arrested-for-corruption-resigns-and-leaves-the-psoe_25_5779021.html",
-      "https://www.infobae.com/espana/agencias/2026/11/23/prorrogado-un-mes-mas-el-secreto-de-actuaciones-en-fuentona-que-llevo-al-registro-del-ayuntamiento-de-soria/"
+      "https://www.infobae.com/espana/agencias/2026/11/23/prorrogado-un-mes-mas-el-secreto-de-actuaciones-en-fuentona-que-llevo-al-registro-del-ayuntamiento-de-soria/",
+      "https://www.elcorreodeburgos.com/castilla-y-leon/261218/247904/secreto-caso-fuentona-soria-prorroga-mes-7.html"
     ]
   },
   {
@@ -8686,9 +8688,10 @@
       "entorno"
     ],
     "causes": [
-      "caso-perla-negra"
+      "caso-perla-negra",
+      "caso-trama-eolica-de-castilla-y-leon"
     ],
-    "summary": "8-ene-2025: condenado a 11 meses de prisión por revelación de secretos y tráfico de influencias (Perla Negra), con responsabilidad civil compartida de más de 4,5 M€ con la Junta. No firme. Juzgado también en la trama eólica, vista para sentencia en ene-2026.",
+    "summary": "Perla Negra (8-ene-2025): 11 meses por revelación de secretos y tráfico de influencias, no firme. Trama eólica (2-dic-2026): la Audiencia de Valladolid le absuelve de cohecho y blanqueo.",
     "sourceUrls": [
       "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html",
       "https://www.eldiario.es/castilla-y-leon/tribunales/once-procesados-cuentas-monaco-empresarios-coaccionados-termina-juicio-trama-eolica-castilla-leon_1_12918228.amp.html"
@@ -8732,9 +8735,10 @@
       "entorno"
     ],
     "causes": [
-      "caso-perla-negra"
+      "caso-perla-negra",
+      "caso-trama-eolica-de-castilla-y-leon"
     ],
-    "summary": "8-ene-2025: condenado a 7 meses de prisión y multa de 1,47 M€ por tráfico de influencias (Perla Negra, terrenos de Portillo). No firme. Juzgado también en la trama eólica, vista para sentencia en ene-2026.",
+    "summary": "Perla Negra (8-ene-2025): 7 meses y multa de 1,47 M€ por tráfico de influencias. Trama eólica (2-dic-2026): 4 años de prisión y 106,2 M€ de multa por cohecho. Ambas no firmes.",
     "sourceUrls": [
       "https://www.diariodeleon.es/castilla-y-leon/250108/1763649/corrupcion-perla-negra-zanja-dos-anos-medio-prision.html",
       "https://www.eldiario.es/castilla-y-leon/tribunales/once-procesados-cuentas-monaco-empresarios-coaccionados-termina-juicio-trama-eolica-castilla-leon_1_12918228.amp.html"
@@ -9071,5 +9075,166 @@
       "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-juez-propone-juzgar-a-22-personas-por-la-compra-de-la-sociedad-colombiana-Inassa-",
       "https://www.eldiario.es/madrid/protagonistas-politica-madrilena-ultimo-cuarto_1_6054395.html"
     ]
+  },
+  {
+    "id": 490,
+    "name": "Jesús Rodríguez Recio",
+    "title": "abogado y empresario",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      "caso-trama-eolica-de-castilla-y-leon"
+    ],
+    "summary": "2-dic-2026: la Audiencia de Valladolid le condena a 4 años de prisión y 670.696 € de multa como cooperador de dos delitos contra Hacienda, y le absuelve de cohecho, tráfico de influencias y blanqueo. No firme."
+  },
+  {
+    "id": 491,
+    "name": "Alberto Esgueva",
+    "title": "empresario; ex-director de la internacionalización de la Junta de Castilla y León (ADE Excal)",
+    "categories": [
+      "institucional",
+      "entorno"
+    ],
+    "causes": [
+      "caso-trama-eolica-de-castilla-y-leon"
+    ],
+    "summary": "2-dic-2026: condenado por cohecho en la trama eólica a 2 años menos un día (un medio da 2 años y un día), 47,1 M€ de multa; absuelto de blanqueo. No firme."
+  },
+  {
+    "id": 492,
+    "name": "Ricardo Bravo",
+    "title": "ex-directivo de una filial de Iberdrola",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      "caso-trama-eolica-de-castilla-y-leon"
+    ],
+    "summary": "2-dic-2026: la Audiencia de Valladolid le condena a 5 años de prisión y 100 M€ de multa como cooperador necesario de un delito de cohecho en la trama eólica. No firme."
+  },
+  {
+    "id": 493,
+    "name": "Andrés Martín de Paz",
+    "title": "ex-director general de Deportes de la Junta de Castilla y León",
+    "categories": [
+      "institucional",
+      "entorno"
+    ],
+    "causes": [
+      "caso-trama-eolica-de-castilla-y-leon"
+    ],
+    "summary": "2-dic-2026: la Audiencia de Valladolid le condena a 1 año y 4 meses de prisión y 2,1 M€ de multa como cooperador de cohecho en la trama eólica. No firme."
+  },
+  {
+    "id": 494,
+    "name": "Patricio Llorente",
+    "title": "empresario (constructora Collosa)",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      "caso-trama-eolica-de-castilla-y-leon"
+    ],
+    "summary": "2-dic-2026: la Audiencia de Valladolid le absuelve del cohecho del que se le acusaba en la trama eólica de Castilla y León. Sentencia recurrible."
+  },
+  {
+    "id": 495,
+    "name": "Alejandro Llorente",
+    "title": "empresario (constructora Collosa)",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      "caso-trama-eolica-de-castilla-y-leon"
+    ],
+    "summary": "2-dic-2026: la Audiencia de Valladolid le absuelve del cohecho del que se le acusaba en la trama eólica de Castilla y León. Sentencia recurrible."
+  },
+  {
+    "id": 496,
+    "name": "Miguel Ángel Llorente",
+    "title": "empresario (constructora Collosa)",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      "caso-trama-eolica-de-castilla-y-leon"
+    ],
+    "summary": "2-dic-2026: la Audiencia de Valladolid le absuelve del cohecho del que se le acusaba en la trama eólica de Castilla y León. Sentencia recurrible."
+  },
+  {
+    "id": 497,
+    "name": "María del Mar Moreno",
+    "title": "ex-mujer de Alberto Esgueva",
+    "categories": [
+      "entorno"
+    ],
+    "causes": [
+      "caso-trama-eolica-de-castilla-y-leon"
+    ],
+    "summary": "2-dic-2026: la Audiencia de Valladolid la absuelve del blanqueo de capitales del que se le acusaba en la trama eólica de Castilla y León. Sentencia recurrible."
+  },
+  {
+    "id": 498,
+    "name": "Rafael Rubio",
+    "title": "ex-portavoz socialista en el Ayuntamiento de Valencia; ex-subdelegado del Gobierno",
+    "categories": [
+      "institucional"
+    ],
+    "party": {
+      "id": "psoe",
+      "evidence": {
+        "criterion": 4,
+        "url": "https://www.eldiario.es/comunitat-valenciana/azud-ultimo-caso-corrupcion-urbanistica-relacionado-pp-rita-barbera_1_7938138.html",
+        "quote": "suspendido de militancia en el PSPV cuando se conoció su arresto",
+        "date": "2021-05-16"
+      }
+    },
+    "causes": [
+      "caso-azud"
+    ],
+    "summary": "3-ago-2026: procesado en el caso Azud. 17-dic-2026: apertura de juicio oral por cohecho, prevaricación y blanqueo; Anticorrupción pide 12 años de prisión."
+  },
+  {
+    "id": 499,
+    "name": "Alfonso Gómez Gámez",
+    "title": "ex-director general de Energía y Minas de Aragón; concejal en Zaragoza",
+    "categories": [
+      "institucional"
+    ],
+    "party": {
+      "id": "psoe",
+      "evidence": {
+        "criterion": 4,
+        "url": "https://www.eldiario.es/aragon/politica/guardia-civil-situa-concejal-detenido-zaragoza-pieza-determinante-exito-trama-forestalia_1_13751685.html",
+        "quote": "El PSOE de Aragón anunció ese mismo día la expulsión cautelar de ambos",
+        "date": "2026-12-21"
+      }
+    },
+    "causes": [
+      "caso-forestalia"
+    ],
+    "summary": "14-dic-2026: detenido y puesto en libertad; el juez de Teruel le atribuye prevaricación, cohecho, blanqueo y organización criminal por permisos a Forestalia. El PSOE anuncia su expulsión cautelar."
+  },
+  {
+    "id": 500,
+    "name": "Jesús Lobera",
+    "title": "ex-director del Instituto Aragonés de Gestión Ambiental (Inaga)",
+    "categories": [
+      "institucional"
+    ],
+    "party": {
+      "id": "psoe",
+      "evidence": {
+        "criterion": 4,
+        "url": "https://www.eldiario.es/aragon/politica/guardia-civil-situa-concejal-detenido-zaragoza-pieza-determinante-exito-trama-forestalia_1_13751685.html",
+        "quote": "El PSOE de Aragón anunció ese mismo día la expulsión cautelar de ambos",
+        "date": "2026-12-21"
+      }
+    },
+    "causes": [
+      "caso-forestalia"
+    ],
+    "summary": "14-dic-2026: detenido y puesto en libertad; el juez de Teruel le atribuye prevaricación, cohecho, blanqueo y organización criminal por permisos a Forestalia. El PSOE anuncia su expulsión cautelar."
   }
 ]

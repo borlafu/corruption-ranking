@@ -34,6 +34,26 @@
           "firm": true
         }
       ]
+    },
+    {
+      "type": "indulto",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "url": "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26887.pdf",
+          "quote": "Vengo en indultar parcialmente la pena de inhabilitación especial para el cargo de Fiscal General del Estado"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/gobierno-indulta-ex-fiscal-general-afirma-actuo-preservar-prestigio-fiscalia_1_13749941.html"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 1,
+          "scope": "parcial"
+        }
+      ]
     }
   ]
 }

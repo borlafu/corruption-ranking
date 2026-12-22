@@ -4,14 +4,23 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2025",
+      "date": "2025-11-13",
       "court": "tribunal-de-instancia-de-las-palmas-de-gran-canaria-seccion-de-instruccion-n-2",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/canariasahora/politica/juez-caso-valka-imputa-concejala-inmaculada-medina-cuatro-presuntos-delitos_1_12766699.html",
+          "quote": "falsedad de documento público, prevaricación administrativa y fraude a la administración"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 411,
           "charges": [
-            "malversación"
+            "malversación",
+            "prevaricación",
+            "falsedad documental",
+            "fraude a la administración"
           ]
         }
       ]

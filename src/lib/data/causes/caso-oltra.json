@@ -17,11 +17,22 @@
     },
     {
       "type": "procesamiento",
+      "date": "2026-03-05",
       "court": "juzgado-de-instruccion-n-15-de-valencia",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.eldebate.com/espana/comunidad-valenciana/20260305/jueza-abre-juicio-contra-monica-oltra-supuesto-encubrimiento-abusos-sexuales-exmarido_392372.html",
+          "quote": "El Juzgado de Instrucción número 15 de Valencia ha abierto juicio oral contra la ex dirigente de Compromís"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 282
+          "person": 282,
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ]
         }
       ]
     }

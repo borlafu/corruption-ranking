@@ -32,11 +32,63 @@
     },
     {
       "type": "procesamiento",
-      "court": "audiencia-provincial-de-valencia",
-      "verified": false,
+      "date": "2026-08-03",
+      "court": "juzgado-de-instruccion-n-13-de-valencia",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/comunitat-valenciana/jueza-caso-azud-procesa-cuatro-familiares-rita-barbera-trama-cobro-comisiones-empresarios_1_13483187.html",
+          "quote": "El auto de procedimiento abreviado, dictado el pasado 3 de agosto y notificado este jueves a las partes"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 372,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "malversación",
+            "fraude a la Hacienda Pública",
+            "blanqueo de capitales"
+          ]
+        },
+        {
+          "person": 378
+        },
+        {
+          "person": 498,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "blanqueo de capitales"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2026-12-17",
+      "court": "juzgado-de-instruccion-n-13-de-valencia",
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/21/2774577/jueza-abre-juicio-oral-por-caso-azud-presunta-trama-mordidas-ayuntamiento-valencia.html",
+          "quote": "Así lo ha acordado en un auto del pasado 17 de diciembre, consultado por Europa Press"
+        },
+        {
+          "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/abren-juicio-oral-al-cunado-de-rita-barbera-y-otros-30-acusados-por-el-caso-azud",
+          "quote": "el exportavoz del grupo socialista en el Consistorio y exsubdelegado del Gobierno en Valencia, Rafael Rubio"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 372
+        },
+        {
+          "person": 378
+        },
+        {
+          "person": 498
         }
       ]
     }

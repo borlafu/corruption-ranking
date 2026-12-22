@@ -21,7 +21,14 @@
     {
       "type": "amnistia",
       "date": "2024-07-19",
-      "verified": false,
+      "court": "juzgado-de-instruccion-n-18-de-barcelona",
+      "sources": [
+        {
+          "url": "https://www.elnacional.cat/es/politica/francesc-homs-amnistiado-porque-no-enriquecio-gastos-2012_1255262_102.html",
+          "quote": "La titular del juzgado de instrucción 18 de Barcelona ha amnistiado al exconseller Francesc Homs"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 330
