@@ -52,6 +52,39 @@
           ]
         }
       ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2026-02-25",
+      "court": "juzgado-de-instruccion-n-2-de-cadiz",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/andalucia/cadiz/juzgado-cadiz-procesa-exalcalde-jose-maria-gonzalez-kichi-tareas-asesor-ayuntamiento_1_13021319.html",
+          "quote": "ha dictado un auto de procesamiento contra el exalcalde de Cádiz, José María González"
+        },
+        {
+          "url": "https://theobjective.com/espana/tribunales/2026-02-25/procesan-exalcalde-cadiz-kichi-asesor-ayuntamiento/",
+          "quote": "El auto de procedimiento abreviado pone fin a la instrucción que se inició por una denuncia de CCOO"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 400
+        },
+        {
+          "person": 401
+        },
+        {
+          "person": 402
+        },
+        {
+          "person": 403
+        },
+        {
+          "person": 404
+        }
+      ]
     }
   ]
 }

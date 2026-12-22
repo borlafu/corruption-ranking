@@ -862,6 +862,29 @@
           "person": 128
         }
       ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2026-12-01",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "piece": "ayudas a mineras",
+      "sources": [
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/12/10/el-juez-sigue-el-proceso-contra-el-exdirector-de-trabajo-andaluz-por-ayudas-a-mineras-en-una-pieza-separada-de-los-ere/",
+          "quote": "Según consta en el auto, fechado el pasado 1 de diciembre"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 137,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
     }
   ]
 }

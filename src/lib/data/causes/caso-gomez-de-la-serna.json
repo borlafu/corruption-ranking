@@ -27,8 +27,15 @@
     },
     {
       "type": "procesamiento",
-      "court": "audiencia-nacional",
-      "verified": false,
+      "date": "2020-11-16",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
+        {
+          "url": "https://www.infolibre.es/politica/juez-procesa-aristegui-gomez-serna-sobornar-funcionarios-argelinos-cambio-contratos_1_1190090.html",
+          "quote": "El juez de la Audiencia Nacional José de la Mata ha propuesto juzgar al exembajador español en la India Gustavo de Arístegui"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 187

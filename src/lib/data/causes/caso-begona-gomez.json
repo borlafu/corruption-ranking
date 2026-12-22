@@ -4,8 +4,15 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2024",
-      "verified": false,
+      "date": "2024-04",
+      "court": "juzgado-de-instruccion-n-41-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.newtral.es/caso-begona-gomez/20241007/",
+          "quote": "comenzó a ser investigada judicialmente en abril de 2024 por varios presuntos delitos"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 2,
@@ -18,9 +25,15 @@
     },
     {
       "type": "imputacion",
-      "date": "2024",
+      "date": "2024-07-19",
       "court": "juzgado-de-instruccion-n-41-de-madrid",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/politica/fiscalia-recurre-imputacion-empresario-barrabes-causa-juez-peinado-begona-gomez_1_11540059.html",
+          "quote": "Peinado decidió imputar a Barrabés el pasado viernes, 19 de julio"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 43,
@@ -33,15 +46,16 @@
     },
     {
       "type": "imputacion",
-      "date": "2025",
-      "verified": false,
-      "effects": [
+      "date": "2025-05-06",
+      "court": "juzgado-de-instruccion-n-41-de-madrid",
+      "sources": [
         {
-          "person": 42,
-          "charges": [
-            "malversación"
-          ]
-        },
+          "url": "https://www.infobae.com/espana/2025/05/06/el-juez-peinado-imputa-al-delegado-del-gobierno-en-madrid-en-el-caso-de-begona-gomez/",
+          "quote": "Peinado ha acordado admitir a trámite la querella presentada por Vox e investigar a Martín"
+        }
+      ],
+      "verified": true,
+      "effects": [
         {
           "person": 44,
           "charges": [
@@ -51,25 +65,59 @@
       ]
     },
     {
+      "type": "imputacion",
+      "date": "2025-08-18",
+      "court": "juzgado-de-instruccion-n-41-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.libertaddigital.com/espana/2025-08-18/peinado-imputa-a-begona-gomez-un-delito-de-malversacion-y-la-cita-de-nuevo-a-declarar-7286941/",
+          "quote": "La resolución, fechada el 18 de agosto de 2025, también incluye a su asistente, Cristina Álvarez Rodríguez"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 42,
+          "charges": [
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sobreseimiento",
+      "date": "2025-12-18",
+      "court": "juzgado-de-instruccion-n-41-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.elespanol.com/espana/tribunales/20251218/peinado-archiva-caso-begona-delegado-gobierno-madrid-no-participo-delito-malversacion/1003744060800_0.html",
+          "quote": "decreta el sobreseimiento libre (es decir, el archivo definitivo de la causa) para Martín"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 44
+        }
+      ]
+    },
+    {
       "type": "procesamiento",
-      "court": "audiencia-provincial-de-madrid",
-      "verified": false,
+      "date": "2026-09-21",
+      "court": "juzgado-de-instruccion-n-41-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/politica/juez-peinado-da-ultimo-paso-begona-gomez-sea-juzgada-tribunal-jurado_1_13507684.html",
+          "quote": "ha acordado la apertura de juicio oral contra Begoña Gómez"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 2
         },
         {
           "person": 42
-        }
-      ]
-    },
-    {
-      "type": "sobreseimiento",
-      "court": "juzgado-de-instruccion-n-41-de-madrid",
-      "verified": false,
-      "effects": [
-        {
-          "person": 44
         }
       ]
     }

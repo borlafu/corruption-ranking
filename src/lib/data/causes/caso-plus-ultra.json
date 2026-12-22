@@ -9,13 +9,74 @@
       "verified": false,
       "effects": [
         {
+          "person": 41,
+          "charges": [
+            "tráfico de influencias",
+            "blanqueo de capitales",
+            "organización criminal"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026-05-19",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://theobjective.com/espana/tribunales/2026-05-19/imputacion-zapatero-en-directo/directo/",
+          "quote": "tres delitos: tráfico de influencias, pertenencia a organización criminal y falsedad documental"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
           "person": 13,
           "charges": [
             "organización criminal",
             "tráfico de influencias",
             "falsedad documental"
           ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026-06-12",
+      "court": "audiencia-nacional",
+      "piece": "joyas",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Notas-de-prensa/El-juez-de-la-Audiencia-Nacional-abre-una-pieza-separada-para-investigar-al-expresidente-Jose-Luis-Rodriguez-Zapatero-en-relacion-con-las-joyas-halladas-en-el-registro-de-su-oficina-de-Ferraz",
+          "quote": "investigar a José Luis Rodríguez Zapatero por delitos fiscal y de contrabando"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 13,
+          "charges": [
+            "fraude a la Hacienda Pública"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026-06-18",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.elespanol.com/espana/tribunales/20260618/juez-calama-llama-declarar-investigadas-hijas-zapatero-secretaria-gertrudis/1003744291101_0.html",
+          "quote": "ha acordado dar la condición de investigadas a las hijas del expresidente del Gobierno"
         },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-de-la-Audiencia-Nacional-del-caso-Plus-Ultra-acuerda-investigar-a-las-hijas-y-a-la-secretaria-del-expresidente-Jose-Luis-Rodriguez-Zapatero",
+          "quote": "así como de su secretaria"
+        }
+      ],
+      "verified": true,
+      "effects": [
         {
           "person": 38,
           "charges": [
@@ -35,14 +96,6 @@
           "charges": [
             "tráfico de influencias",
             "blanqueo de capitales"
-          ]
-        },
-        {
-          "person": 41,
-          "charges": [
-            "tráfico de influencias",
-            "blanqueo de capitales",
-            "organización criminal"
           ]
         }
       ]

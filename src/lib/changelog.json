@@ -1,5 +1,530 @@
 [
   {
+    "date": "2026-12-22",
+    "prs": [],
+    "summary": "Revisión de las 58 causas activas (sin barrido mensual de las cerradas) y un pase de descubrimiento hasta el 22-dic-2026. Entra la trama eólica de Castilla y León, con su sentencia del 2-dic-2026, que no se había recogido. Se actualizan Azud, Forestalia, Asesor de Cádiz, García Ortiz y Plus Ultra, entre otras, y se sustituyen actos sin verificar por actos con fuente. Total: 495 registros.",
+    "changes": [
+      {
+        "kind": "nuevo",
+        "ids": [
+          490,
+          491,
+          492,
+          493,
+          494,
+          495,
+          496,
+          497
+        ],
+        "description": "Trama eólica de Castilla y León: la Audiencia de Valladolid condena a seis acusados y absuelve a cinco (2-dic-2026, no firme). Entran los ocho que no figuraban. La extorsión apreciada a Delgado es un delito fuera del esquema. La pena de Alberto Esgueva se anota como 23 meses (dos años menos un día según el CGPJ; un medio da dos años y un día).",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.publico.es/economia/juez-abre-diligencias-trama-eolica.html",
+          "https://www.diariodecastillayleon.es/castilla-y-leon/211118/34271/juez-ordena-abrir-juicio-16-acusados-trama-eolica-suma-138-anos-carcel-848m-multa.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valladolid-condena-a-seis-acusados-y-absuelve-a-otros-cinco-en-el-caso-de-la-Trama-Eolica",
+          "https://www.diariodevalladolid.es/valladolid/261202/288797/sentencia-trama-eolica-condenan-a-15-anos-de-carcel-al-ex-viceconsejero-de-economia-de-castilla-y-leon.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          83,
+          470,
+          467
+        ],
+        "description": "Delgado y Francisco Esgueva, condenados, y Martín Giraldo, absuelto, en la trama eólica, además de su condena en Perla Negra.",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.publico.es/economia/juez-abre-diligencias-trama-eolica.html",
+          "https://www.diariodecastillayleon.es/castilla-y-leon/211118/34271/juez-ordena-abrir-juicio-16-acusados-trama-eolica-suma-138-anos-carcel-848m-multa.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valladolid-condena-a-seis-acusados-y-absuelve-a-otros-cinco-en-el-caso-de-la-Trama-Eolica",
+          "https://www.diariodevalladolid.es/valladolid/261202/288797/sentencia-trama-eolica-condenan-a-15-anos-de-carcel-al-ex-viceconsejero-de-economia-de-castilla-y-leon.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          378
+        ],
+        "description": "Caso Azud: Bellver, procesado por auto del 3-ago-2026; juicio oral abierto el 17-dic-2026.",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.eldiario.es/comunitat-valenciana/jueza-caso-azud-procesa-cuatro-familiares-rita-barbera-trama-cobro-comisiones-empresarios_1_13483187.html",
+          "https://www.ultimahora.es/noticias/comunidades/2026/12/21/2774577/jueza-abre-juicio-oral-por-caso-azud-presunta-trama-mordidas-ayuntamiento-valencia.html",
+          "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/abren-juicio-oral-al-cunado-de-rita-barbera-y-otros-30-acusados-por-el-caso-azud"
+        ],
+        "statusChange": {
+          "cause": "Caso Azud",
+          "from": "investigado",
+          "to": "procesado"
+        }
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          372
+        ],
+        "description": "Caso Azud: fecha y fuente del procesamiento de Grau, delitos, y apertura de juicio oral.",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.eldiario.es/comunitat-valenciana/jueza-caso-azud-procesa-cuatro-familiares-rita-barbera-trama-cobro-comisiones-empresarios_1_13483187.html",
+          "https://www.ultimahora.es/noticias/comunidades/2026/12/21/2774577/jueza-abre-juicio-oral-por-caso-azud-presunta-trama-mordidas-ayuntamiento-valencia.html",
+          "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/abren-juicio-oral-al-cunado-de-rita-barbera-y-otros-30-acusados-por-el-caso-azud"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          498
+        ],
+        "description": "Rafael Rubio, Caso Azud: procesado y con juicio oral abierto. PSOE por su suspensión de militancia en el PSPV tras el arresto.",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.eldiario.es/comunitat-valenciana/jueza-caso-azud-procesa-cuatro-familiares-rita-barbera-trama-cobro-comisiones-empresarios_1_13483187.html",
+          "https://www.ultimahora.es/noticias/comunidades/2026/12/21/2774577/jueza-abre-juicio-oral-por-caso-azud-presunta-trama-mordidas-ayuntamiento-valencia.html",
+          "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/abren-juicio-oral-al-cunado-de-rita-barbera-y-otros-30-acusados-por-el-caso-azud"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          499,
+          500
+        ],
+        "description": "Caso Forestalia: el juez de Teruel atribuye delitos a Gómez Gámez y Lobera (auto del 10-dic-2026). PSOE anunció la expulsión cautelar de ambos.",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.eldiario.es/aragon/politica/guardia-civil-situa-concejal-detenido-zaragoza-pieza-determinante-exito-trama-forestalia_1_13751685.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          400,
+          401,
+          402,
+          403,
+          404
+        ],
+        "description": "Caso asesor de Cádiz: auto de procesamiento del 25-feb-2026, que no constaba como acto.",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.eldiario.es/andalucia/cadiz/juzgado-cadiz-procesa-exalcalde-jose-maria-gonzalez-kichi-tareas-asesor-ayuntamiento_1_13021319.html",
+          "https://theobjective.com/espana/tribunales/2026-02-25/procesan-exalcalde-cadiz-kichi-asesor-ayuntamiento/"
+        ],
+        "statusChange": {
+          "cause": "Caso asesor de Cádiz",
+          "from": "investigado",
+          "to": "procesado"
+        }
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          1
+        ],
+        "description": "Caso García Ortiz: indulto parcial (Real Decreto de 21-dic-2026, BOE del 22); la condena se mantiene y la inhabilitación queda en un mes.",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.boe.es/boe/dias/2026/12/22/pdfs/BOE-A-2026-26887.pdf",
+          "https://www.eldiario.es/politica/gobierno-indulta-ex-fiscal-general-afirma-actuo-preservar-prestigio-fiscalia_1_13749941.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          13,
+          38,
+          39,
+          40
+        ],
+        "description": "Caso Plus Ultra: imputaciones fechadas (19-may y 18-jun-2026) y pieza de las joyas, que añade a Zapatero un delito contra Hacienda (12-jun-2026).",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://theobjective.com/espana/tribunales/2026-05-19/imputacion-zapatero-en-directo/directo/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Notas-de-prensa/El-juez-de-la-Audiencia-Nacional-abre-una-pieza-separada-para-investigar-al-expresidente-Jose-Luis-Rodriguez-Zapatero-en-relacion-con-las-joyas-halladas-en-el-registro-de-su-oficina-de-Ferraz",
+          "https://www.elespanol.com/espana/tribunales/20260618/juez-calama-llama-declarar-investigadas-hijas-zapatero-secretaria-gertrudis/1003744291101_0.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juez-de-la-Audiencia-Nacional-del-caso-Plus-Ultra-acuerda-investigar-a-las-hijas-y-a-la-secretaria-del-expresidente-Jose-Luis-Rodriguez-Zapatero"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          219,
+          220
+        ],
+        "description": "Caso Gürtel, Boadilla: firmes las penas de Correa y Crespo (sentencia del Supremo de 20-nov-2023, contra la que no recurrieron).",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/El-Tribunal-Supremo-confirma-la-condena-que-la-Audiencia-Nacional-impuso-al-exalcalde-de-Boadilla-en-el-caso-Gurtel",
+          "https://www.publico.es/politica/supremo-confirma-36-anos-carcel-exalcalde-boadilla-trama-guertel.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          141
+        ],
+        "description": "Caso Invercaria, Cedes Electria: el Supremo desestima la casación y la condena pasa a firme (jul-2025).",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.elpespunte.es/espana/hasta-3-anos-de-carcel-para-el-expresidente-de-invercaria-y-otros-tres-acusados-por-prestamos-irregulares-a-una-empresa/20250716170500076375.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          117
+        ],
+        "description": "Caso Avales, pieza TPM: procesamiento de Vallejo (publicado el 8-sep-2026).",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.infobae.com/espana/agencias/2026/09/08/procesan-a-un-exconsejero-andaluz-y-17-personas-mas-por-ayudas-irregulares-a-una-empresa/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          137
+        ],
+        "description": "Caso ERE, pieza de ayudas a mineras: Rivera, procedimiento abreviado (1-dic-2026).",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.infobae.com/espana/agencias/2026/12/10/el-juez-sigue-el-proceso-contra-el-exdirector-de-trabajo-andaluz-por-ayudas-a-mineras-en-una-pieza-separada-de-los-ere/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          2,
+          42,
+          43,
+          44
+        ],
+        "description": "Caso Begoña Gómez: actos fechados; la apertura de juicio oral es del Juzgado nº 41 (21-sep-2026), no de la Audiencia.",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.newtral.es/caso-begona-gomez/20241007/",
+          "https://www.eldiario.es/politica/fiscalia-recurre-imputacion-empresario-barrabes-causa-juez-peinado-begona-gomez_1_11540059.html",
+          "https://www.infobae.com/espana/2025/05/06/el-juez-peinado-imputa-al-delegado-del-gobierno-en-madrid-en-el-caso-de-begona-gomez/",
+          "https://www.libertaddigital.com/espana/2025-08-18/peinado-imputa-a-begona-gomez-un-delito-de-malversacion-y-la-cita-de-nuevo-a-declarar-7286941/",
+          "https://www.elespanol.com/espana/tribunales/20251218/peinado-archiva-caso-begona-delegado-gobierno-madrid-no-participo-delito-malversacion/1003744060800_0.html",
+          "https://www.eldiario.es/politica/juez-peinado-da-ultimo-paso-begona-gomez-sea-juzgada-tribunal-jurado_1_13507684.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          187,
+          188
+        ],
+        "description": "Caso Gómez de la Serna: procesamiento fechado (16-nov-2020).",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.infolibre.es/politica/juez-procesa-aristegui-gomez-serna-sobornar-funcionarios-argelinos-cambio-contratos_1_1190090.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          330
+        ],
+        "description": "Caso Acción Exterior: amnistía verificada (19-jul-2024).",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.elnacional.cat/es/politica/francesc-homs-amnistiado-porque-no-enriquecio-gastos-2012_1255262_102.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          411
+        ],
+        "description": "Caso Valka: imputación fechada (13-nov-2025) y delitos completos.",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.eldiario.es/canariasahora/politica/juez-caso-valka-imputa-concejala-inmaculada-medina-cuatro-presuntos-delitos_1_12766699.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          282
+        ],
+        "description": "Caso Oltra: apertura de juicio oral fechada (5-mar-2026), con malversación.",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.eldebate.com/espana/comunidad-valenciana/20260305/jueza-abre-juicio-contra-monica-oltra-supuesto-encubrimiento-abusos-sexuales-exmarido_392372.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          74
+        ],
+        "description": "Caso Púnica: sentencia de Granados de 2-jul-2026 verificada.",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-dos-anos-y-seis-meses-de-carcel-al-exconsejero-de-la-Presidencia-de-la-Comunidad-de-Madrid-Francisco-Granados-por-delitos-de-fraude-continuado-y-prevaricacion",
+          "https://www.infobae.com/espana/2026/07/02/la-audiencia-nacional-condena-a-francisco-granados-a-dos-anos-y-medio-de-carcel-por-amanar-contratos-publicos-en-favor-de-una-empresa-de-festejos-del-caso-punica/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          213
+        ],
+        "description": "Caso Erial: la absolución de Olivas es de la Audiencia de Valencia (15-oct-2024), no del Tribunal Supremo.",
+        "rationale": "Acto añadido o verificado con fuentes abiertas en esta revisión y cita textual.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valencia-condena-a-10-anos-y-5-meses-de-prision-al-expresidente-de-la-Generalitat-Eduardo-Zaplana-por-el--caso-Erial-"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          63
+        ],
+        "description": "Caso Montoro: se elimina una imputación fechada en 2015; la causa se abrió en 2018 y Zabala consta investigado desde 2025.",
+        "rationale": "eldiario.es (16-jul-2025) sitúa la apertura hace siete años y le nombra entre los investigados.",
+        "sourceUrls": [
+          "https://www.eldiario.es/politica/juez-imputa-cristobal-montoro-beneficiar-ilegalmente-empresas-gasisticas-ministro-hacienda_1_12470088.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          437
+        ],
+        "description": "Operación Fuentona: secreto del sumario prorrogado hasta el 22-ene-2027.",
+        "sourceUrls": [
+          "https://www.elcorreodeburgos.com/castilla-y-leon/261218/247904/secreto-caso-fuentona-soria-prorroga-mes-7.html"
+        ]
+      }
+    ],
+    "notAdded": [
+      {
+        "who": "Josep Pujol Ferrusola y Luis Delso",
+        "cause": "Caso Pujol",
+        "reason": "El CGPJ fija ya las penas, pero se mantiene el criterio del 16-dic-2026: actores no principales."
+      },
+      {
+        "who": "Tomás Villanueva y Manuel Ordóñez",
+        "cause": "Caso trama eólica de Castilla y León",
+        "reason": "Fallecidos antes de la sentencia; sin delitos individuales en las fuentes."
+      },
+      {
+        "who": "José María Corbín y Jaime Febrer",
+        "cause": "Caso Azud",
+        "reason": "Particulares con juicio oral abierto pero no juzgados."
+      },
+      {
+        "who": "Rosa María Verdú y Francisco Doménech",
+        "cause": "Caso Azud",
+        "reason": "Cargos municipales fuera de capital de provincia."
+      },
+      {
+        "who": "Leonardo Marcos, Leticia de la Hoz, Luis Sáenz de Tejada, Pere Rusiñol y Ángel Pérez-Maura",
+        "cause": "Caso Leire Díez",
+        "reason": "Sin delitos por persona (Marcos, De la Hoz, Pérez-Maura) o particulares aún no juzgados."
+      },
+      {
+        "who": "Fernando García Acuña",
+        "cause": "Caso asesor de Cádiz",
+        "reason": "Asesor externo de un grupo municipal, sin cargo público; aún no juzgado."
+      },
+      {
+        "who": "Francisco del Río",
+        "cause": "Caso Santana Motor",
+        "reason": "Citado según varios medios (auto de 16-oct-2026), pero uno le da como testigo y no constan sus delitos."
+      },
+      {
+        "who": "Donantes de SALF detenidos (17-dic-2026)",
+        "cause": "Caso Alvise Pérez",
+        "reason": "Sin acto del Supremo que les nombre."
+      },
+      {
+        "who": "José Bono",
+        "reason": "Solo denuncia; no hay imputación."
+      },
+      {
+        "who": "Fran Sánchez y Joan Ignasi Elena",
+        "reason": "Pendiente de verificar (actuaciones anteriores a esta ventana)."
+      }
+    ],
+    "unverifiable": [
+      "Caso Acuamed",
+      "Caso Can Domenge",
+      "Caso Dina",
+      "Caso Emvicesa",
+      "Caso Eólico",
+      "Caso Faffe",
+      "Caso Mascarillas Canarias",
+      "Caso Palma Arena",
+      "Caso Perla Negra",
+      "Caso Plan E de Alicante",
+      "Caso Santiago Rusadir",
+      "Caso Zonas Regables"
+    ],
+    "watchlist": [
+      {
+        "text": "Trama eólica de Castilla y León: apelación ante el TSJ.",
+        "ids": [
+          83,
+          467,
+          470,
+          490,
+          491,
+          492,
+          493,
+          494,
+          495,
+          496,
+          497
+        ]
+      },
+      {
+        "text": "Caso Azud: señalamiento del juicio.",
+        "ids": [
+          372,
+          378,
+          498
+        ]
+      },
+      {
+        "text": "Caso Forestalia: comparecencias de los investigados del 14-dic y aceptación de la causa por la Audiencia Nacional.",
+        "ids": [
+          19,
+          499,
+          500
+        ]
+      },
+      {
+        "text": "Caso Lezo: sentencias de las piezas Inassa y campo de golf.",
+        "ids": [
+          73,
+          479,
+          480,
+          481,
+          484,
+          486,
+          487,
+          488
+        ]
+      },
+      {
+        "text": "Caso ERE: nueva sentencia de la Audiencia de Sevilla tras la inadmisión del TJUE.",
+        "ids": [
+          14,
+          15,
+          20,
+          114,
+          115,
+          116,
+          117,
+          119,
+          121,
+          122
+        ]
+      },
+      {
+        "text": "Caso Inipro: sentencia.",
+        "ids": [
+          415,
+          416,
+          417,
+          418
+        ]
+      },
+      {
+        "text": "Caso cursos de formación: decidir antes del 7-ene-2027 si procesa o archiva la macrocausa.",
+        "ids": [
+          114,
+          136
+        ]
+      },
+      {
+        "text": "Caso Gürtel: penas y firmeza de las conformidades de la pieza Orange Market (2024).",
+        "ids": [
+          219,
+          220,
+          269
+        ]
+      },
+      {
+        "text": "Caso Montoro: competencia territorial (deliberada el 14-dic).",
+        "ids": [
+          63
+        ]
+      },
+      {
+        "text": "Caso Plus Ultra: declaraciones citadas para el 26-feb-2027.",
+        "ids": [
+          13,
+          40
+        ]
+      },
+      {
+        "text": "Caso Leire Díez: declaraciones en enero de 2027.",
+        "ids": [
+          6,
+          8,
+          36
+        ]
+      },
+      {
+        "text": "Caso Santana Motor: plazo de instrucción y situación de Del Río.",
+        "ids": [
+          138,
+          139,
+          157,
+          158,
+          159
+        ]
+      },
+      {
+        "text": "Caso David Sánchez: apelación ante el TSJ de Extremadura.",
+        "ids": [
+          7,
+          9,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156
+        ]
+      },
+      {
+        "text": "Caso Kitchen: apelación ante la Audiencia Nacional.",
+        "ids": [
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "text": "Caso Pujol: casación.",
+        "ids": [
+          106,
+          328
+        ]
+      },
+      {
+        "text": "Caso Plan E de Alicante: firmeza, y comprobar la pena y el nombre del técnico condenado.",
+        "ids": [
+          370
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "prs": [],
     "summary": "Revisión de hechos, lote 1: se contrastaron con fuentes 16 de las 73 causas que señala la auditoría de datos, las de avisos más graves (condenas sin firmeza desde hace años, resumen que contradice el estado). Sus actos dejan de ser los heredados del modelo anterior: cada uno lleva fecha, tribunal, fuente y cita textual comprobada. Un cambio de estado (tres procesados en Caso Umbra); 16 condenas pasan a constar como firmes; las causas con piezas juzgadas por separado muestran ahora la suma de sus condenas, no la última; se corrigen penas, delitos y tribunales en ERE, Púnica, Faffe, Over Marketing, Palma Arena, Voltor, Can Domenge y Cooperación. La auditoría baja de 151 a 124 registros señalados y de 73 a 67 causas; las restantes quedan para los lotes siguientes. Lote 2: otras 18 causas (procés, ILC, Pujol, ITV, David Sánchez, Koldo, Mediador, Lezo, Máster, Fondos reservados, Faisán, De Miguel, Pallerols, Emarsa, Telecentros, Perla Negra, Avales y Multimedia). Dos cambios de estado: Puigdemont, Comín y Puig constan como procesados (lo fueron en 2018) y un procesado más en Caso Mediador. Se corrigen tribunales y fechas de sentencias en Máster, Faisán, Fondos reservados e ILC, y se añaden los máximos de cumplimiento de Koldo y De Miguel. Lote 3: otras 20 causas (Gürtel, Papeles de Bárcenas, Kitchen, Dina, Palau de la Música, 3%, Taula, IVAM, Brugal, Nóos, Son Espases, Turisme Jove, Maquillaje, Scala, Bitel, Urralburu, Otano, Novo Carthago, Topillo y Desaladora de Escombreras). Dos cambios de estado: los seis acusados de Kitchen, condenados por la Audiencia Nacional el 15-dic-2026 (no firme), y dos procesados en Topillo. Gürtel pasa a contar todas sus piezas, con los máximos de cumplimiento de Bárcenas, Iglesias y Correa. Lote 4: las últimas 17 causas señaladas (Leire Díez, Bankia, Defex, Invercaria, Umax, Mercasevilla, cursos de formación, Cetursa, Emvicesa, Garañón, Garau, chófer de la presidenta, Patronato de Turismo de Fuerteventura, Mascarillas Canarias, Open de Tenis de Madrid, basuras de Toledo y Pokémon). Un cambio de estado: Montelongo, absuelta por el TSJC en dic-2015. Invercaria, Mercasevilla y Pokémon pasan a sumar sus piezas. Se registra la fecha de fallecimiento de siete personas, cuyas penas dejan de figurar como pendientes de cumplir. La auditoría baja a 56 registros señalados en 37 causas. Total: 484 registros.",

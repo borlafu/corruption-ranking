@@ -1032,6 +1032,35 @@
       ]
     },
     {
+      "type": "recurso",
+      "date": "2023-11-20",
+      "court": "tribunal-supremo",
+      "piece": "Boadilla",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/El-Tribunal-Supremo-confirma-la-condena-que-la-Audiencia-Nacional-impuso-al-exalcalde-de-Boadilla-en-el-caso-Gurtel",
+          "quote": "dieciséis se habían mostrado conformes con la calificación del Ministerio Fiscal y no recurrieron la sentencia"
+        },
+        {
+          "url": "https://www.publico.es/politica/supremo-confirma-36-anos-carcel-exalcalde-boadilla-trama-guertel.html",
+          "quote": "Ninguno de los dos se encuentra entre los condenados que han recurrido al Tribunal Supremo"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 219,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 220,
+          "status": "condenado",
+          "firm": true
+        }
+      ]
+    },
+    {
       "type": "sentencia",
       "date": "2024-05-27",
       "court": "audiencia-nacional",

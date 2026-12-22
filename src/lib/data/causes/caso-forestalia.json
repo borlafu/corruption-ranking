@@ -19,6 +19,38 @@
           ]
         }
       ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026-12-10",
+      "court": "tribunal-de-instancia-n-1-de-teruel",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/aragon/politica/guardia-civil-situa-concejal-detenido-zaragoza-pieza-determinante-exito-trama-forestalia_1_13751685.html",
+          "quote": "El juez imputa a Gómez Gámez y a Lobera presuntos delitos de prevaricación, cohecho pasivo, blanqueo de capitales y pertenencia a organización criminal"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 499,
+          "charges": [
+            "prevaricación",
+            "cohecho",
+            "blanqueo de capitales",
+            "organización criminal"
+          ]
+        },
+        {
+          "person": 500,
+          "charges": [
+            "prevaricación",
+            "cohecho",
+            "blanqueo de capitales",
+            "organización criminal"
+          ]
+        }
+      ]
     }
   ]
 }

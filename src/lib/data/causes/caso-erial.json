@@ -95,17 +95,16 @@
             "fineEur": 20000000
           },
           "firm": false
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "court": "tribunal-supremo",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 213,
           "status": "absuelto"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valencia-condena-a-10-anos-y-5-meses-de-prision-al-expresidente-de-la-Generalitat-Eduardo-Zaplana-por-el--caso-Erial-",
+          "quote": "absuelve a los ocho encausados restantes entre los que figura otro expresidente del Gobierno valenciano, José Luis Olivas"
         }
       ]
     }

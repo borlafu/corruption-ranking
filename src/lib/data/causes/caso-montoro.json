@@ -4,23 +4,6 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2015",
-      "court": "juzgado-de-instruccion-n-2-de-tarragona",
-      "verified": false,
-      "effects": [
-        {
-          "person": 63,
-          "charges": [
-            "cohecho",
-            "prevaricación",
-            "tráfico de influencias",
-            "falsedad documental"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "imputacion",
       "date": "2025",
       "court": "juzgado-de-instruccion-n-2-de-tarragona",
       "verified": false,
@@ -126,6 +109,15 @@
         },
         {
           "person": 62,
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "tráfico de influencias",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 63,
           "charges": [
             "cohecho",
             "prevaricación",

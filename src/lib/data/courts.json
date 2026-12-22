@@ -338,5 +338,13 @@
   {
     "id": "tribunal-supremo",
     "name": "Tribunal Supremo"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-13-de-valencia",
+    "name": "Juzgado de Instrucción nº 13 de Valencia"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-4-de-valladolid",
+    "name": "Juzgado de Instrucción nº 4 de Valladolid"
   }
 ]
