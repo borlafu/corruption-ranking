@@ -2,7 +2,7 @@
   {
     "date": "2026-12-25",
     "prs": [],
-    "summary": "Revisión de hechos de las 32 personas que constaban como condenadas sin ningún acto con fuente propia (17 causas; sin revisión del resto ni pase de descubrimiento). Las 32 condenas se confirman y ya tienen fecha, tribunal y fuente. No cambia ningún estado ni ninguna pena de prisión; se corrigen o completan inhabilitaciones, una multa, fechas y años de entrada. Total: 495 registros.",
+    "summary": "Revisión de hechos de las 32 personas que constaban como condenadas sin ningún acto con fuente propia (17 causas; sin revisión del resto ni pase de descubrimiento). Las 32 condenas se confirman y ya tienen fecha, tribunal y fuente. No cambia ningún estado ni ninguna pena de prisión; se corrigen o completan inhabilitaciones, una multa, fechas y años de entrada. También se revisa el Caso Montoro: los 14 investigados constan como tales desde 2021, no desde 2025. Total: 495 registros.",
     "changes": [
       {
         "kind": "actualizado",
@@ -246,9 +246,42 @@
           "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-absuelve-al-exalcalde-de-Jaen-y-condena-a-siete-personas-por-delitos-de-malversacion-y-falsedad",
           "https://www.horajaen.com/2026/02/24/el-supremo-ratifica-las-penas-del-caso-matinsreg-y-da-por-cerrada-la-causa-por-fraude-en-servicios-municipales-de-jaen/"
         ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ],
+        "description": "Caso Montoro: la imputación de los 14 se fecha el 16-dic-2021, no en 2025; el auto estuvo bajo secreto hasta el 19-jun-2025 y se conoció el 16-jul-2025. Se añade el fraude a la administración, que faltaba. El 22-dic-2026 la Audiencia de Tarragona rechazó anular su auto sobre la competencia y la causa sigue en Tarragona. Los 14 siguen como investigados.",
+        "rationale": "EFE fecha la imputación de Montoro y los otros 27 investigados; elDiario.es y Público nombran a los 14 y recogen los delitos que el juez atribuye a todos. Los delitos se toman de la prensa de jul-2025, no del texto del auto de 2021. Negociaciones prohibidas y corrupción en los negocios no están en la lista de delitos del sitio.",
+        "sourceUrls": [
+          "https://www.infobae.com/espana/agencias/2026/07/27/el-juez-prorroga-seis-meses-mas-la-causa-sumamente-compleja-en-que-investiga-a-montoro/",
+          "https://www.eldiario.es/politica/juez-imputa-cristobal-montoro-beneficiar-ilegalmente-empresas-gasisticas-ministro-hacienda_1_12470088.html",
+          "https://www.publico.es/politica/tribunales/cristobal-montoro-exministro-pp-imputado-favorecer-clientes-despacho-fundo.html",
+          "https://www.infobae.com/espana/2026/12/23/el-caso-montoro-se-queda-en-tarragona-la-audiencia-rechaza-el-ultimo-intento-de-equipo-economico-para-trasladar-la-investigacion-a-madrid/"
+        ]
       }
     ],
-    "notAdded": [],
+    "notAdded": [
+      {
+        "who": "Covadonga Gómez Garrido",
+        "cause": "Caso Montoro",
+        "reason": "Administrativa de Equipo Económico, sin cargo público ni de partido; figura secundaria."
+      }
+    ],
     "unverifiable": [
       "Caso Cártel del Fuego (firmeza de la condena de Castellano)",
       "Caso Treball (resolución que hizo firme la sentencia; consta firme por el indulto)",
@@ -281,6 +314,25 @@
         "ids": [
           225,
           226
+        ]
+      },
+      {
+        "text": "Caso Montoro: declaración de Montoro y de los demás investigados aún sin citar; instrucción prorrogada seis meses en jul-2026.",
+        "ids": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
         ]
       }
     ]
