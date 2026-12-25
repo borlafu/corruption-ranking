@@ -4,14 +4,37 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2025",
+      "date": "2021-12-16",
       "court": "juzgado-de-instruccion-n-2-de-tarragona",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/07/27/el-juez-prorroga-seis-meses-mas-la-causa-sumamente-compleja-en-que-investiga-a-montoro/",
+          "quote": "El juez acordó formalmente el 16 de diciembre de 2021 la imputación de Montoro y de los otros 27 investigados"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/juez-imputa-cristobal-montoro-beneficiar-ilegalmente-empresas-gasisticas-ministro-hacienda_1_12470088.html",
+          "quote": "El juez atribuye a Montoro y al resto de los investigados los delitos de cohecho, fraude contra la Administración Pública, prevaricación, tráfico de influencias"
+        },
+        {
+          "url": "https://www.eldiario.es/politica/juez-imputa-cristobal-montoro-beneficiar-ilegalmente-empresas-gasisticas-ministro-hacienda_1_12470088.html",
+          "quote": "También están los subsecretarios Pilar Platero y Felipe Martínez Rico"
+        },
+        {
+          "url": "https://www.publico.es/politica/tribunales/cristobal-montoro-exministro-pp-imputado-favorecer-clientes-despacho-fundo.html",
+          "quote": "los principales responsables de Equipo Económico, hoy Aftali: Ricardo Martínez Rico, Manuel de Vicente Tutor, Salvador Mariano Ruiz Gallud y Francisco de Asís Piedras"
+        },
+        {
+          "url": "https://www.publico.es/politica/tribunales/cristobal-montoro-exministro-pp-imputado-favorecer-clientes-despacho-fundo.html",
+          "quote": "En su auto el juez notifica la condición de investigados, además de a Montoro; a su secretario de Estado, Miguel Ferré; Pilar Platero"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 51,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
@@ -21,6 +44,7 @@
           "person": 52,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
@@ -30,6 +54,7 @@
           "person": 53,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
@@ -39,6 +64,7 @@
           "person": 54,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
@@ -48,6 +74,7 @@
           "person": 55,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
@@ -57,6 +84,7 @@
           "person": 56,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
@@ -66,6 +94,7 @@
           "person": 57,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
@@ -75,6 +104,7 @@
           "person": 58,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
@@ -84,6 +114,7 @@
           "person": 59,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
@@ -93,6 +124,7 @@
           "person": 60,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
@@ -102,6 +134,7 @@
           "person": 61,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
@@ -111,6 +144,7 @@
           "person": 62,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
@@ -120,6 +154,7 @@
           "person": 63,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
@@ -129,6 +164,7 @@
           "person": 64,
           "charges": [
             "cohecho",
+            "fraude a la administración",
             "prevaricación",
             "tráfico de influencias",
             "falsedad documental"
