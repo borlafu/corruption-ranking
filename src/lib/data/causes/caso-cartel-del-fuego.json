@@ -4,17 +4,33 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2015",
-      "verified": false,
+      "date": "2015-05-29",
+      "court": "juzgado-de-instruccion-n-1-de-sagunto",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/cvalenciana/castellano-en-libertad-con-cargos-el-golpe-definitivo-al-pp-de-fabra"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 72,
-          "charges": [
-            "cohecho",
-            "prevaricación",
-            "malversación",
-            "falsedad documental"
-          ]
+          "person": 72
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2022-06-15",
+      "court": "juzgado-central-de-instruccion-n-6",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-propone-juzgar-a-32-personas-por-amanar-los-contratos-de-extincion-de-incendios-en-el-sector-de-la-navegacion-aerea"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 72
         }
       ]
     },
@@ -22,11 +38,27 @@
       "type": "sentencia",
       "date": "2025-02-06",
       "court": "audiencia-nacional",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/comunitat-valenciana/audiencia-nacional-condena-exdelegado-gobierno-valencia-pp-serafin-castellano-cartel-fuego_1_12032671.html",
+          "quote": "la pena de 1 año y 9 meses de cárcel por delito continuado de cohecho"
+        },
+        {
+          "url": "https://www.infobae.com/espana/agencias/2025/02/06/condenado-el-exdelegado-del-gobierno-de-la-comunidad-valenciana-por-el-cartel-del-fuego/",
+          "quote": "a un año y nueve meses de cárcel"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 72,
           "status": "condenado",
+          "charges": [
+            "cohecho",
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ],
           "convictions": [
             "cohecho",
             "prevaricación",

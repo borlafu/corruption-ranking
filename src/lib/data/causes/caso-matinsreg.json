@@ -4,9 +4,15 @@
   "amount": 3465372.9,
   "acts": [
     {
-      "type": "imputacion",
-      "date": "2021",
-      "verified": false,
+      "type": "procesamiento",
+      "date": "2019-11",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/andalucia/jaen/fernandez-moya-ex-alcalde-jaen-numero-montoro-sienta-banquillo_1_7374879.html",
+          "quote": "Desde noviembre de 2019 está dictado el auto de apertura de juicio oral"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 386,
@@ -31,9 +37,18 @@
     },
     {
       "type": "sentencia",
-      "date": "2026-02-11",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "date": "2021-06-28",
+      "court": "audiencia-provincial-de-jaen",
+      "sources": [
+        {
+          "url": "https://www.iberley.es/jurisprudencia/sentencia-penal-tribunal-supremo-sala-lo-penal-11-2-26-1840743814",
+          "quote": "a la pena de CUATRO AÑOS DE PRISION"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-absuelve-al-exalcalde-de-Jaen-y-condena-a-siete-personas-por-delitos-de-malversacion-y-falsedad"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 386,
@@ -45,15 +60,54 @@
             "prisonMonths": 48,
             "disqualificationMonths": 120
           },
-          "firm": true
+          "firm": false
+        },
+        {
+          "person": 387,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "disqualificationMonths": 120
+          },
+          "firm": false
+        },
+        {
+          "person": 388,
+          "status": "absuelto"
         }
       ]
     },
     {
-      "type": "sentencia",
+      "type": "recurso",
+      "date": "2023-01-11",
       "court": "tribunal-superior-de-justicia-de-andalucia",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.iberley.es/jurisprudencia/sentencia-penal-tribunal-supremo-sala-lo-penal-11-2-26-1840743814",
+          "quote": "a las penas de cuatro años de prisión"
+        },
+        {
+          "url": "https://www.horajaen.com/2026/02/24/el-supremo-ratifica-las-penas-del-caso-matinsreg-y-da-por-cerrada-la-causa-por-fraude-en-servicios-municipales-de-jaen/",
+          "quote": "absuelto por el Tribunal Superior de Justicia de Andalucía en 2023"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 386,
+          "status": "condenado",
+          "convictions": [
+            "malversación"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "disqualificationMonths": 96
+          },
+          "firm": false
+        },
         {
           "person": 387,
           "status": "absuelto"
@@ -61,13 +115,24 @@
       ]
     },
     {
-      "type": "sentencia",
-      "court": "audiencia-provincial-de-jaen",
-      "verified": false,
+      "type": "recurso",
+      "date": "2026-02-11",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.horajaen.com/2026/02/24/el-supremo-ratifica-las-penas-del-caso-matinsreg-y-da-por-cerrada-la-causa-por-fraude-en-servicios-municipales-de-jaen/",
+          "quote": "confirma de forma definitiva"
+        },
+        {
+          "url": "https://www.iberley.es/jurisprudencia/sentencia-penal-tribunal-supremo-sala-lo-penal-11-2-26-1840743814"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 388,
-          "status": "absuelto"
+          "person": 386,
+          "status": "condenado",
+          "firm": true
         }
       ]
     }

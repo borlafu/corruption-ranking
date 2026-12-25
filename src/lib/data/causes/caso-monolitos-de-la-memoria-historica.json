@@ -3,33 +3,55 @@
   "name": "Caso monolitos de la memoria histórica",
   "acts": [
     {
-      "type": "imputacion",
-      "date": "2014",
-      "verified": false,
-      "effects": [
-        {
-          "person": 461,
-          "charges": [
-            "prevaricación"
-          ]
-        }
-      ]
-    },
-    {
       "type": "sentencia",
-      "date": "2015-05-13",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "date": "2014-05-06",
+      "court": "tribunal-superior-de-justicia-de-asturias",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-Supremo-confirma-la-condena-al-exviceconsejero-de-Bienestar-Social-del-Principado-de-Asturias-Angel-Gonzalez-Alvarez-",
+          "quote": "sentencia del Tribunal Superior de Justicia de Asturias, de 6 de mayo de 2014"
+        },
+        {
+          "url": "https://derechos.org/nizkor/espana/doc/iu16.html"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 461,
           "status": "condenado",
+          "charges": [
+            "prevaricación"
+          ],
           "convictions": [
             "prevaricación"
           ],
           "penalty": {
             "disqualificationMonths": 84
           },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2015-04-30",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-Supremo-confirma-la-condena-al-exviceconsejero-de-Bienestar-Social-del-Principado-de-Asturias-Angel-Gonzalez-Alvarez-",
+          "quote": "siete años de inhabilitación especial como autor de un delito de prevaricación"
+        },
+        {
+          "url": "https://infolibre.es/noticias/politica/2015/05/13/el_supremo_confirma_condena_exdiputado_angel_gonzalez_por_prevaricacion_32624_1012.html",
+          "quote": "autor de un delito de prevaricación"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 461,
+          "status": "condenado",
           "firm": true
         }
       ]

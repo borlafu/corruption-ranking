@@ -346,5 +346,37 @@
   {
     "id": "juzgado-de-instruccion-n-4-de-valladolid",
     "name": "Juzgado de Instrucción nº 4 de Valladolid"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-1-de-santa-cruz-de-tenerife",
+    "name": "Juzgado de Instrucción nº 1 de Santa Cruz de Tenerife"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-8-de-valencia",
+    "name": "Juzgado de Instrucción nº 8 de Valencia"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-1-de-sagunto",
+    "name": "Juzgado de Instrucción nº 1 de Sagunto"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-9-de-alicante",
+    "name": "Juzgado de Instrucción nº 9 de Alicante"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-5-de-alicante",
+    "name": "Juzgado de Instrucción nº 5 de Alicante"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-5-de-santander",
+    "name": "Juzgado de Instrucción nº 5 de Santander"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-3-de-madrid",
+    "name": "Juzgado de Instrucción nº 3 de Madrid"
+  },
+  {
+    "id": "juzgado-de-lo-penal-n-1-de-oviedo",
+    "name": "Juzgado de lo Penal nº 1 de Oviedo"
   }
 ]

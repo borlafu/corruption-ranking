@@ -3,35 +3,26 @@
   "name": "Caso Treball",
   "acts": [
     {
-      "type": "imputacion",
-      "date": "2009",
-      "verified": false,
-      "effects": [
-        {
-          "person": 312,
-          "charges": [
-            "prevaricación",
-            "malversación"
-          ]
-        },
-        {
-          "person": 313,
-          "charges": [
-            "prevaricación",
-            "malversación"
-          ]
-        }
-      ]
-    },
-    {
       "type": "sentencia",
       "date": "2009-03-30",
       "court": "audiencia-provincial-de-barcelona",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://boe.es/boe/dias/2012/03/13/pdfs/BOE-A-2012-3574.pdf"
+        },
+        {
+          "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1057524"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 312,
           "status": "condenado",
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ],
           "convictions": [
             "prevaricación",
             "malversación"
@@ -45,6 +36,10 @@
         {
           "person": 313,
           "status": "condenado",
+          "charges": [
+            "prevaricación",
+            "malversación"
+          ],
           "convictions": [
             "prevaricación",
             "malversación"
@@ -60,7 +55,7 @@
     {
       "type": "indulto",
       "date": "2012-02-17",
-      "verified": false,
+      "verified": true,
       "effects": [
         {
           "person": 312,
@@ -69,6 +64,16 @@
         {
           "person": 313,
           "scope": "parcial"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://laadministracionaldia.inap.es/noticia.asp?id=1057524",
+          "quote": "en el plazo de tres años no vuelva a cometer delito doloso"
+        },
+        {
+          "url": "https://boe.es/boe/dias/2012/03/13/pdfs/BOE-A-2012-3574.pdf",
+          "quote": "otra de un año de multa"
         }
       ]
     }

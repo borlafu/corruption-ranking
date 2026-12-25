@@ -18,19 +18,30 @@
     },
     {
       "type": "imputacion",
-      "date": "2018",
-      "verified": false,
+      "date": "2018-05-24",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/valenciaplaza/cronologia-judicial-del-caso-erial-contra-eduardo-zaplana",
+          "quote": "como investigado por cohecho, blanqueo de capitales, malversación y prevaricación"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 69,
           "charges": [
             "prevaricación",
             "cohecho",
-            "falsedad documental",
-            "blanqueo de capitales",
-            "grupo criminal"
+            "blanqueo de capitales"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2018",
+      "verified": false,
+      "effects": [
         {
           "person": 70,
           "charges": [
@@ -49,10 +60,40 @@
       ]
     },
     {
+      "type": "procesamiento",
+      "date": "2022-06-02",
+      "court": "juzgado-de-instruccion-n-8-de-valencia",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/zaplana-borde-juicio-desvio-millones",
+          "quote": "el supuesto cerebro financiero de la trama, Francisco Grau"
+        },
+        {
+          "url": "https://www.publico.es/politica/jueza-procesa-eduardo-zaplana-caso-erial.html"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 69,
+          "charges": [
+            "falsedad documental",
+            "grupo criminal"
+          ]
+        },
+        {
+          "person": 71
+        },
+        {
+          "person": 213
+        }
+      ]
+    },
+    {
       "type": "sentencia",
       "date": "2024-10-15",
       "court": "audiencia-provincial-de-valencia",
-      "verified": false,
+      "verified": true,
       "effects": [
         {
           "person": 69,
@@ -105,6 +146,14 @@
         {
           "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valencia-condena-a-10-anos-y-5-meses-de-prision-al-expresidente-de-la-Generalitat-Eduardo-Zaplana-por-el--caso-Erial-",
           "quote": "absuelve a los ocho encausados restantes entre los que figura otro expresidente del Gobierno valenciano, José Luis Olivas"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valencia-condena-a-10-anos-y-5-meses-de-prision-al-expresidente-de-la-Generalitat-Eduardo-Zaplana-por-el--caso-Erial-",
+          "quote": "le imponen dos años y 11 meses, inhabilitación y multas por prevaricación, cohecho, falsedad y blanqueo"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valencia-condena-a-10-anos-y-5-meses-de-prision-al-expresidente-de-la-Generalitat-Eduardo-Zaplana-por-el--caso-Erial-",
+          "quote": "le condenan a cinco años de prisión y multa de 20 millones de euros por un delito de blanqueo de capitales"
         }
       ]
     }

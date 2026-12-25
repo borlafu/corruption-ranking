@@ -17,10 +17,23 @@
       ]
     },
     {
-      "type": "imputacion",
-      "date": "2019",
-      "verified": false,
+      "type": "procesamiento",
+      "date": "2018-01-18",
+      "court": "juzgado-de-instruccion-n-19-de-valencia",
+      "sources": [
+        {
+          "url": "https://officialpress.es/alfonso-grau-sera-juzgado-aceptar-relojes-lujo-contratista-del-ayuntamiento/amp/"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 372,
+          "charges": [
+            "cohecho",
+            "blanqueo de capitales"
+          ]
+        },
         {
           "person": 373,
           "charges": [
@@ -31,9 +44,77 @@
     },
     {
       "type": "sentencia",
-      "date": "2022-05-30",
+      "date": "2019-06-06",
       "court": "audiencia-provincial-de-valencia",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/alfonso-grau-condenado",
+          "quote": "delito continuado de cohecho"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 372,
+          "status": "condenado",
+          "convictions": [
+            "cohecho",
+            "blanqueo de capitales"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "disqualificationMonths": 24,
+            "fineEur": 25095
+          },
+          "firm": false
+        },
+        {
+          "person": 373,
+          "status": "condenado",
+          "convictions": [
+            "cohecho"
+          ],
+          "penalty": {
+            "prisonMonths": 9
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2020-02-28",
+      "court": "tribunal-superior-de-justicia-de-la-comunitat-valenciana",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/el-tsj-confirma-la-condena-de-cuatros-anos-a-alfonso-grau-por-cohecho-y-blanqueo-de-capitales",
+          "quote": "desestima los recursos contra la sentencia que dictó el pasado junio la sección segunda de la Audiencia de Valencia"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 372,
+          "status": "condenado",
+          "firm": false
+        },
+        {
+          "person": 373,
+          "status": "condenado",
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2022-05-30",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-por-cohecho-al-exprimer-teniente-de-alcalde-de-Valencia-y-le-absuelve-de-un-delito-de-blanqueo-de-capitales"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 372,
@@ -46,24 +127,10 @@
             "disqualificationMonths": 24
           },
           "firm": true
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "date": "2022-05-30",
-      "court": "tribunal-supremo",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 373,
           "status": "condenado",
-          "convictions": [
-            "cohecho"
-          ],
-          "penalty": {
-            "prisonMonths": 9
-          },
           "firm": true
         }
       ]

@@ -4,9 +4,15 @@
   "amount": 600000,
   "acts": [
     {
-      "type": "imputacion",
-      "date": "2018",
-      "verified": false,
+      "type": "procesamiento",
+      "date": "2016-06",
+      "court": "juzgado-de-instruccion-n-5-de-alicante",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/valenciaplaza/Eljuezsientaenelbanquilloa21exdirigentesdelaCAMporlasdietasdeModestoCrespo"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 352,
@@ -30,9 +36,18 @@
     },
     {
       "type": "sentencia",
-      "date": "2021-04-08",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "date": "2018-11-20",
+      "court": "audiencia-provincial-de-alicante",
+      "sources": [
+        {
+          "url": "https://officialpress.es/condenado-a-dos-anos-y-medio-de-prision-al-exdirector-de-la-cam-y-a-9-meses-el-expresidente-por-el-cobro-de-dietas/"
+        },
+        {
+          "url": "https://confilegal.com/20210419-el-supremo-confirma-la-condena-a-los-exdirectivos-de-la-caja-de-ahorros-del-mediterraneo-por-apropiacion-indebida-aunque-rebaja-las-penas/",
+          "quote": "un año y medio de cárcel, y a una multa de 21.000 euros"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 352,
@@ -44,6 +59,52 @@
             "prisonMonths": 9,
             "fineEur": 9000
           },
+          "firm": false
+        },
+        {
+          "person": 353,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 18,
+            "fineEur": 21000
+          },
+          "firm": false
+        },
+        {
+          "person": 356,
+          "status": "condenado",
+          "convictions": [
+            "apropiación indebida"
+          ],
+          "penalty": {
+            "prisonMonths": 18,
+            "fineEur": 21000
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2021-04-08",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://confilegal.com/20210419-el-supremo-confirma-la-condena-a-los-exdirectivos-de-la-caja-de-ahorros-del-mediterraneo-por-apropiacion-indebida-aunque-rebaja-las-penas/",
+          "quote": "un año de prisión y una multa de 13.500 euros"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-a-directivos-de-la-Caja-de-Ahorros-del-Mediterraneo-por-apropiacion-indebida--aunque-modifica-las-penas"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 352,
+          "status": "condenado",
           "firm": true
         },
         {

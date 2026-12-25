@@ -4,28 +4,28 @@
   "amount": 208600,
   "acts": [
     {
-      "type": "imputacion",
-      "date": "2021",
-      "verified": false,
-      "effects": [
-        {
-          "person": 255,
-          "charges": [
-            "malversación",
-            "prevaricación"
-          ]
-        }
-      ]
-    },
-    {
       "type": "sentencia",
-      "date": "2023-05-24",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "date": "2021-05-12",
+      "court": "audiencia-provincial-de-badajoz",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-4-anos-de-prision-al-exgerente-del-Festival-de-Teatro-Clasico-de-Merida-por-malversacion-y-prevaricacion",
+          "quote": "la sentencia de 12 de mayo de 2021"
+        },
+        {
+          "url": "https://www.eldiario.es/extremadura/sociedad/audiencia-pide-ingreso-prision-exgerente-festival-teatro-merida_1_10951378.html",
+          "quote": "Fue condenado a cuatro años de cárcel y 20 años de inhabilitación"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 255,
           "status": "condenado",
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ],
           "convictions": [
             "malversación",
             "prevaricación"
@@ -34,6 +34,27 @@
             "prisonMonths": 48,
             "disqualificationMonths": 240
           },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2023-05-24",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-4-anos-de-prision-al-exgerente-del-Festival-de-Teatro-Clasico-de-Merida-por-malversacion-y-prevaricacion"
+        },
+        {
+          "url": "https://www.iberley.es/jurisprudencia/sentencia-penal-tribunal-supremo-24-5-23-48507793"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 255,
+          "status": "condenado",
           "firm": true
         }
       ]

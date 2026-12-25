@@ -4,8 +4,15 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2022",
-      "verified": false,
+      "date": "2017-09-29",
+      "court": "juzgado-de-instruccion-n-9-de-alicante",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/LajuezaimputaaEchvarriysusdosasesoresporloscontratosdelcasoComercio1",
+          "quote": "El titular del Juzgado de Instrucción número 9 de Alicante ha citado a declarar en calidad de investigado"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 363,
@@ -22,10 +29,114 @@
       ]
     },
     {
+      "type": "procesamiento",
+      "date": "2017-11-09",
+      "court": "juzgado-de-instruccion-n-9-de-alicante",
+      "sources": [
+        {
+          "url": "https://alicanteplaza.es/alicanteplaza/la-audiencia-confirma-el-procesamiento-del-alcalde-de-alicante-por-el-caso-comercio"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 363
+        },
+        {
+          "person": 364
+        }
+      ]
+    },
+    {
       "type": "sentencia",
+      "date": "2019-10-29",
+      "court": "audiencia-provincial-de-alicante",
+      "sources": [
+        {
+          "url": "https://alicanteplaza.es/la-audiencia-condena-a-echavarri-a-8-anos-de-inhabilitacion-por-prevaricacion-en-el-caso-comercio",
+          "quote": "a ocho años años y seis meses de inhabilitación para empleo o ejercer cargo público"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-comision-de-delito-de-prevaricacion-por-el-exalcalde-de-Alicante-en-dos-causas"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 363,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 102
+          },
+          "firm": false
+        },
+        {
+          "person": 364,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 102
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2020-01-28",
+      "court": "tribunal-superior-de-justicia-de-la-comunitat-valenciana",
+      "sources": [
+        {
+          "url": "https://alicanteplaza.es/el-tsj-ratifica-la-inhabilitacion-a-echavarri-por-el-caso-comercio-y-corrige-la-pena-12-anos"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-comision-de-delito-de-prevaricacion-por-el-exalcalde-de-Alicante-en-dos-causas"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 363,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 144
+          },
+          "firm": false
+        },
+        {
+          "person": 364,
+          "status": "condenado",
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 144
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
       "date": "2022-05-11",
       "court": "tribunal-supremo",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-comision-de-delito-de-prevaricacion-por-el-exalcalde-de-Alicante-en-dos-causas"
+        },
+        {
+          "url": "https://alicanteplaza.es/alicanteplaza/el-supremo-ratifica-la-condena-a-echavarri-por-el-caso-comercio-pero-reduce-su-inhabilitacion"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 363,

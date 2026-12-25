@@ -16,10 +16,22 @@
       ]
     },
     {
-      "type": "imputacion",
-      "date": "2016",
-      "verified": false,
+      "type": "procesamiento",
+      "date": "2014-10-16",
+      "court": "tribunal-superior-de-justicia-de-cataluna",
+      "sources": [
+        {
+          "url": "https://naciodigital.cat/uploads/s1/91/57/74/1427718157sentncia-sala-civil-i-penal-tsjcat-cas-dani-fernndez.pdf"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 331,
+          "charges": [
+            "tráfico de influencias"
+          ]
+        },
         {
           "person": 332,
           "charges": [
@@ -42,9 +54,17 @@
     },
     {
       "type": "sentencia",
-      "date": "2016-02-22",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "date": "2015-03-30",
+      "court": "tribunal-superior-de-justicia-de-cataluna",
+      "sources": [
+        {
+          "url": "https://naciodigital.cat/uploads/s1/91/57/74/1427718157sentncia-sala-civil-i-penal-tsjcat-cas-dani-fernndez.pdf"
+        },
+        {
+          "url": "https://naciodigital.cat/sabadell/manuel-bustos-condemnat-a-1-any-i-4-mesos-de-preso_72504_102.html"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 331,
@@ -54,9 +74,10 @@
           ],
           "penalty": {
             "prisonMonths": 16,
+            "disqualificationMonths": 54,
             "fineEur": 60000
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 332,
@@ -66,9 +87,10 @@
           ],
           "penalty": {
             "prisonMonths": 16,
+            "disqualificationMonths": 54,
             "fineEur": 60000
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 333,
@@ -78,9 +100,10 @@
           ],
           "penalty": {
             "prisonMonths": 16,
+            "disqualificationMonths": 54,
             "fineEur": 60000
           },
-          "firm": true
+          "firm": false
         },
         {
           "person": 334,
@@ -91,6 +114,44 @@
           "penalty": {
             "disqualificationMonths": 84
           },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2016-02-22",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-las-condenas-a-exdirigentes-del-PSC-por-trafico-de-influencias-en-un-nombramiento",
+          "quote": "1 año y 4 meses de cárcel y multa de 60.000 euros para el exsecretario de Organización del PSC"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-las-condenas-a-exdirigentes-del-PSC-por-trafico-de-influencias-en-un-nombramiento",
+          "quote": "se le impone una pena de 7 años de inhabilitación para empleo o cargo público electivo"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 331,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 332,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 333,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 334,
+          "status": "condenado",
           "firm": true
         }
       ]

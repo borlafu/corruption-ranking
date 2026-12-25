@@ -3,19 +3,35 @@
   "name": "Caso Nazarí",
   "acts": [
     {
-      "type": "imputacion",
-      "date": "2020",
-      "verified": false,
+      "type": "sentencia",
+      "date": "2020-07-21",
+      "court": "audiencia-provincial-de-granada",
+      "piece": "Serrallo",
+      "sources": [
+        {
+          "url": "https://www.moncloa.com/2020/07/21/exalcalde-granada-absuelto-serrallo-274274/"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 389,
+          "status": "condenado",
           "charges": [
             "prevaricación",
             "tráfico de influencias"
-          ]
+          ],
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 84
+          },
+          "firm": false
         },
         {
           "person": 390,
+          "status": "absuelto",
           "charges": [
             "prevaricación",
             "tráfico de influencias"
@@ -24,20 +40,21 @@
       ]
     },
     {
-      "type": "sentencia",
+      "type": "recurso",
       "date": "2022-11-10",
       "court": "tribunal-supremo",
-      "verified": false,
+      "piece": "Serrallo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-penas-de-inhabilitacion-que-impuso-la-Audiencia-de-Granada-a-tres-condenados-por-el-caso--Serrallo-",
+          "quote": "un delito de prevaricación administrativa"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 389,
           "status": "condenado",
-          "convictions": [
-            "prevaricación"
-          ],
-          "penalty": {
-            "disqualificationMonths": 84
-          },
           "firm": true
         }
       ]
