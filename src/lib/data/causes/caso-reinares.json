@@ -3,33 +3,49 @@
   "name": "Caso Reinares",
   "acts": [
     {
-      "type": "imputacion",
-      "date": "2014",
-      "verified": false,
-      "effects": [
-        {
-          "person": 452,
-          "charges": [
-            "revelación de secretos"
-          ]
-        }
-      ]
-    },
-    {
       "type": "sentencia",
-      "date": "2015-02-27",
-      "court": "audiencia-provincial-de-asturias",
-      "verified": false,
+      "date": "2014-07-09",
+      "court": "juzgado-de-lo-penal-n-1-de-oviedo",
+      "sources": [
+        {
+          "url": "https://www.rtpa.es/noticias-asturias:Jaime-Reinares,-condenado-a-un-a%C3%B1o-de-prision-y-9.600-euros-de-multa_111404916924.html",
+          "quote": "El primer teniente de alcalde de Oviedo, Jaime Reinares (PP), ha sido condenado a un año de prisión"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 452,
           "status": "condenado",
+          "charges": [
+            "revelación de secretos"
+          ],
           "convictions": [
             "revelación de secretos"
           ],
           "penalty": {
-            "prisonMonths": 12
+            "prisonMonths": 12,
+            "fineEur": 3600
           },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2015-02-27",
+      "court": "audiencia-provincial-de-asturias",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-a-un-ano-de-prision-un-concejal-del-ayuntamiento-de-Oviedo-por-revelacion-de-secretos",
+          "quote": "un año de prisión e inhabilitación durante el tiempo de condena"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 452,
+          "status": "condenado",
           "firm": true
         }
       ]

@@ -4,8 +4,15 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2023",
-      "verified": false,
+      "date": "2023-03",
+      "court": "juzgado-de-instruccion-n-3-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/canariasahora/tribunales/caso-mediador-caso-cuarteles-escandalos-sacuden-guardia-civil-epicentro-canarias_1_10023590.html",
+          "quote": "En la causa hay, de momento, cuatro investigados"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 225,
@@ -25,7 +32,7 @@
       "type": "sentencia",
       "date": "2026-11-10",
       "court": "audiencia-provincial-de-madrid",
-      "verified": false,
+      "verified": true,
       "effects": [
         {
           "person": 225,
@@ -50,6 +57,16 @@
             "disqualificationMonths": 12
           },
           "firm": false
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/La-Audiencia-de-Madrid-condena-por-cohecho-a-un-teniente-general-de-la-Guardia-Civil-y-a-un-empresario-por-las-adjudicaciones-de-obras-en-cuarteles",
+          "quote": "La sentencia no es firme y puede recurrirse en apelación"
+        },
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/11/10/condenado-a-un-ano-de-carcel-por-cohecho-el-teniente-general-del-caso-cuarteles/",
+          "quote": "impone la misma pena de un año de cárcel al empresario Tejera de León"
         }
       ]
     }

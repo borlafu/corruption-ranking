@@ -5,8 +5,15 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2020",
-      "verified": false,
+      "date": "2019-03-19",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
+        {
+          "url": "https://www.publico.es/politica/justicia-imputa-al-guardian-corrupcion.html",
+          "quote": "responsable del desarrollo económico y contractual de la sociedad"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 482,
@@ -14,14 +21,7 @@
             "prevaricación",
             "malversación"
           ]
-        }
-      ]
-    },
-    {
-      "type": "imputacion",
-      "date": "2024",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 483,
           "charges": [
@@ -32,10 +32,52 @@
       ]
     },
     {
+      "type": "procesamiento",
+      "date": "2020-11-12",
+      "court": "juzgado-central-de-instruccion-n-5",
+      "sources": [
+        {
+          "url": "https://www.elindependiente.com/espana/2020/11/12/el-ex-consejero-de-madrid-alfredo-prada-al-banquillo-por-la-ciudad-de-la-justicia/amp/"
+        },
+        {
+          "url": "https://www.elindependiente.com/espana/tribunales/2021/07/21/la-audiencia-abre-juicio-contra-el-ex-consejero-alfredo-prada-por-presuntas-irregularidades-en-el-campus-de-la-justicia/amp/"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 482,
+          "charges": [
+            "prevaricación",
+            "fraude a la administración",
+            "malversación"
+          ]
+        },
+        {
+          "person": 483,
+          "charges": [
+            "prevaricación",
+            "fraude a la administración",
+            "malversación"
+          ]
+        }
+      ]
+    },
+    {
       "type": "sentencia",
-      "date": "2025-03-12",
-      "court": "audiencia-nacional-sala-de-apelacion",
-      "verified": false,
+      "date": "2024-09-10",
+      "court": "audiencia-nacional",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Pressroom/News-archive/La-Audiencia-Nacional-condena-a-siete-anos-carcel-al-exconsejero-de-Justicia-de-la-CAM-por-malversacion-y-prevaricacion-en-el-proyecto-del-Campus-de-la-Justicia",
+          "quote": "por el mismo delito a penas de 3 años y 6 meses de cárcel"
+        },
+        {
+          "url": "https://www.economistjurist.es/actualidad-juridica/siete-anos-carcel-para-el-exconsejero-justicia-de-la-cam-alfredo-prada-por-malversacion-y-prevaricacion-en-el-campus-de-la-justicia",
+          "quote": "tres años y medio de cárcel por el mismo delito, como cooperadores necesarios"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 482,
@@ -59,6 +101,34 @@
           "penalty": {
             "prisonMonths": 42
           },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2025-03-12",
+      "court": "audiencia-nacional-sala-de-apelacion",
+      "sources": [
+        {
+          "url": "https://confilegal.com/20250313-la-sala-de-apelacion-de-la-an-ratifica-7-anos-de-prision-para-alfredo-prada-por-prevaricacion-y-malversacion-en-el-campus-de-la-justicia/",
+          "quote": "ha confirmado la condena de 7 años de prisión para Alfredo Prada"
+        },
+        {
+          "url": "https://www.elespanol.com/espana/tribunales/20250312/rebaja-millones-responsabilidad-civil-campus-justicia-prada-sigue-condenado-anos/930657140_0.html",
+          "quote": "la Sala de Apelación confirma la pena de tres años y seis meses de cárcel para el director financiero"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 482,
+          "status": "condenado",
+          "firm": false
+        },
+        {
+          "person": 483,
+          "status": "condenado",
           "firm": false
         }
       ]

@@ -4,63 +4,59 @@
   "amount": 61600000,
   "acts": [
     {
-      "type": "imputacion",
-      "date": "2017",
-      "verified": false,
+      "type": "procesamiento",
+      "date": "2015-09-28",
+      "court": "juzgado-de-instruccion-n-1-de-santa-cruz-de-tenerife",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/canariasahora/tenerifeahora/juicio-Teresitas-fianza-millones-euros_0_435706923.html",
+          "quote": "La juez abre juicio oral por el caso de Las Teresitas con fianza de 109 millones de euros"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
-          "person": 405,
-          "charges": [
-            "malversación",
-            "prevaricación"
-          ]
+          "person": 405
         },
         {
-          "person": 406,
-          "charges": [
-            "malversación",
-            "prevaricación"
-          ]
+          "person": 406
         },
         {
-          "person": 407,
-          "charges": [
-            "malversación",
-            "prevaricación"
-          ]
+          "person": 407
         },
         {
-          "person": 408,
-          "charges": [
-            "malversación",
-            "prevaricación"
-          ]
+          "person": 408
         },
         {
-          "person": 409,
-          "charges": [
-            "malversación",
-            "prevaricación"
-          ]
+          "person": 409
         },
         {
-          "person": 410,
-          "charges": [
-            "malversación",
-            "prevaricación"
-          ]
+          "person": 410
         }
       ]
     },
     {
       "type": "sentencia",
-      "date": "2019-03-28",
-      "court": "tribunal-supremo",
-      "verified": false,
+      "date": "2017-04-19",
+      "court": "audiencia-provincial-de-santa-cruz-de-tenerife",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Santa-Cruz-de-Tenerife-condena-a-7-anos-de-carcel-al-exsenador-Miguel-Zerolo-por-el--caso-Teresitas-",
+          "quote": "penas de entre 4 y 7 años de prisión"
+        },
+        {
+          "url": "https://www.civil-mercantil.com/sites/civil-mercantil.com/files/NCJ064995.pdf"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 405,
           "status": "condenado",
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ],
           "convictions": [
             "malversación",
             "prevaricación"
@@ -69,66 +65,137 @@
             "prisonMonths": 84,
             "disqualificationMonths": 210
           },
+          "firm": false
+        },
+        {
+          "person": 406,
+          "status": "condenado",
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ],
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 84,
+            "disqualificationMonths": 210
+          },
+          "firm": false
+        },
+        {
+          "person": 407,
+          "status": "condenado",
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ],
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 48,
+            "disqualificationMonths": 144
+          },
+          "firm": false
+        },
+        {
+          "person": 408,
+          "status": "condenado",
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ],
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 54,
+            "disqualificationMonths": 168
+          },
+          "firm": false
+        },
+        {
+          "person": 409,
+          "status": "condenado",
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ],
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 63,
+            "disqualificationMonths": 168
+          },
+          "firm": false
+        },
+        {
+          "person": 410,
+          "status": "condenado",
+          "charges": [
+            "malversación",
+            "prevaricación"
+          ],
+          "convictions": [
+            "malversación",
+            "prevaricación"
+          ],
+          "penalty": {
+            "prisonMonths": 63,
+            "disqualificationMonths": 168
+          },
+          "firm": false
+        }
+      ]
+    },
+    {
+      "type": "recurso",
+      "date": "2019-03-26",
+      "court": "tribunal-supremo",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-dictada-por-la-Audiencia-de-Tenerife-en-el-caso--Las-Teresitas-"
+        },
+        {
+          "url": "https://www.civil-mercantil.com/sites/civil-mercantil.com/files/NCJ064995.pdf"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 405,
+          "status": "condenado",
           "firm": true
         },
         {
           "person": 406,
           "status": "condenado",
-          "convictions": [
-            "malversación",
-            "prevaricación"
-          ],
-          "penalty": {
-            "prisonMonths": 84
-          },
           "firm": true
         },
         {
           "person": 407,
           "status": "condenado",
-          "convictions": [
-            "malversación",
-            "prevaricación"
-          ],
-          "penalty": {
-            "prisonMonths": 48
-          },
           "firm": true
         },
         {
           "person": 408,
           "status": "condenado",
-          "convictions": [
-            "malversación",
-            "prevaricación"
-          ],
-          "penalty": {
-            "prisonMonths": 54
-          },
           "firm": true
         },
         {
           "person": 409,
           "status": "condenado",
-          "convictions": [
-            "malversación",
-            "prevaricación"
-          ],
-          "penalty": {
-            "prisonMonths": 63
-          },
           "firm": true
         },
         {
           "person": 410,
           "status": "condenado",
-          "convictions": [
-            "malversación",
-            "prevaricación"
-          ],
-          "penalty": {
-            "prisonMonths": 63
-          },
           "firm": true
         }
       ]

@@ -4,8 +4,19 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2023",
-      "verified": false,
+      "date": "2023-02",
+      "court": "juzgado-de-instruccion-n-5-de-santander",
+      "sources": [
+        {
+          "url": "https://theobjective.com/espana/politica/2023-02-26/cobrar-jefe-carreteras-revilla-ingreso-3-millones-2022-corrupcion-politica/",
+          "quote": "jefe del Servicio de Carreteras Autonómicas del Gobierno de Cantabria"
+        },
+        {
+          "url": "https://www.eldebate.com/espana/20250403/revilla-llama-corrupto-don-juan-carlos-mientras-jefe-carreteras-esta-imputado-cobrar-29-millones-mordidas_284849.html",
+          "quote": "El 22 de febrero de 2023, siendo Revilla presidente, la Policía detuvo a Miguel Ángel Díez"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 463,
@@ -22,7 +33,7 @@
       "type": "sentencia",
       "date": "2025-11-28",
       "court": "audiencia-provincial-de-cantabria",
-      "verified": false,
+      "verified": true,
       "effects": [
         {
           "person": 463,
@@ -39,6 +50,12 @@
             "fineEur": 963227
           },
           "firm": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cantabria/Noticias-Judiciales--TSJ-Cantabria/Condenado-a-siete-anos-de-prision-el-funcionario-de-Carreteras-que-favorecio-a-empresas-a-cambio-remuneraciones",
+          "quote": "ha declarado la firmeza de la sentencia"
         }
       ]
     }

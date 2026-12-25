@@ -1,5 +1,291 @@
 [
   {
+    "date": "2026-12-25",
+    "prs": [],
+    "summary": "Revisión de hechos de las 32 personas que constaban como condenadas sin ningún acto con fuente propia (17 causas; sin revisión del resto ni pase de descubrimiento). Las 32 condenas se confirman y ya tienen fecha, tribunal y fuente. No cambia ningún estado ni ninguna pena de prisión; se corrigen o completan inhabilitaciones, una multa, fechas y años de entrada. Total: 495 registros.",
+    "changes": [
+      {
+        "kind": "actualizado",
+        "ids": [
+          405,
+          406,
+          407,
+          408,
+          409,
+          410
+        ],
+        "description": "Caso Las Teresitas: juicio oral (28-sep-2015), sentencia de la Audiencia (19-abr-2017) y del Supremo (26-mar-2019). Se añade la inhabilitación absoluta de cinco condenados: Parejo, 17 años y 6 meses; Reyes, Plasencia y González, 14 años; Martín, 12 años. Dos medios intercambian las penas de Martín y Reyes; la sentencia y el CGPJ confirman las que constaban.",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://www.eldiario.es/canariasahora/tenerifeahora/juicio-Teresitas-fianza-millones-euros_0_435706923.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Santa-Cruz-de-Tenerife-condena-a-7-anos-de-carcel-al-exsenador-Miguel-Zerolo-por-el--caso-Teresitas-",
+          "https://www.civil-mercantil.com/sites/civil-mercantil.com/files/NCJ064995.pdf",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-dictada-por-la-Audiencia-de-Tenerife-en-el-caso--Las-Teresitas-"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          69,
+          70,
+          71,
+          213
+        ],
+        "description": "Caso Erial: Zaplana, investigado desde el 24-may-2018; él, Grau y Olivas, procesados el 2-jun-2022. La sentencia del 15-oct-2024 queda verificada para los condenados.",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://valenciaplaza.com/valenciaplaza/cronologia-judicial-del-caso-erial-contra-eduardo-zaplana",
+          "https://valenciaplaza.com/zaplana-borde-juicio-desvio-millones",
+          "https://www.publico.es/politica/jueza-procesa-eduardo-zaplana-caso-erial.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Valencia-condena-a-10-anos-y-5-meses-de-prision-al-expresidente-de-la-Generalitat-Eduardo-Zaplana-por-el--caso-Erial-"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          482,
+          483
+        ],
+        "description": "Caso Campus de la Justicia: Prada y De las Heras, citados como investigados en mar-2019 y propuestos para juicio el 12-nov-2020, también por fraude a la administración, del que fueron absueltos; condenados el 10-sep-2024 y confirmada la condena el 12-mar-2025.",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://www.publico.es/politica/justicia-imputa-al-guardian-corrupcion.html",
+          "https://www.elindependiente.com/espana/2020/11/12/el-ex-consejero-de-madrid-alfredo-prada-al-banquillo-por-la-ciudad-de-la-justicia/amp/",
+          "https://www.elindependiente.com/espana/tribunales/2021/07/21/la-audiencia-abre-juicio-contra-el-ex-consejero-alfredo-prada-por-presuntas-irregularidades-en-el-campus-de-la-justicia/amp/",
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/Pressroom/News-archive/La-Audiencia-Nacional-condena-a-siete-anos-carcel-al-exconsejero-de-Justicia-de-la-CAM-por-malversacion-y-prevaricacion-en-el-proyecto-del-Campus-de-la-Justicia",
+          "https://www.economistjurist.es/actualidad-juridica/siete-anos-carcel-para-el-exconsejero-justicia-de-la-cam-alfredo-prada-por-malversacion-y-prevaricacion-en-el-campus-de-la-justicia",
+          "https://confilegal.com/20250313-la-sala-de-apelacion-de-la-an-ratifica-7-anos-de-prision-para-alfredo-prada-por-prevaricacion-y-malversacion-en-el-campus-de-la-justicia/",
+          "https://www.elespanol.com/espana/tribunales/20250312/rebaja-millones-responsabilidad-civil-campus-justicia-prada-sigue-condenado-anos/930657140_0.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          72
+        ],
+        "description": "Caso Cártel del Fuego: Castellano, imputado en may-2015, propuesto para juicio el 15-jun-2022 y condenado (6-feb-2025).",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://valenciaplaza.com/cvalenciana/castellano-en-libertad-con-cargos-el-golpe-definitivo-al-pp-de-fabra",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-propone-juzgar-a-32-personas-por-amanar-los-contratos-de-extincion-de-incendios-en-el-sector-de-la-navegacion-aerea",
+          "https://www.eldiario.es/comunitat-valenciana/audiencia-nacional-condena-exdelegado-gobierno-valencia-pp-serafin-castellano-cartel-fuego_1_12032671.html",
+          "https://www.infobae.com/espana/agencias/2025/02/06/condenado-el-exdelegado-del-gobierno-de-la-comunidad-valenciana-por-el-cartel-del-fuego/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          363,
+          364
+        ],
+        "description": "Casos Comercio y despido de Alicante: imputaciones de 2017 y sentencias de la Audiencia, del TSJ y del Supremo. En Comercio la inhabilitación pasó de 8 años y 6 meses a 12 y volvió a 8 años y 6 meses; en el despido, de 9 años a 4 años y 6 meses.",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://valenciaplaza.com/LajuezaimputaaEchvarriysusdosasesoresporloscontratosdelcasoComercio1",
+          "https://alicanteplaza.es/alicanteplaza/la-audiencia-confirma-el-procesamiento-del-alcalde-de-alicante-por-el-caso-comercio",
+          "https://alicanteplaza.es/la-audiencia-condena-a-echavarri-a-8-anos-de-inhabilitacion-por-prevaricacion-en-el-caso-comercio",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-comision-de-delito-de-prevaricacion-por-el-exalcalde-de-Alicante-en-dos-causas",
+          "https://alicanteplaza.es/el-tsj-ratifica-la-inhabilitacion-a-echavarri-por-el-caso-comercio-y-corrige-la-pena-12-anos",
+          "https://alicanteplaza.es/alicanteplaza/el-supremo-ratifica-la-condena-a-echavarri-por-el-caso-comercio-pero-reduce-su-inhabilitacion",
+          "https://alicanteplaza.es/la-jueza-que-instruye-el-despido-de-la-cunada-de-barcala-tambien-imputa-a-echavarri",
+          "https://valenciaplaza.com/valenciaplaza/echavarri-procesado-por-prevaricacion-por-el-despido-de-la-cunada-de-barcala-del-ayuntamiento",
+          "https://alicanteplaza.es/la-audiencia-tambien-condena-a-echavarri-por-despedir-a-la-cunada-de-barcala-9-anos",
+          "https://alicanteplaza.es/el-tsj-rebaja-a-la-mitad-la-condena-a-echavarri-por-el-despido-de-la-cunada-de-barcala"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          352,
+          353,
+          356
+        ],
+        "description": "Caso dietas de la CAM: juicio oral (jun-2016), sentencia de la Audiencia de Alicante (20-nov-2018) y del Supremo (8-abr-2021).",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://valenciaplaza.com/valenciaplaza/Eljuezsientaenelbanquilloa21exdirigentesdelaCAMporlasdietasdeModestoCrespo",
+          "https://officialpress.es/condenado-a-dos-anos-y-medio-de-prision-al-exdirector-de-la-cam-y-a-9-meses-el-expresidente-por-el-cobro-de-dietas/",
+          "https://confilegal.com/20210419-el-supremo-confirma-la-condena-a-los-exdirectivos-de-la-caja-de-ahorros-del-mediterraneo-por-apropiacion-indebida-aunque-rebaja-las-penas/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-condena-a-directivos-de-la-Caja-de-Ahorros-del-Mediterraneo-por-apropiacion-indebida--aunque-modifica-las-penas"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          463
+        ],
+        "description": "Caso Carreteras de Cantabria: imputación de feb-2023 y condena firme del 28-nov-2025.",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://theobjective.com/espana/politica/2023-02-26/cobrar-jefe-carreteras-revilla-ingreso-3-millones-2022-corrupcion-politica/",
+          "https://www.eldebate.com/espana/20250403/revilla-llama-corrupto-don-juan-carlos-mientras-jefe-carreteras-esta-imputado-cobrar-29-millones-mordidas_284849.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Cantabria/Noticias-Judiciales--TSJ-Cantabria/Condenado-a-siete-anos-de-prision-el-funcionario-de-Carreteras-que-favorecio-a-empresas-a-cambio-remuneraciones"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          225,
+          226
+        ],
+        "description": "Caso Cuarteles: investigados en mar-2023; condena del 10-nov-2026, no firme.",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://www.eldiario.es/canariasahora/tribunales/caso-mediador-caso-cuarteles-escandalos-sacuden-guardia-civil-epicentro-canarias_1_10023590.html",
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/La-Audiencia-de-Madrid-condena-por-cohecho-a-un-teniente-general-de-la-Guardia-Civil-y-a-un-empresario-por-las-adjudicaciones-de-obras-en-cuarteles",
+          "https://www.infobae.com/espana/agencias/2026/11/10/condenado-a-un-ano-de-carcel-por-cohecho-el-teniente-general-del-caso-cuarteles/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          255
+        ],
+        "description": "Caso Festival de Teatro Clásico de Mérida: sentencia de la Audiencia (12-may-2021) y del Supremo (24-may-2023).",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-4-anos-de-prision-al-exgerente-del-Festival-de-Teatro-Clasico-de-Merida-por-malversacion-y-prevaricacion",
+          "https://www.eldiario.es/extremadura/sociedad/audiencia-pide-ingreso-prision-exgerente-festival-teatro-merida_1_10951378.html",
+          "https://www.iberley.es/jurisprudencia/sentencia-penal-tribunal-supremo-24-5-23-48507793"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          312,
+          313
+        ],
+        "description": "Caso Treball: sentencia del 30-mar-2009 e indultos parciales del 17-feb-2012.",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://boe.es/boe/dias/2012/03/13/pdfs/BOE-A-2012-3574.pdf",
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1057524"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          331,
+          332,
+          333,
+          334
+        ],
+        "description": "Caso Mercurio, pieza Montcada: juicio oral (16-oct-2014), sentencia del TSJC (30-mar-2015) y del Supremo (22-feb-2016). Se añade la inhabilitación de Fernández y de Manuel y Francisco Bustos: 4 años, 6 meses y 1 día.",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://naciodigital.cat/uploads/s1/91/57/74/1427718157sentncia-sala-civil-i-penal-tsjcat-cas-dani-fernndez.pdf",
+          "https://naciodigital.cat/sabadell/manuel-bustos-condemnat-a-1-any-i-4-mesos-de-preso_72504_102.html",
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Pressroom/Press-Archive/El-Tribunal-Supremo-confirma-las-condenas-a-exdirigentes-del-PSC-por-trafico-de-influencias-en-un-nombramiento"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          461
+        ],
+        "description": "Caso monolitos: sentencia del TSJ de Asturias (6-may-2014) y del Supremo (30-abr-2015; antes constaba la fecha de publicación).",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-Supremo-confirma-la-condena-al-exviceconsejero-de-Bienestar-Social-del-Principado-de-Asturias-Angel-Gonzalez-Alvarez-",
+          "https://derechos.org/nizkor/espana/doc/iu16.html",
+          "https://infolibre.es/noticias/politica/2015/05/13/el_supremo_confirma_condena_exdiputado_angel_gonzalez_por_prevaricacion_32624_1012.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          389,
+          390
+        ],
+        "description": "Caso Nazarí, pieza Serrallo: la Audiencia de Granada condena a Nieto y absuelve a Torres Hurtado (21-jul-2020); el Supremo confirma la condena (10-nov-2022).",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://www.moncloa.com/2020/07/21/exalcalde-granada-absuelto-serrallo-274274/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-penas-de-inhabilitacion-que-impuso-la-Audiencia-de-Granada-a-tres-condenados-por-el-caso--Serrallo-"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          452
+        ],
+        "description": "Caso Reinares: sentencia del Juzgado de lo Penal nº 1 de Oviedo (jul-2014), con una multa de 3.600 € que no constaba, confirmada por la Audiencia (27-feb-2015).",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://www.rtpa.es/noticias-asturias:Jaime-Reinares,-condenado-a-un-a%C3%B1o-de-prision-y-9.600-euros-de-multa_111404916924.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenado-a-un-ano-de-prision-un-concejal-del-ayuntamiento-de-Oviedo-por-revelacion-de-secretos"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          372,
+          373
+        ],
+        "description": "Caso Transvia: juicio oral (ene-2018), sentencia de la Audiencia (6-jun-2019), del TSJ (28-feb-2020) y del Supremo (30-may-2022), que absuelve a Grau del blanqueo.",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://officialpress.es/alfonso-grau-sera-juzgado-aceptar-relojes-lujo-contratista-del-ayuntamiento/amp/",
+          "https://valenciaplaza.com/alfonso-grau-condenado",
+          "https://valenciaplaza.com/el-tsj-confirma-la-condena-de-cuatros-anos-a-alfonso-grau-por-cohecho-y-blanqueo-de-capitales",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-por-cohecho-al-exprimer-teniente-de-alcalde-de-Valencia-y-le-absuelve-de-un-delito-de-blanqueo-de-capitales"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          386,
+          387,
+          388
+        ],
+        "description": "Caso Matinsreg: juicio oral (nov-2019) y sentencias de la Audiencia de Jaén (28-jun-2021), del TSJA (11-ene-2023) y del Supremo (11-feb-2026). La inhabilitación de Del Moral se corrige de 10 años a 8 años y un día, la que fijó el TSJA; García Anguita consta condenado en primera instancia y absuelto en apelación.",
+        "rationale": "Actos fechados con fuentes abiertas en esta revisión; la condena y las penas, con la nota del tribunal, el texto de la sentencia o prensa que la recoge.",
+        "sourceUrls": [
+          "https://www.eldiario.es/andalucia/jaen/fernandez-moya-ex-alcalde-jaen-numero-montoro-sienta-banquillo_1_7374879.html",
+          "https://www.iberley.es/jurisprudencia/sentencia-penal-tribunal-supremo-sala-lo-penal-11-2-26-1840743814",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-absuelve-al-exalcalde-de-Jaen-y-condena-a-siete-personas-por-delitos-de-malversacion-y-falsedad",
+          "https://www.horajaen.com/2026/02/24/el-supremo-ratifica-las-penas-del-caso-matinsreg-y-da-por-cerrada-la-causa-por-fraude-en-servicios-municipales-de-jaen/"
+        ]
+      }
+    ],
+    "notAdded": [],
+    "unverifiable": [
+      "Caso Cártel del Fuego (firmeza de la condena de Castellano)",
+      "Caso Treball (resolución que hizo firme la sentencia; consta firme por el indulto)",
+      "Caso Erial (imputación de García y Grau; procesamiento de García; recursos ante el Supremo)",
+      "Caso Campus de la Justicia (casación)",
+      "Caso Las Teresitas (fecha de la primera imputación)",
+      "Caso Mercurio (fecha de la imputación)",
+      "Caso Nazarí (imputaciones; resoluciones de la pieza Obispo Hurtado)",
+      "Caso Transvia (fecha de la imputación de Grau)",
+      "Caso Matinsreg (fecha de las imputaciones; pieza separada de Fernández de Moya)"
+    ],
+    "watchlist": [
+      {
+        "text": "Caso Erial: casación ante el Supremo.",
+        "ids": [
+          69,
+          70,
+          71
+        ]
+      },
+      {
+        "text": "Caso Campus de la Justicia: posible casación.",
+        "ids": [
+          482,
+          483
+        ]
+      },
+      {
+        "text": "Caso Cuarteles: posible apelación ante el TSJ de Madrid.",
+        "ids": [
+          225,
+          226
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "prs": [],
     "summary": "Revisión de las 58 causas activas (sin barrido mensual de las cerradas) y un pase de descubrimiento hasta el 22-dic-2026. Entra la trama eólica de Castilla y León, con su sentencia del 2-dic-2026, que no se había recogido. Se actualizan Azud, Forestalia, Asesor de Cádiz, García Ortiz y Plus Ultra, entre otras, y se sustituyen actos sin verificar por actos con fuente. Total: 495 registros.",
