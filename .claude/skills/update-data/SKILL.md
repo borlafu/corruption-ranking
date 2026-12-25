@@ -80,7 +80,7 @@ Pass the model explicitly on every subagent. Use the cheapest model whose mistak
 
 | Step | Model | Why |
 |---|---|---|
-| Main session: every edit, party and scope decisions, changelog, PR | the session's own (the scheduled task sets Sonnet) | Judgement about real people, with no later check but the owner's review |
+| Main session: every edit, party and scope decisions, changelog, PR | the session's own | Judgement about real people, with no later check but the owner's review |
 | Active causes (step 2) and discovery (step 3) | `sonnet` | A missed or misread ruling leaves a wrong status on the site |
 | Monthly sweep of settled causes (step 2), first pass only | `haiku` | Little is expected to change, and the pass only flags leads |
 | Following up a lead from that sweep | `sonnet` | Same bar as an active cause |
