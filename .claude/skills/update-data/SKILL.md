@@ -74,6 +74,19 @@ The dataset covers every party, so the only defensible position is one bar appli
 - **Charges are not convictions.** `investigado` is a judicial stage, not guilt; the UI shows the stage, so never upgrade a status to make a case read as stronger.
 - **Coverage is part of neutrality.** A party under-covered because nobody searched for it looks clean in the leaderboard. When a discovery pass finds nothing for a party that holds office, say so explicitly in the PR body rather than leaving a silent gap. Current distribution is in the PR body of each data PR; a large asymmetry is a prompt to check the research, not a finding in itself.
 
+## Models per step
+
+Pass the model explicitly on every subagent. Use the cheapest model whose mistake a later step would catch.
+
+| Step | Model | Why |
+|---|---|---|
+| Main session: every edit, party and scope decisions, changelog, PR | the session's own | Judgement about real people, with no later check but the owner's review |
+| Active causes (step 2) and discovery (step 3) | `sonnet` | A missed or misread ruling leaves a wrong status on the site |
+| Monthly sweep of settled causes (step 2), first pass only | `haiku` | Little is expected to change, and the pass only flags leads |
+| Following up a lead from that sweep | `sonnet` | Same bar as an active cause |
+
+Validation and quote checks are scripts and need no subagent. Never edit the data from a `haiku` result alone.
+
 ## Steps
 
 1. **Prepare**: `git checkout main && git pull`, then branch `data/update-YYYY-MM-DD`. Read `src/lib/graph.ts`, `src/lib/data/people.json` and the cause files you will research.
@@ -82,6 +95,8 @@ The dataset covers every party, so the only defensible position is one bar appli
    Split the cause files into two tiers by the status the site derives (`npm run validate-data` must pass first; the cause pages and `compile` in `graph.ts` give each person's current status):
    - **Active** — any suspect in the cause is `investigado` or `procesado`, or `condenado` with a sentence that is not firm. Research these **every run**.
    - **Settled** — every suspect in the cause is `absuelto`, `sobreseido`, or `condenado` with `firm: true`. Research these **once a month**, and otherwise only when step 3 surfaces news naming them. A firm sentence does not reopen itself; an amparo or an Estrasburgo ruling can, which is what the monthly sweep catches.
+
+   For the monthly sweep, batch settled causes across haiku subagents (about 5 causes per agent, which also keeps each prompt under 100K tokens, where Haiku's price rises). Each agent only answers, per cause: NO NEWS FOUND, LEAD (the URL opened, its date and what it seems to say) or UNCHECKED (searches or pages failed). Treat any doubt as a LEAD. Send every LEAD and UNCHECKED cause to a sonnet subagent, researched as an active cause.
 
    Batch active causes across sonnet subagents (about 5 causes per agent, not 10 suspects). Give each agent the cause file, its people with their current status, and the date of the cause's newest act. Each agent returns, per cause: verdict (CORRECT / OUTDATED / WRONG / UNVERIFIABLE), which suspects changed and in what field, 1–3 URLs with dates, confidence. The main agent decides every edit. Before changing `status`, `sentence` or `amount`, confirm with a second source or a WebFetch of the article.
 
