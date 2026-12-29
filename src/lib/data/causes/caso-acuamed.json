@@ -20,8 +20,18 @@
     },
     {
       "type": "procesamiento",
-      "court": "audiencia-nacional",
-      "verified": false,
+      "date": "2023-04-25",
+      "court": "juzgado-central-de-instruccion-n-6",
+      "sources": [
+        {
+          "url": "https://theobjective.com/espana/tribunales/2023-04-25/juez-irregularidades-empresa-acuamed/",
+          "quote": "ha procesado a un total de 42 personas"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-de-la-Audiencia-Nacional-procesa-a-42-personas-por-la-adjudicacion-y-ejecucion-irregular-de-obras-hidraulicas-y-medioambientales-en-el--caso-Acuamed-"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 190

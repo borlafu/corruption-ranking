@@ -44,8 +44,15 @@
     },
     {
       "type": "procesamiento",
+      "date": "2026-04-16",
       "court": "audiencia-provincial-de-valencia",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.ultimahora.es/noticias/comunidades/2026/04/16/2610579/audiencia-confirma-procesamiento-francis-puig-por-estafa-falsedad-ayudas-valenciano-generalitat.html",
+          "quote": "La Sección Tercera de la Audiencia Provincial de Valencia ha confirmado el procesamiento de Francis Puig"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 284

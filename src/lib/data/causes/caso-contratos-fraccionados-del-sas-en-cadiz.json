@@ -4,9 +4,15 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2025",
+      "date": "2025-04-07",
       "court": "juzgado-de-instruccion-n-3-de-cadiz",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.vozpopuli.com/espana/andalucia/jueza-imputa-director-compras-sas-cadiz-fraccionamiento-contratos-menores.html",
+          "quote": "ha citado a declarar como investigado a Demetrio González, director económico central de compras del SAS en la provincia gaditana"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 253,

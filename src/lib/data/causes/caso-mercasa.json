@@ -5,7 +5,12 @@
     {
       "type": "imputacion",
       "date": "2019",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-propone-juzgar-a-20-personas-y-a-la-empresa-publica-Mercasa-por-los-contratos-para-la-construccion-de-un-mercado-mayorista-en-Luanda--Angola-"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 192,
@@ -20,8 +25,15 @@
     },
     {
       "type": "sentencia",
+      "date": "2026-04-28",
       "court": "audiencia-nacional",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-15-acusados-de-pagar-comisiones-para-obtener-contratos-a-favor-de-Mercasa-para-construir-un-mercado-en-Luanda--Angola-",
+          "quote": "La Audiencia Nacional ha absuelto a las 15 personas físicas y 3 jurídicas que fueron juzgadas por pagar comisiones a autoridades de Luanda (Angola)"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 192,

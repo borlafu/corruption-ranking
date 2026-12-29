@@ -280,6 +280,29 @@
     },
     {
       "type": "sentencia",
+      "date": "2026-01-16",
+      "court": "audiencia-provincial-de-sevilla",
+      "piece": "Operador Aéreo Andalus",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/andalucia/absuelven-10-anos-exconsejero-andaluz-expresidente-invercaria-investigados-ayudas-aerolinea_1_12925086.html",
+          "quote": "En la sentencia, fechada el día 16 de enero y notificada este miércoles a las partes"
+        },
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/01/21/absuelto-el-expresidente-de-invercaria-por-los-prestamos-a-una-compania-aerea-andaluza/",
+          "quote": "La Audiencia de Sevilla ha absuelto al expresidente de Invercaria Tomás Pérez-Sauquillo"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 141,
+          "status": "absuelto"
+        }
+      ]
+    },
+    {
+      "type": "sentencia",
       "date": "2026-03-18",
       "court": "audiencia-provincial-de-sevilla",
       "piece": "Astraea",

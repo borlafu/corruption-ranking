@@ -1,5 +1,442 @@
 [
   {
+    "date": "2026-12-29",
+    "prs": [],
+    "summary": "Revisión semanal: se investigaron las 57 causas activas, se hizo el repaso mensual de las 86 resueltas (el anterior fue el 10-nov) y una pasada de descubrimiento del 22 al 29-dic-2026. Cambian de estado cinco personas: Barrabés (archivo), tres absueltos en la pieza del golf de Lezo y Serrano (Caso ERE, corrección). Entra Roberto Moro Tella (Caso monolitos). Total: 496 registros. El buscador devolvió poco para muchas consultas regionales, así que la falta de novedades no equivale a confirmación.",
+    "changes": [
+      {
+        "kind": "actualizado",
+        "ids": [
+          43
+        ],
+        "description": "Caso Begoña Gómez: el juez archiva la causa contra Barrabés (auto de 5-nov-2026, conocido el 25-dic).",
+        "rationale": "No ve motivos para seguir un proceso penal por los contratos públicos de sus empresas. La Fiscalía Europea mantiene una investigación aparte.",
+        "sourceUrls": [
+          "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html",
+          "https://www.infobae.com/espana/2026/12/25/el-juez-que-sustituye-a-peinado-archiva-la-causa-contra-barrabes-el-empresario-investigado-en-el-caso-begona-gomez-tras-mas-de-dos-anos-imputado/"
+        ],
+        "statusChange": {
+          "cause": "Caso Begoña Gómez",
+          "from": "investigado",
+          "to": "sobreseido"
+        }
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          486,
+          487,
+          488
+        ],
+        "description": "Caso Lezo, pieza del campo de golf: la Audiencia Nacional absuelve a los acusados (22-dic-2026).",
+        "rationale": "Sentencia no firme: cabe apelación.",
+        "sourceUrls": [
+          "https://www.infobae.com/espana/2026/12/23/la-audiencia-nacional-absuelve-al-expresidente-madrileno-ignacio-gonzalez-y-a-otros-cuatro-acusados-por-las-adjudicaciones-del-canal-de-isabel-ii/",
+          "https://www.elindependiente.com/espana/2026/12/23/ignacio-gonzalez-absuelto-en-la-causa-del-golf-del-canal-de-isabel-ii/"
+        ],
+        "statusChange": {
+          "cause": "Caso Lezo",
+          "from": "procesado",
+          "to": "absuelto"
+        }
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          73,
+          484
+        ],
+        "description": "Caso Lezo: González y De Miguel, absueltos en la pieza del campo de golf (no firme).",
+        "rationale": "Siguen procesados en otras piezas (González en Emissao; De Miguel en la de blanqueo), y así constan: una absolución en una pieza ya no tapa otra pendiente.",
+        "sourceUrls": [
+          "https://www.infobae.com/espana/2026/12/23/la-audiencia-nacional-absuelve-al-expresidente-madrileno-ignacio-gonzalez-y-a-otros-cuatro-acusados-por-las-adjudicaciones-del-canal-de-isabel-ii/",
+          "https://www.elindependiente.com/espana/2026/12/23/ignacio-gonzalez-absuelto-en-la-causa-del-golf-del-canal-de-isabel-ii/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          122
+        ],
+        "description": "Caso ERE: Miguel Ángel Serrano pasa a constar como absuelto. Se corrige un error.",
+        "rationale": "La sentencia del Constitucional de 2-jul-2024 anula las de la Audiencia de Sevilla y del Supremo en lo que le condenaban, también por prevaricación; constaba aún condenado por ese delito.",
+        "sourceUrls": [
+          "https://boe.es/boe/dias/2024/08/02/pdfs/BOE-A-2024-16037.pdf",
+          "https://www.eldebate.com/espana/andalucia/sevilla/20261223/tribunal-ere-activa-revision-sentencias-chaves-grinan-reves-europa_494719.html"
+        ],
+        "statusChange": {
+          "cause": "Caso ERE",
+          "from": "condenado",
+          "to": "absuelto"
+        }
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          114,
+          118,
+          124
+        ],
+        "description": "Caso ERE, pieza Surcolor: se recoge su absolución por cosa juzgada (7-ene-2025).",
+        "rationale": "No cambia su situación en la causa: siguen condenados por la pieza principal.",
+        "sourceUrls": [
+          "https://www.ultimahora.es/noticias/comunidades/2025/01/09/2302697/absueltos-fernandez-barbera-marquez-pieza-ere-surcolor-condenados-rivas-daniel-rivera.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          13
+        ],
+        "description": "Caso Plus Ultra: a Zapatero se le añade el blanqueo de capitales, que faltaba en la imputación del 19-may-2026.",
+        "rationale": "La citación de ese día era por tráfico de influencias y blanqueo.",
+        "sourceUrls": [
+          "https://www.elindependiente.com/espana/2026/05/19/zapatero-imputado-organizacion-criminal-trafico-influencias-falsedad-documental-plus-ultra/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          138,
+          157,
+          158,
+          159
+        ],
+        "description": "Caso Santana Motor: se recoge el auto de 16-oct-2026 que amplía la causa.",
+        "rationale": "Prevaricación, malversación y falsedad documental.",
+        "sourceUrls": [
+          "https://www.lavozdelsur.es/actualidad/politica/el-juez-amplia-el-caso-santana-motor-de-presuntos-desvios-de-fondos-de-la-junta-44-millones-bajo-sospecha-e-investigado-el-exconsejero-avila.html"
+        ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          501
+        ],
+        "description": "Caso monolitos de la memoria histórica: entra Roberto Moro Tella, condenado junto a González Álvarez.",
+        "rationale": "La nota del Supremo confirma para ambos 7 años de inhabilitación por prevaricación. Era secretario general técnico de la consejería; no consta partido.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-Supremo-confirma-la-condena-al-exviceconsejero-de-Bienestar-Social-del-Principado-de-Asturias-Angel-Gonzalez-Alvarez-",
+          "https://derechos.org/nizkor/espana/doc/iu16.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-Supremo-confirma-la-condena-al-exviceconsejero-de-Bienestar-Social-del-Principado-de-Asturias-Angel-Gonzalez-Alvarez-"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          314,
+          103
+        ],
+        "description": "Se registran los fallecimientos de Fèlix Millet (15-mar-2023) y Daniel Osàcar (18-mar-2024).",
+        "rationale": "Sus penas dejan de figurar como pendientes de cumplir; las condenas no cambian.",
+        "sourceUrls": [
+          "https://www.ultimahora.es/noticias/nacional/2023/03/16/1900585/felix-millet-fallece-anos-edad.html",
+          "https://beteve.cat/societat/mor-extresorer-cdc-daniel-osacar/",
+          "https://www.libertaddigital.com/espana/2024-03-20/fallece-daniel-osacar-el-gerente-del-3-7109787/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          141
+        ],
+        "description": "Caso Invercaria: se recoge la absolución de Pérez-Sauquillo en la pieza del operador aéreo (16-ene-2026).",
+        "rationale": "No cambia su situación: tiene condenas en otras piezas.",
+        "sourceUrls": [
+          "https://www.eldiario.es/andalucia/absuelven-10-anos-exconsejero-andaluz-expresidente-invercaria-investigados-ayudas-aerolinea_1_12925086.html",
+          "https://www.infobae.com/espana/agencias/2026/01/21/absuelto-el-expresidente-de-invercaria-por-los-prestamos-a-una-compania-aerea-andaluza/"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          8,
+          33
+        ],
+        "description": "Caso Correos: la imputación se fecha el 16-nov-2026 y se completan los delitos. El juez Pedraz asumió después la causa en la Audiencia Nacional.",
+        "rationale": "Actos que constaban sin fuente propia, verificados en esta revisión.",
+        "sourceUrls": [
+          "https://es.euronews.com/2026/11/25/una-juez-imputa-a-leire-diez-y-al-exjefe-de-gabinete-de-sanchez-por-irregularidades-en-cor",
+          "https://www.moncloa.com/2026/12/09/leire-diez-serrano-correos-3480841"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          282
+        ],
+        "description": "Caso Oltra: la imputación se fecha el 16-jun-2022 (TSJ de la Comunitat Valenciana), no en 2024.",
+        "rationale": "Actos que constaban sin fuente propia, verificados en esta revisión.",
+        "sourceUrls": [
+          "https://www.elindependiente.com/espana/2022/06/16/la-vicepresidenta-valenciana-monica-oltra-imputada-por-la-gestion-de-los-abusos-a-una-menor-tutelada/amp/",
+          "https://es.ara.cat/politica/tsj-valenciano-imputa-monica-oltra-acusa-encubrir-abusos-exmarido_1_4405425.html",
+          "https://www.eldebate.com/espana/comunidad-valenciana/20260305/jueza-abre-juicio-contra-monica-oltra-supuesto-encubrimiento-abusos-sexuales-exmarido_392372.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          11,
+          248
+        ],
+        "description": "Caso Aznalcóllar: imputación, procesamiento (8-feb-2021) y absolución (4-dic-2025) fechados; la sentencia de 11 era de la Audiencia de Sevilla, no de la Nacional.",
+        "rationale": "Actos que constaban sin fuente propia, verificados en esta revisión.",
+        "sourceUrls": [
+          "https://www.elespanol.com/invertia/empresas/20260910/tsja-reabre-recurso-emerita-adjudicacion-mina-aznalcollar-grupo-mexico-minorbis/1003744379273_0.html",
+          "https://www.publico.es/sociedad/juez-caso-mina-aznalcollar-procesa-prevaricacion-expresidente-sepi.html",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-absuelve-a-los-16-acusados-por-el-supuesto-amano-del-concurso-para-la-adjudicacion-de-la-mina-de-Aznalcollar-"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          192
+        ],
+        "description": "Caso Mercasa: la absolución se fecha el 28-abr-2026.",
+        "rationale": "Actos que constaban sin fuente propia, verificados en esta revisión.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-propone-juzgar-a-20-personas-y-a-la-empresa-publica-Mercasa-por-los-contratos-para-la-construccion-de-un-mercado-mayorista-en-Luanda--Angola-",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-15-acusados-de-pagar-comisiones-para-obtener-contratos-a-favor-de-Mercasa-para-construir-un-mercado-en-Luanda--Angola-"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          478
+        ],
+        "description": "Caso Auria TV: imputación (14-abr-2026) y archivo (26-jun-2026, no firme) fechados.",
+        "rationale": "Actos que constaban sin fuente propia, verificados en esta revisión.",
+        "sourceUrls": [
+          "https://www.elespanol.com/treintayseis/actualidad/provincia-de-ourense/20260414/tribunal-instancia-ourense-imputa-jacome-delito-prevaricacion/1003744205906_0.amp.html",
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/La-Audiencia-Provincial-de-Ourense-ordena-archivar-la-causa-en-la-que-se-investiga-al-alcalde-por-un-delito-de-prevaricacion-por-no-solicitar-la-compatibilidad-del-cargo-con-actividades-privadas",
+          "https://www.laregion.es/ourense/ucha-lleva-supremo-causa-duplicidad_1_20260708-4344446.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          134
+        ],
+        "description": "Caso FV Tagus: imputación y archivo fechados (jul-2026).",
+        "rationale": "Actos que constaban sin fuente propia, verificados en esta revisión.",
+        "sourceUrls": [
+          "https://www.eldiario.es/extremadura/politica/juez-peinado-imputa-exconsejera-extremena-olga-garcia-prevaricacion-macroplanta-solar-alcantara_1_13355663.html",
+          "https://www.canalextremadura.es/noticias/extremadura/la-audiencia-de-madrid-archiva-la-causa-contra-olga-garcia"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          253
+        ],
+        "description": "Caso contratos fraccionados del SAS en Cádiz: la imputación se fecha el 7-abr-2025.",
+        "rationale": "Actos que constaban sin fuente propia, verificados en esta revisión.",
+        "sourceUrls": [
+          "https://www.vozpopuli.com/espana/andalucia/jueza-imputa-director-compras-sas-cadiz-fraccionamiento-contratos-menores.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          246
+        ],
+        "description": "Caso Alvise Pérez: la imputación se fecha el 11-abr-2025.",
+        "rationale": "Actos que constaban sin fuente propia, verificados en esta revisión.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Notas-de-prensa/El-Tribunal-Supremo-abre-dos-causas-penales-al-eurodiputado-Alvise-Perez"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          190
+        ],
+        "description": "Caso Acuamed: el procesamiento se fecha el 25-abr-2023.",
+        "rationale": "Actos que constaban sin fuente propia, verificados en esta revisión.",
+        "sourceUrls": [
+          "https://theobjective.com/espana/tribunales/2023-04-25/juez-irregularidades-empresa-acuamed/",
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-juez-de-la-Audiencia-Nacional-procesa-a-42-personas-por-la-adjudicacion-y-ejecucion-irregular-de-obras-hidraulicas-y-medioambientales-en-el--caso-Acuamed-"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          284
+        ],
+        "description": "Caso Francis Puig: confirmación del procesamiento fechada el 16-abr-2026.",
+        "rationale": "Actos que constaban sin fuente propia, verificados en esta revisión.",
+        "sourceUrls": [
+          "https://www.ultimahora.es/noticias/comunidades/2026/04/16/2610579/audiencia-confirma-procesamiento-francis-puig-por-estafa-falsedad-ayudas-valenciano-generalitat.html"
+        ]
+      },
+      {
+        "kind": "actualizado",
+        "ids": [
+          109,
+          160,
+          161
+        ],
+        "description": "Caso Bio Wood Niebla: el juicio oral se abrió el 18-mar-2024 por el Juzgado de Instrucción nº 16 de Sevilla.",
+        "rationale": "Actos que constaban sin fuente propia, verificados en esta revisión.",
+        "sourceUrls": [
+          "https://valenciaplaza.com/valenciaplaza/abren-juicio-con-fianza-de-3-3-millones-al-exportavoz-de-vox-francisco-serrano-por-fraude-de-ayudas-publicas"
+        ]
+      }
+    ],
+    "notAdded": [
+      {
+        "who": "Fernando Samper (en Caso Forestalia)",
+        "cause": "Caso Forestalia",
+        "reason": "Detenido y declarado ante el juez el 3-mar-2026, pero las fuentes solo dan los delitos de la causa en conjunto. Ya figura en el Caso Leire Díez."
+      },
+      {
+        "who": "Antonio Ávila (en Caso cursos de formación)",
+        "cause": "Caso cursos de formación",
+        "reason": "Citado como investigado en la pieza política, pero solo constan los delitos de la pieza en conjunto. Ya figura en el Caso Santana Motor."
+      },
+      {
+        "who": "Victòria Pelegrín",
+        "cause": "Caso Inipro",
+        "reason": "Juzgada según Diari Més, sin delitos por persona verificados."
+      },
+      {
+        "who": "Josep Pujol Ferrusola y Luis Delso",
+        "cause": "Caso Pujol",
+        "reason": "Se mantiene el criterio anterior (actores no principales); el CGPJ fija sus condenas, así que el propietario puede querer revisarlo."
+      },
+      {
+        "who": "Alfonso Carreto",
+        "reason": "La Fiscalía Europea pidió al Supremo que designe juez para investigarle; todavía no hay causa abierta por un tribunal."
+      },
+      {
+        "who": "Yonathan de León y Echedey Eugenio (Arrecife)",
+        "reason": "Causa municipal fuera de capital de provincia."
+      }
+    ],
+    "unverifiable": [
+      "Caso Can Domenge",
+      "Caso Eólico",
+      "Caso Palma Arena",
+      "Caso Plan E de Alicante",
+      "Caso zonas regables",
+      "Caso De Miguel",
+      "Caso Reinares",
+      "Caso Voltor",
+      "Caso Gürtel",
+      "Caso DANA"
+    ],
+    "watchlist": [
+      {
+        "text": "Caso DANA: no consta que ningún juez imputara a Ribera (solo querellas archivadas). Pendiente de decidir si se elimina el registro.",
+        "ids": [
+          16
+        ]
+      },
+      {
+        "text": "Caso ERE: nuevas sentencias de la Audiencia de Sevilla para los amparados por el Constitucional.",
+        "ids": [
+          14,
+          15,
+          20,
+          114,
+          115,
+          116,
+          117,
+          119,
+          121
+        ]
+      },
+      {
+        "text": "Caso Lezo: sentencia de la pieza Inassa, juicio de Emissao (12-ene-2027) y apelación del golf.",
+        "ids": [
+          73,
+          479,
+          480,
+          481,
+          484,
+          485,
+          486,
+          487,
+          488
+        ]
+      },
+      {
+        "text": "Caso Leire Díez: declaraciones el 13, 18 y 20-ene-2027.",
+        "ids": [
+          6,
+          8,
+          36
+        ]
+      },
+      {
+        "text": "Caso cursos de formación: el instructor debía decidir antes del 7-ene-2027 sobre la macrocausa.",
+        "ids": [
+          114,
+          136
+        ]
+      },
+      {
+        "text": "Caso Montoro: citación de los principales investigados; el plazo de instrucción vence el 26-ene-2027.",
+        "ids": [
+          51,
+          52,
+          53
+        ]
+      },
+      {
+        "text": "Caso Inipro: sentencia (visto para sentencia el 11-dic-2026).",
+        "ids": [
+          415,
+          416,
+          417,
+          418
+        ]
+      },
+      {
+        "text": "Caso 3%: sentencia de la pieza Infraestructuras y juicio de financiación de CDC (8-feb a 4-mar-2027).",
+        "ids": [
+          104,
+          319,
+          320,
+          321
+        ]
+      },
+      {
+        "text": "Caso Plus Ultra: competencia del juez Calama y declaraciones del 26-feb-2027.",
+        "ids": [
+          13,
+          40
+        ]
+      },
+      {
+        "text": "Caso David Sánchez, Kitchen, Cuarteles, trama eólica y Pujol: apelaciones o casación pendientes.",
+        "ids": [
+          7,
+          45,
+          225,
+          490,
+          106
+        ]
+      },
+      {
+        "text": "Caso Mediador: Fernández Herrera no figura entre los enviados a juicio; sin archivo publicado.",
+        "ids": [
+          303
+        ]
+      },
+      {
+        "text": "Caso ILC: Borràs anuncia amparo ante el Constitucional.",
+        "ids": []
+      },
+      {
+        "text": "Caso Santiago Rusadir: declaraciones de la pieza 5 en enero de 2027.",
+        "ids": [
+          446
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "prs": [],
     "summary": "Revisión de hechos de las 32 personas que constaban como condenadas sin ningún acto con fuente propia (17 causas; sin revisión del resto ni pase de descubrimiento). Las 32 condenas se confirman y ya tienen fecha, tribunal y fuente. No cambia ningún estado ni ninguna pena de prisión; se corrigen o completan inhabilitaciones, una multa, fechas y años de entrada. También se revisa el Caso Montoro: los 14 investigados constan como tales desde 2021, no desde 2025. Total: 495 registros.",

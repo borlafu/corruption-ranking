@@ -37,8 +37,15 @@
     },
     {
       "type": "procesamiento",
-      "court": "audiencia-provincial-de-sevilla",
-      "verified": false,
+      "date": "2024-03-18",
+      "court": "juzgado-de-instruccion-n-16-de-sevilla",
+      "sources": [
+        {
+          "url": "https://valenciaplaza.com/valenciaplaza/abren-juicio-con-fianza-de-3-3-millones-al-exportavoz-de-vox-francisco-serrano-por-fraude-de-ayudas-publicas",
+          "quote": "en un auto emitido el pasado 18 de marzo por el Juzgado de Instrucción número 16"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 109

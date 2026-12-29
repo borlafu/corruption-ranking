@@ -50,6 +50,52 @@
           ]
         }
       ]
+    },
+    {
+      "type": "imputacion",
+      "date": "2026-10-16",
+      "court": "juzgado-de-instruccion-n-6-de-sevilla",
+      "sources": [
+        {
+          "url": "https://www.lavozdelsur.es/actualidad/politica/el-juez-amplia-el-caso-santana-motor-de-presuntos-desvios-de-fondos-de-la-junta-44-millones-bajo-sospecha-e-investigado-el-exconsejero-avila.html",
+          "quote": "El auto, fechado el 16 de octubre de 2026, investiga posibles delitos de prevaricación administrativa, malversación de fondos públicos y falsedad documental"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 138,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 157,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 158,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 159,
+          "charges": [
+            "prevaricación",
+            "malversación",
+            "falsedad documental"
+          ]
+        }
+      ]
     }
   ]
 }

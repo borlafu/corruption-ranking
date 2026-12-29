@@ -4,8 +4,15 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2026",
-      "verified": false,
+      "date": "2026-04-14",
+      "court": "tribunal-de-instancia-de-ourense",
+      "sources": [
+        {
+          "url": "https://www.elespanol.com/treintayseis/actualidad/provincia-de-ourense/20260414/tribunal-instancia-ourense-imputa-jacome-delito-prevaricacion/1003744205906_0.amp.html",
+          "quote": "El Tribunal de Instancia de Ourense ha imputado al alcalde de la ciudad de las Burgas, Gonzalo Pérez Jácome, por un posible delito continuado de prevaricación"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 478,
@@ -17,8 +24,18 @@
     },
     {
       "type": "sobreseimiento",
+      "date": "2026-06-26",
       "court": "audiencia-provincial-de-ourense",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/La-Audiencia-Provincial-de-Ourense-ordena-archivar-la-causa-en-la-que-se-investiga-al-alcalde-por-un-delito-de-prevaricacion-por-no-solicitar-la-compatibilidad-del-cargo-con-actividades-privadas",
+          "quote": "La resolución de la Audiencia Provincial no es firme, pues cabe presentar recurso de casación"
+        },
+        {
+          "url": "https://www.laregion.es/ourense/ucha-lleva-supremo-causa-duplicidad_1_20260708-4344446.html"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 478

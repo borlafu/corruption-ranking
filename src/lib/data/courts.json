@@ -378,5 +378,17 @@
   {
     "id": "juzgado-de-lo-penal-n-1-de-oviedo",
     "name": "Juzgado de lo Penal nº 1 de Oviedo"
+  },
+  {
+    "id": "tribunal-de-instancia-de-ourense",
+    "name": "Tribunal de Instancia de Ourense"
+  },
+  {
+    "id": "tribunal-de-instancia-de-madrid-plaza-5",
+    "name": "Tribunal de Instancia de Madrid plaza 5"
+  },
+  {
+    "id": "juzgado-de-instruccion-n-3-de-sevilla",
+    "name": "Juzgado de Instrucción nº 3 de Sevilla"
   }
 ]
