@@ -120,6 +120,26 @@
           "person": 42
         }
       ]
+    },
+    {
+      "type": "sobreseimiento",
+      "date": "2026-11-05",
+      "court": "juzgado-de-instruccion-n-41-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/politica/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_1_13759415.html",
+          "quote": "El escrito del archivo de la causa contra el empresario tiene fecha del pasado 5 de noviembre, aunque no se conocía hasta ahora"
+        },
+        {
+          "url": "https://www.infobae.com/espana/2026/12/25/el-juez-que-sustituye-a-peinado-archiva-la-causa-contra-barrabes-el-empresario-investigado-en-el-caso-begona-gomez-tras-mas-de-dos-anos-imputado/"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 43
+        }
+      ]
     }
   ]
 }

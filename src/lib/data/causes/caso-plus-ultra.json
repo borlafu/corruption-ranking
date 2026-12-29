@@ -26,6 +26,10 @@
         {
           "url": "https://theobjective.com/espana/tribunales/2026-05-19/imputacion-zapatero-en-directo/directo/",
           "quote": "tres delitos: tráfico de influencias, pertenencia a organización criminal y falsedad documental"
+        },
+        {
+          "url": "https://www.elindependiente.com/espana/2026/05/19/zapatero-imputado-organizacion-criminal-trafico-influencias-falsedad-documental-plus-ultra/",
+          "quote": "investigado por presuntos delitos de tráfico de influencias y blanqueo de capitales"
         }
       ],
       "verified": true,
@@ -35,7 +39,8 @@
           "charges": [
             "organización criminal",
             "tráfico de influencias",
-            "falsedad documental"
+            "falsedad documental",
+            "blanqueo de capitales"
           ]
         }
       ]

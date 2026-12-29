@@ -4,9 +4,41 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2021",
-      "verified": false,
+      "date": "2019",
+      "sources": [
+        {
+          "url": "https://www.elespanol.com/invertia/empresas/20260910/tsja-reabre-recurso-emerita-adjudicacion-mina-aznalcollar-grupo-mexico-minorbis/1003744379273_0.html",
+          "quote": "fue imputado en 2019"
+        }
+      ],
+      "verified": true,
       "effects": [
+        {
+          "person": 11,
+          "charges": [
+            "prevaricación"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "procesamiento",
+      "date": "2021-02-08",
+      "court": "juzgado-de-instruccion-n-3-de-sevilla",
+      "sources": [
+        {
+          "url": "https://www.publico.es/sociedad/juez-caso-mina-aznalcollar-procesa-prevaricacion-expresidente-sepi.html",
+          "quote": "En un auto dictado el 8 de febrero, la jueza transforma las diligencias previas en procedimiento abreviado"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 11,
+          "charges": [
+            "prevaricación"
+          ]
+        },
         {
           "person": 248,
           "charges": [
@@ -16,34 +48,21 @@
       ]
     },
     {
-      "type": "imputacion",
-      "date": "2025",
-      "verified": false,
-      "effects": [
-        {
-          "person": 11,
-          "charges": [
-            "prevaricación"
-          ]
-        }
-      ]
-    },
-    {
       "type": "sentencia",
-      "court": "audiencia-nacional",
-      "verified": false,
+      "date": "2025-12-04",
+      "court": "audiencia-provincial-de-sevilla",
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-absuelve-a-los-16-acusados-por-el-supuesto-amano-del-concurso-para-la-adjudicacion-de-la-mina-de-Aznalcollar-",
+          "quote": "En la sentencia, fechada el día 4 de diciembre"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 11,
           "status": "absuelto"
-        }
-      ]
-    },
-    {
-      "type": "sentencia",
-      "court": "audiencia-provincial-de-sevilla",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 248,
           "status": "absuelto"

@@ -261,6 +261,45 @@
           ]
         }
       ]
+    },
+    {
+      "type": "sentencia",
+      "date": "2026-12-22",
+      "court": "audiencia-nacional",
+      "piece": "pieza campo de golf",
+      "sources": [
+        {
+          "url": "https://www.infobae.com/espana/2026/12/23/la-audiencia-nacional-absuelve-al-expresidente-madrileno-ignacio-gonzalez-y-a-otros-cuatro-acusados-por-las-adjudicaciones-del-canal-de-isabel-ii/",
+          "quote": "La Audiencia Nacional ha absuelto al expresidente de la Comunidad de Madrid Ignacio González y a otros cuatro acusados"
+        },
+        {
+          "url": "https://www.elindependiente.com/espana/2026/12/23/ignacio-gonzalez-absuelto-en-la-causa-del-golf-del-canal-de-isabel-ii/",
+          "quote": "la Sala de lo Penal también absuelve al que fuera director gerente de Canal de Isabel II, Ildefonso de Miguel"
+        }
+      ],
+      "verified": true,
+      "effects": [
+        {
+          "person": 73,
+          "status": "absuelto"
+        },
+        {
+          "person": 484,
+          "status": "absuelto"
+        },
+        {
+          "person": 486,
+          "status": "absuelto"
+        },
+        {
+          "person": 487,
+          "status": "absuelto"
+        },
+        {
+          "person": 488,
+          "status": "absuelto"
+        }
+      ]
     }
   ]
 }

@@ -4,8 +4,15 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2026",
-      "verified": false,
+      "date": "2026-07-03",
+      "court": "juzgado-de-instruccion-n-41-de-madrid",
+      "sources": [
+        {
+          "url": "https://www.eldiario.es/extremadura/politica/juez-peinado-imputa-exconsejera-extremena-olga-garcia-prevaricacion-macroplanta-solar-alcantara_1_13355663.html",
+          "quote": "el juez Juan Carlos Peinado, ha dictado una providencia para imputar a la exconsejera"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 134,
@@ -17,8 +24,15 @@
     },
     {
       "type": "sobreseimiento",
+      "date": "2026-07",
       "court": "audiencia-provincial-de-madrid",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.canalextremadura.es/noticias/extremadura/la-audiencia-de-madrid-archiva-la-causa-contra-olga-garcia",
+          "quote": "La Audiencia Provincial de Madrid ha dejado sin efecto la imputación de Olga García"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 134

@@ -607,20 +607,21 @@
         {
           "url": "https://www.tribunalconstitucional.es/NotasDePrensaDocumentos/NP_2024_068/NOTA%20INFORMATIVA%20N%C2%BA%2068-2024.pdf",
           "quote": "El Tribunal declara que se ha vulnerado el derecho a la legalidad penal y su presunción de inocencia."
+        },
+        {
+          "url": "https://boe.es/boe/dias/2024/08/02/pdfs/BOE-A-2024-16037.pdf",
+          "quote": "declarar la nulidad de la sentencia núm. 490/2019, de 19 de noviembre, dictada por la Sección Primera de la Audiencia Provincial de Sevilla"
+        },
+        {
+          "url": "https://www.eldebate.com/espana/andalucia/sevilla/20261223/tribunal-ere-activa-revision-sentencias-chaves-grinan-reves-europa_494719.html",
+          "quote": "cuya absolución completa ya fue asumida por la Audiencia"
         }
       ],
       "verified": true,
       "effects": [
         {
           "person": 122,
-          "status": "condenado",
-          "convictions": [
-            "prevaricación"
-          ],
-          "penalty": {
-            "disqualificationMonths": 204
-          },
-          "firm": false
+          "status": "absuelto"
         }
       ]
     },
@@ -741,6 +742,10 @@
         {
           "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Sevilla-impone-condenas-de-tres-anos-y-medio-y-tres-anos-de-carcel-a-dos-exaltos-cargos-de-la-Junta-de-Andalucia-en-una-pieza-separada-del-caso-ERE-por-las-ayudas-a-Surcolor",
           "quote": "La Audiencia de Sevilla impone condenas de tres años y medio y tres años de cárcel a dos exaltos cargos de la Junta de Andalucía en una pieza separada del caso ERE por las ayudas a Surcolor"
+        },
+        {
+          "url": "https://www.ultimahora.es/noticias/comunidades/2025/01/09/2302697/absueltos-fernandez-barbera-marquez-pieza-ere-surcolor-condenados-rivas-daniel-rivera.html",
+          "quote": "absuelve a estos tres acusados al reconocer su situación de cosa juzgada"
         }
       ],
       "verified": true,
@@ -769,6 +774,18 @@
             "prisonMonths": 36
           },
           "firm": false
+        },
+        {
+          "person": 114,
+          "status": "absuelto"
+        },
+        {
+          "person": 118,
+          "status": "absuelto"
+        },
+        {
+          "person": 124,
+          "status": "absuelto"
         }
       ]
     },

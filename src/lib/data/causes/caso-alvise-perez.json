@@ -5,9 +5,15 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2025",
+      "date": "2025-04-11",
       "court": "tribunal-supremo",
-      "verified": false,
+      "sources": [
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Notas-de-prensa/El-Tribunal-Supremo-abre-dos-causas-penales-al-eurodiputado-Alvise-Perez",
+          "quote": "La Sala de lo Penal del Tribunal Supremo ha incoado hoy diligencias previas contra el eurodiputado Luis Pérez Fernández, conocido como Alvise"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 246,

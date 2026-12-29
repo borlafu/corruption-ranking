@@ -4,29 +4,33 @@
   "acts": [
     {
       "type": "imputacion",
-      "date": "2025",
-      "court": "audiencia-nacional",
-      "verified": false,
+      "date": "2026-11-16",
+      "court": "tribunal-de-instancia-de-madrid-plaza-5",
+      "sources": [
+        {
+          "url": "https://es.euronews.com/2026/11/25/una-juez-imputa-a-leire-diez-y-al-exjefe-de-gabinete-de-sanchez-por-irregularidades-en-cor",
+          "quote": "La magistrada Carmen Valcarce ha citado a ambos a declarar como investigados el próximo 9 de diciembre por posibles delitos de fraude en la contratación pública"
+        },
+        {
+          "url": "https://www.moncloa.com/2026/12/09/leire-diez-serrano-correos-3480841",
+          "quote": "En la resolución judicial dictada el 16 de noviembre, consta que los dos están citados a declarar como querellados"
+        }
+      ],
+      "verified": true,
       "effects": [
         {
           "person": 8,
           "charges": [
+            "fraude a la administración",
             "prevaricación",
             "malversación",
             "tráfico de influencias"
           ]
-        }
-      ]
-    },
-    {
-      "type": "imputacion",
-      "date": "2026",
-      "court": "audiencia-nacional",
-      "verified": false,
-      "effects": [
+        },
         {
           "person": 33,
           "charges": [
+            "fraude a la administración",
             "prevaricación",
             "malversación",
             "tráfico de influencias"

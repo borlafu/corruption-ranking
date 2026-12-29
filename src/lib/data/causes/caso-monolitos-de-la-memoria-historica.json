@@ -13,12 +13,30 @@
         },
         {
           "url": "https://derechos.org/nizkor/espana/doc/iu16.html"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-Supremo-confirma-la-condena-al-exviceconsejero-de-Bienestar-Social-del-Principado-de-Asturias-Angel-Gonzalez-Alvarez-",
+          "quote": "La misma pena se ratifica para el exalto cargo de la Consejería de Bienestar Social Roberto Moro Tella, como cooperador necesario de la prevaricación"
         }
       ],
       "verified": true,
       "effects": [
         {
           "person": 461,
+          "status": "condenado",
+          "charges": [
+            "prevaricación"
+          ],
+          "convictions": [
+            "prevaricación"
+          ],
+          "penalty": {
+            "disqualificationMonths": 84
+          },
+          "firm": false
+        },
+        {
+          "person": 501,
           "status": "condenado",
           "charges": [
             "prevaricación"
@@ -51,6 +69,11 @@
       "effects": [
         {
           "person": 461,
+          "status": "condenado",
+          "firm": true
+        },
+        {
+          "person": 501,
           "status": "condenado",
           "firm": true
         }

@@ -62,6 +62,10 @@
         {
           "url": "https://www.elindependiente.com/politica/2020/07/16/de-la-mata-propone-juzgar-a-la-familia-pujol-como-organizacion-criminal-enriquecida-por-la-corrupcion/amp/",
           "quote": "El juez de la Audiencia Nacional José de la Mata propone juzgar a los miembros de la familia Pujol Ferrusola por formar una organización criminal"
+        },
+        {
+          "url": "https://www.newtral.es/wp-content/uploads/2020/07/469388979-Auto-processament-cas-Pujol.pdf",
+          "quote": "Seguir las Diligencias Previas número 141/2012, en las que figuran como personas investigadas las que seguidamente se indican"
         }
       ],
       "verified": true,
@@ -102,6 +106,21 @@
         },
         {
           "person": 101
+        },
+        {
+          "person": 502,
+          "charges": [
+            "blanqueo de capitales",
+            "fraude a la Hacienda Pública",
+            "falsedad documental"
+          ]
+        },
+        {
+          "person": 503,
+          "charges": [
+            "blanqueo de capitales",
+            "falsedad documental"
+          ]
         }
       ]
     },
@@ -163,6 +182,18 @@
         {
           "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-por-delitos-contra-la-Hacienda-Publica-y-otros-a-dos-hijos-del-expresident-de-la-Generalitat-Jordi-Pujol",
           "quote": "a su exmujer, Mercé G.R., le impone una pena de 3 años y 6 meses de cárcel por un delito de falsedad documental y otro de frustración a la ejecución"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-por-delitos-contra-la-Hacienda-Publica-y-otros-a-dos-hijos-del-expresident-de-la-Generalitat-Jordi-Pujol",
+          "quote": "condena también a dos años de cárcel a Josep Pujol Ferrusola por un delito fiscal en el IRPF de 2010"
+        },
+        {
+          "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-por-delitos-contra-la-Hacienda-Publica-y-otros-a-dos-hijos-del-expresident-de-la-Generalitat-Jordi-Pujol",
+          "quote": "se condena a Luis D. a 1 año y 9 meses de cárcel por delito continuado de falsedad documental"
+        },
+        {
+          "url": "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/",
+          "quote": "con una multa de 253.770 euros"
         }
       ],
       "verified": true,
@@ -210,6 +241,29 @@
         {
           "person": 327,
           "status": "absuelto"
+        },
+        {
+          "person": 502,
+          "status": "condenado",
+          "convictions": [
+            "fraude a la Hacienda Pública"
+          ],
+          "penalty": {
+            "prisonMonths": 24,
+            "fineEur": 253770
+          },
+          "firm": false
+        },
+        {
+          "person": 503,
+          "status": "condenado",
+          "convictions": [
+            "falsedad documental"
+          ],
+          "penalty": {
+            "prisonMonths": 21
+          },
+          "firm": false
         }
       ]
     }
