@@ -251,9 +251,9 @@ function totalSentence(sentences: Sentence[]): Sentence | undefined {
 /**
  * One person's standing in one cause: its acts folded in order, each overriding what it restates
  * within its piece. A conviction in any piece makes the person condenado in the cause, with the
- * convictions and sentences of every such piece added up.
- * ponytail: with no conviction standing, the status is the latest act's, whatever its piece; a
- * piece still open behind a later acquittal in another would need a status per piece.
+ * convictions and sentences of every such piece added up. With none, a named piece still open keeps
+ * them procesado or investigado, so an acquittal in another piece does not read as the end of the cause.
+ * ponytail: the unnamed main line does not count as open, since its imputación often precedes the split.
  */
 function linkOf(cause: CauseFile, person: number, courtName: Map<string, string>): Link {
   let status: CaseStatus | undefined;
@@ -309,6 +309,7 @@ function linkOf(cause: CauseFile, person: number, courtName: Map<string, string>
   const convictedIn = [...pieces.values()].filter((p) => p.status === "condenado");
   const convicted = convictedIn.length > 0;
   const convictions = unique(convictedIn.flatMap((p) => p.convictions ?? []));
+  const open = (["procesado", "investigado"] as const).find((s) => [...pieces].some(([name, p]) => name && p.status === s));
   const sentences = convictedIn.flatMap((p) => (p.sentence ? [p.sentence] : []));
   const total = totalSentence(sentences);
   // A single uncapped sentence says itself what is left to serve; the site derives it (`toServe`).
@@ -317,7 +318,7 @@ function linkOf(cause: CauseFile, person: number, courtName: Map<string, string>
     cause: {
       name: cause.name,
       // An act always names its people, so a listed cause has a status; the schema rejects the cast otherwise.
-      status: (convicted ? "condenado" : status) as CaseStatus,
+      status: (convicted ? "condenado" : (open ?? status)) as CaseStatus,
       charges: unique(charges),
       ...(convictions.length > 0 && { convictions }),
       ...(sentence && { sentence }),

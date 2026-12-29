@@ -369,6 +369,19 @@ test("an acquittal or a new procesamiento in another piece leaves a conviction s
   assert.deepEqual(graphIssues(g), []);
 });
 
+test("an acquittal in one piece does not close a piece still open", () => {
+  const g = withActs(
+    { ...verified, type: "recurso", date: "2021-02-01", court: "tribunal-supremo", effects: [{ person: 1, status: "absuelto" }] },
+    piece("urbanismo", "2024-01-10", { charges: ["prevaricación"] }, "procesamiento"),
+    piece("cohecho", "2025-06-01", { status: "absuelto" }),
+  );
+
+  const [ana] = compile(g, changelog);
+
+  assert.equal(ana.causes[0].status, "procesado");
+  assert.deepEqual(graphIssues(g), []);
+});
+
 test("an imputación may open a new piece against someone convicted in another", () => {
   const g = withActs({ ...piece("urbanismo", "2024", { charges: ["prevaricación"] }, "imputacion") });
   assert.deepEqual(graphIssues(g), []);
