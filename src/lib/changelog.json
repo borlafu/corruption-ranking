@@ -2,7 +2,7 @@
   {
     "date": "2026-12-29",
     "prs": [],
-    "summary": "Revisión semanal: se investigaron las 57 causas activas, se hizo el repaso mensual de las 86 resueltas (el anterior fue el 10-nov) y una pasada de descubrimiento del 22 al 29-dic-2026. Cambian de estado cinco personas: Barrabés (archivo), tres absueltos en la pieza del golf de Lezo y Serrano (Caso ERE, corrección). Entra Roberto Moro Tella (Caso monolitos). Total: 496 registros. El buscador devolvió poco para muchas consultas regionales, así que la falta de novedades no equivale a confirmación.",
+    "summary": "Revisión semanal: se investigaron las 57 causas activas, se hizo el repaso mensual de las 86 resueltas (el anterior fue el 10-nov) y una pasada de descubrimiento del 22 al 29-dic-2026. Cambian de estado cinco personas: Barrabés (archivo), tres absueltos en la pieza del golf de Lezo y Serrano (Caso ERE, corrección). Entran Roberto Moro Tella (Caso monolitos), Josep Pujol Ferrusola y Luis Delso (Caso Pujol), y se retira el registro de Teresa Ribera (Caso DANA). Total: 497 registros. El buscador devolvió poco para muchas consultas regionales, así que la falta de novedades no equivale a confirmación.",
     "changes": [
       {
         "kind": "actualizado",
@@ -281,6 +281,30 @@
         "sourceUrls": [
           "https://valenciaplaza.com/valenciaplaza/abren-juicio-con-fianza-de-3-3-millones-al-exportavoz-de-vox-francisco-serrano-por-fraude-de-ayudas-publicas"
         ]
+      },
+      {
+        "kind": "nuevo",
+        "ids": [
+          502,
+          503
+        ],
+        "description": "Caso Pujol: entran Josep Pujol Ferrusola y Luis Delso, condenados el 30-nov-2026 (no firme).",
+        "rationale": "Actores privados juzgados y condenados en la pieza principal. Josep: delito fiscal de 2010, 2 años y multa de 253.770 €. Delso: falsedad documental continuada, 1 año y 9 meses.",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-por-delitos-contra-la-Hacienda-Publica-y-otros-a-dos-hijos-del-expresident-de-la-Generalitat-Jordi-Pujol",
+          "https://www.newtral.es/wp-content/uploads/2020/07/469388979-Auto-processament-cas-Pujol.pdf",
+          "https://www.infobae.com/espana/2026/11/30/la-audiencia-nacional-condena-a-16-anos-de-carcel-a-jordi-pujol-ferrusola-por-fraude-fiscal-blanqueo-y-falsedad-documental/"
+        ]
+      },
+      {
+        "kind": "eliminado",
+        "ids": [],
+        "description": "Se retira el registro de Teresa Ribera y el Caso DANA.",
+        "rationale": "No consta que ningún juez la imputara: el Tribunal Supremo archivó las querellas y denuncias sin abrir causa contra ella, y una querella o denuncia no basta para figurar. Se retiran también las dos anotaciones anteriores sobre su registro (2-dic y 7-oct).",
+        "sourceUrls": [
+          "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Judicial-News/El-Tribunal-Supremo-archiva-las-querellas-y-denuncias-contra-el-presidente-del-Gobierno-y-seis-ministros-por-la-dana-al-no-apreciar-delito",
+          "https://www.eldiario.es/comunitat-valenciana/supremo-archiva-querella-teresa-ribera-dana-barranco-poyo_1_13076149.html"
+        ]
       }
     ],
     "notAdded": [
@@ -300,11 +324,6 @@
         "reason": "Juzgada según Diari Més, sin delitos por persona verificados."
       },
       {
-        "who": "Josep Pujol Ferrusola y Luis Delso",
-        "cause": "Caso Pujol",
-        "reason": "Se mantiene el criterio anterior (actores no principales); el CGPJ fija sus condenas, así que el propietario puede querer revisarlo."
-      },
-      {
         "who": "Alfonso Carreto",
         "reason": "La Fiscalía Europea pidió al Supremo que designe juez para investigarle; todavía no hay causa abierta por un tribunal."
       },
@@ -322,16 +341,9 @@
       "Caso De Miguel",
       "Caso Reinares",
       "Caso Voltor",
-      "Caso Gürtel",
-      "Caso DANA"
+      "Caso Gürtel"
     ],
     "watchlist": [
-      {
-        "text": "Caso DANA: no consta que ningún juez imputara a Ribera (solo querellas archivadas). Pendiente de decidir si se elimina el registro.",
-        "ids": [
-          16
-        ]
-      },
       {
         "text": "Caso ERE: nuevas sentencias de la Audiencia de Sevilla para los amparados por el Constitucional.",
         "ids": [
@@ -415,7 +427,9 @@
           45,
           225,
           490,
-          106
+          106,
+          502,
+          503
         ]
       },
       {
@@ -3714,19 +3728,6 @@
         "sourceUrls": [
           "https://www.articulo14.es/politica/begona-gomez-sevilla-20261112.html",
           "https://valenciaplaza.com/valenciaplaza/pedro-sanchez-llega-al-mitin-del-psoe-en-malaga-acompanado-de-su-mujer-begona-gomez"
-        ]
-      },
-      {
-        "kind": "actualizado",
-        "ids": [
-          16
-        ],
-        "description": "Teresa Ribera Rodríguez: se asigna el partido PSOE (cargo orgánico documentada durante el periodo de los hechos).",
-        "rationale": "Fuente: «Teresa Ribera, entrará en la dirección del PSOE como vocal de la Ejecutiva»",
-        "sourceUrls": [
-          "https://www.que.es/2024/01/17/teresa-ribera-ejecutiva-federal/",
-          "https://www.ultimahora.es/noticias/nacional/2024/01/21/2090241/psoe-estos-son-miembros-ejecutiva-federal.html",
-          "https://www.noticiasdenavarra.com/politica/2024/04/24/vicepresidenta-teresa-ribera-sera-candidata-8154591.amp.html"
         ]
       },
       {
@@ -14047,13 +14048,6 @@
           15
         ],
         "description": "Griñán y Chaves: el Tribunal Constitucional anuló la malversación y ordenó rebajar las penas en 2024. El tribunal pasa a ser la Audiencia de Sevilla y las condenas figuran como no firmes. Se sustituyó la fuente Wikipedia."
-      },
-      {
-        "kind": "actualizado",
-        "ids": [
-          16
-        ],
-        "description": "Teresa Ribera: el archivo se fecha el 5-mar-2026 y se sustituyó la fuente Wikipedia."
       },
       {
         "kind": "actualizado",
