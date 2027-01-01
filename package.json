@@ -14,7 +14,7 @@
     "test": "tsx --test src/lib/*.test.ts"
   },
   "dependencies": {
-    "@radix-ui/react-popover": "^1.1",
+    "@radix-ui/react-popover": "^1.5",
     "@radix-ui/react-slot": "^1.2",
     "class-variance-authority": "^0.7",
     "clsx": "^2.1",
